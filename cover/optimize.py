@@ -48,14 +48,23 @@ write_aiger -ascii -symbols {top}.aag
     (d/f'{top}.v').write_text(text)
     return {top:{ext+'_sha256':digest((d/f'{top}.{ext}').read_bytes()) for ext in ('v','aig','aag')}}
 
-def optimize(src,d,top,*,nangate45_2ns=False,method='q8'):
+def optimize(src,d,top,*,nangate45_2ns=False,method='q8',bundle=None):
     d=Path(d)
     d.mkdir(parents=True,exist_ok=False)
     (d/'result.v').write_bytes(src)
     report=dict(accepted=False,source=digest(src),method=method)
     try:
         if not nangate45_2ns or method not in ('42','flow','q8'):raise ValueError('contract or model')
-        manifest=prepare(src,d/'front',top)
+        if bundle is None:
+            manifest=prepare(src,d/'front',top)
+        else:
+            if top not in expected or digest(src)!=expected[top]['v_sha256']:raise ValueError('unknown bundle')
+            (d/'front').mkdir()
+            (d/'front/input.v').write_bytes(src)
+            for ext in ('v','aig','aag'):
+                name=top+'.'+ext
+                shutil.copyfile(Path(bundle)/name,d/'front'/name)
+            manifest=expected
         rows=evaluate(d/'front',d/'search',top,controls+[method],manifest)
         if not rows[method].get('verified') or not rows['abc'].get('verified'):raise ValueError('incomplete proof or timing')
         replay=check(d/'search',d/'replay',top,method,manifest)
@@ -83,6 +92,7 @@ if __name__=='__main__':
     ap.add_argument('top')
     ap.add_argument('output',type=Path)
     ap.add_argument('--nangate45-2ns',action='store_true')
+    ap.add_argument('--bundle',type=Path,help='use the kit’s pinned elaboration and AIGs')
     ap.add_argument('--method',default='q8')
     a=ap.parse_args()
-    print(optimize(a.input.read_bytes(),a.output,a.top,nangate45_2ns=a.nangate45_2ns,method=a.method))
+    print(optimize(a.input.read_bytes(),a.output,a.top,nangate45_2ns=a.nangate45_2ns,method=a.method,bundle=a.bundle))
