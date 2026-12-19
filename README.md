@@ -1,10 +1,12 @@
 # Trace-RTL-1B
 
-[Run locally](forge/README.md) · [Trained weights](https://huggingface.co/nazeeh111/Trace-RTL-1B/tree/main/forge/weights) · [Training](forge/TRAINING.md) · [Evidence](forge/results) · [Model card](MODEL.md)
+[Run locally](forge/README.md) · [Trained weights](https://huggingface.co/nazeeh111/Trace-RTL-1B/tree/main/forge/weights) · [Training](forge/TRAINING.md) · [Experiments](forge/RESULTS.md) · [Evidence](forge/results) · [Model card](MODEL.md)
 
 **Research release for combinational RTL.** The local optimizer proposes Boolean programs, proves them and measures both implementations. The default is a compact policy trained from scratch. A separate rank-12 adaptation of the pretrained TinyLlama 1.1B backbone underperformed the compact decoder. No dense 1B model has been pretrained here.
 
-The [int8 example](forge/results/word-ops-int8.json) reduced mapped cell area from 370.538 to 274.246 µm² with 0.836 ns setup slack. A [development RISC-V ALU](forge/results/development-riscv.json) fell from 1,213.758 to 797.202 µm² with 0.722 ns slack. The latter also has a competitive analytic solution. Neither example estimates expected gains on unseen CPUs.
+The [int8 example](forge/results/stage2/word-discovery.json) reduced mapped area from 370.538 to 264.138 µm² with 0.705 ns setup slack. A [development RISC-V ALU](forge/results/development-riscv.json) fell from 1,213.758 to 797.202 µm² with 0.722 ns slack. The latter also has a competitive analytic solution. Neither example estimates expected gains on unseen CPUs.
+
+Training on proved alternatives increased recovery from 297 to 313 of 512 synthetic functions with the same search width. Area savings on commonly solved functions averaged 0.04%. On CPU development blocks, detailed routing reversed several mapped gains. [See the controls, costs and failures](forge/RESULTS.md).
 
 Use the [new CLI and Python API](forge/README.md) with the explicit Nangate45 2 ns contract. Unsupported semantics, missing constraints, incomplete proofs and inconclusive improvements retain the original bytes. The evidence includes Yosys SAT, independent EQY, mapped equivalence, Icarus simulation and OpenROAD timing. Routing is optional and reported separately.
 

@@ -12,7 +12,7 @@ from stream import features
 from align import Arena,N
 from complete import prove
 from localcost import canonical
-from audit import validate,check_syntax,parse_timing
+from audit import check_protected,validate,check_syntax,parse_timing
 
 class Checks(unittest.TestCase):
     @classmethod
@@ -64,6 +64,26 @@ class Checks(unittest.TestCase):
                 self.assertTrue(torch.isfinite(z).all())
                 if i:self.assertIsInstance(m.input,torch.ao.nn.quantized.dynamic.Linear)
                 else:self.assertTrue(torch.equal(z,model(x)))
+    def test_protected(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp)
+            for port in ('clk','rst','reset_n','scan_en','test_mode'):
+                iface=[(port,'input',1,0,0,0)]
+                m={'ports':{port:{'bits':[2]},'out':{'bits':[3]}},'cells':{}}
+                def check(flag):
+                    (p/'spec_front.json').write_text(json.dumps({'modules':{'top':m}}))
+                    check_protected(p,'spec','top',iface,flag)
+                self.assertRaises(ValueError,check,False)
+                check(True)
+                m['cells']['dead']={'connections':{'A':[2]}}
+                self.assertRaises(ValueError,check,True)
+                m['cells']={}
+                m['ports']['out']['bits']=[2]
+                self.assertRaises(ValueError,check,True)
+                m['ports']['out']['bits']=[3]
+                iface[0]=(port,'output',1,0,0,0)
+                self.assertRaises(ValueError,check,True)
     def test_rejections(self):
         for src in ['initial x=0','assume(y)','always @* y=a','assign y=1\'bx','\x60include "file"']:
             self.assertRaises(ValueError,check_syntax,('module top; '+src+'; endmodule').encode())

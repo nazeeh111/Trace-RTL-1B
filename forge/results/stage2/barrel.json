@@ -1,0 +1,585 @@
+{
+  "credit": {
+    "mapping": {
+      "accepted": true,
+      "check": {
+        "candidate": "c797856d2fea1b5b91958f0a73697e1aaa029533e81d7aa48545968034ce446d",
+        "canonical": true,
+        "cpu": 8.968,
+        "eligible": true,
+        "front_cpu": 0.9496,
+        "interface": [
+          [
+            "din",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "shamt",
+            "input",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "right_nleft",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "rotate",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "arith",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "dout",
+            "output",
+            32,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mapping": "abc",
+        "original_impl": {
+          "area": 420.812,
+          "cec": true,
+          "cec_cpu": 0.9773,
+          "constants": {},
+          "met": true,
+          "sha": "5519b844ea483e2b2c23f649e968ac60451de9ec2ef40bba9708bff9f3973d6b",
+          "slack": 1.346872,
+          "sta_cpu": 0.665,
+          "synth_cpu": 1.302
+        },
+        "proof": "direct",
+        "result_impl": {
+          "area": 386.232,
+          "cec": true,
+          "cec_cpu": 1.2891,
+          "constants": {},
+          "met": true,
+          "sha": "7f1e5743cf9c31986efabf3f73a3f7ab19c4b793348d76927d022c13dc2d984e",
+          "slack": 1.364773,
+          "sta_cpu": 0.6294,
+          "synth_cpu": 1.8861
+        },
+        "sat": true,
+        "sat_cpu": 1.2695,
+        "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "spec": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "timing_rescue": false,
+        "top": "hazard3_shift_barrel",
+        "verified": true,
+        "wall": 31.554
+      },
+      "independent": {
+        "candidate": "c797856d2fea1b5b91958f0a73697e1aaa029533e81d7aa48545968034ce446d",
+        "canonical": true,
+        "cpu": 12.958,
+        "eligible": true,
+        "eqy": true,
+        "eqy_cpu": 2.8811,
+        "front_cpu": 0.9414,
+        "interface": [
+          [
+            "din",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "shamt",
+            "input",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "right_nleft",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "rotate",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "arith",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "dout",
+            "output",
+            32,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mapping": "abc",
+        "original_impl": {
+          "area": 420.812,
+          "cec": true,
+          "cec_cpu": 0.9308,
+          "constants": {},
+          "met": true,
+          "sha": "5519b844ea483e2b2c23f649e968ac60451de9ec2ef40bba9708bff9f3973d6b",
+          "slack": 1.346872,
+          "sta_cpu": 0.6889,
+          "synth_cpu": 1.1763
+        },
+        "proof": "direct",
+        "result_impl": {
+          "area": 386.232,
+          "cec": true,
+          "cec_cpu": 1.2201,
+          "constants": {},
+          "met": true,
+          "sha": "7f1e5743cf9c31986efabf3f73a3f7ab19c4b793348d76927d022c13dc2d984e",
+          "slack": 1.364773,
+          "sta_cpu": 0.6546,
+          "synth_cpu": 2.2271
+        },
+        "sat": true,
+        "sat_cpu": 1.2101,
+        "sim_cpu": 1.0241,
+        "simulation": {
+          "count": 3451,
+          "digest": "d032385e006970aa7c63ed0b6220ff736d48cc5fb521c9de4eff68099dabc32f",
+          "exhaustive": false,
+          "seed": 67421
+        },
+        "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "spec": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "timing_rescue": false,
+        "top": "hazard3_shift_barrel",
+        "verified": true,
+        "wall": 56.939
+      },
+      "mapped_fraction": 0.08217446270543616,
+      "reason": "verified improvement"
+    },
+    "routing": {
+      "original": {
+        "area": 500.08,
+        "cec": true,
+        "cpu": 41.111,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "input": "original",
+        "mapped": "5519b844ea483e2b2c23f649e968ac60451de9ec2ef40bba9708bff9f3973d6b",
+        "meets": true,
+        "placement_slack": [
+          0.928854,
+          1.264767
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 500,
+        "routed.def": "1d778b8fcf4e8c71d6cde292bacbeb5fab216ced4ea5401f3dc958a10e8841ea",
+        "routed.spef": "9c0496dd7eaa00d1df58e891f99037f81ce30bebe2df7c35e0c83e8f570431da",
+        "routed.v": "2484415a209da0ff2d0203411a8a899b71c4d55aae8d49f63ee018e7424b336e",
+        "side": 64,
+        "slack": 1.265372,
+        "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "spec": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "tie_pins": 0,
+        "top": "hazard3_shift_barrel",
+        "verified": true,
+        "violations": 0,
+        "wall": 148.455
+      },
+      "candidate": {
+        "area": 527.744,
+        "cec": true,
+        "cpu": 68.806,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "input": "candidate",
+        "mapped": "7f1e5743cf9c31986efabf3f73a3f7ab19c4b793348d76927d022c13dc2d984e",
+        "meets": true,
+        "placement_slack": [
+          0.990977,
+          1.264037
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 528,
+        "routed.def": "00a5be55719908c94e8c9d3805ad42bd739f1f3568d8d5f55bf027d2e0862659",
+        "routed.spef": "a27ee6ee401f1bee49d476c6f43968c9d8374ab16989c4f164c484de4145f59d",
+        "routed.v": "430b128f205615419bc33223fa44bc34da7854cefa9f4ab2c3436ae077222fe6",
+        "side": 64,
+        "slack": 1.258744,
+        "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "spec": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "tie_pins": 0,
+        "top": "hazard3_shift_barrel",
+        "verified": true,
+        "violations": 0,
+        "wall": 277.544
+      }
+    },
+    "targeted": {
+      "original": {
+        "area": 493.962,
+        "cec": true,
+        "cpu": 45.014,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "input": "original",
+        "mapped": "5519b844ea483e2b2c23f649e968ac60451de9ec2ef40bba9708bff9f3973d6b",
+        "meets": true,
+        "placement_slack": [
+          0.928854,
+          1.242306
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 494,
+        "routed.def": "f32374f1297bc2b22bb1fc98482e418cb0711d7d25a1bca396d81e44ca41b306",
+        "routed.spef": "2967378ac9e6662e43c4fe55d73e5b85777f2855f3054bc8bb1c373268932585",
+        "routed.v": "98e38155db4233993b8f62e79d9b956637f3a4edf6f2a91649adf226ca98d0bb",
+        "side": 64,
+        "sizing_sha": "39d5e59146aecbb181d778aff64c9cc232a1a0c243f833f86a9f7782946c9d4a",
+        "slack": 1.240434,
+        "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "spec": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "targeted": true,
+        "tie_pins": 0,
+        "top": "hazard3_shift_barrel",
+        "verified": true,
+        "violations": 0,
+        "wall": 200.35
+      },
+      "candidate": {
+        "area": 452.998,
+        "cec": true,
+        "cpu": 55.96,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "input": "candidate",
+        "mapped": "7f1e5743cf9c31986efabf3f73a3f7ab19c4b793348d76927d022c13dc2d984e",
+        "meets": true,
+        "placement_slack": [
+          0.990977,
+          1.256427
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 453,
+        "routed.def": "985feafe9ae85ace4b9861f69085ed46ca336639a876d03befabe8d2ee5441cc",
+        "routed.spef": "ba293f101b255f4c651c389e3e6bec1e68296d650e8d7ae25f0ea8aed763d5ab",
+        "routed.v": "3dc5336b6caf5211faea79920b80d9025ba16382c469645a5bce8c2e59629122",
+        "side": 64,
+        "sizing_sha": "39d5e59146aecbb181d778aff64c9cc232a1a0c243f833f86a9f7782946c9d4a",
+        "slack": 1.249022,
+        "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "spec": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "targeted": true,
+        "tie_pins": 0,
+        "top": "hazard3_shift_barrel",
+        "verified": true,
+        "violations": 0,
+        "wall": 280.672
+      }
+    }
+  },
+  "typed": {
+    "mapping": {
+      "accepted": true,
+      "check": {
+        "candidate": "1fb618c81100878950f083b8ca2bbd42b3c0c046d63aa0eb9cba53663cc3a4a2",
+        "canonical": true,
+        "cpu": 8.055,
+        "eligible": true,
+        "front_cpu": 0.8452,
+        "interface": [
+          [
+            "din",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "shamt",
+            "input",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "right_nleft",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "rotate",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "arith",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "dout",
+            "output",
+            32,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mapping": "abc",
+        "original_impl": {
+          "area": 420.812,
+          "cec": true,
+          "cec_cpu": 0.8864,
+          "constants": {},
+          "met": true,
+          "sha": "5519b844ea483e2b2c23f649e968ac60451de9ec2ef40bba9708bff9f3973d6b",
+          "slack": 1.346872,
+          "sta_cpu": 0.6366,
+          "synth_cpu": 1.1176
+        },
+        "proof": "direct",
+        "result_impl": {
+          "area": 395.808,
+          "cec": true,
+          "cec_cpu": 1.0461,
+          "constants": {},
+          "met": true,
+          "sha": "af941bd31b3adc659bcec7ba461c5170879862eb19b899dd66e5b9806eda3a3e",
+          "slack": 1.348022,
+          "sta_cpu": 0.6841,
+          "synth_cpu": 1.8009
+        },
+        "sat": true,
+        "sat_cpu": 1.0377,
+        "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "spec": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "timing_rescue": false,
+        "top": "hazard3_shift_barrel",
+        "verified": true,
+        "wall": 32.166
+      },
+      "independent": {
+        "candidate": "1fb618c81100878950f083b8ca2bbd42b3c0c046d63aa0eb9cba53663cc3a4a2",
+        "canonical": true,
+        "cpu": 12.045,
+        "eligible": true,
+        "eqy": true,
+        "eqy_cpu": 2.7389,
+        "front_cpu": 0.7865,
+        "interface": [
+          [
+            "din",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "shamt",
+            "input",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "right_nleft",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "rotate",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "arith",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "dout",
+            "output",
+            32,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mapping": "abc",
+        "original_impl": {
+          "area": 420.812,
+          "cec": true,
+          "cec_cpu": 0.9764,
+          "constants": {},
+          "met": true,
+          "sha": "5519b844ea483e2b2c23f649e968ac60451de9ec2ef40bba9708bff9f3973d6b",
+          "slack": 1.346872,
+          "sta_cpu": 0.6724,
+          "synth_cpu": 1.0743
+        },
+        "proof": "direct",
+        "result_impl": {
+          "area": 395.808,
+          "cec": true,
+          "cec_cpu": 1.0888,
+          "constants": {},
+          "met": true,
+          "sha": "af941bd31b3adc659bcec7ba461c5170879862eb19b899dd66e5b9806eda3a3e",
+          "slack": 1.348022,
+          "sta_cpu": 0.8065,
+          "synth_cpu": 1.9306
+        },
+        "sat": true,
+        "sat_cpu": 1.1464,
+        "sim_cpu": 0.8241,
+        "simulation": {
+          "count": 3451,
+          "digest": "d032385e006970aa7c63ed0b6220ff736d48cc5fb521c9de4eff68099dabc32f",
+          "exhaustive": false,
+          "seed": 67421
+        },
+        "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "spec": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "timing_rescue": false,
+        "top": "hazard3_shift_barrel",
+        "verified": true,
+        "wall": 45.995
+      },
+      "mapped_fraction": 0.05941845764854614,
+      "reason": "verified improvement"
+    },
+    "routing": {
+      "candidate": {
+        "area": 510.188,
+        "cec": true,
+        "cpu": 80.599,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "input": "candidate",
+        "mapped": "af941bd31b3adc659bcec7ba461c5170879862eb19b899dd66e5b9806eda3a3e",
+        "meets": true,
+        "placement_slack": [
+          0.932164,
+          1.24858
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 510,
+        "routed.def": "79a189c46ef6bf23d7c931d5a4c40476728f5ec3cb5a3d1b43fa28bdf00448c8",
+        "routed.spef": "0f9558a808ee1d84e0878cdfb3b8cd80038df3b7685bc542156b15497b3392ab",
+        "routed.v": "7b4c13268e93fc308c582f95b7fa10a148213ae4f43a7f391889a1c6a216032f",
+        "side": 64,
+        "slack": 1.245727,
+        "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "spec": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "tie_pins": 0,
+        "top": "hazard3_shift_barrel",
+        "verified": true,
+        "violations": 0,
+        "wall": 394.999
+      }
+    },
+    "targeted": {
+      "candidate": {
+        "cpu": 4.349,
+        "density": 0.4,
+        "error": "physical run failed",
+        "input": "candidate",
+        "mapped": "af941bd31b3adc659bcec7ba461c5170879862eb19b899dd66e5b9806eda3a3e",
+        "reload_buffers": true,
+        "repair": true,
+        "side": 64,
+        "sizing_sha": "39d5e59146aecbb181d778aff64c9cc232a1a0c243f833f86a9f7782946c9d4a",
+        "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "spec": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "targeted": true,
+        "tie_pins": 0,
+        "top": "hazard3_shift_barrel",
+        "verified": false,
+        "wall": 22.146
+      }
+    }
+  },
+  "agent": {
+    "mapping": {
+      "accepted": false,
+      "check": {
+        "candidate": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "canonical": true,
+        "cpu": 0.029,
+        "error": "ValueError continuous assignments only",
+        "mapping": "abc",
+        "proof": "direct",
+        "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "spec": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+        "top": "hazard3_shift_barrel",
+        "verified": false,
+        "wall": 0.13
+      },
+      "reason": "ValueError continuous assignments only"
+    },
+    "routing": {}
+  }
+}

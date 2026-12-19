@@ -1,0 +1,357 @@
+{
+  "audits": {
+    "total17": {
+      "candidate": "0a2084abcfb40b564562a18ac774bd2a72dc11d5bc1dbd8fb5c3f3f86e21c563",
+      "canonical": true,
+      "cpu": 31.412,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 7.8421,
+      "front_cpu": 2.8585,
+      "interface": [
+        [
+          "alu_op_i",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_a_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_b_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_p_o",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 1213.758,
+        "cec": true,
+        "cec_cpu": 3.3552,
+        "constants": {},
+        "met": true,
+        "sha": "a8931807ee32f12557fb567df8337436a2198bbab4df0e3dabbd8d20190560af",
+        "slack": 0.423885,
+        "sta_cpu": 0.9459,
+        "synth_cpu": 2.3751
+      },
+      "result_impl": {
+        "area": 797.202,
+        "cec": true,
+        "cec_cpu": 2.8189,
+        "constants": {},
+        "met": true,
+        "sha": "5dee88b3b87ffbf7830d68674bce1355e1361e3dc5fb3a7670dc2c0097076516",
+        "slack": 0.721559,
+        "sta_cpu": 0.8238,
+        "synth_cpu": 5.4562
+      },
+      "sat": true,
+      "sat_cpu": 3.2158,
+      "sim_cpu": 1.7156,
+      "simulation": {
+        "count": 3594,
+        "digest": "6b6b31bf7cc30b78ab8ba16b469ef4005151dba37ee3a75013ac3f912af9079f",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+      "spec": "4f9b32ede206c2a0ea46dc26f243f22379eba45c15dfdb2f33bb822ed54a8e4a",
+      "timing_rescue": false,
+      "top": "riscv_alu",
+      "verified": true,
+      "wall": 104.624
+    },
+    "agent": {
+      "candidate": "01cff5baa600767252113389df2c3428f5b0d1485f2b2f722980f1d2ea236340",
+      "canonical": true,
+      "cpu": 26.879,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 6.1994,
+      "front_cpu": 2.4298,
+      "interface": [
+        [
+          "alu_op_i",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_a_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_b_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_p_o",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 1213.758,
+        "cec": true,
+        "cec_cpu": 3.6562,
+        "constants": {},
+        "met": true,
+        "sha": "a8931807ee32f12557fb567df8337436a2198bbab4df0e3dabbd8d20190560af",
+        "slack": 0.423885,
+        "sta_cpu": 0.7788,
+        "synth_cpu": 2.4621
+      },
+      "result_impl": {
+        "area": 821.408,
+        "cec": true,
+        "cec_cpu": 3.2863,
+        "constants": {},
+        "met": true,
+        "sha": "3a3825d9a306ef6840ea113b7fb1926e74e30b23e2093cbefe0c06fa28fe22d5",
+        "slack": 0.507905,
+        "sta_cpu": 0.6623,
+        "synth_cpu": 3.4248
+      },
+      "sat": true,
+      "sat_cpu": 2.9031,
+      "sim_cpu": 1.0718,
+      "simulation": {
+        "count": 3594,
+        "digest": "6b6b31bf7cc30b78ab8ba16b469ef4005151dba37ee3a75013ac3f912af9079f",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+      "spec": "4f9b32ede206c2a0ea46dc26f243f22379eba45c15dfdb2f33bb822ed54a8e4a",
+      "timing_rescue": false,
+      "top": "riscv_alu",
+      "verified": true,
+      "wall": 90.773
+    },
+    "none": {
+      "candidate": "137161c1bd96cc341a694aa0d7d16571340c4222ec75c4b971d18bebf3047d57",
+      "canonical": true,
+      "cpu": 34.584,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 9.9023,
+      "front_cpu": 3.3575,
+      "interface": [
+        [
+          "alu_op_i",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_a_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_b_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_p_o",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 1213.758,
+        "cec": true,
+        "cec_cpu": 3.2283,
+        "constants": {},
+        "met": true,
+        "sha": "a8931807ee32f12557fb567df8337436a2198bbab4df0e3dabbd8d20190560af",
+        "slack": 0.423885,
+        "sta_cpu": 1.0174,
+        "synth_cpu": 2.3007
+      },
+      "result_impl": {
+        "area": 881.79,
+        "cec": true,
+        "cec_cpu": 3.1716,
+        "constants": {},
+        "met": true,
+        "sha": "75bf8b5d64e6653ccf122081e14cded81cd29de7b54edbae467ec258b8ebe18d",
+        "slack": 0.838258,
+        "sta_cpu": 0.6987,
+        "synth_cpu": 5.2748
+      },
+      "sat": true,
+      "sat_cpu": 3.6941,
+      "sim_cpu": 1.9317,
+      "simulation": {
+        "count": 3594,
+        "digest": "6b6b31bf7cc30b78ab8ba16b469ef4005151dba37ee3a75013ac3f912af9079f",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+      "spec": "4f9b32ede206c2a0ea46dc26f243f22379eba45c15dfdb2f33bb822ed54a8e4a",
+      "timing_rescue": false,
+      "top": "riscv_alu",
+      "verified": true,
+      "wall": 136.722
+    }
+  },
+  "routes": {
+    "original": {
+      "area": 1607.172,
+      "cec": true,
+      "cpu": 320.096,
+      "density": 0.4,
+      "input": "original",
+      "mapped": "a8931807ee32f12557fb567df8337436a2198bbab4df0e3dabbd8d20190560af",
+      "meets": true,
+      "placement_slack": [
+        -0.038737,
+        0.592372
+      ],
+      "reload_buffers": true,
+      "repair": true,
+      "reported_area": 1607,
+      "routed.def": "d8d96768fe78549ffc6a8101569224648536f667e4b55b7e49507db16151b7f7",
+      "routed.spef": "3eb876c3b9b4106eb81b0273b1dac05240a1a94f73bcf8ac4c123a3e50d06a90",
+      "routed.v": "81e59b63bbdaae4b1bf0e1731a9aef30eb7758bbb238043f551da82972227067",
+      "side": 72,
+      "slack": 0.577009,
+      "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+      "spec": "4f9b32ede206c2a0ea46dc26f243f22379eba45c15dfdb2f33bb822ed54a8e4a",
+      "top": "riscv_alu",
+      "verified": true,
+      "violations": 0,
+      "wall": 1112.149
+    },
+    "total17": {
+      "area": 1183.168,
+      "cec": true,
+      "cpu": 186.767,
+      "density": 0.4,
+      "input": "candidate",
+      "mapped": "5dee88b3b87ffbf7830d68674bce1355e1361e3dc5fb3a7670dc2c0097076516",
+      "meets": true,
+      "placement_slack": [
+        0.173028,
+        0.673167
+      ],
+      "reload_buffers": true,
+      "repair": true,
+      "reported_area": 1183,
+      "routed.def": "492ab5af193386b66c3a81861222607c13c9384dc911b1e82fbceb5ee5552a47",
+      "routed.spef": "a75cffe483086132b6c68d2425cbb1a5e980d7b7a9d87a6bb8f08d5e6f249556",
+      "routed.v": "c37dce57f276a0ba5c7f0081ee035e2d97ec1b8e2254dc19930b1d58f3ea2062",
+      "side": 72,
+      "slack": 0.658531,
+      "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+      "spec": "4f9b32ede206c2a0ea46dc26f243f22379eba45c15dfdb2f33bb822ed54a8e4a",
+      "top": "riscv_alu",
+      "verified": true,
+      "violations": 0,
+      "wall": 596.696
+    },
+    "agent": {
+      "area": 1037.666,
+      "cec": true,
+      "cpu": 275.354,
+      "density": 0.4,
+      "input": "candidate",
+      "mapped": "3a3825d9a306ef6840ea113b7fb1926e74e30b23e2093cbefe0c06fa28fe22d5",
+      "meets": true,
+      "placement_slack": [
+        -0.105812,
+        0.530264
+      ],
+      "reload_buffers": true,
+      "repair": true,
+      "reported_area": 1038,
+      "routed.def": "b3fc1ed368fc291c693815fb00c311f32389ebd5195f577b1cae458fa810330f",
+      "routed.spef": "8ed3b1a950a483c77416f20c92ca3a19c5f9e58a8de5735dc4d9aaf19fc9719f",
+      "routed.v": "b42388fc098c8dc03d0c5da81900c76d28784d7265c66a30212353572a9a9436",
+      "side": 72,
+      "slack": 0.529356,
+      "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+      "spec": "4f9b32ede206c2a0ea46dc26f243f22379eba45c15dfdb2f33bb822ed54a8e4a",
+      "top": "riscv_alu",
+      "verified": true,
+      "violations": 0,
+      "wall": 1020.885
+    },
+    "none": {
+      "area": 1277.066,
+      "cec": true,
+      "cpu": 226.953,
+      "density": 0.4,
+      "input": "candidate",
+      "mapped": "75bf8b5d64e6653ccf122081e14cded81cd29de7b54edbae467ec258b8ebe18d",
+      "meets": true,
+      "placement_slack": [
+        0.335272,
+        0.833492
+      ],
+      "reload_buffers": true,
+      "repair": true,
+      "reported_area": 1277,
+      "routed.def": "ff6781b198b1d7c9cc5538cb27845955184dc21cf48549a80be293ecf7a07a69",
+      "routed.spef": "4012854f4f2346f325c630578852e7b2bf8731a9fba6649bd3d8199f45cd9eb1",
+      "routed.v": "9abed5a0c421e39f1330e39bbb4c9fe8f1ce438b7718294aebadaedd7cd57c4c",
+      "side": 72,
+      "slack": 0.828971,
+      "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+      "spec": "4f9b32ede206c2a0ea46dc26f243f22379eba45c15dfdb2f33bb822ed54a8e4a",
+      "top": "riscv_alu",
+      "verified": true,
+      "violations": 0,
+      "wall": 715.011
+    }
+  }
+}

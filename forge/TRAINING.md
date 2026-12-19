@@ -66,3 +66,55 @@ python3 forge/pairs/complete.py "$d/labels.sqlite" "$d/context.sqlite" "$d/align
 The generated root RTL is hashed before emitting variants. The blend and mix families are excluded from fitting and normalization. Gate-level alignment merges a potential shared divisor only on identity or a successful SAT proof. Semantic duplicate filtering uses simulation fingerprints, which can conservatively discard distinct cuts. The source, target and pairwise labels in the first experiment come from area and timing of the entire design. The second experiment directly measures isolated cuts. It requires disjoint inputs between implementations, ABC equivalence of the local technology map, agreement between cell sums and Yosys area, and an OpenSTA path to each endpoint. The local proxy omits sharing and loading in the surrounding circuit. Solver timeout, global timing or a local preference never authorizes an RTL change. [Whole-design labels](results/preference) and [isolated labels](results/local) report the controls and ablations.
 
 To run the pretrained adapter instead of the compact policy, pass `--weights forge/weights/lora-313.safetensors --backbone "$d/tiny"` to the optimizer. Add `--int8` to dynamically quantize the transformer linear layers and the conditioned decoder on CPU. The adapter itself remains float32. CPU-only wall time varies with resource sharing.
+
+## Multi-program synthesis and implementation feedback
+
+See [paired results and route reversals](RESULTS.md). The following commands extend the data and checkpoints above. The standalone gate model, word model and price predictor require no general-purpose pretrained weights. Continue the same checkpoint under its original schedule for the longer base. The teacher for this cut experiment remains frozen at `paired-f17`.
+
+```sh
+python3 forge/recover/pretrain.py "$d/gates" --steps 24000 --log 50 --save 400
+python3 forge/recover/package.py "$d/gates/final.pt" "$d/base24.safetensors"
+python3 forge/recover/refine.py "$d/base.pt" "$d/paired" --width 32 --seeds 17 42 93
+python3 forge/recover/evaluate.py "$d/paired/"{random,cex,full}-{17,42,93}.pt \
+  forge/weights/{pretrain3600,initial}.safetensors entropy random --beam 4 --k 220
+python3 forge/lift/corpus.py "$d/lift.sqlite" --stop 3000 --limit 30 --variants 2
+python3 forge/lift/cells.py "$d/lift.sqlite" "$d/lane-cost.sqlite" --stop 3000
+python3 forge/lift/learn.py "$d/lift.sqlite" "$d/word3000" --cells "$d/lane-cost.sqlite" \
+  --stop 3000 --epochs 24 --teacher cells
+python3 forge/collect.py "$d/labels.sqlite" --start 0 --stop 600 --variants 6 --workers 2
+python3 forge/credit/ledger.py "$d/labels.sqlite" "$d/charge.sqlite" --stop 600
+python3 forge/credit/fit.py "$d/charge.sqlite" "$d/prices300" --stop 300 --epochs 16 --until 2
+python3 forge/credit/fit.py "$d/charge.sqlite" "$d/prices300" --stop 300 --epochs 16
+python3 forge/credit/fit.py "$d/charge.sqlite" "$d/prices600" --stop 600 --epochs 24
+python3 forge/credit/fit.py "$d/charge.sqlite" "$d/no-credit" --stop 600 --epochs 24 --credit 0
+python3 forge/credit/fit.py "$d/charge.sqlite" "$d/no-message" --stop 600 --epochs 24 --depth 0
+```
+
+All synthetic design variants inherit their root's split. We deduplicate before generating variants, then additionally reject exact graph duplicates and retain one occurrence per function signature across folds. The mixed-family transfer sets are diagnostic and have been inspected. Do not reuse these splits to estimate performance on new processors.
+
+```sh
+base=forge/weights/paired-f17.safetensors
+python3 forge/hard/cuts.py "$d/charge.sqlite" "$d/cuts.sqlite" --stop 600
+python3 forge/hard/mine.py "$d/cuts.sqlite" "$d/mined.sqlite" "$base" --stop 60
+python3 forge/hard/tune.py "$d/cuts.sqlite" "$d/mined.sqlite" "$base" "$d/tune14" \
+  --stop 14 --epochs 4 --teachers area rank --until 1
+python3 forge/hard/tune.py "$d/cuts.sqlite" "$d/mined.sqlite" "$base" "$d/tune14" \
+  --stop 14 --epochs 4 --teachers area rank
+python3 forge/hard/test.py "$d/cuts.sqlite" "$d/testcost.sqlite" "$d/cut-test" \
+  --stop 60 --count 512 --arm fold fold 4 --arm entropy entropy 4 \
+  --arm untrained forge/weights/initial.safetensors 4 --arm base "$base" 4 \
+  --arm area "$d/tune14/area-83/final.safetensors" 4 \
+  --arm rank "$d/tune14/rank-83/final.safetensors" 4 \
+  --arm int8 "$d/tune14/rank-83/int8.safetensors" 4 --arm double "$base" 8 --reference base fold
+```
+
+The optional lane adaptation feeds a permutation-invariant description of each target set into TinyLlama. Its semantic token data is separate from the whole-circuit context cache. Run these commands only after checking available memory and getting the pinned weights as above.
+
+```sh
+python3 forge/lift/semantic.py "$d/tiny" "$d/lift.sqlite" "$d/semantic.sqlite" --stop 1400
+python3 forge/lift/contextual.py "$d/lift.sqlite" "$d/semantic.sqlite" "$d/tiny" \
+  "$d/adapt" --stop 1400 --center
+python3 forge/lift/study_context.py "$d/tiny" "$d/semtest.sqlite" "$d/adapt" "$d/adapter-eval"
+```
+
+The [Qwen control](opponent/agent.py) checks SHA-256 and the llama.cpp build before inference. Use llama.cpp b13524 (f863e4313) with its CPU shared libraries in `$d/compact/llama-b13524`. Obtain [Qwen2.5-Coder](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF/tree/f86cb2c1fa58255f8052cc32aeede1b7482d4361) and [Qwen3.5](https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/tree/f6d5376be1edb4d416d56da11e5397a961aca8ae) Q4_K_M GGUF files as `q25.gguf` and `q35.gguf` in `$d/compact`. These are third-party controls and require roughly 2.4 GB together. For normalized pairs of `TOP.v` and `TOP.json` in `$d/dev` use `python3 forge/opponent/agent.py "$d/dev" "$d/runs" "$d/compact" q35 riscv_alu mor1kx_decode`. Use a separate output directory for each control. Only programs in the bounded synthesis grammar execute. Invalid edits use up a turn.

@@ -66,3 +66,19 @@ python3 forge/optimize.py "$d/blocks/designs/riscv_alu.v" riscv_alu "$d/rv" \
 ```
 
 `--benchmark` is restricted to recognized, digest-pinned research front ends. Equivalence is against the normalized binary instance with parallel-case directives stripped for the independent specification. It does not extend to original four-state or parameterized system behavior. Reproduction and negative results are detailed in [the training recipe](TRAINING.md).
+
+## Combine proved programs and synthesize fresh cuts
+
+```sh
+python3 forge/optimize.py forge/examples/word_ops.v word_ops "$d/choice" \
+  --nangate45-2ns --approach choice --int8 --beam 12 --limit 18 --discover 80 \
+  --weights forge/weights/paired-f17.safetensors \
+  --scorer forge/weights/word3000.safetensors \
+  --prices forge/weights/prices300.safetensors
+```
+
+This run [reduced mapped area by 28.72%](results/stage2/word-discovery.json) on the example. The [experiment report](RESULTS.md) includes the larger training runs, search and quantization controls, CPU failures and detailed routing. `--weights` selects the gate decoder. `base24` is the 24,000-update model. `cut-area` and `cut-rank` are continuations of `paired-f17` on measured implementations. `--scorer` selects a shared-word value network. `--prices` selects the 15,396-parameter graph network for mapped costs. `--discover N` requests up to N additional cut synthesis problems. The `choice` path defaults to 65% learned gate prices. Its internal programs do not receive trial technology maps. The API accepts the same options with underscores. An extra MIP research backend in `choice/extract.py` uses the optional highspy package. The optimizer uses deterministic area flow.
+
+`--proof bdd` is an optional alternative for difficult arithmetic cones. It checks exact ordered decision diagrams over all primary inputs on the ordered source, proposal and both netlists before and after normalization. Yosys checks definedness. The separate SAT and EQY arguments in this mode cover the normalized functions. Install SBY from YosysHQ/sby revision `85dd50b92a3acf170954a06f20f49e2162ce5273` for the PDR check. [Population count replay](results/stage2/popcount.json). Construction limits and timeouts keep the source. Neither decision diagrams nor the ordinary SAT path accept unknown-valued outputs.
+
+When `--route` is requested, the default uses OpenROAD design and timing repair. Optional `--minimal` increments drive strength only for cells with electrical violations before setup repair, with unrestricted repair if this fails. Experimental `--targeted` instead temporarily locks electrically clean cells during repair. A tool failure while reconnecting a locked sink retains the source. Both sides always use the same sizing option. Fresh extracted timing, slew, capacitance, routing, equivalence and area checks remain in force. The research parser's exception for protected inputs applies only to digest-pinned benchmark shells with no use of that input in either graph, even in dead gates or aliases. All such ports keep their original interface. Ordinary optimizer inputs containing protected ports are declined.

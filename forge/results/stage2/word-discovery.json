@@ -1,0 +1,330 @@
+{
+  "accepted": true,
+  "baseline": "abc",
+  "contract": "nangate45-2ns-binary-combinational",
+  "cpu": 27.6461,
+  "evidence": {
+    "accepted": true,
+    "check": {
+      "candidate": "90532ff9fe1b40b4b482912e4c12e1122b007dc9e42750b375bc45dbc991fb1c",
+      "canonical": false,
+      "cpu": 7.921,
+      "eligible": true,
+      "front_cpu": 0.9522,
+      "interface": [
+        [
+          "a",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "opcode",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 370.538,
+        "cec": true,
+        "cec_cpu": 1.1458,
+        "constants": {},
+        "met": true,
+        "sha": "9fee73614c165890713cce49167c8426bc205d7b52f20950ad7d443e97ce1d13",
+        "slack": 1.107793,
+        "sta_cpu": 0.6137,
+        "synth_cpu": 1.245
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 264.138,
+        "cec": true,
+        "cec_cpu": 0.8339,
+        "constants": {},
+        "met": true,
+        "sha": "0aad6a26b3166d9babdd0c7c2315454460f6ac6bbca0b586ddff972ef0252acb",
+        "slack": 0.704597,
+        "sta_cpu": 0.6564,
+        "synth_cpu": 1.7082
+      },
+      "sat": true,
+      "sat_cpu": 0.7659,
+      "source": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "spec": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "timing_rescue": false,
+      "top": "word_ops",
+      "verified": true,
+      "wall": 31.702
+    },
+    "independent": {
+      "candidate": "90532ff9fe1b40b4b482912e4c12e1122b007dc9e42750b375bc45dbc991fb1c",
+      "canonical": false,
+      "cpu": 10.358,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 1.8772,
+      "front_cpu": 0.9286,
+      "interface": [
+        [
+          "a",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "opcode",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 370.538,
+        "cec": true,
+        "cec_cpu": 1.369,
+        "constants": {},
+        "met": true,
+        "sha": "9fee73614c165890713cce49167c8426bc205d7b52f20950ad7d443e97ce1d13",
+        "slack": 1.107793,
+        "sta_cpu": 0.6157,
+        "synth_cpu": 1.2144
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 264.138,
+        "cec": true,
+        "cec_cpu": 0.8044,
+        "constants": {},
+        "met": true,
+        "sha": "0aad6a26b3166d9babdd0c7c2315454460f6ac6bbca0b586ddff972ef0252acb",
+        "slack": 0.704597,
+        "sta_cpu": 0.5813,
+        "synth_cpu": 1.9559
+      },
+      "sat": true,
+      "sat_cpu": 0.6779,
+      "sim_cpu": 0.3317,
+      "simulation": {
+        "count": 3427,
+        "digest": "f5198ab942dfddc7efc7f7b50f6965fe3eb25ac84ca3e053e86ef3bab3e69574",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "spec": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "timing_rescue": false,
+      "top": "word_ops",
+      "verified": true,
+      "wall": 44.266
+    },
+    "mapped_fraction": 0.28715003589375454,
+    "reason": "verified improvement"
+  },
+  "infer_cpu": 5.676728845000003,
+  "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "load_cpu": 3.5644776659999984,
+  "model": {
+    "decoder": "a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc",
+    "decoder_precision": "int8",
+    "gate_prices": "b3e7093ae74efd1e1c657da2f00a212e1eb12f49181fac31edb88b5ebef22157",
+    "quantize": true,
+    "type": "inverse-v1",
+    "word_value": "ec9d0aa4067bd8eace927127e38d6f779f74c3be0af86e94e79f8827925f0925"
+  },
+  "proof": "direct",
+  "proposal": {
+    "abc": 1,
+    "approach": "choice",
+    "beam": 12,
+    "blend": 0.65,
+    "candidate": "90532ff9fe1b40b4b482912e4c12e1122b007dc9e42750b375bc45dbc991fb1c",
+    "discover": 80,
+    "extensions": {
+      "alternative": 76,
+      "duplicate": 329,
+      "inserted": 511,
+      "partial_alternative": 39,
+      "partial_duplicate": 249,
+      "sites": 491,
+      "solved": 66,
+      "states": 1146,
+      "unique": 80
+    },
+    "extraction": {
+      "implemented": 418,
+      "method": "flow"
+    },
+    "graph": [
+      394,
+      35
+    ],
+    "limit": 18,
+    "merged": {
+      "aligned_outputs": 128,
+      "classes": 2107,
+      "excluded_outputs": 0,
+      "flexible": 350,
+      "merged": 523,
+      "nodes": 2630,
+      "options": 2612,
+      "sat": 1046,
+      "sources": [
+        [
+          "program",
+          16,
+          16
+        ],
+        [
+          "balanced",
+          16,
+          16
+        ],
+        [
+          "prefix",
+          16,
+          16
+        ],
+        [
+          "refactor",
+          16,
+          16
+        ],
+        [
+          "compiler",
+          16,
+          16
+        ],
+        [
+          "syn2",
+          16,
+          16
+        ],
+        [
+          "orprop",
+          16,
+          16
+        ],
+        [
+          "rewrite",
+          16,
+          16
+        ]
+      ]
+    },
+    "programs": [
+      {
+        "height": 31,
+        "matched": 16,
+        "name": "program",
+        "nodes": 468,
+        "predicted_area": 251.47862243652344,
+        "predicted_delay": 1.0803303718566895
+      },
+      {
+        "height": 37,
+        "matched": 16,
+        "name": "balanced",
+        "nodes": 399,
+        "predicted_area": 211.50062561035156,
+        "predicted_delay": 1.2014564275741577
+      },
+      {
+        "height": 25,
+        "matched": 16,
+        "name": "prefix",
+        "nodes": 442,
+        "predicted_area": 219.31973266601562,
+        "predicted_delay": 0.9189192652702332
+      },
+      {
+        "height": 34,
+        "matched": 16,
+        "name": "refactor",
+        "nodes": 395,
+        "predicted_area": 202.62306213378906,
+        "predicted_delay": 1.0275981426239014
+      },
+      {
+        "height": 33,
+        "matched": 16,
+        "name": "compiler",
+        "nodes": 526,
+        "predicted_area": 257.25811767578125,
+        "predicted_delay": 1.0529450178146362
+      },
+      {
+        "height": 28,
+        "matched": 16,
+        "name": "syn2",
+        "nodes": 491,
+        "predicted_area": 232.7301788330078,
+        "predicted_delay": 1.1929799318313599
+      },
+      {
+        "height": 33,
+        "matched": 16,
+        "name": "orprop",
+        "nodes": 543,
+        "predicted_area": 260.9639892578125,
+        "predicted_delay": 1.1872793436050415
+      },
+      {
+        "height": 43,
+        "matched": 16,
+        "name": "rewrite",
+        "nodes": 446,
+        "predicted_area": 210.90960693359375,
+        "predicted_delay": 0.9593581557273865
+      }
+    ]
+  },
+  "reason": "verified improvement",
+  "require_routing": false,
+  "result": "90532ff9fe1b40b4b482912e4c12e1122b007dc9e42750b375bc45dbc991fb1c",
+  "source": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+  "top": "word_ops",
+  "wall": 120.475
+}

@@ -1,0 +1,275 @@
+{
+  "n": 512,
+  "split": "mixed",
+  "start": 0,
+  "stop": 60,
+  "data": "19edd8a288d50ff152be683082d93a90b12b48c875fb66350d2f6b9e4a43ebcd",
+  "kinds": {
+    "blend": 279,
+    "mix": 233
+  },
+  "guarded": 236,
+  "policies": {
+    "fold": {
+      "policy": "fold",
+      "beam": 4,
+      "expanded": 7534,
+      "cpu": 3.8764,
+      "wall": 5.891,
+      "solved": 100,
+      "new_maps": 55,
+      "timed": 100,
+      "guarded_solved": 55,
+      "failed_nonpositive": 0
+    },
+    "entropy": {
+      "policy": "entropy",
+      "beam": 4,
+      "expanded": 7551,
+      "cpu": 2.8929,
+      "wall": 18.3974,
+      "solved": 107,
+      "new_maps": 48,
+      "timed": 107,
+      "guarded_solved": 64,
+      "failed_nonpositive": 0
+    },
+    "untrained": {
+      "policy": "669e45e54c92ce811a282b90d8fcbce7f4b7425a812f03a27bd8eb09adcb0420",
+      "beam": 4,
+      "expanded": 8496,
+      "cpu": 10.0227,
+      "wall": 58.0127,
+      "solved": 8,
+      "new_maps": 0,
+      "timed": 8,
+      "guarded_solved": 7,
+      "failed_nonpositive": 0
+    },
+    "base": {
+      "policy": "a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc",
+      "beam": 4,
+      "expanded": 6504,
+      "cpu": 7.0632,
+      "wall": 46.58,
+      "solved": 297,
+      "new_maps": 182,
+      "timed": 297,
+      "guarded_solved": 170,
+      "failed_nonpositive": 0
+    },
+    "area": {
+      "policy": "f8abb2722596588f172f2f406f9736c36ea82996849b345a75cbb5efc74de532",
+      "beam": 4,
+      "expanded": 6526,
+      "cpu": 8.1196,
+      "wall": 51.8619,
+      "solved": 312,
+      "new_maps": 105,
+      "timed": 312,
+      "guarded_solved": 179,
+      "failed_nonpositive": 0
+    },
+    "rank": {
+      "policy": "eb07d76595d991065d2da52d0028cc4ddb809e9b6a984f6f382869bcfa79fe34",
+      "beam": 4,
+      "expanded": 6529,
+      "cpu": 6.8371,
+      "wall": 38.7962,
+      "solved": 313,
+      "new_maps": 7,
+      "timed": 313,
+      "guarded_solved": 179,
+      "failed_nonpositive": 0
+    },
+    "int8": {
+      "policy": "68d9b4ae368f952cbe59e3961350131e19dc40bad02cb0e22625aeded8f187a7",
+      "beam": 4,
+      "expanded": 6541,
+      "cpu": 7.8391,
+      "wall": 42.833,
+      "solved": 313,
+      "new_maps": 28,
+      "timed": 313,
+      "guarded_solved": 179,
+      "failed_nonpositive": 0
+    },
+    "double": {
+      "policy": "a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc",
+      "beam": 8,
+      "expanded": 12398,
+      "cpu": 13.8407,
+      "wall": 57.0986,
+      "solved": 306,
+      "new_maps": 28,
+      "timed": 306,
+      "guarded_solved": 176,
+      "failed_nonpositive": 0
+    }
+  },
+  "paired": {
+    "fold vs base": {
+      "common": 100,
+      "mean_fraction": -0.025875721500721503,
+      "wins": 3,
+      "ties": 87,
+      "losses": 10,
+      "slack_delta": -0.0006007699999999949,
+      "gained": 0,
+      "lost": 197
+    },
+    "entropy vs base": {
+      "common": 105,
+      "mean_fraction": 0.01674534460248746,
+      "wins": 14,
+      "ties": 85,
+      "losses": 6,
+      "slack_delta": 8.761904761905277e-05,
+      "gained": 2,
+      "lost": 192
+    },
+    "untrained vs base": {
+      "common": 8,
+      "mean_fraction": 0.09722222222222222,
+      "wins": 2,
+      "ties": 6,
+      "losses": 0,
+      "slack_delta": 0.0035242500000000065,
+      "gained": 0,
+      "lost": 289
+    },
+    "base vs base": {
+      "common": 297,
+      "mean_fraction": 0.0,
+      "wins": 0,
+      "ties": 297,
+      "losses": 0,
+      "slack_delta": 0.0,
+      "gained": 0,
+      "lost": 0
+    },
+    "area vs base": {
+      "common": 295,
+      "mean_fraction": 0.00038796074540474657,
+      "wins": 14,
+      "ties": 270,
+      "losses": 11,
+      "slack_delta": 0.0005969661016949143,
+      "gained": 17,
+      "lost": 2
+    },
+    "rank vs base": {
+      "common": 295,
+      "mean_fraction": 0.00038796074540474657,
+      "wins": 14,
+      "ties": 270,
+      "losses": 11,
+      "slack_delta": 0.0006271593220338967,
+      "gained": 18,
+      "lost": 2
+    },
+    "int8 vs base": {
+      "common": 292,
+      "mean_fraction": 0.002240994599926276,
+      "wins": 13,
+      "ties": 269,
+      "losses": 10,
+      "slack_delta": 0.00026807534246575367,
+      "gained": 21,
+      "lost": 5
+    },
+    "double vs base": {
+      "common": 297,
+      "mean_fraction": -0.007044734018418228,
+      "wins": 3,
+      "ties": 286,
+      "losses": 8,
+      "slack_delta": -0.0003982828282828268,
+      "gained": 9,
+      "lost": 0
+    },
+    "fold vs fold": {
+      "common": 100,
+      "mean_fraction": 0.0,
+      "wins": 0,
+      "ties": 100,
+      "losses": 0,
+      "slack_delta": 0.0,
+      "gained": 0,
+      "lost": 0
+    },
+    "entropy vs fold": {
+      "common": 83,
+      "mean_fraction": 0.020720243611809876,
+      "wins": 9,
+      "ties": 71,
+      "losses": 3,
+      "slack_delta": 0.00036919277108433436,
+      "gained": 24,
+      "lost": 17
+    },
+    "untrained vs fold": {
+      "common": 8,
+      "mean_fraction": 0.1388888888888889,
+      "wins": 3,
+      "ties": 5,
+      "losses": 0,
+      "slack_delta": 0.0022880000000000122,
+      "gained": 0,
+      "lost": 92
+    },
+    "base vs fold": {
+      "common": 100,
+      "mean_fraction": 0.013937118437118437,
+      "wins": 10,
+      "ties": 87,
+      "losses": 3,
+      "slack_delta": 0.0006007699999999949,
+      "gained": 197,
+      "lost": 0
+    },
+    "area vs fold": {
+      "common": 100,
+      "mean_fraction": 0.020283272283272282,
+      "wins": 11,
+      "ties": 86,
+      "losses": 3,
+      "slack_delta": 0.0008125599999999955,
+      "gained": 212,
+      "lost": 0
+    },
+    "rank vs fold": {
+      "common": 100,
+      "mean_fraction": 0.020283272283272282,
+      "wins": 11,
+      "ties": 86,
+      "losses": 3,
+      "slack_delta": 0.0005906299999999942,
+      "gained": 213,
+      "lost": 0
+    },
+    "int8 vs fold": {
+      "common": 100,
+      "mean_fraction": 0.021514041514041512,
+      "wins": 12,
+      "ties": 84,
+      "losses": 4,
+      "slack_delta": 0.0003944299999999945,
+      "gained": 213,
+      "lost": 0
+    },
+    "double vs fold": {
+      "common": 100,
+      "mean_fraction": 0.011522588522588523,
+      "wins": 8,
+      "ties": 90,
+      "losses": 2,
+      "slack_delta": 0.00014283999999999518,
+      "gained": 206,
+      "lost": 0
+    }
+  },
+  "cpu": 71.698,
+  "wall": 366.779,
+  "rss_kib": 289540
+}

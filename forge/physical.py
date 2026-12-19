@@ -4,16 +4,18 @@ from math import ceil,sqrt
 FILES={'make_tracks.tcl':'8f8fbff8d8e0dfd232307058f6766973742e36f8f27bd1c717ea001e142cba99',
        'setRC.tcl':'521df813bf4da9d7400df33e3f680c9a328cc720830dbfca1188083741503fa5',
        'rcx_patterns.rules':'2f65fafbe2c704b378563c53a680b93cef080c2799997019d43df7d1e5a563e9'}
-def route(src,d,platform,name='candidate',side=None,density=.40,repair=False):
+def route(src,d,platform,name='candidate',side=None,density=.40,repair=False,targeted=False):
     t=cpu();start=time.monotonic()
     data=json.loads((src/'audit.json').read_text())
     top=data['top'];validate(top)
     if name not in ('candidate','original') or not data.get('verified'):raise ValueError('require verified source')
     if not .30<=density<=.65:raise ValueError('placement density')
+    if targeted not in (False,True,'minimal'):raise ValueError('sizing mode')
+    if targeted and not repair:raise ValueError('targeted requires repair')
     if side is None:side=max(64,8*ceil((sqrt(data['original_impl']['area']/.29)+6)/8))
     if type(side) is not int or not 32<=side<=1024:raise ValueError('die size')
     r=dict(top=top,side=side,density=density,source=data['source'],spec=data['spec'],mapped=data['result_impl' if name=='candidate' else 'original_impl']['sha'],
-           input=name,repair=repair,reload_buffers=repair,verified=False)
+           input=name,repair=repair,reload_buffers=repair,targeted=targeted,verified=False)
     setup(d)
     try:
         for f,h in FILES.items():
@@ -24,14 +26,26 @@ def route(src,d,platform,name='candidate',side=None,density=.40,repair=False):
             if digest((src/filename).read_bytes())!=sha:raise ValueError('stale implementation')
             shutil.copyfile(src/filename,d/filename)
         aig(d,'spec',top)
+        def verify_stage(stage):
+            aig(d,stage,top,True)
+            if data.get('proof')=='bdd':
+                from certbdd import validate_set
+                r.setdefault('diagrams',{})[stage]=validate_set(d,['spec',stage],stage)
+            else:compare(d,stage)
+        pins_expected=data['result_impl' if name=='candidate' else 'original_impl']['constants']
+        # A literal assign may lose its physical driver when buffer_ports
+        # rewrites a net. Bind each constant to a technology tie driver.
+        tie='hilomap -hicell LOGIC1_X1 Z -locell LOGIC0_X1 Z' if pins_expected else ''
+        r['tie_pins']=len(pins_expected)
         run(d,'clean',['yosys','-s','clean.ys'],f'''read_liberty -lib -ignore_miss_func cells.lib
 read_verilog {name}_mapped.v
 hierarchy -top {top}
 clean -purge
+{tie}
 check -assert
 write_verilog -noattr -noexpr clean.v
 ''')
-        aig(d,'clean',top,True);compare(d,'clean')
+        verify_stage('clean')
         base=f'''read_lef tech.lef
 read_lef macro.lef
 read_liberty cells.lib
@@ -46,7 +60,7 @@ link_design {top}
             # Reload the buffered module before applying timing constraints.
             run(d,'pad',['openroad','-no_init','-threads','1','-exit','pad.tcl'],
                 base+'buffer_ports\nwrite_verilog padded.v\n')
-            aig(d,'padded',top,True);compare(d,'padded')
+            verify_stage('padded')
             body=body.replace('buffer_ports\n','')
             base=base.replace('clean.v','padded.v')
             # Implementation-only margin. Final timing always uses the same 2 ns SDC.
@@ -61,6 +75,10 @@ estimate_parasitics -placement
 report_checks -digits 6
 report_worst_slack -max -digits 6
 """)
+        if targeted:
+            policy=Path(__file__).with_name('minimal.tcl' if targeted=='minimal' else 'targeted.tcl').read_text()
+            r['sizing_sha']=digest(policy.encode())
+            body=body.replace('repair_design -slew_margin 10 -cap_margin 10',policy)
         (d/'route.tcl').write_text(base+STEPS.split('check_setup')[0]+body)
         with (d/'route.log').open('w') as f:
             status=subprocess.run(['openroad','-no_init','-threads','1','-exit','route.tcl'],
@@ -86,13 +104,31 @@ write_json routed.json
         if 'Area for cell type' in stat:raise ValueError('unaccounted gate')
         r['area']=float(re.findall(r'Chip area for module .*?: ([\d.]+)',stat)[-1])
         if abs(r['area']-r['reported_area'])>1.01:raise ValueError('area discrepancy')
-        pins=constants(json.loads((d/'routed.json').read_text())['modules'][top])
-        if pins!=data['result_impl' if name=='candidate' else 'original_impl']['constants']:raise ValueError('constant outputs')
+        if pins_expected:
+            run(d,'propagate',['yosys','-s','propagate.ys'],f'''read_liberty -ignore_miss_func cells.lib
+read_verilog -noautowire routed.v
+hierarchy -top {top}
+proc
+flatten
+opt
+check -assert
+write_json propagated.json
+''')
+        pins=constants(json.loads((d/('propagated.json' if pins_expected else 'routed.json')).read_text())['modules'][top])
+        if pins!=pins_expected:raise ValueError('constant outputs')
         post=base.replace('clean.v','routed.v').replace('padded.v','routed.v')+STEPS.replace('check_setup','read_spef routed.spef\ncheck_setup')
+        post+="""puts TRACE_ELECTRICAL_BEGIN
+report_check_types -max_slew -max_capacitance -violators -digits 6
+puts TRACE_ELECTRICAL_END
+"""
         report=run(d,'post',['openroad','-no_init','-threads','1','-exit','post.tcl'],post)
+        section=re.findall(r'TRACE_ELECTRICAL_BEGIN(.*?)TRACE_ELECTRICAL_END',report,re.S)
+        if len(section)!=1:raise ValueError('electrical report missing')
+        r['electrical_violations']=section[0].count('(VIOLATED)')
+        if section[0].strip():raise ValueError('electrical check violations or unexpected output')
         r['slack']=parse_timing(report,pins)
         r['meets']=r['slack']>=0
-        aig(d,'routed',top,True);compare(d,'routed')
+        verify_stage('routed')
         r.update(cec=True,verified=True)
         for f in ['routed.spef','routed.v','routed.def']:r[f]=digest((d/f).read_bytes())
     except Exception as e:r['error']=str(e)[:200]
@@ -105,5 +141,8 @@ if __name__=='__main__':
     p.add_argument('--name',choices=['candidate','original'],default='candidate')
     p.add_argument('--side',type=int)
     p.add_argument('--repair',action='store_true')
+    size=p.add_mutually_exclusive_group()
+    size.add_argument('--targeted',action='store_true')
+    size.add_argument('--minimal',action='store_const',const='minimal',dest='targeted')
     args=p.parse_args()
-    print(json.dumps(route(args.src,args.output,args.platform,args.name,args.side,repair=args.repair)))
+    print(json.dumps(route(args.src,args.output,args.platform,args.name,args.side,repair=args.repair,targeted=args.targeted)))

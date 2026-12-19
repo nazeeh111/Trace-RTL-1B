@@ -61,6 +61,23 @@ write_json {name}_opt.json
         raise ValueError('not a flat combinational module')
     return interface
 
+PROTECTED=re.compile(r'clk|clock|reset|rst|scan_|test_mode|gated_clk',re.I)
+def check_protected(d,name,top,interface,canonical=False):
+    """Only pinned benchmark shells may have wholly disconnected inputs."""
+    names=[x for x in interface if PROTECTED.search(x[0])]
+    if not names:return
+    if not canonical:raise ValueError('protected clock, reset or test port')
+    # Before dead logic removal. Aliases of any input or output and even
+    # dead fanouts are forbidden. Check the candidate separately as well.
+    mod=json.loads((d/(name+'_front.json')).read_text())['modules'][top]
+    used={b for c in mod['cells'].values() for w in c['connections'].values() for b in w}
+    for port,direction,*_ in names:
+        bits=set(mod['ports'][port]['bits'])
+        rest={b for p,x in mod['ports'].items() if p!=port for b in x['bits']}
+        if (direction!='input' or any(type(b)!=int for b in bits)
+                or (bits & used) or (bits & rest)):
+            raise ValueError('connected clock, reset or test port')
+
 def source_sat(d,top):
     result=run(d,'binary',['yosys','-s','binary.ys'],f'''read_verilog -noautowire spec.v
 proc
@@ -165,15 +182,16 @@ write_json {name}_mapped.json
                 sha=digest((d/(name+'_mapped.v')).read_bytes()),synth_cpu=round(t1-t,4),
                 sta_cpu=round(t2-t1,4),cec_cpu=round(cpu()-t2,4))
 
-def audit(d,source,candidate,top,*,canonical=False,style='abc',replay=True):
+def audit(d,source,candidate,top,*,canonical=False,style='abc',replay=True,proof='direct'):
     validate(top)
+    if proof not in ('direct','bdd'):raise ValueError('unknown proof mode')
     if style not in MAPS:raise ValueError('mapping')
     d=Path(d)
     t=cpu();start=time.monotonic()
     setup(d)
     spec=unrestricted(source) if canonical else source
     r=dict(verified=False,top=top,source=digest(source),spec=digest(spec),
-           candidate=digest(candidate),mapping=style,canonical=canonical)
+           candidate=digest(candidate),mapping=style,canonical=canonical,proof=proof)
     try:
         for name,src in [('spec',spec),('original',source),('candidate',candidate)]:
             (d/(name+'.v')).write_bytes(src)
@@ -182,20 +200,27 @@ def audit(d,source,candidate,top,*,canonical=False,style='abc',replay=True):
         original=frontend(d,'spec',top)
         rewritten=frontend(d,'candidate',top)
         if original!=rewritten:raise ValueError('interface mismatch')
+        check_protected(d,'spec',top,original,canonical)
+        check_protected(d,'candidate',top,rewritten,canonical)
         r['interface']=original
         aig(d,'spec',top)
         r['front_cpu']=round(cpu()-t,4)
-        r['original_impl']=implement(d,'original',top,style)
-        r['result_impl']=implement(d,'candidate',top)
+        r['original_impl']=implement(d,'original',top,style,prove=proof=='direct')
+        r['result_impl']=implement(d,'candidate',top,prove=proof=='direct')
         a,b=r['original_impl'],r['result_impl']
         if a['constants']!=b['constants']:raise ValueError('constant outputs changed')
+        sat_proof,eqy_proof=source_sat,eqy
+        if proof=='bdd':
+            import certbdd
+            certbdd.prove(d,top,original,r)
+            sat_proof,eqy_proof=certbdd.sat,certbdd.eqy
         ts=cpu()
-        source_sat(d,top)
+        sat_proof(d,top)
         r['sat']=True
         r['sat_cpu']=round(cpu()-ts,4)
         if replay:
             ts=cpu()
-            eqy(d,top)
+            eqy_proof(d,top)
             r['eqy']=True
             r['eqy_cpu']=round(cpu()-ts,4)
             from simulate import differential
@@ -217,5 +242,6 @@ if __name__=='__main__':
     parser.add_argument('top')
     parser.add_argument('destination',type=Path)
     parser.add_argument('--canonical',action='store_true')
+    parser.add_argument('--proof',choices=('direct','bdd'),default='direct')
     a=parser.parse_args()
-    print(json.dumps(audit(a.destination,a.source.read_bytes(),a.candidate.read_bytes(),a.top,canonical=a.canonical)))
+    print(json.dumps(audit(a.destination,a.source.read_bytes(),a.candidate.read_bytes(),a.top,canonical=a.canonical,proof=a.proof)))

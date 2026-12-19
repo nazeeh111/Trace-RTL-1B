@@ -1,0 +1,2896 @@
+{
+  "credit": {
+    "mapping": {
+      "accepted": true,
+      "check": {
+        "candidate": "6976bbcaae6e6be200240c8e3bd7716ab9f56ff9293cf1a2b3054555970564e4",
+        "canonical": true,
+        "cpu": 7.242,
+        "eligible": true,
+        "front_cpu": 0.9322,
+        "interface": [
+          [
+            "clk",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "rst",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_insn_i",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_alu_o",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_alu_secondary_o",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_imm16_o",
+            "output",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immediate_o",
+            "output",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immediate_sel_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immjbr_upper_o",
+            "output",
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfd_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfa_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfb_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rf_wb_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jbr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jal_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_bf_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_bnf_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_brcond_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_branch_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_alu_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_load_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_store_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_atomic_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_lsu_length_o",
+            "output",
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_lsu_zext_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mfspr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mtspr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_rfe_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_setflag_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_add_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_signed_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_unsigned_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_signed_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_unsigned_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_shift_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_ffl1_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_movhi_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_ext_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_msync_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_fpu_o",
+            "output",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_adder_do_sub_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_adder_do_carry_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_illegal_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_syscall_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_trap_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_insn_o",
+            "output",
+            6,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mapping": "abc",
+        "original_impl": {
+          "area": 213.598,
+          "cec": true,
+          "cec_cpu": 0.7498,
+          "constants": {
+            "decode_adder_do_carry_o": "0",
+            "decode_op_ext_o": "0",
+            "decode_op_fpu_o[0]": "0",
+            "decode_op_fpu_o[1]": "0",
+            "decode_op_fpu_o[2]": "0",
+            "decode_op_fpu_o[3]": "0",
+            "decode_op_fpu_o[4]": "0",
+            "decode_op_fpu_o[5]": "0",
+            "decode_op_fpu_o[6]": "0",
+            "decode_op_fpu_o[7]": "0"
+          },
+          "met": true,
+          "sha": "cc6320e499bc6a74e44389ae93f76f03afae84f6b9006adc032724decde3f46e",
+          "slack": 1.412895,
+          "sta_cpu": 0.7176,
+          "synth_cpu": 1.3646
+        },
+        "result_impl": {
+          "area": 184.604,
+          "cec": true,
+          "cec_cpu": 0.7437,
+          "constants": {
+            "decode_adder_do_carry_o": "0",
+            "decode_op_ext_o": "0",
+            "decode_op_fpu_o[0]": "0",
+            "decode_op_fpu_o[1]": "0",
+            "decode_op_fpu_o[2]": "0",
+            "decode_op_fpu_o[3]": "0",
+            "decode_op_fpu_o[4]": "0",
+            "decode_op_fpu_o[5]": "0",
+            "decode_op_fpu_o[6]": "0",
+            "decode_op_fpu_o[7]": "0"
+          },
+          "met": true,
+          "sha": "5fc2e0f8da23997ab1c8a5cb56f319b060fe800033e32bd79d201bd99c23a959",
+          "slack": 1.348832,
+          "sta_cpu": 0.5527,
+          "synth_cpu": 1.3886
+        },
+        "sat": true,
+        "sat_cpu": 0.7929,
+        "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+        "spec": "0f8058030f2e29db9f59fc54d116b47098305b70c33051ebabc3962e80bc4301",
+        "timing_rescue": false,
+        "top": "mor1kx_decode",
+        "verified": true,
+        "wall": 16.922
+      },
+      "independent": {
+        "candidate": "6976bbcaae6e6be200240c8e3bd7716ab9f56ff9293cf1a2b3054555970564e4",
+        "canonical": true,
+        "cpu": 9.929,
+        "eligible": true,
+        "eqy": true,
+        "eqy_cpu": 2.4422,
+        "front_cpu": 0.8684,
+        "interface": [
+          [
+            "clk",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "rst",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_insn_i",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_alu_o",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_alu_secondary_o",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_imm16_o",
+            "output",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immediate_o",
+            "output",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immediate_sel_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immjbr_upper_o",
+            "output",
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfd_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfa_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfb_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rf_wb_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jbr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jal_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_bf_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_bnf_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_brcond_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_branch_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_alu_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_load_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_store_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_atomic_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_lsu_length_o",
+            "output",
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_lsu_zext_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mfspr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mtspr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_rfe_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_setflag_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_add_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_signed_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_unsigned_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_signed_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_unsigned_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_shift_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_ffl1_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_movhi_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_ext_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_msync_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_fpu_o",
+            "output",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_adder_do_sub_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_adder_do_carry_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_illegal_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_syscall_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_trap_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_insn_o",
+            "output",
+            6,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mapping": "abc",
+        "original_impl": {
+          "area": 213.598,
+          "cec": true,
+          "cec_cpu": 0.6734,
+          "constants": {
+            "decode_adder_do_carry_o": "0",
+            "decode_op_ext_o": "0",
+            "decode_op_fpu_o[0]": "0",
+            "decode_op_fpu_o[1]": "0",
+            "decode_op_fpu_o[2]": "0",
+            "decode_op_fpu_o[3]": "0",
+            "decode_op_fpu_o[4]": "0",
+            "decode_op_fpu_o[5]": "0",
+            "decode_op_fpu_o[6]": "0",
+            "decode_op_fpu_o[7]": "0"
+          },
+          "met": true,
+          "sha": "cc6320e499bc6a74e44389ae93f76f03afae84f6b9006adc032724decde3f46e",
+          "slack": 1.412895,
+          "sta_cpu": 0.5746,
+          "synth_cpu": 1.204
+        },
+        "result_impl": {
+          "area": 184.604,
+          "cec": true,
+          "cec_cpu": 0.6721,
+          "constants": {
+            "decode_adder_do_carry_o": "0",
+            "decode_op_ext_o": "0",
+            "decode_op_fpu_o[0]": "0",
+            "decode_op_fpu_o[1]": "0",
+            "decode_op_fpu_o[2]": "0",
+            "decode_op_fpu_o[3]": "0",
+            "decode_op_fpu_o[4]": "0",
+            "decode_op_fpu_o[5]": "0",
+            "decode_op_fpu_o[6]": "0",
+            "decode_op_fpu_o[7]": "0"
+          },
+          "met": true,
+          "sha": "5fc2e0f8da23997ab1c8a5cb56f319b060fe800033e32bd79d201bd99c23a959",
+          "slack": 1.348832,
+          "sta_cpu": 0.6165,
+          "synth_cpu": 1.4319
+        },
+        "sat": true,
+        "sat_cpu": 0.7279,
+        "sim_cpu": 0.7141,
+        "simulation": {
+          "count": 3103,
+          "digest": "bf77af5eec474a9b361e8ea259421b03f78257284845252d64f6bf5260db1b95",
+          "exhaustive": false,
+          "seed": 67421
+        },
+        "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+        "spec": "0f8058030f2e29db9f59fc54d116b47098305b70c33051ebabc3962e80bc4301",
+        "timing_rescue": false,
+        "top": "mor1kx_decode",
+        "verified": true,
+        "wall": 23.181
+      },
+      "mapped_fraction": 0.1357409713574097,
+      "reason": "verified improvement"
+    },
+    "routing": {
+      "original": {
+        "area": 406.182,
+        "cec": true,
+        "cpu": 66.091,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "input": "original",
+        "mapped": "cc6320e499bc6a74e44389ae93f76f03afae84f6b9006adc032724decde3f46e",
+        "meets": true,
+        "placement_slack": [
+          1.251518,
+          1.380557
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 406,
+        "routed.def": "7eef05234b861b883721d5a990591c6ad5b54d3bf1932e3aa4979df74d231b92",
+        "routed.spef": "1abfd1cf3d583d63837a85a57aaa8a36803bc535d365bb3785e97c7b290f16ae",
+        "routed.v": "07b5d479f7851c4935b1a1b68a2e316f52d03e4646d9c00abda26768b4fb6353",
+        "side": 64,
+        "slack": 1.376709,
+        "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+        "spec": "0f8058030f2e29db9f59fc54d116b47098305b70c33051ebabc3962e80bc4301",
+        "tie_pins": 10,
+        "top": "mor1kx_decode",
+        "verified": true,
+        "violations": 0,
+        "wall": 198.392
+      },
+      "candidate": {
+        "area": 369.74,
+        "cec": true,
+        "cpu": 94.636,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "input": "candidate",
+        "mapped": "5fc2e0f8da23997ab1c8a5cb56f319b060fe800033e32bd79d201bd99c23a959",
+        "meets": true,
+        "placement_slack": [
+          1.226714,
+          1.371578
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 370,
+        "routed.def": "af4b5f0f5d42fad7c96308884a92159f2ab2391696dfe777d3bfca3673308f73",
+        "routed.spef": "05d59de2399ffeb5ff48c5215a9a0ab27aec27243b0a66d224e8346614d33626",
+        "routed.v": "54690d366a847079e01c5f42bd8e4051dceaf4b41fa2eb979c556542daf185ed",
+        "side": 64,
+        "slack": 1.367095,
+        "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+        "spec": "0f8058030f2e29db9f59fc54d116b47098305b70c33051ebabc3962e80bc4301",
+        "tie_pins": 10,
+        "top": "mor1kx_decode",
+        "verified": true,
+        "violations": 0,
+        "wall": 265.477
+      }
+    }
+  },
+  "typed": {
+    "mapping": {
+      "accepted": true,
+      "check": {
+        "candidate": "6d1051ba7a5308c3b7fa086ee8e5eb30ee4b1003be95b38b7741baff681a17c5",
+        "canonical": true,
+        "cpu": 7.053,
+        "eligible": true,
+        "front_cpu": 0.9523,
+        "interface": [
+          [
+            "clk",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "rst",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_insn_i",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_alu_o",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_alu_secondary_o",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_imm16_o",
+            "output",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immediate_o",
+            "output",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immediate_sel_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immjbr_upper_o",
+            "output",
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfd_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfa_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfb_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rf_wb_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jbr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jal_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_bf_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_bnf_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_brcond_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_branch_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_alu_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_load_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_store_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_atomic_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_lsu_length_o",
+            "output",
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_lsu_zext_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mfspr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mtspr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_rfe_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_setflag_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_add_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_signed_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_unsigned_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_signed_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_unsigned_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_shift_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_ffl1_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_movhi_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_ext_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_msync_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_fpu_o",
+            "output",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_adder_do_sub_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_adder_do_carry_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_illegal_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_syscall_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_trap_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_insn_o",
+            "output",
+            6,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mapping": "abc",
+        "original_impl": {
+          "area": 213.598,
+          "cec": true,
+          "cec_cpu": 0.7024,
+          "constants": {
+            "decode_adder_do_carry_o": "0",
+            "decode_op_ext_o": "0",
+            "decode_op_fpu_o[0]": "0",
+            "decode_op_fpu_o[1]": "0",
+            "decode_op_fpu_o[2]": "0",
+            "decode_op_fpu_o[3]": "0",
+            "decode_op_fpu_o[4]": "0",
+            "decode_op_fpu_o[5]": "0",
+            "decode_op_fpu_o[6]": "0",
+            "decode_op_fpu_o[7]": "0"
+          },
+          "met": true,
+          "sha": "cc6320e499bc6a74e44389ae93f76f03afae84f6b9006adc032724decde3f46e",
+          "slack": 1.412895,
+          "sta_cpu": 0.6169,
+          "synth_cpu": 1.3893
+        },
+        "result_impl": {
+          "area": 192.318,
+          "cec": true,
+          "cec_cpu": 0.6367,
+          "constants": {
+            "decode_adder_do_carry_o": "0",
+            "decode_op_ext_o": "0",
+            "decode_op_fpu_o[0]": "0",
+            "decode_op_fpu_o[1]": "0",
+            "decode_op_fpu_o[2]": "0",
+            "decode_op_fpu_o[3]": "0",
+            "decode_op_fpu_o[4]": "0",
+            "decode_op_fpu_o[5]": "0",
+            "decode_op_fpu_o[6]": "0",
+            "decode_op_fpu_o[7]": "0"
+          },
+          "met": true,
+          "sha": "9192a44e40311cafcdbecce09455be269480ec08713c145d80ba182e51830773",
+          "slack": 1.29718,
+          "sta_cpu": 0.5943,
+          "synth_cpu": 1.4718
+        },
+        "sat": true,
+        "sat_cpu": 0.6888,
+        "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+        "spec": "0f8058030f2e29db9f59fc54d116b47098305b70c33051ebabc3962e80bc4301",
+        "timing_rescue": false,
+        "top": "mor1kx_decode",
+        "verified": true,
+        "wall": 21.474
+      },
+      "independent": {
+        "candidate": "6d1051ba7a5308c3b7fa086ee8e5eb30ee4b1003be95b38b7741baff681a17c5",
+        "canonical": true,
+        "cpu": 10.522,
+        "eligible": true,
+        "eqy": true,
+        "eqy_cpu": 2.46,
+        "front_cpu": 0.8853,
+        "interface": [
+          [
+            "clk",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "rst",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_insn_i",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_alu_o",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_alu_secondary_o",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_imm16_o",
+            "output",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immediate_o",
+            "output",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immediate_sel_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immjbr_upper_o",
+            "output",
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfd_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfa_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfb_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rf_wb_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jbr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jal_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_bf_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_bnf_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_brcond_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_branch_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_alu_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_load_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_store_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_atomic_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_lsu_length_o",
+            "output",
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_lsu_zext_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mfspr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mtspr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_rfe_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_setflag_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_add_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_signed_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_unsigned_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_signed_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_unsigned_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_shift_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_ffl1_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_movhi_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_ext_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_msync_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_fpu_o",
+            "output",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_adder_do_sub_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_adder_do_carry_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_illegal_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_syscall_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_trap_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_insn_o",
+            "output",
+            6,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mapping": "abc",
+        "original_impl": {
+          "area": 213.598,
+          "cec": true,
+          "cec_cpu": 0.7607,
+          "constants": {
+            "decode_adder_do_carry_o": "0",
+            "decode_op_ext_o": "0",
+            "decode_op_fpu_o[0]": "0",
+            "decode_op_fpu_o[1]": "0",
+            "decode_op_fpu_o[2]": "0",
+            "decode_op_fpu_o[3]": "0",
+            "decode_op_fpu_o[4]": "0",
+            "decode_op_fpu_o[5]": "0",
+            "decode_op_fpu_o[6]": "0",
+            "decode_op_fpu_o[7]": "0"
+          },
+          "met": true,
+          "sha": "cc6320e499bc6a74e44389ae93f76f03afae84f6b9006adc032724decde3f46e",
+          "slack": 1.412895,
+          "sta_cpu": 0.6943,
+          "synth_cpu": 1.4097
+        },
+        "result_impl": {
+          "area": 192.318,
+          "cec": true,
+          "cec_cpu": 0.751,
+          "constants": {
+            "decode_adder_do_carry_o": "0",
+            "decode_op_ext_o": "0",
+            "decode_op_fpu_o[0]": "0",
+            "decode_op_fpu_o[1]": "0",
+            "decode_op_fpu_o[2]": "0",
+            "decode_op_fpu_o[3]": "0",
+            "decode_op_fpu_o[4]": "0",
+            "decode_op_fpu_o[5]": "0",
+            "decode_op_fpu_o[6]": "0",
+            "decode_op_fpu_o[7]": "0"
+          },
+          "met": true,
+          "sha": "9192a44e40311cafcdbecce09455be269480ec08713c145d80ba182e51830773",
+          "slack": 1.29718,
+          "sta_cpu": 0.6294,
+          "synth_cpu": 1.364
+        },
+        "sat": true,
+        "sat_cpu": 0.7706,
+        "sim_cpu": 0.7971,
+        "simulation": {
+          "count": 3103,
+          "digest": "bf77af5eec474a9b361e8ea259421b03f78257284845252d64f6bf5260db1b95",
+          "exhaustive": false,
+          "seed": 67421
+        },
+        "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+        "spec": "0f8058030f2e29db9f59fc54d116b47098305b70c33051ebabc3962e80bc4301",
+        "timing_rescue": false,
+        "top": "mor1kx_decode",
+        "verified": true,
+        "wall": 39.563
+      },
+      "mapped_fraction": 0.09962640099626396,
+      "reason": "verified improvement"
+    },
+    "routing": {
+      "candidate": {
+        "area": 356.706,
+        "cec": true,
+        "cpu": 52.492,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "input": "candidate",
+        "mapped": "9192a44e40311cafcdbecce09455be269480ec08713c145d80ba182e51830773",
+        "meets": true,
+        "placement_slack": [
+          1.154202,
+          1.259523
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 357,
+        "routed.def": "505fe7f146995f4df42818b41d52c961bf351b8b24d2eca78f5eca46656f24fd",
+        "routed.spef": "8909d4f69af4126db9db3b58ba78f1f8d35f175015009a999a3466d5fc9dec9e",
+        "routed.v": "5c661f618c554e7ef2071435f9ca98227ed3e4217da4ab4b5867d960c6cadeeb",
+        "side": 64,
+        "slack": 1.256316,
+        "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+        "spec": "0f8058030f2e29db9f59fc54d116b47098305b70c33051ebabc3962e80bc4301",
+        "tie_pins": 10,
+        "top": "mor1kx_decode",
+        "verified": true,
+        "violations": 0,
+        "wall": 176.264
+      }
+    }
+  },
+  "agent": {
+    "mapping": {
+      "accepted": true,
+      "check": {
+        "candidate": "739a36626558a424746dca7ad13cdc4f143ba4ea9493086935906e329f2f6523",
+        "canonical": true,
+        "cpu": 7.388,
+        "eligible": true,
+        "front_cpu": 0.9497,
+        "interface": [
+          [
+            "clk",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "rst",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_insn_i",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_alu_o",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_alu_secondary_o",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_imm16_o",
+            "output",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immediate_o",
+            "output",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immediate_sel_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immjbr_upper_o",
+            "output",
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfd_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfa_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfb_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rf_wb_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jbr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jal_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_bf_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_bnf_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_brcond_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_branch_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_alu_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_load_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_store_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_atomic_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_lsu_length_o",
+            "output",
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_lsu_zext_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mfspr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mtspr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_rfe_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_setflag_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_add_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_signed_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_unsigned_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_signed_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_unsigned_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_shift_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_ffl1_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_movhi_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_ext_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_msync_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_fpu_o",
+            "output",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_adder_do_sub_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_adder_do_carry_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_illegal_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_syscall_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_trap_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_insn_o",
+            "output",
+            6,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mapping": "abc",
+        "original_impl": {
+          "area": 213.598,
+          "cec": true,
+          "cec_cpu": 0.7041,
+          "constants": {
+            "decode_adder_do_carry_o": "0",
+            "decode_op_ext_o": "0",
+            "decode_op_fpu_o[0]": "0",
+            "decode_op_fpu_o[1]": "0",
+            "decode_op_fpu_o[2]": "0",
+            "decode_op_fpu_o[3]": "0",
+            "decode_op_fpu_o[4]": "0",
+            "decode_op_fpu_o[5]": "0",
+            "decode_op_fpu_o[6]": "0",
+            "decode_op_fpu_o[7]": "0"
+          },
+          "met": true,
+          "sha": "cc6320e499bc6a74e44389ae93f76f03afae84f6b9006adc032724decde3f46e",
+          "slack": 1.412895,
+          "sta_cpu": 0.5626,
+          "synth_cpu": 1.361
+        },
+        "result_impl": {
+          "area": 189.126,
+          "cec": true,
+          "cec_cpu": 0.7799,
+          "constants": {
+            "decode_adder_do_carry_o": "0",
+            "decode_op_ext_o": "0",
+            "decode_op_fpu_o[0]": "0",
+            "decode_op_fpu_o[1]": "0",
+            "decode_op_fpu_o[2]": "0",
+            "decode_op_fpu_o[3]": "0",
+            "decode_op_fpu_o[4]": "0",
+            "decode_op_fpu_o[5]": "0",
+            "decode_op_fpu_o[6]": "0",
+            "decode_op_fpu_o[7]": "0"
+          },
+          "met": true,
+          "sha": "e2d97c6b5a92eacdcbbd42ca8392c5af449e9a3fdf9fba6bec74682ad7876d2c",
+          "slack": 1.329805,
+          "sta_cpu": 0.6343,
+          "synth_cpu": 1.4427
+        },
+        "sat": true,
+        "sat_cpu": 0.9541,
+        "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+        "spec": "0f8058030f2e29db9f59fc54d116b47098305b70c33051ebabc3962e80bc4301",
+        "timing_rescue": false,
+        "top": "mor1kx_decode",
+        "verified": true,
+        "wall": 25.663
+      },
+      "independent": {
+        "candidate": "739a36626558a424746dca7ad13cdc4f143ba4ea9493086935906e329f2f6523",
+        "canonical": true,
+        "cpu": 10.823,
+        "eligible": true,
+        "eqy": true,
+        "eqy_cpu": 2.7349,
+        "front_cpu": 0.9142,
+        "interface": [
+          [
+            "clk",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "rst",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_insn_i",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_alu_o",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_alu_secondary_o",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_imm16_o",
+            "output",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immediate_o",
+            "output",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immediate_sel_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_immjbr_upper_o",
+            "output",
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfd_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfa_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rfb_adr_o",
+            "output",
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_rf_wb_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jbr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_jal_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_bf_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_bnf_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_brcond_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_branch_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_alu_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_load_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_store_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_lsu_atomic_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_lsu_length_o",
+            "output",
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_lsu_zext_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mfspr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mtspr_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_rfe_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_setflag_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_add_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_signed_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_mul_unsigned_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_signed_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_div_unsigned_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_shift_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_ffl1_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_movhi_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_ext_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_msync_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_op_fpu_o",
+            "output",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_adder_do_sub_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_adder_do_carry_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_illegal_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_syscall_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_except_trap_o",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "decode_opc_insn_o",
+            "output",
+            6,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mapping": "abc",
+        "original_impl": {
+          "area": 213.598,
+          "cec": true,
+          "cec_cpu": 0.7563,
+          "constants": {
+            "decode_adder_do_carry_o": "0",
+            "decode_op_ext_o": "0",
+            "decode_op_fpu_o[0]": "0",
+            "decode_op_fpu_o[1]": "0",
+            "decode_op_fpu_o[2]": "0",
+            "decode_op_fpu_o[3]": "0",
+            "decode_op_fpu_o[4]": "0",
+            "decode_op_fpu_o[5]": "0",
+            "decode_op_fpu_o[6]": "0",
+            "decode_op_fpu_o[7]": "0"
+          },
+          "met": true,
+          "sha": "cc6320e499bc6a74e44389ae93f76f03afae84f6b9006adc032724decde3f46e",
+          "slack": 1.412895,
+          "sta_cpu": 0.679,
+          "synth_cpu": 1.2983
+        },
+        "result_impl": {
+          "area": 189.126,
+          "cec": true,
+          "cec_cpu": 0.801,
+          "constants": {
+            "decode_adder_do_carry_o": "0",
+            "decode_op_ext_o": "0",
+            "decode_op_fpu_o[0]": "0",
+            "decode_op_fpu_o[1]": "0",
+            "decode_op_fpu_o[2]": "0",
+            "decode_op_fpu_o[3]": "0",
+            "decode_op_fpu_o[4]": "0",
+            "decode_op_fpu_o[5]": "0",
+            "decode_op_fpu_o[6]": "0",
+            "decode_op_fpu_o[7]": "0"
+          },
+          "met": true,
+          "sha": "e2d97c6b5a92eacdcbbd42ca8392c5af449e9a3fdf9fba6bec74682ad7876d2c",
+          "slack": 1.329805,
+          "sta_cpu": 0.5603,
+          "synth_cpu": 1.4917
+        },
+        "sat": true,
+        "sat_cpu": 0.8018,
+        "sim_cpu": 0.785,
+        "simulation": {
+          "count": 3103,
+          "digest": "bf77af5eec474a9b361e8ea259421b03f78257284845252d64f6bf5260db1b95",
+          "exhaustive": false,
+          "seed": 67421
+        },
+        "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+        "spec": "0f8058030f2e29db9f59fc54d116b47098305b70c33051ebabc3962e80bc4301",
+        "timing_rescue": false,
+        "top": "mor1kx_decode",
+        "verified": true,
+        "wall": 33.846
+      },
+      "mapped_fraction": 0.11457036114570363,
+      "reason": "verified improvement"
+    },
+    "routing": {
+      "candidate": {
+        "area": 364.686,
+        "cec": true,
+        "cpu": 109.044,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "input": "candidate",
+        "mapped": "e2d97c6b5a92eacdcbbd42ca8392c5af449e9a3fdf9fba6bec74682ad7876d2c",
+        "meets": true,
+        "placement_slack": [
+          1.169426,
+          1.338474
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 365,
+        "routed.def": "0135e61a29d41009678d9a8e71ce7e3662213caff22dab5458b2b3c5112c95d9",
+        "routed.spef": "4010cde066b683f17da19cfcb9baa7f6de19c37f6235d541bddb8ebff3f25f39",
+        "routed.v": "b9dd8154e2116db348260f3b4738d090783a577c373a0ad9685948a6a7c764d3",
+        "side": 64,
+        "slack": 1.33461,
+        "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+        "spec": "0f8058030f2e29db9f59fc54d116b47098305b70c33051ebabc3962e80bc4301",
+        "tie_pins": 10,
+        "top": "mor1kx_decode",
+        "verified": true,
+        "violations": 0,
+        "wall": 299.406
+      }
+    }
+  }
+}
