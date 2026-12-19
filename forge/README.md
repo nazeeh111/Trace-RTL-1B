@@ -1,0 +1,68 @@
+# Verified synthesis of shared Boolean programs
+
+The standalone CPU release includes a small network trained from random initialization to emit Boolean instructions, a second learned model that guides the synthesis of shared words, and a separate experimental [TinyLlama](https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0) adaptation. The adaptation underperformed compact models. The default uses the compact inverse policy. No dense 1B model has been trained from scratch.
+
+## Run the optimizer
+
+Use a local Linux x86-64 host with Python 3.12, GNU C++17 with POPCNT, GNU Make, Yosys 0.33 (2584903a060) and its ABC, EQY from tag yosys-0.33, Icarus Verilog with vvp and OpenROAD v2.0-17598-ga008522d8. Training the mapping teachers also requires OpenSTA 2.6.0 (aa598a2f14). The technology files are a separate download. The paths below start at the repository root.
+
+```sh
+python3 -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.9.1
+python3 -m pip install -r forge/requirements.txt
+export OPENBLAS_NUM_THREADS=1
+make -C forge check
+python3 forge/lift/check.py
+(cd forge/weights && sha256sum -c SHA256SUMS)
+root=$PWD
+d=$(mktemp -d)
+(cd "$d" && sh "$root/forge/fetch.sh")
+export LIB="$d/cells.lib"
+python3 forge/optimize.py forge/examples/word_ops.v word_ops "$d/example" \
+  --weights forge/weights/paired-f17-int8.safetensors --nangate45-2ns
+cat "$d/example/report.json"
+```
+
+Use `result.v`. The proposal and intermediate netlists may have failed. The [original example](examples/word_ops.v) used 370.538 µm² in the reference flow. The [int8 run](results/word-ops-int8.json) used 274.246 µm² with +0.836020 ns setup slack. This is an illustrative synthetic case. The area is a mapped cell-area estimate. No silicon measurement was performed.
+
+```python
+from pathlib import Path
+from forge.optimize import CONTRACT, Proposer, optimize
+model = Proposer("forge/weights/paired-f17-int8.safetensors")
+rtl, report = optimize(Path("forge/examples/word_ops.v").read_bytes(),
+                       "word_ops", "fresh-run", weights=model, contract=CONTRACT)
+print(report["accepted"], report["reason"])
+```
+
+Use trusted local Verilog and a fresh output directory. The runner executes external EDA tools without sandboxing them. Nothing in inference calls an external service. The contract requires a single combinational module with continuous assignments, unsigned descending zero-based ports, binary unconstrained inputs, no environment assumptions, no special clock/reset behavior, no hold requirement, and the pinned typical Nangate45 library. The fixed virtual clock is 2 ns. Each input and output has 0.1 ns delay, input transition is 0.05 ns and each output load is 5 fF. Supplying the flag asserts that these constraints describe the intended job. Unsupported semantics, protected clock/reset/test ports, unknown constraints, proof failures and timeouts retain the source bytes. A fallback does not certify the source.
+
+The acceptance path requires strict cell-area reduction and nonnegative setup slack on both sides. A second run starts from source bytes in a separate directory. It must agree on interface, hashes, area, slack and constant endpoints. The evidence includes Yosys SAT with defined inputs and undefined-value tracking, ABC equivalence checks from the reference to both technology maps, EQY and differential Icarus simulation. Only identical constant outputs may be excluded from timing. Use `python3 parity/fetch_rc.py "$d/platform"` followed by `--route "$d/platform"` on a fresh optimization to require a matched placement, buffer repair, detailed route, clean routing check, extracted SPEF timing and equivalence of both routed netlists. A timing rescue alone cannot replace RTL. The flow does not certify hold, power, manufacturing signoff or process corners.
+
+## Models and controls
+
+| File in [weights](weights) | Role |
+|---|---|
+| `initial` and `pretrain3600` | Random and pretrained 80,645-parameter inverse gate policy |
+| `paired-r17`, `paired-c17`, `paired-f17` | The same base continued on random observations, formal counterexamples or complete truth tables |
+| `*-int8` | Per-output-channel weights for dynamic int8 linear inference |
+| `word-initial`, `word` | Random and validation-selected 30,241-parameter cost-to-go networks |
+| `lora-313` | Experimental pretrained adaptation with a rank-12 update to the last TinyLlama MLP and a conditional gate decoder |
+| `source-313`, `target-313`, `pair-313`, `fixed-313` | Source, target, pairwise and frozen-transformer controls |
+
+All checkpoint filenames have the `.safetensors` suffix. See [the license notice](weights/NOTICE) for the adaptation. Add `--approach shared-plus --scorer forge/weights/word.safetensors` to test shared-word decoding. The model predicts a cost for each successor specification. It can discover broadcast predicates that do not appear in the source. Its output passes through the same verification path. The gate tokenizer uses signal pairs and five operators. The first four are AND with the low two opcode bits indicating operand inversion. The fifth is XOR. [The symbolic grammar](lift/algebra.py) derives its instruction vocabulary by enumeration. [Continuous input tokens](backbone/circuit.py) for the pretrained experiment have independent semantics.
+
+## What the experiments establish
+
+On [synthetic problems](results/coverage.txt), training used only four-input truth spaces. A 12-expansion search with learned costs solved 154/160 three-input tasks versus 121/160 with the analytic priority. Five-input coverage was 85/160 versus 32/160. Paired program costs improved at three inputs and worsened at five. These are completed-program checks and nominal instruction costs. The 160 tasks per width are development diagnostics.
+
+The first whole-circuit adapter preferred the implementation from the smaller design in 42.35% of 2,066 mixed-family cut comparisons. The unchanged compact network scored 59.97%. In [formal completion tests](results/programs) with the same privileged candidate divisors, that adapter recovered 1,160 functions, the unchanged network 1,534 and source supervision 1,709. The cut boundary comes from a pair of implementations and benefits every arm. This diagnostic cannot establish whole-circuit savings. [Direct mapping](results/local-cost.json) showed that a smaller whole design often has a larger local implementation. The [follow-up](results/local) uses only local area preferences that lose at most 20 ps and regularizes the policy. Its graph model reached 79.61% on 412 decisive comparisons against 73.30% for the unchanged network, while the LoRA arm scored 67.96%. The objectives differ. All these experiments use supervised or search-derived targets. There is no reinforcement learning.
+
+The normalized [development RISC-V ALU](results/development-riscv.json) reached 797.202 µm² from 1,213.758 µm², with +0.721559 ns setup slack, using `paired-f17`. Disabling gate learning in that compiler yielded 881.790 µm² and the independent coding-agent compiler reached 821.408 µm². A subsequent analytic shared-control search reached 796.670 µm² on this block. The positive case does not establish a general learned advantage. Reconstruct the evaluation-only third-party source locally with [the original manifest](../blocks/README.md).
+
+```sh
+mkdir "$d/blocks"
+(cd "$d/blocks" && python3 "$root/blocks/rebuild.py")
+python3 forge/optimize.py "$d/blocks/designs/riscv_alu.v" riscv_alu "$d/rv" \
+  --benchmark --weights forge/weights/paired-f17.safetensors --nangate45-2ns
+```
+
+`--benchmark` is restricted to recognized, digest-pinned research front ends. Equivalence is against the normalized binary instance with parallel-case directives stripped for the independent specification. It does not extend to original four-state or parameterized system behavior. Reproduction and negative results are detailed in [the training recipe](TRAINING.md).

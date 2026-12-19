@@ -229,6 +229,9 @@ class Window:
 
     def proposals(self):
         g=self.g
+        if getattr(g,'quotient',None) is not None:
+            yield from g.quotient(self)
+            if not g.additional:return
         seen=set()
         for wide in (False,True):
             terms,cols=self.columns(wide)

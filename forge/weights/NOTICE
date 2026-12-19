@@ -1,0 +1,14 @@
+The inverse policies, independent word-value models, generator code and original
+training examples are available under the repository MIT license.
+
+The experimental conditional checkpoint lora-313.safetensors adapts the
+TinyLlama project, TinyLlama-1.1B-Chat-v1.0, revision
+fe8a4ea1ffedaf415f4da2f062534de366a451e6.
+https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0
+
+The conditional exports with suffix -313.safetensors contain the final RMSNorm
+scale from that model, converted to float32. Their circuit decoder and readout
+parameters were trained for this project. We provide those exports under the
+Apache License, Version 2.0, included in Apache-2.0.txt. The full pretrained
+transformer is a separate download, available from the upstream release.
+No TinyLlama weights are required by the standalone compact models.

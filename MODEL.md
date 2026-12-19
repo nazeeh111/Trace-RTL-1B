@@ -1,4 +1,12 @@
-# Model card • CPU logic
+# Model card for Trace-RTL-1B
+
+The current [program synthesis release](forge/README.md) includes two networks trained from random initialization. The gate model has 80,645 parameters and scores pairs of signals and operators. The word model has 30,241 parameters and guides the construction of a shared datapath with synthesized control predicates. The [recipe](forge/TRAINING.md) covers training data, quantization, model selection, seeds, resources, negative results and replay.
+
+The experimental lora-313 checkpoint trains a rank-12 update to the last feed-forward layer of a separately downloaded TinyLlama 1.1B Chat v1.0 and a circuit-conditioned readout. The frozen transformer is required for that configuration. It performed worse on held-out synthetic program recovery than source supervision. The compact release, the adaptation and the 1B training budget estimate are separate results. No full dense pretraining claim is made. See the [weight licenses](forge/weights/NOTICE).
+
+The supported application is research on trusted standalone two-state combinational modules under one standard-cell library and virtual timing constraint. All external CPU examples in the program synthesis development tables influenced method development. They cannot establish test-set leadership. Claims about sequential equivalence, silicon behavior, hold, power, or alternate constraints would require further verification.
+
+## Earlier cut mapper
 
 The CPU cut mapper uses a 132-parameter network with 10 features and 12 ReLU units. It scores phase-specific sharing costs. It consumes graphs, with no text tokenizer. The zero-readout starting policy is equivalent to all zeros. The three final exports and signed eight-bit quantization of seed 42 are under cover/. A scalar exponent and deterministic recovery are controls. Training consumes procedural synthetic circuits only. The nominal technology and supported subset are fixed. Use the [guarded optimizer](cover/README.md). A separate [prefix predictor](prefix/README.md) has 2,410 trained parameters and a 36-coefficient ridge control. The studies do not demonstrate gains on full processors or across technologies. The small improvement over analytic mapping on nine blocks was absent for two of three seeds.
 
@@ -12,7 +20,7 @@ The repository name is an aspirational size target. No billion-parameter model, 
 
 ## Earlier experiments
 
-No billion-parameter weights exist in this release. The original CPU experiments start from random parameters. Neither adapts an external model.
+The original CPU experiments start from random parameters.
 
 ## Optimizer
 

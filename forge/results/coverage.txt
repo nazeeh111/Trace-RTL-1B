@@ -1,0 +1,22 @@
+small analytic solved 121 160 first/best unit cost 73.975 69.628 cpu 1.244 wall 6.38
+small cost solved 154 160 first/best unit cost 76.325 73.74 cpu 2.531 wall 9.194
+cost pair {'better': 45, 'paired_left': 8425, 'paired_right': 8022, 'tie': 69, 'newly_solved': 33, 'worse': 7, 'both_fail': 6}
+small int8 solved 153 160 first/best unit cost 75.725 73.242 cpu 3.22 wall 11.109
+int8 pair {'better': 46, 'paired_left': 8425, 'paired_right': 7981, 'tie': 69, 'newly_solved': 32, 'both_fail': 7, 'worse': 6}
+small init solved 15 160 first/best unit cost 45.2 45.2 cpu 4.117 wall 16.038
+init pair {'lost': 106, 'both_fail': 39, 'tie': 10, 'paired_left': 641, 'paired_right': 678, 'worse': 5}
+small uniform solved 21 160 first/best unit cost 47.333 46.857 cpu 1.331 wall 7.119
+uniform pair {'lost': 101, 'tie': 13, 'paired_left': 874, 'paired_right': 937, 'both_fail': 38, 'worse': 7, 'newly_solved': 1}
+small random solved 32 160 first/best unit cost 55.281 53.844 cpu 1.765 wall 10.821
+random pair {'lost': 90, 'tie': 14, 'paired_left': 1542, 'paired_right': 1676, 'both_fail': 38, 'worse': 15, 'better': 2, 'newly_solved': 1}
+validate analytic solved 32 160 first/best unit cost 85.031 82.312 cpu 2.547 wall 13.186
+validate cost solved 85 160 first/best unit cost 103.553 101.553 cpu 4.061 wall 19.856
+cost pair {'newly_solved': 55, 'both_fail': 73, 'tie': 17, 'paired_left': 2488, 'paired_right': 2554, 'worse': 8, 'lost': 2, 'better': 5}
+validate int8 solved 85 160 first/best unit cost 103.976 102.094 cpu 5.549 wall 16.647
+int8 pair {'newly_solved': 56, 'both_fail': 72, 'tie': 18, 'paired_left': 2404, 'paired_right': 2460, 'worse': 7, 'lost': 3, 'better': 4}
+validate init solved 0 160 first/best unit cost 0.0 0.0 cpu 5.525 wall 10.891
+init pair {'both_fail': 128, 'lost': 32}
+validate uniform solved 0 160 first/best unit cost 0.0 0.0 cpu 2.107 wall 7.388
+uniform pair {'both_fail': 128, 'lost': 32}
+validate random solved 0 160 first/best unit cost 0.0 0.0 cpu 2.287 wall 8.408
+random pair {'both_fail': 128, 'lost': 32}
