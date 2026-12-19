@@ -1,8 +1,12 @@
 # Trace-RTL-1B • CPU pilot
 
-**No 1B checkpoint or full training run.** This repository contains two small scratch experiments, an offline optimizer for specific modular expressions, a controlled comparison and a negative transfer result. Read [the paper](paper/main.pdf), [model card](MODEL.md), [cost estimate](CAPACITY.md) and [25-second walkthrough](demo.mp4).
+**No 1B checkpoint or full training run.** This repository contains small scratch experiments, an offline optimizer for specific modular expressions, a controlled comparison and a negative transfer result. Read [the paper](paper/main.pdf), [model card](MODEL.md), [cost estimate](CAPACITY.md) and [25-second walkthrough](demo.mp4).
 
-## Result
+## Updated external evaluation
+
+The separate [strategy selector and resynthesis experiment](TRANSFER.md) expands eligibility beyond the original byte grammar. Use general.py for that experiment. The figures below describe the original optimize.py only.
+
+## Original result
 
 The fixed rewrite and all fine-tuned arms save 37.44% mean mapped area on four synthetic mux inputs. Frozen base search reaches the same result in two slots. General Qwen2.5-1.5B selects invalid actions twice and its coding counterpart succeeds on retry. All 40 RTL-OPT and 86 Yosys simple inputs are outside scope and retain their original bytes (0% realized savings). The pooled mean over 130 inputs is 1.15%. This measures coverage as much as quality. There is no evidence for reinforcement learning or a feedback advantage.
 
@@ -52,7 +56,7 @@ verify.py checks NumPy arrays and compares per-input witnesses, metrics and fall
 
 ## Data and provenance
 
-All training bytes come from original MIT fixtures reconstructed by bench.designs and flow.candidates. The arithmetic and mux source groups are synthetic, not separate mined repositories. Their split precedes width expansion, with four-bit mux excluded after development. Both independent upstream repositories are reserved entirely for evaluation. External files are hashed and tested for pass-through only. No third-party RTL, libraries or Qwen weights are distributed here. fetch.sh and baselines.sh pin their sources.
+All byte-ranker training bytes come from original MIT fixtures reconstructed by bench.designs and flow.candidates. The arithmetic and mux source groups are synthetic, not separate mined repositories. Their split precedes width expansion, with four-bit mux excluded after development. Both independent upstream repositories are reserved entirely for evaluation. External files are hashed and tested for pass-through only. The comparator8 evidence folder includes transformed RTL with the upstream MIT notice. Technology libraries and Qwen weights are excluded. fetch.sh and baselines.sh pin their sources.
 
 For an audited manifest, split.py reads JSON lines on stdin and groups all records linked by upstream repository, circuit family or exact SHA-256 before deduplication and deterministic assignment. Supply canonical IDs and reviewed licenses. Inspect near clones, third-party notices and small or empty splits before creating variants. The manifest tool does not infer licensing or prove circuit independence.
 

@@ -1,0 +1,38 @@
+OpenROAD v2.0-17598-ga008522d8 
+Features included (+) or not (-): +Charts +GPU +GUI +Python : None
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+[INFO ODB-0227] LEF file: tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: macro.lef, created 134 library cells
+Startpoint: A[7] (input port clocked by virtual)
+Endpoint: eq (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.100000    0.100000 v input external delay
+   0.000000    0.100000 v A[7] (in)
+   0.068892    0.168892 ^ _46_/ZN (AOI22_X1)
+   0.067998    0.236890 ^ _50_/ZN (AND4_X1)
+   0.023178    0.260068 v _54_/ZN (NAND3_X1)
+   0.063365    0.323433 ^ _58_/ZN (NOR3_X1)
+   0.000000    0.323433 ^ eq (out)
+               0.323433   data arrival time
+
+   2.000000    2.000000   clock virtual (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+   0.000000    2.000000   clock reconvergence pessimism
+  -0.100000    1.900000   output external delay
+               1.900000   data required time
+-----------------------------------------------------------------
+               1.900000   data required time
+              -0.323433   data arrival time
+-----------------------------------------------------------------
+               1.576567   slack (MET)
+
+
+worst slack 1.576567

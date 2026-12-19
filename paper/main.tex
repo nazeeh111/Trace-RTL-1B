@@ -12,8 +12,8 @@ We test whether a small learned ranking policy improves on a fixed
 factorization rule under formal and timing checks. Four synthetic
 multiplexer circuits show a mean mapped area reduction of 37.44\%
 with positive setup slack. The fixed rule obtains the same result.
-The optimizer leaves every input in two external collections unchanged
-because its grammar is too narrow. We find no incremental benefit from
+A separate resynthesis experiment improves five of 40 RTL-OPT designs
+and none of 86 Yosys inputs. A fixed tool choice matches the best search. We find no incremental benefit from
 counterexample filtering or implementation labels in this setting.
 These are pre-layout measurements of a pilot, with no evidence of
 general RTL optimization or silicon performance.
@@ -39,7 +39,7 @@ fixed, so a constant classifier can succeed. We make no claim about
 learning a general algebraic identity.
 
 \section{Acceptance contract}
-The parser requires a byte match to one of the generated source forms
+The original parser requires a byte match to one of the generated source forms
 and explicit selection of the binary, 2 ns contract. It cannot modify
 sequential logic, interface declarations, external assumptions or reset
 behavior. For candidate $i$ with mapped area $A_i$, worst max-delay
@@ -94,7 +94,7 @@ four cases. No physical routing, wire parasitics or hardware measurements
 enter the table. SAT rejected eight of twelve proposals. All four
 remaining proposals passed EQY and exhaustive simulation.
 
-\section{Coverage}
+\section{Coverage of the original grammar}
 All 40 original RTL-OPT inputs \cite{rtl} and 86 Verilog files from
 the Yosys simple tests \cite{yosys} were rejected at the grammar check.
 Each collection therefore has zero realized savings. No external PPA
@@ -146,6 +146,45 @@ $D=2\times10^{10}$ tokens imply about $1.21\times10^{20}$ operations.
 At assumed sustained 50--200 TFLOP/s this requires 169--675 accelerator
 hours. We counted the large shape only. The source bundle contains
 the pilot checkpoints, recipes and per-design outcomes.
+
+\newpage
+\section{Follow-up on external circuits}
+A second experiment relaxes the source grammar for trusted standalone
+combinational modules, retaining the binary timing contract. We check
+elaborated interface order, names, directions and widths. Inputs are
+limited to 18 bits for exhaustive simulation. Each action uses ABC to
+produce either an AND graph or a four-input lookup table (LUT) network
+and writes structural Verilog. We then remap both sides to the same
+standard cells. EQY groups outputs to preserve correlations. The
+original agent results do not apply to this action space.
+
+We fit a separate 320-weight selector to area changes on sixteen
+synthetic logic fixtures generated before external scoring. For 18
+source statistics $x$, it predicts $\tanh(xW)V$ with 16 hidden units.
+Three random seeds use 500 squared-error updates each. We quantize
+weights to eight bits and freeze both action rankings before scoring.
+Both external collections were previously screened. Two designs
+marked with an asterisk were used to debug the verification flow.
+
+\begin{center}
+\begin{tabular}{lrrr}
+Design & Area before / after ($\mu$m$^2$) & Slack after (ns) & Gain\\ \hline
+Comparator 2 & 10.374 / 9.310 & 1.689 & 10.26\%\\
+Comparator 4* & 23.142 / 21.812 & 1.608 & 5.75\%\\
+Comparator 8 & 46.550 / 37.240 & 1.577 & 20.00\%\\
+Divider 4 & 52.934 / 36.974 & 1.496 & 30.15\%\\
+Subtractor 4* & 22.610 / 21.812 & 1.538 & 3.53\%
+\end{tabular}
+\end{center}
+Across 40 RTL-OPT files, fixed LUT achieves 1.742\% mean reduction,
+equal to best of two. Fixed AND achieves 0.087\%. Learned first choices
+reach 0.087\%, 1.097\% and 0.087\%. All 86 Yosys inputs remain unchanged.
+Nine of 126 files have measured comparisons. All remaining inputs
+score zero, including unsupported constructs and inconclusive proofs.
+Removing both development cases gives 0.487\% across 124 inputs.
+Training labels and final evaluation cost 135.89 and 122.10 child CPU
+seconds respectively. These results favor testing a fixed LUT pass
+before investing in more learned search.
 
 \begingroup\small
 \begin{thebibliography}{9}

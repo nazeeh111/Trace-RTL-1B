@@ -1,0 +1,22 @@
+EQY 10:49:08 [check] read_gold: starting process "yosys -ql check/gold.log check/gold.ys"
+EQY 10:49:08 [check] read_gold: finished (returncode=0)
+EQY 10:49:08 [check] read_gate: starting process "yosys -ql check/gate.log check/gate.ys"
+EQY 10:49:08 [check] read_gate: finished (returncode=0)
+EQY 10:49:08 [check] combine: starting process "yosys -ql check/combine.log check/combine.ys"
+EQY 10:49:08 [check] combine: finished (returncode=0)
+EQY 10:49:08 [check] partition: starting process "cd check; yosys -ql partition.log partition.ys"
+EQY 10:49:08 [check] partition: finished (returncode=0)
+EQY 10:49:08 [check] run: starting process "make -C check -f strategies.mk"
+EQY 10:49:08 [check] run: make: Entering directory 'WORK/held/trials/repeat/check'
+EQY 10:49:08 [check] run: Running strategy 'proof' on 'comparator_8bit.eq'..
+EQY 10:49:09 [check] run: Proved equivalence of partition 'comparator_8bit.eq' using strategy 'proof'
+EQY 10:49:09 [check] run: make -f strategies.mk summary
+EQY 10:49:09 [check] run: make[1]: Entering directory 'WORK/held/trials/repeat/check'
+EQY 10:49:09 [check] run: make[1]: Leaving directory 'WORK/held/trials/repeat/check'
+EQY 10:49:09 [check] run: make: Leaving directory 'WORK/held/trials/repeat/check'
+EQY 10:49:09 [check] run: finished (returncode=0)
+EQY 10:49:09 [check] Successfully proved equivalence of partition comparator_8bit.eq
+EQY 10:49:09 [check] Successfully proved designs equivalent
+EQY 10:49:09 [check] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+EQY 10:49:09 [check] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+EQY 10:49:09 [check] DONE (PASS, rc=0)

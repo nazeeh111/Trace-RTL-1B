@@ -1,0 +1,48 @@
+{
+  "input_sha": "2d49d4ad1e86e4e9a1294655d41ab7f5a0127cfeab540fc4cf67d21ba6545596",
+  "accepted": true,
+  "attempts": [
+    {
+      "method": "aig",
+      "sha": "6515e55b5969c4b890783775ad642d03701e8487faa9826e7fb15a886eea6cda",
+      "gold": {
+        "area": 46.55,
+        "slack_ns": 1.458405
+      },
+      "gate": {
+        "area": 48.412,
+        "slack_ns": 1.516164
+      },
+      "gain": -0.040000000000000036
+    },
+    {
+      "method": "lut",
+      "sha": "b69a822ef6d28a563c22dfbed42838b5d7d08e715aeaac647288075d80e128cf",
+      "gold": {
+        "area": 46.55,
+        "slack_ns": 1.458405
+      },
+      "gate": {
+        "area": 37.24,
+        "slack_ns": 1.576567
+      },
+      "gain": 0.19999999999999996
+    }
+  ],
+  "gain": 0.19999999999999996,
+  "vectors": 65536,
+  "best": {
+    "method": "lut",
+    "sha": "b69a822ef6d28a563c22dfbed42838b5d7d08e715aeaac647288075d80e128cf",
+    "gold": {
+      "area": 46.55,
+      "slack_ns": 1.458405
+    },
+    "gate": {
+      "area": 37.24,
+      "slack_ns": 1.576567
+    },
+    "gain": 0.19999999999999996
+  },
+  "seconds": 23.892169034981634
+}

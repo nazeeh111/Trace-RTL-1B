@@ -1,6 +1,6 @@
 # Model card • research pilots only
 
-No billion-parameter weights exist in this release. Two unrelated CPU experiments start from random parameters. Neither adapts an external model.
+No billion-parameter weights exist in this release. Three small CPU experiments start from random parameters. Neither adapts an external model.
 
 ## Optimizer
 
@@ -15,3 +15,7 @@ The two-block 137,856-parameter decoder trains on the same eight original arithm
 ## Intended use and limitations
 
 Use the optimizer on standalone teaching fixtures with the explicit contract in README. Treat all files from outside the grammar as unsupported. No four-state, sequential, PVT, routed, hold, system integration, safety-critical or production signoff claim. The experiments cannot establish transfer to real projects. No public benchmark enters training. The test sources are synthetic and share generator code with training. External model training contamination is unknown.
+
+## Resynthesis selector
+
+The later 320-weight selector uses separate synthetic data and an explicit two-action budget. Its method, negative comparison to fixed LUT and all 126 external outcomes are described in TRANSFER.md. Results for the original byte ranker and demo are unchanged. The Hub snapshot contains the byte ranker and selector exports. The separate Transformer smoke-test states are available only in the full Git package.
