@@ -1,0 +1,739 @@
+{
+  "rows": [
+    {
+      "name": "logic0_3",
+      "input_sha": "d658194466bedaff160eb962f45a6d298e5fff8288931fa05758ada12508aaae",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "96d2e933086f18b60ce0b68f9332a8c7d3e8c26a26382fab43e2e6e61b55882f",
+          "gold": {
+            "area": 9.576,
+            "slack_ns": 1.700179
+          },
+          "gate": {
+            "area": 7.98,
+            "slack_ns": 1.732962
+          },
+          "gain": 0.16666666666666663
+        },
+        {
+          "method": "lut",
+          "sha": "dc4171d9c8360d407e3a5941fc4a7c346f27b8f9ea6f3877066e9f82fe68f882",
+          "gold": {
+            "area": 9.576,
+            "slack_ns": 1.700179
+          },
+          "gate": {
+            "area": 9.576,
+            "slack_ns": 1.699385
+          },
+          "gain": 0.0
+        }
+      ],
+      "gain": 0.16666666666666663,
+      "vectors": 512,
+      "best": {
+        "method": "aig",
+        "sha": "96d2e933086f18b60ce0b68f9332a8c7d3e8c26a26382fab43e2e6e61b55882f",
+        "gold": {
+          "area": 9.576,
+          "slack_ns": 1.700179
+        },
+        "gate": {
+          "area": 7.98,
+          "slack_ns": 1.732962
+        },
+        "gain": 0.16666666666666663
+      },
+      "seconds": 19.86029460298596
+    },
+    {
+      "name": "logic0_4",
+      "input_sha": "5da00571ad60a249ac4118949750ac13c47202b53b5ad3394f94ad82bba4cc07",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "30e8b1027198f98101535f5d2f683ceb9144ec57e7cef4f2cfebef4297654d1f",
+          "gold": {
+            "area": 12.768,
+            "slack_ns": 1.700179
+          },
+          "gate": {
+            "area": 10.64,
+            "slack_ns": 1.732962
+          },
+          "gain": 0.16666666666666663
+        },
+        {
+          "method": "lut",
+          "sha": "65ce5ac504bdef3c11441ffc1774c8830198684b5c9abac9a7e469a856d4c2f6",
+          "gold": {
+            "area": 12.768,
+            "slack_ns": 1.700179
+          },
+          "gate": {
+            "area": 12.768,
+            "slack_ns": 1.699385
+          },
+          "gain": 0.0
+        }
+      ],
+      "gain": 0.16666666666666663,
+      "vectors": 4096,
+      "best": {
+        "method": "aig",
+        "sha": "30e8b1027198f98101535f5d2f683ceb9144ec57e7cef4f2cfebef4297654d1f",
+        "gold": {
+          "area": 12.768,
+          "slack_ns": 1.700179
+        },
+        "gate": {
+          "area": 10.64,
+          "slack_ns": 1.732962
+        },
+        "gain": 0.16666666666666663
+      },
+      "seconds": 16.563300661975518
+    },
+    {
+      "name": "logic0_5",
+      "input_sha": "b8ae9cbd8399a4340fbc5e7bd64601274f9ce6eca4dbf0b8a12d1b489be439ee",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "5cfcf077e136f253919c41e5776e8f9cdf39a80d41bb35b10bdebe8238132841",
+          "gold": {
+            "area": 15.96,
+            "slack_ns": 1.699385
+          },
+          "gate": {
+            "area": 13.3,
+            "slack_ns": 1.732962
+          },
+          "gain": 0.16666666666666663
+        },
+        {
+          "method": "lut",
+          "sha": "7f49d385c8985dd31e675f3c2eafb1d6d16d2ef4270257cce567eb79d9050f91",
+          "gold": {
+            "area": 15.96,
+            "slack_ns": 1.699385
+          },
+          "gate": {
+            "area": 15.96,
+            "slack_ns": 1.699385
+          },
+          "gain": 0.0
+        }
+      ],
+      "gain": 0.16666666666666663,
+      "vectors": 32768,
+      "best": {
+        "method": "aig",
+        "sha": "5cfcf077e136f253919c41e5776e8f9cdf39a80d41bb35b10bdebe8238132841",
+        "gold": {
+          "area": 15.96,
+          "slack_ns": 1.699385
+        },
+        "gate": {
+          "area": 13.3,
+          "slack_ns": 1.732962
+        },
+        "gain": 0.16666666666666663
+      },
+      "seconds": 17.993516781018116
+    },
+    {
+      "name": "logic0_6",
+      "input_sha": "250e4566ce560b7ced27896e94cf18d0ec928c49be047a7576f113ba61f9f9af",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "81d79bf556ad4ac37ee5c16c6349b3f863db5bd0981d2702f5d89eed0d726674",
+          "gold": {
+            "area": 19.152,
+            "slack_ns": 1.699385
+          },
+          "gate": {
+            "area": 15.96,
+            "slack_ns": 1.732962
+          },
+          "gain": 0.16666666666666663
+        },
+        {
+          "method": "lut",
+          "sha": "8a3dc374180d4c78f3337d4bf34e2613e91aaad72e073d4541f9057a512f5c58",
+          "gold": {
+            "area": 19.152,
+            "slack_ns": 1.699385
+          },
+          "gate": {
+            "area": 19.152,
+            "slack_ns": 1.699385
+          },
+          "gain": 0.0
+        }
+      ],
+      "gain": 0.16666666666666663,
+      "vectors": 262144,
+      "best": {
+        "method": "aig",
+        "sha": "81d79bf556ad4ac37ee5c16c6349b3f863db5bd0981d2702f5d89eed0d726674",
+        "gold": {
+          "area": 19.152,
+          "slack_ns": 1.699385
+        },
+        "gate": {
+          "area": 15.96,
+          "slack_ns": 1.732962
+        },
+        "gain": 0.16666666666666663
+      },
+      "seconds": 22.52189273998374
+    },
+    {
+      "name": "logic1_3",
+      "input_sha": "16821c0d7c373bf6ce75c5eddb2fc7d40624cffd0bac0d6ceed758468ff0d24b",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "caa21b3fc8451810be620cd5885b0b1a718b7664d37326a3bf912b635ea7ea83",
+          "gold": {
+            "area": 7.98,
+            "slack_ns": 1.713118
+          },
+          "gate": {
+            "area": 6.384,
+            "slack_ns": 1.720172
+          },
+          "gain": 0.19999999999999996
+        },
+        {
+          "method": "lut",
+          "sha": "b645df90b1b8b003e89b33034a022cdc7cb201674d558c6cb7bcca47c7bfab00",
+          "gold": {
+            "area": 7.98,
+            "slack_ns": 1.713118
+          },
+          "gate": {
+            "area": 6.384,
+            "slack_ns": 1.720172
+          },
+          "gain": 0.19999999999999996
+        }
+      ],
+      "gain": 0.19999999999999996,
+      "vectors": 512,
+      "best": {
+        "method": "aig",
+        "sha": "caa21b3fc8451810be620cd5885b0b1a718b7664d37326a3bf912b635ea7ea83",
+        "gold": {
+          "area": 7.98,
+          "slack_ns": 1.713118
+        },
+        "gate": {
+          "area": 6.384,
+          "slack_ns": 1.720172
+        },
+        "gain": 0.19999999999999996
+      },
+      "seconds": 14.9669350059703
+    },
+    {
+      "name": "logic1_4",
+      "input_sha": "032cfc293aca3662540667e7845bfcefacadbc2ad7ef3342b8fbbfb5d8fce2e8",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "b84ab28f07976fce0bcbaf472fabe8706dc1b77246844087395c82d6124e432a",
+          "gold": {
+            "area": 10.64,
+            "slack_ns": 1.713118
+          },
+          "gate": {
+            "area": 8.512,
+            "slack_ns": 1.720172
+          },
+          "gain": 0.19999999999999996
+        },
+        {
+          "method": "lut",
+          "sha": "1cafcfaf9aa399ddf5b586356109a0fcbd1ed05693f81ccf669877263721ec17",
+          "gold": {
+            "area": 10.64,
+            "slack_ns": 1.713118
+          },
+          "gate": {
+            "area": 8.512,
+            "slack_ns": 1.720172
+          },
+          "gain": 0.19999999999999996
+        }
+      ],
+      "gain": 0.19999999999999996,
+      "vectors": 4096,
+      "best": {
+        "method": "aig",
+        "sha": "b84ab28f07976fce0bcbaf472fabe8706dc1b77246844087395c82d6124e432a",
+        "gold": {
+          "area": 10.64,
+          "slack_ns": 1.713118
+        },
+        "gate": {
+          "area": 8.512,
+          "slack_ns": 1.720172
+        },
+        "gain": 0.19999999999999996
+      },
+      "seconds": 16.051580689032562
+    },
+    {
+      "name": "logic1_5",
+      "input_sha": "7b2d5d63334f6875791428de64e538b6b984090f7588d376c81be885b226489e",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "e1dacb4401956b8a361d317913e0c42c9957704baa7c67cf2c109ed75c88ab73",
+          "gold": {
+            "area": 13.3,
+            "slack_ns": 1.713118
+          },
+          "gate": {
+            "area": 10.64,
+            "slack_ns": 1.720172
+          },
+          "gain": 0.19999999999999996
+        },
+        {
+          "method": "lut",
+          "sha": "94dacf6ed2df88800d05fe6a43597d6cbf9f4bff1c052fc011133731f2cee593",
+          "gold": {
+            "area": 13.3,
+            "slack_ns": 1.713118
+          },
+          "gate": {
+            "area": 10.64,
+            "slack_ns": 1.720172
+          },
+          "gain": 0.19999999999999996
+        }
+      ],
+      "gain": 0.19999999999999996,
+      "vectors": 32768,
+      "best": {
+        "method": "aig",
+        "sha": "e1dacb4401956b8a361d317913e0c42c9957704baa7c67cf2c109ed75c88ab73",
+        "gold": {
+          "area": 13.3,
+          "slack_ns": 1.713118
+        },
+        "gate": {
+          "area": 10.64,
+          "slack_ns": 1.720172
+        },
+        "gain": 0.19999999999999996
+      },
+      "seconds": 18.14687934698304
+    },
+    {
+      "name": "logic1_6",
+      "input_sha": "da0e268caccc5dddbd877b540a3588fcc995f4c6ce0d40590642aad510075d78",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "5d87c6e213be02b14342ab05c2316db1d1825fff1ec682a16b13bb7c72f62e7f",
+          "gold": {
+            "area": 15.96,
+            "slack_ns": 1.713118
+          },
+          "gate": {
+            "area": 12.768,
+            "slack_ns": 1.720172
+          },
+          "gain": 0.19999999999999996
+        },
+        {
+          "method": "lut",
+          "sha": "64c8577a9dd614ef2384f39174f8410080cdf56d67ed327249b568eda6be79fd",
+          "gold": {
+            "area": 15.96,
+            "slack_ns": 1.713118
+          },
+          "gate": {
+            "area": 12.768,
+            "slack_ns": 1.720172
+          },
+          "gain": 0.19999999999999996
+        }
+      ],
+      "gain": 0.19999999999999996,
+      "vectors": 262144,
+      "best": {
+        "method": "aig",
+        "sha": "5d87c6e213be02b14342ab05c2316db1d1825fff1ec682a16b13bb7c72f62e7f",
+        "gold": {
+          "area": 15.96,
+          "slack_ns": 1.713118
+        },
+        "gate": {
+          "area": 12.768,
+          "slack_ns": 1.720172
+        },
+        "gain": 0.19999999999999996
+      },
+      "seconds": 20.82468872598838
+    },
+    {
+      "name": "logic2_3",
+      "input_sha": "a93ed5d6f2e5f7cb3773d1c3538af6d203f22cc8065b9abf3c36eefd2de98fe1",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "0d3a4135a7e0ba07f1c5a44d5b3f627aeb47436942dd98e4fb209f70501237e2",
+          "gold": {
+            "area": 8.778,
+            "slack_ns": 1.676282
+          },
+          "gate": {
+            "area": 8.778,
+            "slack_ns": 1.676282
+          },
+          "gain": 0.0
+        },
+        {
+          "method": "lut",
+          "sha": "6d6b1d72107b5621dc73f9a68c772e0df643f6f85ab154a8c7f10904aeb7919a",
+          "gold": {
+            "area": 8.778,
+            "slack_ns": 1.676282
+          },
+          "gate": {
+            "area": 8.778,
+            "slack_ns": 1.661953
+          },
+          "gain": 0.0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 12.22052786196582
+    },
+    {
+      "name": "logic2_4",
+      "input_sha": "577963d03a87b03061d80f7557d219d6dfe0bcab1f4abbb9f2a5bc7f51aaf413",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "499038d0981276ddae7f44cfeb285aa259adba6b77719a17d59f074e0dc19b8e",
+          "gold": {
+            "area": 12.768,
+            "slack_ns": 1.676282
+          },
+          "gate": {
+            "area": 12.768,
+            "slack_ns": 1.676282
+          },
+          "gain": 0.0
+        },
+        {
+          "method": "lut",
+          "sha": "255dbfc58aeb8d8bd2cfc9991af78f9b6a8000cc68939fe78a9c3660f8bf9e0c",
+          "gold": {
+            "area": 12.768,
+            "slack_ns": 1.676282
+          },
+          "gate": {
+            "area": 12.768,
+            "slack_ns": 1.661953
+          },
+          "gain": 0.0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 14.06244103598874
+    },
+    {
+      "name": "logic2_5",
+      "input_sha": "3b49c56381d30b4ac8c8887a57663a8b594d6de5d95ebd2c354ab4a76a145621",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "d475eae7e605cb065b87a7384dbdafd4022014ba7d100cba43a38d6f71a1f73f",
+          "gold": {
+            "area": 16.758,
+            "slack_ns": 1.676282
+          },
+          "gate": {
+            "area": 16.758,
+            "slack_ns": 1.676282
+          },
+          "gain": 0.0
+        },
+        {
+          "method": "lut",
+          "sha": "2d9cc1ac378de093326dac1a62599a5ce0b4adf8635aab1b875df528f3f8c7a6",
+          "gold": {
+            "area": 16.758,
+            "slack_ns": 1.676282
+          },
+          "gate": {
+            "area": 16.758,
+            "slack_ns": 1.661953
+          },
+          "gain": 0.0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 13.314201164001133
+    },
+    {
+      "name": "logic2_6",
+      "input_sha": "8e53afeb59469ac671cebd172a0d7088b291a4ee5d711a6999bc26d18c622b7c",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "3ad66f1ab6bf766dcd3ca675eb143daf3489d026d4c6ecee826b4de031e83be8",
+          "gold": {
+            "area": 20.748,
+            "slack_ns": 1.676282
+          },
+          "gate": {
+            "area": 20.748,
+            "slack_ns": 1.676282
+          },
+          "gain": 0.0
+        },
+        {
+          "method": "lut",
+          "sha": "31e7a135931071f757c7b99ac900996c934784c9a2055048999af093086cb103",
+          "gold": {
+            "area": 20.748,
+            "slack_ns": 1.676282
+          },
+          "gate": {
+            "area": 20.748,
+            "slack_ns": 1.661953
+          },
+          "gain": 0.0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 13.207323478010949
+    },
+    {
+      "name": "logic3_3",
+      "input_sha": "03a8cd132dc7d1bd0976bb73f4c9209c7634f3d4b1a0bfaf3737e22fb6660de1",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "41d3604a031d21e24d4a0b8575d3c19612b11c72575d894aab1692ff0c11677b",
+          "gold": {
+            "area": 14.896,
+            "slack_ns": 1.59917
+          },
+          "gate": {
+            "area": 12.236,
+            "slack_ns": 1.614429
+          },
+          "gain": 0.1785714285714286
+        },
+        {
+          "method": "lut",
+          "sha": "97d5147b8a308322791663bbb7d3a859b529269d52d15ab0277ebb0f0b51cb91",
+          "gold": {
+            "area": 14.896,
+            "slack_ns": 1.59917
+          },
+          "gate": {
+            "area": 12.236,
+            "slack_ns": 1.61788
+          },
+          "gain": 0.1785714285714286
+        }
+      ],
+      "gain": 0.1785714285714286,
+      "vectors": 512,
+      "best": {
+        "method": "aig",
+        "sha": "41d3604a031d21e24d4a0b8575d3c19612b11c72575d894aab1692ff0c11677b",
+        "gold": {
+          "area": 14.896,
+          "slack_ns": 1.59917
+        },
+        "gate": {
+          "area": 12.236,
+          "slack_ns": 1.614429
+        },
+        "gain": 0.1785714285714286
+      },
+      "seconds": 21.138916389027145
+    },
+    {
+      "name": "logic3_4",
+      "input_sha": "053e604c12f52f1dc9cabaaec3e396b13f144c88dbda499cebaaf98bab9d36fc",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "82a0697c134c976ff3cb4b4e6994c1e8f08523fbe0a018d8a042d1ce498baec9",
+          "gold": {
+            "area": 22.344,
+            "slack_ns": 1.559917
+          },
+          "gate": {
+            "area": 19.684,
+            "slack_ns": 1.585242
+          },
+          "gain": 0.11904761904761907
+        },
+        {
+          "method": "lut",
+          "sha": "a4c99ca0c1ecead1d7fae8b3936d54136bbb9381114a2f8b1bccb15454c9b89c",
+          "gold": {
+            "area": 22.344,
+            "slack_ns": 1.559917
+          },
+          "gate": {
+            "area": 19.418,
+            "slack_ns": 1.534181
+          },
+          "gain": 0.13095238095238104
+        }
+      ],
+      "gain": 0.13095238095238104,
+      "vectors": 4096,
+      "best": {
+        "method": "lut",
+        "sha": "a4c99ca0c1ecead1d7fae8b3936d54136bbb9381114a2f8b1bccb15454c9b89c",
+        "gold": {
+          "area": 22.344,
+          "slack_ns": 1.559917
+        },
+        "gate": {
+          "area": 19.418,
+          "slack_ns": 1.534181
+        },
+        "gain": 0.13095238095238104
+      },
+      "seconds": 22.344330257037655
+    },
+    {
+      "name": "logic3_5",
+      "input_sha": "e18112771e2f8a2c6c9c8da2aa3562fcf9de1f5cbc4e0be9f4610465096069d8",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "208ce16412350800b0a5982c63fa11b2b1a3e2c5a5af0de532bb5cb34c721968",
+          "gold": {
+            "area": 35.91,
+            "slack_ns": 1.439915
+          },
+          "gate": {
+            "area": 33.782,
+            "slack_ns": 1.457547
+          },
+          "gain": 0.059259259259259234
+        },
+        {
+          "method": "lut",
+          "sha": "d060f91d7010cfa976e65d06df548407e1b380031121e2adbe72689b2c14d507",
+          "gold": {
+            "area": 35.91,
+            "slack_ns": 1.439915
+          },
+          "gate": {
+            "area": 26.334,
+            "slack_ns": 1.485811
+          },
+          "gain": 0.2666666666666666
+        }
+      ],
+      "gain": 0.2666666666666666,
+      "vectors": 32768,
+      "best": {
+        "method": "lut",
+        "sha": "d060f91d7010cfa976e65d06df548407e1b380031121e2adbe72689b2c14d507",
+        "gold": {
+          "area": 35.91,
+          "slack_ns": 1.439915
+        },
+        "gate": {
+          "area": 26.334,
+          "slack_ns": 1.485811
+        },
+        "gain": 0.2666666666666666
+      },
+      "seconds": 21.639158877020236
+    },
+    {
+      "name": "logic3_6",
+      "input_sha": "44ffa613808baceed0c629a79f91d54b57ea6d46b17bf2182c1c11217fd7bbf8",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "0928ad1a8149ad7f599558cb72ba2f1e6c5488f7fcc2bf03d60f0c9f4c4ac10e",
+          "gold": {
+            "area": 39.9,
+            "slack_ns": 1.513927
+          },
+          "gate": {
+            "area": 34.58,
+            "slack_ns": 1.515218
+          },
+          "gain": 0.1333333333333333
+        },
+        {
+          "method": "lut",
+          "sha": "e62be69283a3fbcae7dd4413f33aa40904a7fd4e21100a8124c96055afb9f993",
+          "gold": {
+            "area": 39.9,
+            "slack_ns": 1.513927
+          },
+          "gate": {
+            "area": 35.91,
+            "slack_ns": 1.362322
+          },
+          "gain": 0.10000000000000009
+        }
+      ],
+      "gain": 0.1333333333333333,
+      "vectors": 262144,
+      "best": {
+        "method": "aig",
+        "sha": "0928ad1a8149ad7f599558cb72ba2f1e6c5488f7fcc2bf03d60f0c9f4c4ac10e",
+        "gold": {
+          "area": 39.9,
+          "slack_ns": 1.513927
+        },
+        "gate": {
+          "area": 34.58,
+          "slack_ns": 1.515218
+        },
+        "gain": 0.1333333333333333
+      },
+      "seconds": 21.967757006990723
+    }
+  ],
+  "wall_s": 78.6734529119567,
+  "cpu_s": 135.885699,
+  "peak_kib": 118932
+}

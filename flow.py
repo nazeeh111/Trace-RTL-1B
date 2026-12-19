@@ -41,9 +41,9 @@ def setup(d):
         if digest(b)!=h: raise ValueError("LEF mismatch")
         (d/(f+".lef")).write_bytes(b)
 
-def measure(d,name):
+def measure(d,name,top='top'):
     s=run(d,name,['yosys','-s',name+'.ys'],f"""read_verilog {name}.v
-synth -top top -noabc
+synth -top {top} -noabc
 abc -liberty cells.lib
 clean
 read_liberty -lib -ignore_miss_func cells.lib
@@ -56,7 +56,7 @@ write_verilog -noattr -noexpr {name}_mapped.v
 read_lef macro.lef
 read_liberty cells.lib
 read_verilog {name}_mapped.v
-link_design top
+link_design {top}
 create_clock -name virtual -period 2.0
 set_input_delay -clock virtual 0.1 [all_inputs]
 set_output_delay -clock virtual 0.1 [all_outputs]

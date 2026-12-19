@@ -8,5 +8,5 @@ for f in NangateOpenCellLibrary.tech.lef NangateOpenCellLibrary.macro.lef; do
 done
 curl -fsSL https://codeload.github.com/hkust-zhiyao/RTL-OPT/tar.gz/25e4bbe052f02fde7f34eb8c3e37a7656e7dce20 -o rtl.tar.gz
 curl -fsSL https://codeload.github.com/YosysHQ/yosys/tar.gz/refs/tags/yosys-0.33 -o yosys.tar.gz
-tar xzf rtl.tar.gz
-tar xzf yosys.tar.gz
+tar xzf rtl.tar.gz --wildcards "*/benchmark/*" "*/LICENSE"
+tar xzf yosys.tar.gz --wildcards "*/tests/simple/*.v" "*/COPYING"
