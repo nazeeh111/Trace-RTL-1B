@@ -1,0 +1,18 @@
+read_verilog -sv gold.v
+synth -top TOP -noabc
+write_json before.json
+abc -liberty cells.lib
+clean
+read_liberty -lib -ignore_miss_func cells.lib
+check -assert
+stat -liberty cells.lib
+write_verilog -noattr -noexpr mapped.v
+design -reset
+read_liberty -ignore_miss_func cells.lib
+read_verilog mapped.v
+hierarchy -check -top TOP
+flatten
+opt
+techmap
+opt
+write_json after.json
