@@ -1,0 +1,8 @@
+read_verilog gate.v
+synth -top top -noabc
+abc -liberty cells.lib
+clean
+read_liberty -lib -ignore_miss_func cells.lib
+check -assert
+stat -liberty cells.lib
+write_verilog -noattr -noexpr gate_mapped.v

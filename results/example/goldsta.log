@@ -1,0 +1,43 @@
+OpenROAD v2.0-17598-ga008522d8 
+Features included (+) or not (-): +Charts +GPU +GUI +Python : None
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+[INFO ODB-0227] LEF file: tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: macro.lef, created 134 library cells
+Startpoint: a[1] (input port clocked by virtual)
+Endpoint: y[4] (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.100000    0.100000 ^ input external delay
+   0.000000    0.100000 ^ a[1] (in)
+   0.075966    0.175966 ^ _097_/ZN (AND4_X1)
+   0.011383    0.187349 v _100_/ZN (NOR3_X1)
+   0.055507    0.242856 v _116_/ZN (OR2_X1)
+   0.048681    0.291537 ^ _125_/ZN (AOI21_X1)
+   0.020155    0.311693 v _171_/ZN (OAI21_X1)
+   0.040929    0.352621 v _172_/ZN (XNOR2_X1)
+   0.040231    0.392852 v _174_/ZN (XNOR2_X1)
+   0.037485    0.430337 v _175_/ZN (XNOR2_X1)
+   0.066494    0.496831 v _176_/Z (MUX2_X1)
+   0.000000    0.496831 v y[4] (out)
+               0.496831   data arrival time
+
+   2.000000    2.000000   clock virtual (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+   0.000000    2.000000   clock reconvergence pessimism
+  -0.100000    1.900000   output external delay
+               1.900000   data required time
+-----------------------------------------------------------------
+               1.900000   data required time
+              -0.496831   data arrival time
+-----------------------------------------------------------------
+               1.403169   slack (MET)
+
+
+worst slack 1.403169

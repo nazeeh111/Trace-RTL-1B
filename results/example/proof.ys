@@ -1,0 +1,7 @@
+read_verilog gold.v
+rename top gold
+read_verilog gate.v
+rename top gate
+miter -equiv -flatten gold gate miter
+prep -top miter
+sat -prove trigger 0 -show-inputs -show-outputs -dump_json witness.json

@@ -1,0 +1,434 @@
+{
+  "group": [
+    "mux-source",
+    "select-product",
+    "?",
+    [
+      2,
+      3,
+      5,
+      6
+    ]
+  ],
+  "rows": [
+    {
+      "width": 2,
+      "op": "?",
+      "action": 1,
+      "sha": "47851e8617f53fc43741f2fae45c8c9c48b9309d6b3ec639f99f3d755f850e66",
+      "equivalent": true,
+      "gold": {
+        "area": 9.044,
+        "slack_ns": 1.68564
+      },
+      "gate": {
+        "area": 6.916,
+        "slack_ns": 1.643329
+      },
+      "checked": true,
+      "gain": 0.23529411764705888,
+      "seconds": 6.537000926968176
+    },
+    {
+      "width": 2,
+      "op": "?",
+      "action": 2,
+      "sha": "47851e8617f53fc43741f2fae45c8c9c48b9309d6b3ec639f99f3d755f850e66",
+      "equivalent": false,
+      "witness": {
+        "signal": [
+          {
+            "name": "trigger",
+            "wave": "14"
+          },
+          {
+            "name": "in_c",
+            "wave": "=4",
+            "data": [
+              "10",
+              ""
+            ]
+          },
+          {
+            "name": "in_b",
+            "wave": "=4",
+            "data": [
+              "00",
+              ""
+            ]
+          },
+          {
+            "name": "in_a",
+            "wave": "=4",
+            "data": [
+              "01",
+              ""
+            ]
+          }
+        ],
+        "config": {
+          "hscale": 0.5
+        }
+      },
+      "seconds": 0.19709438702557236
+    },
+    {
+      "width": 2,
+      "op": "?",
+      "action": 3,
+      "sha": "47851e8617f53fc43741f2fae45c8c9c48b9309d6b3ec639f99f3d755f850e66",
+      "equivalent": false,
+      "witness": {
+        "signal": [
+          {
+            "name": "trigger",
+            "wave": "14"
+          },
+          {
+            "name": "in_c",
+            "wave": "=4",
+            "data": [
+              "00",
+              ""
+            ]
+          },
+          {
+            "name": "in_b",
+            "wave": "=4",
+            "data": [
+              "01",
+              ""
+            ]
+          },
+          {
+            "name": "in_a",
+            "wave": "=4",
+            "data": [
+              "10",
+              ""
+            ]
+          }
+        ],
+        "config": {
+          "hscale": 0.5
+        }
+      },
+      "seconds": 0.18360543600283563
+    },
+    {
+      "width": 3,
+      "op": "?",
+      "action": 1,
+      "sha": "746b3fe24614986f1c743ead01a1114747c7755342bf219a468b8021715a3f67",
+      "equivalent": true,
+      "gold": {
+        "area": 26.6,
+        "slack_ns": 1.575086
+      },
+      "gate": {
+        "area": 17.29,
+        "slack_ns": 1.557901
+      },
+      "checked": true,
+      "gain": 0.3500000000000001,
+      "seconds": 7.02463036699919
+    },
+    {
+      "width": 3,
+      "op": "?",
+      "action": 2,
+      "sha": "746b3fe24614986f1c743ead01a1114747c7755342bf219a468b8021715a3f67",
+      "equivalent": false,
+      "witness": {
+        "signal": [
+          {
+            "name": "trigger",
+            "wave": "14"
+          },
+          {
+            "name": "in_c",
+            "wave": "=4",
+            "data": [
+              "010",
+              ""
+            ]
+          },
+          {
+            "name": "in_b",
+            "wave": "=4",
+            "data": [
+              "000",
+              ""
+            ]
+          },
+          {
+            "name": "in_a",
+            "wave": "=4",
+            "data": [
+              "001",
+              ""
+            ]
+          }
+        ],
+        "config": {
+          "hscale": 0.75
+        }
+      },
+      "seconds": 0.15050373697886243
+    },
+    {
+      "width": 3,
+      "op": "?",
+      "action": 3,
+      "sha": "746b3fe24614986f1c743ead01a1114747c7755342bf219a468b8021715a3f67",
+      "equivalent": false,
+      "witness": {
+        "signal": [
+          {
+            "name": "trigger",
+            "wave": "14"
+          },
+          {
+            "name": "in_c",
+            "wave": "=4",
+            "data": [
+              "011",
+              ""
+            ]
+          },
+          {
+            "name": "in_b",
+            "wave": "=4",
+            "data": [
+              "001",
+              ""
+            ]
+          },
+          {
+            "name": "in_a",
+            "wave": "=4",
+            "data": [
+              "110",
+              ""
+            ]
+          }
+        ],
+        "config": {
+          "hscale": 0.75
+        }
+      },
+      "seconds": 0.16444746899651363
+    },
+    {
+      "width": 5,
+      "op": "?",
+      "action": 1,
+      "sha": "48ce6c7273d73df4ddf6015855ca52dd89861c30cf9c70963fdf538a73296854",
+      "equivalent": true,
+      "gold": {
+        "area": 104.272,
+        "slack_ns": 1.403169
+      },
+      "gate": {
+        "area": 57.456,
+        "slack_ns": 1.37123
+      },
+      "checked": true,
+      "gain": 0.44897959183673475,
+      "seconds": 6.502269831020385
+    },
+    {
+      "width": 5,
+      "op": "?",
+      "action": 2,
+      "sha": "48ce6c7273d73df4ddf6015855ca52dd89861c30cf9c70963fdf538a73296854",
+      "equivalent": false,
+      "witness": {
+        "signal": [
+          {
+            "name": "trigger",
+            "wave": "14"
+          },
+          {
+            "name": "in_c",
+            "wave": "=4",
+            "data": [
+              "00010",
+              ""
+            ]
+          },
+          {
+            "name": "in_b",
+            "wave": "=4",
+            "data": [
+              "00000",
+              ""
+            ]
+          },
+          {
+            "name": "in_a",
+            "wave": "=4",
+            "data": [
+              "00001",
+              ""
+            ]
+          }
+        ],
+        "config": {
+          "hscale": 1.25
+        }
+      },
+      "seconds": 0.11650550103513524
+    },
+    {
+      "width": 5,
+      "op": "?",
+      "action": 3,
+      "sha": "48ce6c7273d73df4ddf6015855ca52dd89861c30cf9c70963fdf538a73296854",
+      "equivalent": false,
+      "witness": {
+        "signal": [
+          {
+            "name": "trigger",
+            "wave": "14"
+          },
+          {
+            "name": "in_c",
+            "wave": "=4",
+            "data": [
+              "01011",
+              ""
+            ]
+          },
+          {
+            "name": "in_b",
+            "wave": "=4",
+            "data": [
+              "00011",
+              ""
+            ]
+          },
+          {
+            "name": "in_a",
+            "wave": "=4",
+            "data": [
+              "00010",
+              ""
+            ]
+          }
+        ],
+        "config": {
+          "hscale": 1.25
+        }
+      },
+      "seconds": 0.15863887395244092
+    },
+    {
+      "width": 6,
+      "op": "?",
+      "action": 1,
+      "sha": "356ef7c997f3fec1a377fc190a7462c411d9a7e9b4e2deb3bebc897d586a0469",
+      "equivalent": true,
+      "gold": {
+        "area": 159.6,
+        "slack_ns": 1.334
+      },
+      "gate": {
+        "area": 85.652,
+        "slack_ns": 1.284673
+      },
+      "checked": true,
+      "gain": 0.46333333333333326,
+      "seconds": 7.286757802008651
+    },
+    {
+      "width": 6,
+      "op": "?",
+      "action": 2,
+      "sha": "356ef7c997f3fec1a377fc190a7462c411d9a7e9b4e2deb3bebc897d586a0469",
+      "equivalent": false,
+      "witness": {
+        "signal": [
+          {
+            "name": "trigger",
+            "wave": "14"
+          },
+          {
+            "name": "in_c",
+            "wave": "=4",
+            "data": [
+              "000010",
+              ""
+            ]
+          },
+          {
+            "name": "in_b",
+            "wave": "=4",
+            "data": [
+              "000000",
+              ""
+            ]
+          },
+          {
+            "name": "in_a",
+            "wave": "=4",
+            "data": [
+              "000001",
+              ""
+            ]
+          }
+        ],
+        "config": {
+          "hscale": 1.5
+        }
+      },
+      "seconds": 0.16394807602046058
+    },
+    {
+      "width": 6,
+      "op": "?",
+      "action": 3,
+      "sha": "356ef7c997f3fec1a377fc190a7462c411d9a7e9b4e2deb3bebc897d586a0469",
+      "equivalent": false,
+      "witness": {
+        "signal": [
+          {
+            "name": "trigger",
+            "wave": "14"
+          },
+          {
+            "name": "in_c",
+            "wave": "=4",
+            "data": [
+              "000111",
+              ""
+            ]
+          },
+          {
+            "name": "in_b",
+            "wave": "=4",
+            "data": [
+              "000101",
+              ""
+            ]
+          },
+          {
+            "name": "in_a",
+            "wave": "=4",
+            "data": [
+              "000010",
+              ""
+            ]
+          }
+        ],
+        "config": {
+          "hscale": 1.5
+        }
+      },
+      "seconds": 0.07817579398397356
+    }
+  ],
+  "wall": 14.136110521969385,
+  "child_cpu": 17.763476,
+  "child_peak_kib": 118980
+}

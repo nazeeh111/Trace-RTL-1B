@@ -1,0 +1,38 @@
+{
+  "accepted": true,
+  "input_sha256": "48ce6c7273d73df4ddf6015855ca52dd89861c30cf9c70963fdf538a73296854",
+  "contract": "binary-2ns",
+  "attempts": [
+    {
+      "action": 1,
+      "equivalent": true,
+      "gold": {
+        "area": 104.272,
+        "slack_ns": 1.403169
+      },
+      "gate": {
+        "area": 57.456,
+        "slack_ns": 1.37123
+      }
+    },
+    {
+      "action": 3,
+      "equivalent": false
+    }
+  ],
+  "weights_sha256": "bf757521d8e53a46625309bb543a1fbb47f3c9b7f945eba351bff516f07bedaa",
+  "action": 1,
+  "output_sha256": "d5ad5ece94d00b87e73cebfeaa0485a15489cc19a35e02b32251c18f2c4d69db",
+  "recheck": {
+    "equivalent": true,
+    "gold": {
+      "area": 104.272,
+      "slack_ns": 1.403169
+    },
+    "gate": {
+      "area": 57.456,
+      "slack_ns": 1.37123
+    }
+  },
+  "wall_s": 10.804301224998198
+}
