@@ -1,0 +1,14 @@
+CXX ?= c++
+TRACEFLAGS = -O3 -std=c++17 -mpopcnt -fPIC -shared
+.PHONY: all check
+all: recover/sample.so recover/libtutor.so recover/libcofactor.so
+
+recover/sample.so: recover/sample.cpp
+	$(CXX) $(TRACEFLAGS) $< -o $@
+
+recover/lib%.so: recover/%.cpp
+	$(CXX) $(TRACEFLAGS) $< -o $@
+
+check: all
+	python3 recover/tutor.py
+	python3 checks.py

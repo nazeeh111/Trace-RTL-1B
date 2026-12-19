@@ -6,8 +6,13 @@ from stream import *
 from network import *
 
 def load_model(path,threads=1):
+    if isinstance(path,str) and path.startswith('compact:'):
+        return ('compact',load_model(path[8:],threads))
     torch.set_num_threads(threads)
-    if path in ('error','random','entropy'):return path
+    if path in ('error','random','entropy','fold'):return path
+    if str(path).endswith(".safetensors"):
+        from package import restore
+        return restore(path)
     p=torch.load(path,map_location='cpu',weights_only=True)
     net=Builder(**p['config'])
     net.load_state_dict(p['weights'])
@@ -71,6 +76,16 @@ def entropy_score(x):
     mi=(p*(p.clamp_min(1e-10).log()-p.sum(-1,keepdim=True).clamp_min(1e-10).log())).sum((-1,-2))
     return (mi*16).masked_fill(torch.ones(mi.size(1),mi.size(1),dtype=torch.bool).tril()[None,:,:,None],-1e4).flatten(1)
 
+def fold_score(x):
+    # Classical disjoint-support decomposition heuristic. Prefer a gate
+    # when the other inputs together with its output still determine y.
+    good=x[...,24:29];bad=x[...,29:34]
+    partial=x[...,34:39]
+    other=partial.transpose(1,2)[:,:,:,[0,2,1,3,4]]
+    s=(12*good-18*bad-4*(partial+other)).flatten(1)+.20*entropy_score(x)
+    n=x.size(1)
+    return s.view(x.size(0),n,n,5).masked_fill(torch.ones(n,n,dtype=torch.bool).tril()[None,:,:,None],-1e4).flatten(1)
+
 @torch.inference_mode()
 def scores(states,tasks,model,rng,chunk=96):
     n=len(states[0].signals)
@@ -79,19 +94,22 @@ def scores(states,tasks,model,rng,chunk=96):
         out=rng.random((len(states),n,n,5))
         out[:,*np.tril_indices(n),:]=-1e4
         return out.reshape(len(states),-1)
-    f=16 if isinstance(model,str) else model.input.in_features
+    f=(40 if model=="fold" else 16) if isinstance(model,str) else model.input.in_features
     res=[]
     for i in range(0,len(states),chunk):
         ss=states[i:i+chunk]
         x=pack((z for s in ss for z in s.signals),length).reshape(len(ss),n,length)
         y=pack((tasks[s.task].target&tasks[s.task].care for s in ss),length)
         c=pack((tasks[s.task].care for s in ss),length)
-        net=small_oracle if model=='error' else entropy_score if model=='entropy' else model
+        net=small_oracle if model=='error' else entropy_score if model=='entropy' else fold_score if model=='fold' else model
         logits=net(torch.from_numpy(features(x,y,c,f)))
         res.append(logits.log_softmax(1).numpy())
     return np.concatenate(res)
 
 def decode(tasks,model,beam=4,seed=19):
+    if isinstance(model,tuple) and model[0]=='compact':
+        from frontier import compact
+        return compact(tasks,model[1],beam,seed)
     rng=np.random.default_rng(seed)
     answers=[None]*len(tasks)
     states=[State(i,tuple(a&t.care for a in t.leaves),(),0.) for i,t in enumerate(tasks)]

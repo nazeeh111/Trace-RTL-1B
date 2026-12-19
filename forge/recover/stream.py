@@ -13,12 +13,24 @@ def lib():
     so.features.restype=None
     return so
 
+@cache
+def cofactor():
+    so=c.CDLL(str(Path(__file__).resolve().with_name('libcofactor.so')))
+    so.derivatives.argtypes=[c.c_int]*3+[c.c_void_p]*4
+    so.derivatives.restype=None
+    return so
+
 def features(x,y,care,f=16):
     x=np.ascontiguousarray(x,np.uint64)
     y=np.ascontiguousarray(y,np.uint64)
     care=np.ascontiguousarray(care,np.uint64)
     b,n,l=x.shape
-    if not 1<=n<=24 or not 1<=l<=256 or y.shape!=care.shape or y.shape!=(b,l) or f not in [8,16]:raise ValueError('trace shape')
+    if not 1<=n<=24 or not 1<=l<=256 or y.shape!=care.shape or y.shape!=(b,l) or f not in [8,16,40]:raise ValueError('trace shape')
+    if f==40:
+        core=features(x,y,care,16)
+        extra=np.empty((b,n,n,24),np.float32)
+        cofactor().derivatives(b,n,l,x.ctypes.data,y.ctypes.data,care.ctypes.data,extra.ctypes.data)
+        return np.concatenate([core,extra],-1)
     feat=np.empty((b,n,n,f),np.float32)
     lib().features(b,n,l,x.ctypes.data,y.ctypes.data,care.ctypes.data,feat.ctypes.data,f)
     return feat

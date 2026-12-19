@@ -57,6 +57,31 @@ def prepare(db,start,stop,seen):
             rec=(digest,case['seed'],case['split'],case['kind'],score['area'],score['slack'],feat.tobytes(),base.tobytes())
             yield sig,rec
     rd.close()
+
+def accumulating(args,seen):
+    # Read only committed labels. A monotone source watermark is safe here
+    # because collect.py writes roots in sorted order after deduplication.
+    if not args.stream:
+        yield from prepare(args.source,0,args.stop,seen)
+        return
+    start=0
+    waited=0.
+    while start<args.stop:
+        c=sqlite3.connect(f'file:{args.source}?mode=ro',uri=True)
+        last=c.execute("select max(seed) from cases").fetchone()[0]
+        c.close()
+        if last is not None and last>=start:
+            boundary=min(last+1,args.stop)
+            yield from prepare(args.source,start,boundary,seen)
+            start=boundary
+            waited=0.
+        elif waited>=args.stall:
+            print("source stalled at",start,flush=True)
+            return
+        else:
+            time.sleep(10)
+            waited+=10.
+
 def run(args):
     torch.set_num_threads(args.threads)
     db=sqlite3.connect(args.output)
@@ -67,7 +92,7 @@ def run(args):
     m=Backbone(args.folder,args.q8)
     last=time.monotonic()
     n=0;batch=[]
-    for item in prepare(args.source,0,args.stop,seen):
+    for item in accumulating(args,seen):
         batch.append(item)
         if len(batch)==args.batch:
             z,u=contexts(m,torch.from_numpy(np.stack([t[0] for t in batch])))
@@ -88,4 +113,6 @@ if __name__=='__main__':
     p.add_argument('--threads',type=int,default=2)
     p.add_argument('--stop',type=int,default=5400)
     p.add_argument('--q8',action='store_true')
+    p.add_argument("--stream",action="store_true")
+    p.add_argument("--stall",type=float,default=300.)
     run(p.parse_args())
