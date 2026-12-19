@@ -1,0 +1,273 @@
+{
+  "aggregate": {
+    "1": {
+      "mean_pct": 4.46775275,
+      "outcomes": {
+        "tool error or timeout": 2,
+        "STA warning": 3,
+        "copied input": 6,
+        "timing missed": 1,
+        "repeated": 3,
+        "no area gain": 1
+      },
+      "inference_cpu_s": 11.098871000000017,
+      "max_inference_cpu_s": 1.508518000000005,
+      "max_inference_wall_s": 2.462817133986391
+    },
+    "2": {
+      "mean_pct": 2.5544008125,
+      "outcomes": {
+        "timing missed": 2,
+        "tool error or timeout": 1,
+        "STA warning": 4,
+        "copied input": 1,
+        "repeated": 3,
+        "no area gain": 5
+      },
+      "inference_cpu_s": 5.484764000000018,
+      "max_inference_cpu_s": 0.5663630000000097,
+      "max_inference_wall_s": 0.8457232270156965
+    },
+    "3": {
+      "mean_pct": 2.3221974375,
+      "outcomes": {
+        "tool error or timeout": 2,
+        "STA warning": 4,
+        "copied input": 1,
+        "timing missed": 1,
+        "repeated": 3,
+        "no area gain": 5
+      },
+      "inference_cpu_s": 6.944221000000006,
+      "max_inference_cpu_s": 1.0571469999999845,
+      "max_inference_wall_s": 1.7880506090004928
+    }
+  },
+  "best_of_three_mean_pct": 4.491161,
+  "per_design": {
+    "cc_gray_to_binary": {
+      "1": {
+        "status": "tool error or timeout",
+        "pct": 0
+      },
+      "2": {
+        "status": "timing missed",
+        "pct": 0
+      },
+      "3": {
+        "status": "tool error or timeout",
+        "pct": 0
+      }
+    },
+    "cc_popcount": {
+      "1": {
+        "status": "tool error or timeout",
+        "pct": 0
+      },
+      "2": {
+        "status": "tool error or timeout",
+        "pct": 0
+      },
+      "3": {
+        "status": "tool error or timeout",
+        "pct": 0
+      }
+    },
+    "ctrl": {
+      "1": {
+        "status": "STA warning",
+        "pct": 0
+      },
+      "2": {
+        "status": "STA warning",
+        "pct": 0
+      },
+      "3": {
+        "status": "STA warning",
+        "pct": 0
+      }
+    },
+    "ex": {
+      "1": {
+        "status": "copied input",
+        "pct": 0
+      },
+      "2": {
+        "status": "copied input",
+        "pct": 0
+      },
+      "3": {
+        "status": "copied input",
+        "pct": 0
+      }
+    },
+    "hazard3_alu": {
+      "1": {
+        "status": "timing missed",
+        "pct": 0
+      },
+      "2": {
+        "status": "timing missed",
+        "pct": 0
+      },
+      "3": {
+        "status": "timing missed",
+        "pct": 0
+      }
+    },
+    "hazard3_branchcmp": {
+      "1": {
+        "status": "repeated",
+        "pct": 17.407407
+      },
+      "2": {
+        "status": "repeated",
+        "pct": 17.037037
+      },
+      "3": {
+        "status": "repeated",
+        "pct": 10.0
+      }
+    },
+    "hazard3_shift_barrel": {
+      "1": {
+        "status": "copied input",
+        "pct": 0
+      },
+      "2": {
+        "status": "no area gain",
+        "pct": 0
+      },
+      "3": {
+        "status": "no area gain",
+        "pct": 0
+      }
+    },
+    "id": {
+      "1": {
+        "status": "STA warning",
+        "pct": 0
+      },
+      "2": {
+        "status": "STA warning",
+        "pct": 0
+      },
+      "3": {
+        "status": "STA warning",
+        "pct": 0
+      }
+    },
+    "mor1kx_cache_lru": {
+      "1": {
+        "status": "no area gain",
+        "pct": 0
+      },
+      "2": {
+        "status": "no area gain",
+        "pct": 0
+      },
+      "3": {
+        "status": "no area gain",
+        "pct": 0
+      }
+    },
+    "mor1kx_decode": {
+      "1": {
+        "status": "STA warning",
+        "pct": 0
+      },
+      "2": {
+        "status": "STA warning",
+        "pct": 0
+      },
+      "3": {
+        "status": "STA warning",
+        "pct": 0
+      }
+    },
+    "or1200_mem2reg": {
+      "1": {
+        "status": "copied input",
+        "pct": 0
+      },
+      "2": {
+        "status": "no area gain",
+        "pct": 0
+      },
+      "3": {
+        "status": "no area gain",
+        "pct": 0
+      }
+    },
+    "or1200_reg2mem": {
+      "1": {
+        "status": "copied input",
+        "pct": 0
+      },
+      "2": {
+        "status": "no area gain",
+        "pct": 0
+      },
+      "3": {
+        "status": "repeated",
+        "pct": 0.374532
+      }
+    },
+    "priority_encoder": {
+      "1": {
+        "status": "copied input",
+        "pct": 0
+      },
+      "2": {
+        "status": "no area gain",
+        "pct": 0
+      },
+      "3": {
+        "status": "no area gain",
+        "pct": 0
+      }
+    },
+    "riscv_alu": {
+      "1": {
+        "status": "repeated",
+        "pct": 32.325225
+      },
+      "2": {
+        "status": "repeated",
+        "pct": 2.081964
+      },
+      "3": {
+        "status": "repeated",
+        "pct": 26.780627
+      }
+    },
+    "riscv_decoder": {
+      "1": {
+        "status": "repeated",
+        "pct": 21.751412
+      },
+      "2": {
+        "status": "repeated",
+        "pct": 21.751412
+      },
+      "3": {
+        "status": "no area gain",
+        "pct": 0
+      }
+    },
+    "serv_rf_if": {
+      "1": {
+        "status": "copied input",
+        "pct": 0
+      },
+      "2": {
+        "status": "STA warning",
+        "pct": 0
+      },
+      "3": {
+        "status": "STA warning",
+        "pct": 0
+      }
+    }
+  }
+}
