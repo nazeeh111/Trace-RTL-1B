@@ -116,3 +116,11 @@ extern "C" int restarts(const int *masks,int n,int budget,int *pairs){
  }
  return count;
 }
+// Paired intervention control. Reward only the forced next edge and its rollout.
+extern "C" float continuation(const int *ptr,int n,int i,int j,int seed){
+ V s(ptr,ptr+n);
+ int now=bits(s[i]&s[j])-1;
+ pairStep(s,i,j); mt19937 rng(seed);int total=0;
+ for(int it=0;it<32;it++)total+=greedy(s,rng);
+ return now+total/32.f;
+}

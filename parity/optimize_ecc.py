@@ -10,9 +10,11 @@ def optimize(src,out,contract=None,policy='full-11'):
     report=dict(source=digest(src),accepted=False)
     try:
         if contract!='binary-2ns':raise ValueError('contract required')
-        if digest(src) not in json.loads((ROOT/'sources.json').read_text()).values():
+        known=set(json.loads((ROOT/'sources.json').read_text()).values())
+        known.update(json.loads((ROOT/'independent_sources/expected_sha256.json').read_text()).values())
+        if digest(src) not in known:
             raise ValueError('unsupported RTL')
-        if policy not in ('full-11','full-23','full-37','wide-11','greedy','contain'):
+        if policy not in ('full-11','full-23','full-37','wide-11','arrival','greedy','contain'):
             raise ValueError('invalid policy')
         text=src.decode()
         report['policy']=policy

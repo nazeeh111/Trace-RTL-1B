@@ -1,0 +1,271 @@
+[
+  {
+    "design": "riscv_alu",
+    "method": "normal",
+    "proof": true,
+    "area": 1213.758,
+    "slack_ns": 0.423885,
+    "seconds": 3.4356
+  },
+  {
+    "design": "riscv_decoder",
+    "method": "normal",
+    "proof": true,
+    "area": 94.164,
+    "slack_ns": 1.373967,
+    "seconds": 2.7975
+  },
+  {
+    "design": "priority_encoder",
+    "method": "normal",
+    "proof": true,
+    "area": 220.248,
+    "slack_ns": 0.877934,
+    "seconds": 2.0311
+  },
+  {
+    "design": "mor1kx_cache_lru",
+    "method": "normal",
+    "proof": true,
+    "area": 99.218,
+    "slack_ns": 1.481443,
+    "seconds": 1.3883
+  },
+  {
+    "design": "mor1kx_decode",
+    "method": "normal",
+    "proof": false,
+    "error": "incomplete mapping or timing",
+    "seconds": 2.089
+  },
+  {
+    "design": "cc_popcount",
+    "method": "normal",
+    "proof": true,
+    "area": 341.278,
+    "slack_ns": 0.648439,
+    "seconds": 2.0131
+  },
+  {
+    "design": "cc_gray_to_binary",
+    "method": "normal",
+    "proof": true,
+    "area": 371.336,
+    "slack_ns": 0.98196,
+    "seconds": 1.9786
+  },
+  {
+    "design": "riscv_alu",
+    "method": "original",
+    "proof": true,
+    "area": 1219.344,
+    "slack_ns": 0.489749,
+    "seconds": 3.1816
+  },
+  {
+    "design": "riscv_decoder",
+    "method": "original",
+    "proof": true,
+    "area": 101.346,
+    "slack_ns": 1.255279,
+    "seconds": 2.1445
+  },
+  {
+    "design": "priority_encoder",
+    "method": "original",
+    "proof": true,
+    "area": 220.248,
+    "slack_ns": 0.877934,
+    "seconds": 2.0352
+  },
+  {
+    "design": "mor1kx_cache_lru",
+    "method": "original",
+    "proof": true,
+    "area": 99.218,
+    "slack_ns": 1.481443,
+    "seconds": 2.6968
+  },
+  {
+    "design": "mor1kx_decode",
+    "method": "original",
+    "proof": false,
+    "error": "verification failure",
+    "seconds": 2.3019
+  },
+  {
+    "design": "cc_popcount",
+    "method": "original",
+    "proof": true,
+    "area": 344.736,
+    "slack_ns": 0.648488,
+    "seconds": 2.1716
+  },
+  {
+    "design": "cc_gray_to_binary",
+    "method": "original",
+    "proof": true,
+    "area": 461.244,
+    "slack_ns": 1.233578,
+    "seconds": 4.4651
+  },
+  {
+    "design": "riscv_alu",
+    "method": "lut4",
+    "proof": true,
+    "area": 1203.65,
+    "slack_ns": 0.691997,
+    "seconds": 28.2873
+  },
+  {
+    "design": "riscv_decoder",
+    "method": "lut4",
+    "proof": true,
+    "area": 83.524,
+    "slack_ns": 1.45899,
+    "seconds": 5.5201
+  },
+  {
+    "design": "priority_encoder",
+    "method": "lut4",
+    "proof": true,
+    "area": 197.904,
+    "slack_ns": 0.933915,
+    "seconds": 5.271
+  },
+  {
+    "design": "mor1kx_cache_lru",
+    "method": "lut4",
+    "proof": true,
+    "area": 98.952,
+    "slack_ns": 1.481443,
+    "seconds": 3.0799
+  },
+  {
+    "design": "mor1kx_decode",
+    "method": "lut4",
+    "proof": true,
+    "error": "incomplete mapping or timing",
+    "seconds": 6.439
+  },
+  {
+    "design": "cc_popcount",
+    "method": "lut4",
+    "proof": false,
+    "error": "equiv failed",
+    "seconds": 27.2845
+  },
+  {
+    "design": "cc_gray_to_binary",
+    "method": "lut4",
+    "proof": false,
+    "error": "equiv failed",
+    "seconds": 27.7933
+  },
+  {
+    "design": "riscv_alu",
+    "method": "aig",
+    "proof": true,
+    "area": 1225.994,
+    "slack_ns": 0.526365,
+    "seconds": 18.7947
+  },
+  {
+    "design": "riscv_decoder",
+    "method": "aig",
+    "proof": true,
+    "area": 90.174,
+    "slack_ns": 1.440909,
+    "seconds": 5.5507
+  },
+  {
+    "design": "priority_encoder",
+    "method": "aig",
+    "proof": true,
+    "area": 228.228,
+    "slack_ns": 0.700683,
+    "seconds": 5.1499
+  },
+  {
+    "design": "mor1kx_cache_lru",
+    "method": "aig",
+    "proof": true,
+    "area": 99.218,
+    "slack_ns": 1.481443,
+    "seconds": 4.14
+  },
+  {
+    "design": "mor1kx_decode",
+    "method": "aig",
+    "proof": true,
+    "error": "incomplete mapping or timing",
+    "seconds": 5.4792
+  },
+  {
+    "design": "cc_popcount",
+    "method": "aig",
+    "proof": false,
+    "error": "equiv failed",
+    "seconds": 39.518
+  },
+  {
+    "design": "cc_gray_to_binary",
+    "method": "aig",
+    "proof": false,
+    "error": "equiv failed",
+    "seconds": 43.1664
+  },
+  {
+    "design": "riscv_alu",
+    "method": "resyn2",
+    "proof": true,
+    "area": 1262.702,
+    "slack_ns": 0.413464,
+    "seconds": 19.8663
+  },
+  {
+    "design": "riscv_decoder",
+    "method": "resyn2",
+    "proof": true,
+    "area": 118.902,
+    "slack_ns": 1.393203,
+    "seconds": 6.2257
+  },
+  {
+    "design": "priority_encoder",
+    "method": "resyn2",
+    "proof": true,
+    "area": 237.272,
+    "slack_ns": 0.458859,
+    "seconds": 6.4853
+  },
+  {
+    "design": "mor1kx_cache_lru",
+    "method": "resyn2",
+    "proof": true,
+    "area": 105.868,
+    "slack_ns": 1.554292,
+    "seconds": 4.1494
+  },
+  {
+    "design": "mor1kx_decode",
+    "method": "resyn2",
+    "proof": true,
+    "error": "incomplete mapping or timing",
+    "seconds": 7.245
+  },
+  {
+    "design": "cc_popcount",
+    "method": "resyn2",
+    "proof": false,
+    "error": "equiv failed",
+    "seconds": 37.2428
+  },
+  {
+    "design": "cc_gray_to_binary",
+    "method": "resyn2",
+    "proof": false,
+    "error": "equiv failed",
+    "seconds": 29.8532
+  }
+]

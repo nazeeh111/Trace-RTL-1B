@@ -3,8 +3,8 @@
 
 def network(n, masks):
     """Return two-input XOR gates and output wires in the given row order."""
-    if not 16 <= n <= 128 or not 6 <= len(masks) <= 9:
-        raise ValueError("Expected 16–128 data bits and 6–9 parity rows")
+    if not 8 <= n <= 128 or not 5 <= len(masks) <= 9:
+        raise ValueError("Expected 8–128 data bits and 5–9 parity rows")
     if any(mask <= 0 or mask >> n for mask in masks):
         raise ValueError("Each row must select a nonempty subset of data bits")
 

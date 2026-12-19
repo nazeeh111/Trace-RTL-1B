@@ -12,7 +12,7 @@ def summary(sets,base='contain'):
     rows=list(merged.values())
     result={}
     for key in rows[0]:
-        if key in ['original','seconds']: continue
+        if key in ['original','seconds','native','overlap']: continue
         if any(key not in r for r in rows):continue
         def cost(r,k):
             return min(r[k].get('area',float('inf')),r['original']['area'])

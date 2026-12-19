@@ -36,7 +36,8 @@ def job_route(key):
     d=root/file.stem
     with (d/(method+'.json')).open('w') as f:
         try:
-            rtl=text if method=='original' else generate(text,method)[0]
+            rtl=text if method in ('native','original') else generate(text,method)[0]
+            if method=='native':rtl=(file.parent.parent/'native'/file.name).read_text()
             record=route(d/method,rtl,contract,inputs)
         except Exception as e:record=dict(error=str(e))
         json.dump(record,f,indent=2)
@@ -46,5 +47,5 @@ if __name__=='__main__':
     jobs=[]
     for stem in sys.argv[4:]:
         setup(root/stem)
-        jobs.extend((src/(stem+'.sv'),m) for m in ['original','contain','full-11'])
+        jobs.extend((src/(stem+'.sv'),m) for m in (['native','contain','restart2048','agent','full-11'] if stem.startswith('a2o_') else ['original','contain','full-11']))
     with concurrent.futures.ThreadPoolExecutor(3) as pool:list(pool.map(job_route,jobs))

@@ -1,0 +1,35 @@
+{
+  "cases": 5000,
+  "strong": 3334,
+  "reversal_pairs": 547,
+  "local-11": {
+    "strong_accuracy": 0.504499100179964,
+    "both_reversals": 0.0,
+    "regret": 0.46096875
+  },
+  "linear-11": {
+    "strong_accuracy": 0.758248350329934,
+    "both_reversals": 0.5868372943327239,
+    "regret": 0.1997125
+  },
+  "full-11": {
+    "strong_accuracy": 0.8023395320935813,
+    "both_reversals": 0.6215722120658135,
+    "regret": 0.16026875
+  },
+  "full-23": {
+    "strong_accuracy": 0.8044391121775645,
+    "both_reversals": 0.6343692870201096,
+    "regret": 0.15910625
+  },
+  "full-37": {
+    "strong_accuracy": 0.8047390521895621,
+    "both_reversals": 0.6343692870201096,
+    "regret": 0.15779375
+  },
+  "wide-11": {
+    "strong_accuracy": 0.7972405518896221,
+    "both_reversals": 0.6069469835466179,
+    "regret": 0.16533125
+  }
+}

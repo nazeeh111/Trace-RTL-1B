@@ -71,8 +71,11 @@ def generate(text,mode,trial=0):
             elif mode=='random': score=rng.random(len(x))
             elif mode=='contain': score=x[:,0]*10-x[:,1]-x[:,2]
             else:
-                mu,std,p=model(mode)
+                mu,std,p=model("full-11" if mode=="arrival" else mode)
                 score=forward(p,(encode(x[:,:len(mu)])-mu)/std)[-1].ravel()
+            if mode=='arrival':
+                levels=np.asarray([depth[k] for k in active],dtype='f')
+                score-=.05*levels[pairs].max(1)
             if trial:score=score+rng.gumbel(size=len(x))*(.12 if mode=='greedy' else .28)
             choice=int(score.argmax())
             i,j=[active[k] for k in pairs[choice]]
