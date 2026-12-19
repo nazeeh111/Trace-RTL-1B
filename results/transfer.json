@@ -1,0 +1,1600 @@
+{
+  "rows": [
+    {
+      "name": "RTL-OPT/add_sub.v",
+      "input_sha": "3e24786b2d37cbd97e8c69805d4686f50eb1c188bc68bb0acc5e555600041b96",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "outside exhaustive budget",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 0.17135468899505213
+    },
+    {
+      "name": "RTL-OPT/adder.v",
+      "input_sha": "e2ba0e7c653d5c90bb859b035a2ebe2912eb269e055b68a6021cd8138940cd44",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 5.3570023737847805e-05
+    },
+    {
+      "name": "RTL-OPT/adder_carry.v",
+      "input_sha": "6962f7266a7d53d8e5b91a64ba101d228fe1182abb05aea583575f12614bb63a",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "requires one ANSI module",
+      "seconds": 0.0002550570061430335
+    },
+    {
+      "name": "RTL-OPT/adder_select.v",
+      "input_sha": "d23a66177b24fa62ad29a0a120c5cae83ff97bec61fb3ab73f17ada8883e54e0",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "outside exhaustive budget",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 0.18417692900402471
+    },
+    {
+      "name": "RTL-OPT/addr_calcu.v",
+      "input_sha": "dbef1644da5cebbf6eada8f03b9dbb937b8e990bff72a2e81fb68fb80d8ab247",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 6.913900142535567e-05
+    },
+    {
+      "name": "RTL-OPT/alu_64bit.v",
+      "input_sha": "ebeb308e82a39e2c12b45a87466638240f0a079f1d0e3ee2bf38c55e687a09f6",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "outside exhaustive budget",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 0.17048847797559574
+    },
+    {
+      "name": "RTL-OPT/alu_8bit.v",
+      "input_sha": "907fa9b86a6a68dce1017825592bfdb93e9725a5a766d011b9c85276484f631d",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "outside exhaustive budget",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 0.17251533101079985
+    },
+    {
+      "name": "RTL-OPT/calculation.v",
+      "input_sha": "8daa914e16be185dfc30471fe032218fda4349db1a89cba98b4d9e2caa1ea5e9",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 4.540500231087208e-05
+    },
+    {
+      "name": "RTL-OPT/comparator.v",
+      "input_sha": "f17e486f9af6526abe22b0ae2ff2a8873febc28883e945db680bfabc22208526",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 4.909199196845293e-05
+    },
+    {
+      "name": "RTL-OPT/comparator_16bit.v",
+      "input_sha": "40ab895c1078844acc0948b374cfc7fb5cea2fdda26aa9c7f142e099e140540a",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "outside exhaustive budget",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 0.13810434099286795
+    },
+    {
+      "name": "RTL-OPT/comparator_2bit.v",
+      "input_sha": "588648f1553b2fe0f6efa3b7e1d91092ff6b29309ba52b4b0d65f0b27aab359f",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "6967f6cae0e4a609612f4eb67b0b09fbed6964a759c76f420087424dfa07dbbc",
+          "gold": {
+            "area": 10.374,
+            "slack_ns": 1.615476
+          },
+          "gate": {
+            "area": 10.374,
+            "slack_ns": 1.615476
+          },
+          "gain": 0.0,
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "sha": "1d4c8b0c414a67277979ac3f9dd6bde101b57f9a3ec7a6ad215e9c701fc3a50e",
+          "gold": {
+            "area": 10.374,
+            "slack_ns": 1.615476
+          },
+          "gate": {
+            "area": 9.31,
+            "slack_ns": 1.688539
+          },
+          "gain": 0.10256410256410253,
+          "verified_gain": 0.10256410256410253
+        }
+      ],
+      "gain": 0.10256410256410253,
+      "vectors": 16,
+      "best": {
+        "method": "lut",
+        "sha": "1d4c8b0c414a67277979ac3f9dd6bde101b57f9a3ec7a6ad215e9c701fc3a50e",
+        "gold": {
+          "area": 10.374,
+          "slack_ns": 1.615476
+        },
+        "gate": {
+          "area": 9.31,
+          "slack_ns": 1.688539
+        },
+        "gain": 0.10256410256410253,
+        "verified_gain": 0.10256410256410253
+      },
+      "seconds": 22.139301821996924
+    },
+    {
+      "name": "RTL-OPT/comparator_4bit.v",
+      "input_sha": "722ba41893dd940dcb7d7c5bd5450c5ad9f44a95dfb42a3810fb50cb67c6d522",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "0b14d8508d282c2e0326681a1fb965cc759d896a1aeeeec3b6e9bfbd3c8ee006",
+          "gold": {
+            "area": 23.142,
+            "slack_ns": 1.566927
+          },
+          "gate": {
+            "area": 22.61,
+            "slack_ns": 1.567131
+          },
+          "gain": 0.02298850574712641,
+          "verified_gain": 0.02298850574712641,
+          "vectors": 256
+        },
+        {
+          "method": "lut",
+          "sha": "8586f4c22e9b5fbc9e28ab4d7ef08f5be128089685e3f11b0857e606b56034b3",
+          "gold": {
+            "area": 23.142,
+            "slack_ns": 1.566927
+          },
+          "gate": {
+            "area": 21.812,
+            "slack_ns": 1.607537
+          },
+          "gain": 0.05747126436781602,
+          "verified_gain": 0.05747126436781602
+        }
+      ],
+      "gain": 0.05747126436781602,
+      "vectors": 256,
+      "best": {
+        "method": "lut",
+        "sha": "8586f4c22e9b5fbc9e28ab4d7ef08f5be128089685e3f11b0857e606b56034b3",
+        "gold": {
+          "area": 23.142,
+          "slack_ns": 1.566927
+        },
+        "gate": {
+          "area": 21.812,
+          "slack_ns": 1.607537
+        },
+        "gain": 0.05747126436781602,
+        "verified_gain": 0.05747126436781602
+      },
+      "seconds": 21.996997923997696
+    },
+    {
+      "name": "RTL-OPT/comparator_8bit.v",
+      "input_sha": "2d49d4ad1e86e4e9a1294655d41ab7f5a0127cfeab540fc4cf67d21ba6545596",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "6515e55b5969c4b890783775ad642d03701e8487faa9826e7fb15a886eea6cda",
+          "gold": {
+            "area": 46.55,
+            "slack_ns": 1.458405
+          },
+          "gate": {
+            "area": 48.412,
+            "slack_ns": 1.516164
+          },
+          "gain": -0.040000000000000036,
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "sha": "b69a822ef6d28a563c22dfbed42838b5d7d08e715aeaac647288075d80e128cf",
+          "gold": {
+            "area": 46.55,
+            "slack_ns": 1.458405
+          },
+          "gate": {
+            "area": 37.24,
+            "slack_ns": 1.576567
+          },
+          "gain": 0.19999999999999996,
+          "verified_gain": 0.19999999999999996
+        }
+      ],
+      "gain": 0.19999999999999996,
+      "vectors": 65536,
+      "best": {
+        "method": "lut",
+        "sha": "b69a822ef6d28a563c22dfbed42838b5d7d08e715aeaac647288075d80e128cf",
+        "gold": {
+          "area": 46.55,
+          "slack_ns": 1.458405
+        },
+        "gate": {
+          "area": 37.24,
+          "slack_ns": 1.576567
+        },
+        "gain": 0.19999999999999996,
+        "verified_gain": 0.19999999999999996
+      },
+      "seconds": 28.654681696963962
+    },
+    {
+      "name": "RTL-OPT/decoder_6bit.v",
+      "input_sha": "a0b33f6433bcd973b7114629f907ddf465cabc2be7704ff55f543c23b60030f1",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.997504245489836e-05
+    },
+    {
+      "name": "RTL-OPT/decoder_8bit.v",
+      "input_sha": "f8b37022691624de48b1bd016b00284955f121596335884e4565b8ac525bb557",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 4.643696593120694e-05
+    },
+    {
+      "name": "RTL-OPT/divider_16bit.v",
+      "input_sha": "0518e4488fd2b846991150b3b73a32d8377773f43ad146e4de61a109c44d1842",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "outside exhaustive budget",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 0.2330875350162387
+    },
+    {
+      "name": "RTL-OPT/divider_32bit.v",
+      "input_sha": "d5a3bc387ebfa437a08f74850641edb9be8b85f6789de76dc01ba11c8543bc84",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "outside exhaustive budget",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 0.4857738880091347
+    },
+    {
+      "name": "RTL-OPT/divider_4bit.v",
+      "input_sha": "eaa18a54ed185ba45101040c2e4f0d63cf1b5dd78cadc78e826dd4899cf33cee",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "dfd9243f29ff6420644e0182f96cfa3348efdd4ed23179d917f1ae0b24fb796d",
+          "gold": {
+            "area": 52.934,
+            "slack_ns": 1.22156
+          },
+          "gate": {
+            "area": 54.264,
+            "slack_ns": 1.221869
+          },
+          "gain": -0.025125628140703515,
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "sha": "b26a2b6b9cd4c9de74c65d52bf14d8be76fce48dec33350116c298ecb7495287",
+          "gold": {
+            "area": 52.934,
+            "slack_ns": 1.22156
+          },
+          "gate": {
+            "area": 36.974,
+            "slack_ns": 1.495556
+          },
+          "gain": 0.3015075376884423,
+          "verified_gain": 0.3015075376884423
+        }
+      ],
+      "gain": 0.3015075376884423,
+      "vectors": 64,
+      "best": {
+        "method": "lut",
+        "sha": "b26a2b6b9cd4c9de74c65d52bf14d8be76fce48dec33350116c298ecb7495287",
+        "gold": {
+          "area": 52.934,
+          "slack_ns": 1.22156
+        },
+        "gate": {
+          "area": 36.974,
+          "slack_ns": 1.495556
+        },
+        "gain": 0.3015075376884423,
+        "verified_gain": 0.3015075376884423
+      },
+      "seconds": 28.27038496802561
+    },
+    {
+      "name": "RTL-OPT/divider_8bit.v",
+      "input_sha": "60511d24cfacb63ecc64be73d89edd4c07f41b863465b59d759f28c5e8958cbe",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "incomplete mapping or timing",
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "error": "incomplete mapping or timing",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 11.883793840999715
+    },
+    {
+      "name": "RTL-OPT/fsm.v",
+      "input_sha": "285c544c48a267772bff7dfd1fdf845ad914eafa56b96be9bf00d712bb3a584e",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 4.946201806887984e-05
+    },
+    {
+      "name": "RTL-OPT/fsm_encode.v",
+      "input_sha": "0e69d9660f00828d82790c6d5ef49fe373800319a0c7c1eb6d524bd9684b5b09",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.0235969461500645e-05
+    },
+    {
+      "name": "RTL-OPT/gray.v",
+      "input_sha": "b1eb7afeff0f6f73d17bbaf83c0b1af98ffa99a2eb09aa672b28dd9aec994fc3",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 5.6656019296497107e-05
+    },
+    {
+      "name": "RTL-OPT/mac.v",
+      "input_sha": "ceb3269d9a39da722bc97d46c2d5c2cdcc3f2ac3f17cba6e9e96605bebf75c6e",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.483501495793462e-05
+    },
+    {
+      "name": "RTL-OPT/mul.v",
+      "input_sha": "81cb8f11fe1457c1e44216eba357d5a80678178029e03556727cd744935937a9",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.1529034711420536e-05
+    },
+    {
+      "name": "RTL-OPT/mul_const.v",
+      "input_sha": "3b83d8a61d49d4b63ff08684964a58f50ba4e4d9cca0c3a08c5b375cdae21a26",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.9534003008157015e-05
+    },
+    {
+      "name": "RTL-OPT/mul_subexpression.v",
+      "input_sha": "b63cc897d91792c44f2052f44d87f11221ac142b3035bbad0b5cf3f65410ff43",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "SAT unverified",
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "error": "SAT unverified",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 37.24554241698934
+    },
+    {
+      "name": "RTL-OPT/mult_if.v",
+      "input_sha": "6e6908191f555810160f25e21c4c3f6662b044b7252cf103cfb34cb81b31c2a7",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "7501e0dd3d3965e89d28d8ebb9bbde692e99c9df236dea86f6bf6625d2885807",
+          "gold": {
+            "area": 10.64,
+            "slack_ns": 1.494915
+          },
+          "gate": {
+            "area": 10.64,
+            "slack_ns": 1.494915
+          },
+          "gain": 0.0,
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "sha": "f8e7cbf34194357c76169617a9e685e5c6eabae5fc5a220c56e75996e8407870",
+          "gold": {
+            "area": 10.64,
+            "slack_ns": 1.494915
+          },
+          "gate": {
+            "area": 10.64,
+            "slack_ns": 1.494915
+          },
+          "gain": 0.0,
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 10.957632570993155
+    },
+    {
+      "name": "RTL-OPT/mux_4to1_16bit.v",
+      "input_sha": "8736bd39cb5f2b3803e18e2d84e74c2b09dcbd08093e58f0718785971df1d7bb",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 5.3329975344240665e-05
+    },
+    {
+      "name": "RTL-OPT/mux_4to1_64bit.v",
+      "input_sha": "48c44a6506cb2b165a84ca2fb1251ccb9f39bd72635000416db908fa679817e8",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.138900501653552e-05
+    },
+    {
+      "name": "RTL-OPT/mux_dead.v",
+      "input_sha": "32349edfb39ee3fbd672aeb1506b31fa728d7df9e7bb1363e395e456604b0d9f",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "requires one ANSI module",
+      "seconds": 0.00026435399195179343
+    },
+    {
+      "name": "RTL-OPT/mux_encode.sv",
+      "input_sha": "745c9d4d0f1a92ffcfc932e4d5e46a3bc6fd6bbb78cffe03126bb00d73238b03",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "goldports failed",
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "error": "goldports failed",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 0.11690705199725926
+    },
+    {
+      "name": "RTL-OPT/mux_large.v",
+      "input_sha": "4559cc484e66258f2a4d477231e3159ef80117eb2acff1bb1855074f38835611",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "outside exhaustive budget",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 0.10864029597723857
+    },
+    {
+      "name": "RTL-OPT/register.v",
+      "input_sha": "346024f16951831951c29b9070636de8e3ee3991a68eeceee9bcf04217d2358e",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.838195698335767e-05
+    },
+    {
+      "name": "RTL-OPT/saturating_add.v",
+      "input_sha": "9c5d801432c138af2daee3bb2299a68ccf2e4cab0f4621186692a75df35e5a90",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 1.881498610600829e-05
+    },
+    {
+      "name": "RTL-OPT/selector.v",
+      "input_sha": "8add9ea17b54580851b94f55e23a16449a9daa8189bf49d19c237685ab249c90",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 1.4387012924998999e-05
+    },
+    {
+      "name": "RTL-OPT/sub_16bit.v",
+      "input_sha": "8d023a6b4ae896a214795cef8415e186f93bc2b73050fec0c437db3a9db5be45",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "outside exhaustive budget",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 0.11968633002834395
+    },
+    {
+      "name": "RTL-OPT/sub_32bit.v",
+      "input_sha": "16007b6265c1ba93442db3bfd47c19ed6a2964552417b736c64378a1983b2784",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "outside exhaustive budget",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 0.2576112149981782
+    },
+    {
+      "name": "RTL-OPT/sub_4bit.v",
+      "input_sha": "8ea0aa906533970c7505df4e8dc64c138378e4a1f46cd0c9d37334f21888ff28",
+      "accepted": true,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "c9bfb781f49a10f14b6f55572a97f383a83c0ef5a10e7f5c2d218bdfca944b10",
+          "gold": {
+            "area": 22.61,
+            "slack_ns": 1.620777
+          },
+          "gate": {
+            "area": 22.344,
+            "slack_ns": 1.60768
+          },
+          "gain": 0.0117647058823529,
+          "verified_gain": 0.0117647058823529,
+          "vectors": 256
+        },
+        {
+          "method": "lut",
+          "sha": "a869355c3af60de66b7e4582ef146661682f77b2cb17685e8b87bc5571680bdc",
+          "gold": {
+            "area": 22.61,
+            "slack_ns": 1.620777
+          },
+          "gate": {
+            "area": 21.812,
+            "slack_ns": 1.538419
+          },
+          "gain": 0.0352941176470587,
+          "verified_gain": 0.0352941176470587
+        }
+      ],
+      "gain": 0.0352941176470587,
+      "vectors": 256,
+      "best": {
+        "method": "lut",
+        "sha": "a869355c3af60de66b7e4582ef146661682f77b2cb17685e8b87bc5571680bdc",
+        "gold": {
+          "area": 22.61,
+          "slack_ns": 1.620777
+        },
+        "gate": {
+          "area": 21.812,
+          "slack_ns": 1.538419
+        },
+        "gain": 0.0352941176470587,
+        "verified_gain": 0.0352941176470587
+      },
+      "seconds": 19.737176965049002
+    },
+    {
+      "name": "RTL-OPT/sub_8bit.v",
+      "input_sha": "0652256e6aba9c957c036bccd317ea40dc917389370f7970d6761e70fc9383e8",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "e5b8fc3535a4eace3c995f95ad4ee35610321bcdfcdfba5f0fc2f168e13ede32",
+          "gold": {
+            "area": 48.146,
+            "slack_ns": 1.47758
+          },
+          "gate": {
+            "area": 48.678,
+            "slack_ns": 1.437608
+          },
+          "gain": -0.011049723756906049,
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "sha": "8d026c18956009d4e0d4614c6abe3e75162d75ff6a8a335561787daa5cd06f8e",
+          "gold": {
+            "area": 48.146,
+            "slack_ns": 1.47758
+          },
+          "gate": {
+            "area": 50.806,
+            "slack_ns": 1.315397
+          },
+          "gain": -0.055248618784530246,
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 10.408302213996649
+    },
+    {
+      "name": "RTL-OPT/ticket_machine.v",
+      "input_sha": "990c07b612825a70b3b420454a1493be27928d57d6f71c1d561d83494105caaa",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 4.789000377058983e-05
+    },
+    {
+      "name": "yosys-simple/aes_kexp128.v",
+      "input_sha": "9ea8ac68bc07e42f2d061879a917c20e8b7facb56b7ed9bcd97cd76921f4b6a4",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.555603325366974e-05
+    },
+    {
+      "name": "yosys-simple/always01.v",
+      "input_sha": "4d246b05dc10a3fc50217eccb1dba86bc850c65641187b4533faf321033ad8d9",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.564798342064023e-05
+    },
+    {
+      "name": "yosys-simple/always02.v",
+      "input_sha": "606508a50ab1c4fbd1c1eece7ddb141026b0a7325f774e3c9e6057512ebec025",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.8273032512515783e-05
+    },
+    {
+      "name": "yosys-simple/always03.v",
+      "input_sha": "b51ec77e6157eecfb38c684dcffa1fc927c3c9bfd08c1a333390113094d2b82c",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.3164029698818922e-05
+    },
+    {
+      "name": "yosys-simple/arraycells.v",
+      "input_sha": "2b40f0d638670aeb4578eb7d7630bf465ff9f8401da744b9b25c4a545a700053",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "requires one ANSI module",
+      "seconds": 8.702295599505305e-05
+    },
+    {
+      "name": "yosys-simple/arrays01.v",
+      "input_sha": "7946bf7d3fa7a7bceec32a448056eafa8e10d2c1c1eb1a142097c308f98cebe6",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.8924026992172003e-05
+    },
+    {
+      "name": "yosys-simple/attrib01_module.v",
+      "input_sha": "569e296ebb2a7e4ed7086046308c17d2a016ed716557b6a5828e2f583bd3ed96",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.8894981369376183e-05
+    },
+    {
+      "name": "yosys-simple/attrib02_port_decl.v",
+      "input_sha": "eb102ce9c0dc1fed96a37cd8605c03cf6388956bc8c1b679c92190ddc8b49921",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.138002309948206e-05
+    },
+    {
+      "name": "yosys-simple/attrib03_parameter.v",
+      "input_sha": "09f15bd956f2aab86d25a26b3b0510cc46cf2a425e5d52ded8c8e9867314598e",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.221198519691825e-05
+    },
+    {
+      "name": "yosys-simple/attrib04_net_var.v",
+      "input_sha": "6afb831b70264d034cefdb32e280c1264513052cda73019bf425950599bcd8c7",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.0166003853082657e-05
+    },
+    {
+      "name": "yosys-simple/attrib06_operator_suffix.v",
+      "input_sha": "36d8867e8aee7f5a5210ee7eda04cd568cdd7928baf50d3129bd63f354733bf2",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.0669016521424055e-05
+    },
+    {
+      "name": "yosys-simple/attrib08_mod_inst.v",
+      "input_sha": "2d1814578a4db09c36cd0e5b5a4d32cb2d1da6809f16d70ecc6d9296cdf47105",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 1.8614984583109617e-05
+    },
+    {
+      "name": "yosys-simple/attrib09_case.v",
+      "input_sha": "c2722feba2275943173fcd80aca4d69589b30ae82b2923ebd932f2dd261b868d",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.7089979741722345e-05
+    },
+    {
+      "name": "yosys-simple/carryadd.v",
+      "input_sha": "db2d7802ad329ea9eb4dc209f8b0023b6bf46bd70bc9e26fc210097b3c5b8ae2",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.8213020414114e-05
+    },
+    {
+      "name": "yosys-simple/case_expr_const.v",
+      "input_sha": "2acbd46b504707ea18e7df4f1d012c6f9f07ea1172bbbdcd3ab774abbe809438",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 7.183401612564921e-05
+    },
+    {
+      "name": "yosys-simple/case_expr_non_const.v",
+      "input_sha": "6bbf7f838a3f30636d1a23bc7afc023814787ca4d66c049332eefa17d88c6a26",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 0.00014683400513604283
+    },
+    {
+      "name": "yosys-simple/case_large.v",
+      "input_sha": "4392c1d71c19119f80174bd3d4b718fef1f5e14570a34615cfcdd1e3f5e95d79",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.285199636593461e-05
+    },
+    {
+      "name": "yosys-simple/const_branch_finish.v",
+      "input_sha": "63c8feea0976006956c4e7a12a1bda01540d67901ea04eb30b6b88c4d980b103",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 1.881498610600829e-05
+    },
+    {
+      "name": "yosys-simple/const_fold_func.v",
+      "input_sha": "cc70259900448e5af95d87053ef2810f48f3a721eb8b374843357fd40950edae",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "goldports failed",
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "error": "goldports failed",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 0.19771479401970282
+    },
+    {
+      "name": "yosys-simple/const_func_shadow.v",
+      "input_sha": "95d92e107a2497882778d86ed419fa89648b2bc19e96f68e74f7649f2928d6f0",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "requires one ANSI module",
+      "seconds": 0.00019069697009399533
+    },
+    {
+      "name": "yosys-simple/constmuldivmod.v",
+      "input_sha": "986e8f658a685bb5d0b3fb80d38a5d7187da52e227b54aada4d3c33c6a00c095",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 0.00015927798813208938
+    },
+    {
+      "name": "yosys-simple/constpower.v",
+      "input_sha": "f5acc49cc4bb6f6b887e74b7a2b4b00fbdbc54f449ab3a4898dfa255252c2f5c",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 9.63200000114739e-05
+    },
+    {
+      "name": "yosys-simple/dff_different_styles.v",
+      "input_sha": "e830b492e2507dfa488486f0f821c848f8d90002d490fc37d48021eadbc4fff6",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 4.0435988921672106e-05
+    },
+    {
+      "name": "yosys-simple/dff_init.v",
+      "input_sha": "8730ac3b583a2e468b2792cef3c5c289549cef5bd0320984f9c2cf878120cd8e",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.964597661048174e-05
+    },
+    {
+      "name": "yosys-simple/dynslice.v",
+      "input_sha": "307130d78592c7f5a20ce738bb0841d6ceae56c92f8c443e82f4ac963e0818ff",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 6.11540162935853e-05
+    },
+    {
+      "name": "yosys-simple/fiedler-cooley.v",
+      "input_sha": "ca0dfc91001408d91b5d2f514f35462fbee1cfcf84f1497d41a8c8ddcc52c07c",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 7.227499736472964e-05
+    },
+    {
+      "name": "yosys-simple/forgen01.v",
+      "input_sha": "aef04ceb7ad5b3e3d0ecee1818afe375e79f64a7847d5f1957a13140eb9484ea",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 0.00015033199451863766
+    },
+    {
+      "name": "yosys-simple/forgen02.v",
+      "input_sha": "362f2cd686787c45d5f8b7b7931526a1f269aa75700cdf8ccee7f2e32ce592c2",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 4.6245986595749855e-05
+    },
+    {
+      "name": "yosys-simple/forloops.v",
+      "input_sha": "9dc3a888c89ff800156aac7c8c1f52cedeb8c553d208deb100808299165713a5",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 5.847995635122061e-05
+    },
+    {
+      "name": "yosys-simple/fsm.v",
+      "input_sha": "4ec7728b79457224d665b88ce720c27e195bac5654943a230d517417d58be585",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.506598295643926e-05
+    },
+    {
+      "name": "yosys-simple/func_block.v",
+      "input_sha": "c9d2b363789b86c8073f5a74d2bc2c09d0a9668c484851be9bd3a9000cf63b0e",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 5.706597585231066e-05
+    },
+    {
+      "name": "yosys-simple/func_recurse.v",
+      "input_sha": "50c869ec578815e9ea56cbe404aae3d7164f319fc0a1837597abcbc0f9688506",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "incomplete mapping or timing",
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "error": "incomplete mapping or timing",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 6.38270267896587
+    },
+    {
+      "name": "yosys-simple/func_width_scope.v",
+      "input_sha": "4d65b07362576e0542a38e6dffde0a79ca8ebfdacf79e9a071bf58ed4c68dd71",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 5.7066965382546186e-05
+    },
+    {
+      "name": "yosys-simple/genblk_collide.v",
+      "input_sha": "e8a00995bca7e7fe3f611669b856233f04351203a4bcb5f18832b1ca02c82273",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.006600309163332e-05
+    },
+    {
+      "name": "yosys-simple/genblk_dive.v",
+      "input_sha": "bf37d086985fef53a26fc58acf602c12ececfafa08bc16d820121df29fa81bcf",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 1.611898187547922e-05
+    },
+    {
+      "name": "yosys-simple/genblk_order.v",
+      "input_sha": "edf8973ff1480b70f0d805559bdc3712d915effcf951499b7d02152f6d75c188",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.869399031624198e-05
+    },
+    {
+      "name": "yosys-simple/genblk_port_shadow.v",
+      "input_sha": "89f8065767c7d384af62037140ef49bd611dc0f5bc1aad7bf74ac6cbf4520bce",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "requires one ANSI module",
+      "seconds": 7.362797623500228e-05
+    },
+    {
+      "name": "yosys-simple/generate.v",
+      "input_sha": "2111f2d81eeb6eee87940785aa725d8fc24bd36eeb9eb62e2fca86775b069b62",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 4.313100362196565e-05
+    },
+    {
+      "name": "yosys-simple/graphtest.v",
+      "input_sha": "fa5ab0059e3f85f2a764eb18260faff3b97f42f26122939ee075f0edfdf3b5be",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "requires one ANSI module",
+      "seconds": 0.0002865369897335768
+    },
+    {
+      "name": "yosys-simple/hierarchy.v",
+      "input_sha": "0de92fc91040368ed87d13d050477c3788c3967543cdd235435d975ce2bacb2e",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 1.5067984350025654e-05
+    },
+    {
+      "name": "yosys-simple/hierdefparam.v",
+      "input_sha": "e37bf05cd7bdeaf6c4d10633751e93f9a8f872bfa57aa4b89471bed9381d7a51",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.3191987313330173e-05
+    },
+    {
+      "name": "yosys-simple/i2c_master_tests.v",
+      "input_sha": "506b2a2f7672c8fa5ccaa1f7cae1ccf6fae9a1b248dc4a98c1bc9330ad1988e1",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 6.698502693325281e-05
+    },
+    {
+      "name": "yosys-simple/ifdef_1.v",
+      "input_sha": "86644f9ee39b92257bb1549c2a8464e0df5d4fdf2f9e9d11e1369ff894870f89",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.3313972633332014e-05
+    },
+    {
+      "name": "yosys-simple/ifdef_2.v",
+      "input_sha": "446525f8a5d8cddc2bd94d7d935a023fa274e5126d25b45a28d6bdc8cff1d994",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 6.70960289426148e-05
+    },
+    {
+      "name": "yosys-simple/localparam_attr.v",
+      "input_sha": "292b641f4a0c17543332a67548ab30aa46a713bf2bf31ef6bccc3e3d25fa5679",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 1.9908009562641382e-05
+    },
+    {
+      "name": "yosys-simple/loop_prefix_case.v",
+      "input_sha": "306e33855bce41e385d1f06f8f2bd0575d691bf4227dcdb831eb25d1e8c16c06",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 0.0190435090335086
+    },
+    {
+      "name": "yosys-simple/loop_var_shadow.v",
+      "input_sha": "c1afa576416cf0d9446dfc21c0f276b92314bd0b6e5afd115409f336375adffc",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 5.259801400825381e-05
+    },
+    {
+      "name": "yosys-simple/loops.v",
+      "input_sha": "71ded2944dfe9129f2fd18c3b33cab2352277f9c53a90312b4f0873bdf039afd",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 5.1506038289517164e-05
+    },
+    {
+      "name": "yosys-simple/macro_arg_surrounding_spaces.v",
+      "input_sha": "ba8fdba42de9ae9be85099f1fc19914e2a840bf18fa030fc519468bdda0086da",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 5.213799886405468e-05
+    },
+    {
+      "name": "yosys-simple/macros.v",
+      "input_sha": "582a9dd951cb2208074271ae069ee836ede5c571d88271ee71c8f17f3b225f8f",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.1901039872318506e-05
+    },
+    {
+      "name": "yosys-simple/mem2reg.v",
+      "input_sha": "7df35705ec252f608ea810536273ae4c0ddf956325da373505d39c3167ae5d85",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 0.00010613800259307027
+    },
+    {
+      "name": "yosys-simple/mem2reg_bounds_tern.v",
+      "input_sha": "a126f29d349fbe990540866f8e6fcbc3ffba0cee80806abc364cebf5a5f3fb2c",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 1.795397838577628e-05
+    },
+    {
+      "name": "yosys-simple/mem_arst.v",
+      "input_sha": "565783d531753e5bc1330f0e4ab9141732842375030ae7cba1183e44e6504912",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 1.4588003978133202e-05
+    },
+    {
+      "name": "yosys-simple/memory.v",
+      "input_sha": "818118e50eca8b0d6276d31bcebe4351603a1a9982eac394b36d3d09b429186f",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 4.296004772186279e-05
+    },
+    {
+      "name": "yosys-simple/module_scope.v",
+      "input_sha": "69fdb2bf74cdd95586167bcaf2bd77f3d82f4f298e8a3897564bc56c2dcc80bf",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.36230150423944e-05
+    },
+    {
+      "name": "yosys-simple/module_scope_case.v",
+      "input_sha": "2817dafa912cd1e9ba9dd82900d0e097b260e9ed592f0e4597fa5469e70f9330",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "5d1c29e745d3287460c06759a683d321ab1d78bf4ea78bb1d6600ae7f15bcb1f",
+          "gold": {
+            "area": 0.532,
+            "slack_ns": 1.761527
+          },
+          "gate": {
+            "area": 0.532,
+            "slack_ns": 1.761527
+          },
+          "gain": 0.0,
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "sha": "08910db18c1e609829843f0b0345902223dd9e4b20a241bfeb35f5c4615c7604",
+          "gold": {
+            "area": 0.532,
+            "slack_ns": 1.761527
+          },
+          "gate": {
+            "area": 0.532,
+            "slack_ns": 1.761527
+          },
+          "gain": 0.0,
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 11.73316107102437
+    },
+    {
+      "name": "yosys-simple/module_scope_func.v",
+      "input_sha": "8b4fa7c68ae247cc5303e76123f2649dcfb471cf0e0817087afdf589c87b9d3b",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 0.00017393496818840504
+    },
+    {
+      "name": "yosys-simple/multiplier.v",
+      "input_sha": "d76df33190d7584f9d65193e3b6bda519d6c282e8b168a9c23bc0d4a2bf484df",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 6.228702841326594e-05
+    },
+    {
+      "name": "yosys-simple/muxtree.v",
+      "input_sha": "eeb8d70b67193436a2e338198041af9cb3d9234e7fd10b3bd70a896c29fac046",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 6.102496990934014e-05
+    },
+    {
+      "name": "yosys-simple/named_genblk.v",
+      "input_sha": "1bade72d2ba0c86a18ae2543c4a44975386abdf173fd7f1de4d50a4a8ed00d75",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.8861995562911034e-05
+    },
+    {
+      "name": "yosys-simple/nested_genblk_resolve.v",
+      "input_sha": "3d1b94aa9eeba874d4b323fde4763632fe0ebe8ed57c445d6002aa1cfd576e1a",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.0607956685125828e-05
+    },
+    {
+      "name": "yosys-simple/omsp_dbg_uart.v",
+      "input_sha": "3e593671b247a9732c622e5868f26df681af157b86832a7ea25e0fa2dc319cd7",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 5.356100155040622e-05
+    },
+    {
+      "name": "yosys-simple/operators.v",
+      "input_sha": "ae2fc1c14d1b1203a30c72cb5d24750fa4734acfe4ccde86dcf92b4a73aab726",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 4.492397420108318e-05
+    },
+    {
+      "name": "yosys-simple/param_attr.v",
+      "input_sha": "55202ac062a8b2acc99df2f267e4ff79d7ab0e47b8a78733afc27a033b266414",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.908497117459774e-05
+    },
+    {
+      "name": "yosys-simple/paramods.v",
+      "input_sha": "09df988a881d874303f6f6da753b6c54d6893bc1aac2f9a10e1dd5b9d648eab7",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 7.79959955252707e-05
+    },
+    {
+      "name": "yosys-simple/partsel.v",
+      "input_sha": "8d143c617ec98edd92e22fd276b52a6e7cb4f7dccab141ca8416974e84c60021",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 9.743199916556478e-05
+    },
+    {
+      "name": "yosys-simple/process.v",
+      "input_sha": "d2784c6484decf8df0dece51617f6b7e69fca063d9cd3a3aea5bcac7b6fdfba2",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 6.769702304154634e-05
+    },
+    {
+      "name": "yosys-simple/realexpr.v",
+      "input_sha": "b8b201d019d7daa97159d8b598035f649bebda8a7e183761123edf27aae0bc7b",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 3.437395207583904e-05
+    },
+    {
+      "name": "yosys-simple/repwhile.v",
+      "input_sha": "1fef1c46c838d0c49b69ef476349d177bc4d8833ff6afb017828ab7e93b2bd16",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 0.0001343010226264596
+    },
+    {
+      "name": "yosys-simple/retime.v",
+      "input_sha": "8eb8ce6c7234e0f97976753b9d82d06e6ceebffdcb79b80776bd7bb002108b3a",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.1750980522483587e-05
+    },
+    {
+      "name": "yosys-simple/rotate.v",
+      "input_sha": "4e9f2a75d683c5e3493cec18e8ed6df2cd0a9ec5b8dbc8b5ba97ec4d71fe1693",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 0.00010544800898060203
+    },
+    {
+      "name": "yosys-simple/scopes.v",
+      "input_sha": "f6fdbe2594f66076b8de427c10e3e5b4cef5c20a3c5cc2705851a4283bc4520f",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "error": "incomplete mapping or timing",
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "error": "incomplete mapping or timing",
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 9.012529802974313
+    },
+    {
+      "name": "yosys-simple/signed_full_slice.v",
+      "input_sha": "66aa6c3553cce33e187a3b66557e15ad10645d2adfa55bf1f9a754f619be730b",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "requires one ANSI module",
+      "seconds": 0.0001828119857236743
+    },
+    {
+      "name": "yosys-simple/signedexpr.v",
+      "input_sha": "0efbf5e0e099cbde616f0640e9a05242d95307cc14c4a2a588482b06bb3b9181",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "requires one ANSI module",
+      "seconds": 0.00023860600776970387
+    },
+    {
+      "name": "yosys-simple/sincos.v",
+      "input_sha": "d60ffc079a049a1fb1658d010ab8eec4edb80a27e21140a94a95f616cd8f06e8",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 4.671694478020072e-05
+    },
+    {
+      "name": "yosys-simple/specify.v",
+      "input_sha": "c0b0c60a5becc4ee5e34eba86bceb86354cccd6c5327e9b1561131a682f3b300",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 4.567595897242427e-05
+    },
+    {
+      "name": "yosys-simple/string_format.v",
+      "input_sha": "441b25aeee713549f898cfbbf95281f824d929cfb008939d64e16d9e5785feea",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.370402216911316e-05
+    },
+    {
+      "name": "yosys-simple/subbytes.v",
+      "input_sha": "07a07e03ce6c748576676c17e9b3d07e46f7cf4a1748bdb0341043ea15bf4fd8",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 6.706500425934792e-05
+    },
+    {
+      "name": "yosys-simple/task_func.v",
+      "input_sha": "9eff03d0244081161efa6e6a88d8f0d2bff10170bb375d267f977169b59b2ee6",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 0.00010330404620617628
+    },
+    {
+      "name": "yosys-simple/undef_eqx_nex.v",
+      "input_sha": "eb34657e532ae7d3907bd2ca4c46e15a0206c9a5123e041d05c54297ff2b857d",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "requires one ANSI module",
+      "seconds": 0.00013483100337907672
+    },
+    {
+      "name": "yosys-simple/usb_phy_tests.v",
+      "input_sha": "0cefd049fc8fb378a7ce3f6cb3efa18e621578596028a7024c19de7d0ed4978c",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 2.8522976208478212e-05
+    },
+    {
+      "name": "yosys-simple/values.v",
+      "input_sha": "5205a4e952bb6253fbe24d8747fe9a0f75aafe05933518f66eed6ae1e1445569",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 0.00017715099966153502
+    },
+    {
+      "name": "yosys-simple/verilog_primitives.v",
+      "input_sha": "4bb051af65217f845ef87589a26115ce6f0dd3cd4e6a9fdf6c939a81dd3d3b80",
+      "accepted": false,
+      "attempts": [
+        {
+          "method": "aig",
+          "sha": "90e89c2eeb909723972f7f8a60ca1f62a08bbf0dff54f3271d83d36cd81cc0cb",
+          "gold": {
+            "area": 3.724,
+            "slack_ns": 1.676282
+          },
+          "gate": {
+            "area": 3.724,
+            "slack_ns": 1.676282
+          },
+          "gain": 0.0,
+          "verified_gain": 0
+        },
+        {
+          "method": "lut",
+          "sha": "34cbc0754c52e4c7eef34590bf09308a55fb1f33fdbf252eb267751c5019ab52",
+          "gold": {
+            "area": 3.724,
+            "slack_ns": 1.676282
+          },
+          "gate": {
+            "area": 3.724,
+            "slack_ns": 1.676282
+          },
+          "gain": 0.0,
+          "verified_gain": 0
+        }
+      ],
+      "gain": 0,
+      "reason": "no verified gain",
+      "seconds": 12.490217983024195
+    },
+    {
+      "name": "yosys-simple/vloghammer.v",
+      "input_sha": "2925138c87fb6389b596cf87f161be1195088423bfb3a911aed7bad71177c890",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 0.0002629220252856612
+    },
+    {
+      "name": "yosys-simple/wandwor.v",
+      "input_sha": "12190ea6124180162c7bae328a5908c92ac9aeda8a4959a378eb1dcf85e9eaab",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 6.636400939896703e-05
+    },
+    {
+      "name": "yosys-simple/wreduce.v",
+      "input_sha": "d8bd2d38296019e3bdb41c482f80937d356d9361094f85e7a81455e9c6b07adf",
+      "accepted": false,
+      "attempts": [],
+      "gain": 0,
+      "reason": "unsupported construct",
+      "seconds": 5.4663047194480896e-05
+    }
+  ],
+  "wall_s": 68.71404599101515,
+  "cpu_s": 122.097275,
+  "peak_kib": 119060
+}
