@@ -1,0 +1,145 @@
+\pdfoutput=1
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\title{Does Learning the Cost of Shared Logic Survive RTL Resynthesis?}
+\author{Anonymous}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We measure how much of a learned technology mapping decision survives
+reconstruction as portable Boolean equations. A frozen network predicts
+per-polarity sharing costs for a four-input cut mapper. We train with
+whole-circuit cell area on synthetic datapaths. Across nine independent-source
+CPU blocks, the validation-selected model saves 1.13\% on average after
+ordinary resynthesis, including six fallbacks. A matched analytic mapper
+saves 0.91\%. The small difference depends on the seed and the input graph.
+A second experiment on carry graphs loses to a fixed prefix construction.
+We distinguish circuit construction, technology binding and physical results.
+\end{abstract}
+
+\section{What should a model learn?}
+Sharing changes the value of removing a gate. An internal signal can have
+many structural users but few live users in a particular implementation.
+Building on DAG rewriting \cite{dag}, we test whether a learned charge for
+each polarity helps a deterministic cover algorithm. Testbench feedback
+\cite{veri}, EDA rewards \cite{chip} and per-design training \cite{alpha}
+are related approaches. Here all parameter updates precede external testing.
+A failed proof has no training role.
+
+Let $t$ denote a literal and $F_t$ the combined fanout of its two phases,
+floored at one. Enumerate cuts with at most four leaves, match truth tables
+against permutations and input phases of 21 nominal cells, and compute
+\begin{equation}
+D(t)=\min_{g\rightarrow t}\left[a_g+\sum_{u\in g}
+  D(u)\frac{\exp(\operatorname{clip}(w^T[Wx_u]_+,-2.5,2.5))}{F_u}\right].
+\end{equation}
+The ten features are fanout, a constant, two phase fractions, polarity,
+input status, log fanout, capped depth, log sibling demand and log candidate
+count. The 12 hidden units use 132 parameters. An inverter may reuse the
+opposite phase. Starting from the outputs, we count references and alternate
+six forward and reverse sweeps in total. A replacement pays for newly live
+gates and recovers the area of newly dead gates. We accept only strict
+decreases in this local step. The analytic control zeros the learned term.
+\newpage
+\section{Training and evaluation}
+We generate 32 training and ten validation circuits with distinct draws
+from one generator of arithmetic, bitwise and selection logic. In each of
+100 iterations, rank 32 Gaussian perturbations by mean area ratio to
+analytic mapping on eight training graphs, using two recovery sweeps.
+Update the search distribution toward the best six. Retain the lowest
+validation ratio across steps and select seed 42 over 17 and 93. Validation
+ratios are 0.9844, 0.9888 and 0.9847 respectively. A scalar control tunes
+the divisor to $F^{0.95}$ over 41 possibilities. Weights are rounded to a
+shared signed eight-bit scale and expanded at inference.
+
+\paragraph{Contract.}
+The external projects \cite{src} are test-only. The nine flattened modules
+have no state. Every input bit is free. We check normalization with a SAT
+miter tracking undefined values, use ABC combinational equivalence checking
+on equations and mapped gates, and independently check accepted equations
+with EQY. The flow uses Yosys 0.33 and OpenROAD with Nangate45 nominal
+cells, a 2 ns virtual clock, 0.1 ns input and output delays, 0.05 ns slew
+and 5 fF output load. Every endpoint warning must match an exact set of
+literal constants in both mapped designs. We reject negative slack.
+
+\paragraph{Two gates for acceptance.}
+For each input the proposed binding must beat the best verified area from
+default ABC, fast mapping, a dc2/map script, an area script and two rounds
+of standard mapping. Then we emit continuous assignments, run standard
+synthesis again and apply the same threshold. The control portfolio is a
+conservative hurdle with a larger search budget. Each learned or analytic
+policy proposes one cover with the same front end, cut set and recovery
+budget. Timing failure of the default also forces fallback. Let $B_i$ be
+default area, $C_i$ remapped candidate area and $v_i$ indicate acceptance.
+We report
+\begin{equation}
+ G=\frac{100}{9}\sum_{i=1}^9 v_i(1-C_i/B_i).
+\end{equation}
+\begin{center}
+\begin{tabular}{lrrrr}
+Block & Default & Bound & Returned & Slack (ns)\\\hline
+Hazard3 comparator &143.640&142.576&139.650&1.297\\
+Hazard3 shifter &420.812&412.832&420.812&1.347\\
+Hazard3 ALU &1149.652&1179.444&1149.652&$-0.916$\\
+tinyriscv decode &365.484&326.116&339.948&1.015\\
+tinyriscv execute &9610.846&8833.062&9610.846&$-2.777$\\
+tinyriscv control &4.256&3.990&4.256&1.689\\
+SERV register interface &32.984&33.782&32.984&1.623\\
+OR1200 load &120.764&141.778&120.764&1.265\\
+OR1200 store &71.022&65.170&70.756&1.495
+\end{tabular}
+\end{center}
+Areas are mapped cell area in $\mu$m$^2$. Slack describes the returned
+design. Two retained originals violate the contract.
+\newpage
+\section{What transfers?}
+The quantized model saves 0.58\% against the best ABC control per block
+with fallback. Its mean against default drops to 0.86\% if projects have
+equal weight. The shifter occurs inside the ALU. The analytic mapper
+wins on decode (335.692), and scalar tuning ties the learned store result.
+The comparator gives the clearest incremental win, 139.650 versus 142.576
+for scalar tuning and 143.640 with analytic fallback. The two other neural
+seeds each tied the analytic mean of 0.91\%. Nine correlated observations do not establish a
+population advantage.
+
+Reading the exported Verilog back in place of using the pinned graph
+changes OR1200 store to a tie against default and decode to 343.406.
+This sensitivity matters for a practical tool. The comparator reproduces
+from both representations. The 19,571-AND execution graph includes a
+multiplier. Its apparently attractive cell count comes with $-2.618$ ns
+slack and earns zero credit.
+
+\paragraph{Physical follow-up.}
+We selected three direct covers after mapping. With identical fixed
+floorplans, port buffers, detailed routing and extracted parasitics,
+rounded areas for default, analytic and full-precision learned versions
+were $(127,122,121)$ for store, $(197,196,196)$ for branch and
+$(477,466,469)$ for shift. All nine had zero detailed-router markers,
+positive setup slack and equivalent routed netlists. These are separate
+bindings from the portable RTL experiment. They exclude signoff, hold,
+silicon and processor-level tests.
+
+\paragraph{Separate carry experiment.}
+Five 24-unit regressors predict area and slack for structured prefix graphs.
+On 14 synthetic cases across eight widths the ensemble saves 2.28\%
+versus 2.58\% for the fixed doubling-stride control. Its one outright
+win is 32-bit addition with carry-in (8.13\% versus 5.08\%).
+Across the two studies we find limited evidence of transferable learned
+benefit. The cut training used about 195 CPU seconds, the recorded CPU
+block screening rows 385 and selected routes 285, excluding retries and
+independent replays. No GPU was used. We did not evaluate compact
+language models or coding agents on these new blocks.
+
+\begin{thebibliography}{9}\small
+\bibitem{dag} A. Mishchenko, S. Chatterjee and R. Brayton.
+DAG-Aware AIG Rewriting. DAC, 2006.
+\bibitem{veri} Y. Wang et al. VeriReason. arXiv:2505.11849.
+\bibitem{chip} Z. Chen et al. ChipSeek. arXiv:2507.04736v2.
+\bibitem{alpha} P. Zhou et al. Alpha-RTL. arXiv:2606.05253.
+\bibitem{src} GitHub revisions for reproduction.
+Wren6991/Hazard3 8af99293, liangkangnan/tinyriscv 7cb8c8aa,
+olofk/serv f200eb2e, openrisc/or1200 83ac6b42.
+\end{thebibliography}
+\end{document}

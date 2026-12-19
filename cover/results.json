@@ -1,0 +1,1209 @@
+{
+  "hazard3_alu": {
+    "abc": {
+      "error": "incomplete mapping or timing",
+      "cpu": 3.161,
+      "area": 1149.652,
+      "slack_ns": -0.915676
+    },
+    "fast": {
+      "area": 1470.448,
+      "slack_ns": 0.004049,
+      "verified": true,
+      "cpu": 7.042
+    },
+    "map": {
+      "error": "incomplete mapping or timing",
+      "cpu": 2.62,
+      "area": 1324.148,
+      "slack_ns": -0.465854
+    },
+    "area": {
+      "error": "incomplete mapping or timing",
+      "cpu": 2.795,
+      "area": 1149.652,
+      "slack_ns": -0.915676
+    },
+    "flow": {
+      "frontend_cpu": 1.04,
+      "predicted": 1156.834,
+      "error": "incomplete mapping or timing",
+      "cpu": 2.424,
+      "area": 1156.834,
+      "slack_ns": -0.697866
+    },
+    "17": {
+      "predicted": 1156.036,
+      "error": "incomplete mapping or timing",
+      "cpu": 1.259,
+      "area": 1156.036,
+      "slack_ns": -0.404741
+    },
+    "42": {
+      "predicted": 1169.336,
+      "error": "incomplete mapping or timing",
+      "cpu": 1.234,
+      "area": 1169.336,
+      "slack_ns": -0.67945
+    },
+    "93": {
+      "predicted": 1169.602,
+      "error": "incomplete mapping or timing",
+      "cpu": 1.235,
+      "area": 1169.602,
+      "slack_ns": -0.771764
+    },
+    "twice": {
+      "area": 1146.726,
+      "slack_ns": -1.109962,
+      "error": "timing or mapping",
+      "cpu": 4.668
+    },
+    "q8": {
+      "frontend_cpu": 0.993,
+      "predicted": 1179.444,
+      "area": 1179.444,
+      "slack_ns": -0.860466,
+      "error": "timing or mapping",
+      "cpu": 2.397
+    }
+  },
+  "hazard3_branchcmp": {
+    "abc": {
+      "area": 143.64,
+      "slack_ns": 1.313012,
+      "verified": true,
+      "cpu": 1.93
+    },
+    "fast": {
+      "area": 246.582,
+      "slack_ns": 1.42611,
+      "verified": true,
+      "cpu": 2.157
+    },
+    "map": {
+      "area": 159.068,
+      "slack_ns": 1.448389,
+      "verified": true,
+      "cpu": 2.063
+    },
+    "area": {
+      "area": 143.64,
+      "slack_ns": 1.313012,
+      "verified": true,
+      "cpu": 2.164
+    },
+    "flow": {
+      "frontend_cpu": 0.259,
+      "predicted": 142.044,
+      "area": 142.044,
+      "slack_ns": 1.276264,
+      "verified": true,
+      "cpu": 2.246
+    },
+    "17": {
+      "predicted": 146.3,
+      "area": 146.3,
+      "slack_ns": 1.237296,
+      "verified": true,
+      "cpu": 2.035
+    },
+    "42": {
+      "predicted": 142.57600000000002,
+      "area": 142.576,
+      "slack_ns": 1.289504,
+      "verified": true,
+      "cpu": 2.094
+    },
+    "93": {
+      "predicted": 143.906,
+      "area": 143.906,
+      "slack_ns": 1.207122,
+      "verified": true,
+      "cpu": 1.995
+    },
+    "twice": {
+      "area": 144.704,
+      "slack_ns": 1.30681,
+      "verified": true,
+      "cpu": 2.458
+    },
+    "q8": {
+      "frontend_cpu": 0.231,
+      "predicted": 142.57600000000002,
+      "area": 142.576,
+      "slack_ns": 1.289504,
+      "verified": true,
+      "cpu": 2.818
+    },
+    "scalar": {
+      "frontend_cpu": 0.241,
+      "predicted": 142.57600000000002,
+      "area": 142.576,
+      "slack_ns": 1.260735,
+      "verified": true,
+      "cpu": 2.389
+    }
+  },
+  "hazard3_shift_barrel": {
+    "abc": {
+      "area": 420.812,
+      "slack_ns": 1.346872,
+      "verified": true,
+      "cpu": 2.297
+    },
+    "fast": {
+      "area": 461.776,
+      "slack_ns": 1.096112,
+      "verified": true,
+      "cpu": 2.502
+    },
+    "map": {
+      "area": 597.968,
+      "slack_ns": 1.166839,
+      "verified": true,
+      "cpu": 3.202
+    },
+    "area": {
+      "area": 420.812,
+      "slack_ns": 1.346872,
+      "verified": true,
+      "cpu": 2.429
+    },
+    "flow": {
+      "frontend_cpu": 0.35,
+      "predicted": 409.64000000000004,
+      "area": 409.64,
+      "slack_ns": 1.360139,
+      "verified": true,
+      "cpu": 3.132
+    },
+    "17": {
+      "predicted": 410.172,
+      "area": 410.172,
+      "slack_ns": 1.159364,
+      "verified": true,
+      "cpu": 3.177
+    },
+    "42": {
+      "predicted": 412.832,
+      "area": 412.832,
+      "slack_ns": 1.293159,
+      "verified": true,
+      "cpu": 3.322
+    },
+    "93": {
+      "predicted": 410.704,
+      "area": 410.704,
+      "slack_ns": 1.194733,
+      "verified": true,
+      "cpu": 3.13
+    },
+    "twice": {
+      "area": 420.812,
+      "slack_ns": 1.26792,
+      "verified": true,
+      "cpu": 3.06
+    },
+    "q8": {
+      "frontend_cpu": 0.358,
+      "predicted": 412.832,
+      "area": 412.832,
+      "slack_ns": 1.293159,
+      "verified": true,
+      "cpu": 4.205
+    },
+    "scalar": {
+      "frontend_cpu": 0.315,
+      "predicted": 405.65000000000003,
+      "area": 405.65,
+      "slack_ns": 1.330047,
+      "verified": true,
+      "cpu": 3.039
+    }
+  },
+  "id": {
+    "abc": {
+      "area": 365.484,
+      "slack_ns": 1.046414,
+      "constant_outputs": {
+        "csr_raddr_o[12]": "0",
+        "csr_raddr_o[13]": "0",
+        "csr_raddr_o[14]": "0",
+        "csr_raddr_o[15]": "0",
+        "csr_raddr_o[16]": "0",
+        "csr_raddr_o[17]": "0",
+        "csr_raddr_o[18]": "0",
+        "csr_raddr_o[19]": "0",
+        "csr_raddr_o[20]": "0",
+        "csr_raddr_o[21]": "0",
+        "csr_raddr_o[22]": "0",
+        "csr_raddr_o[23]": "0",
+        "csr_raddr_o[24]": "0",
+        "csr_raddr_o[25]": "0",
+        "csr_raddr_o[26]": "0",
+        "csr_raddr_o[27]": "0",
+        "csr_raddr_o[28]": "0",
+        "csr_raddr_o[29]": "0",
+        "csr_raddr_o[30]": "0",
+        "csr_raddr_o[31]": "0",
+        "csr_waddr_o[12]": "0",
+        "csr_waddr_o[13]": "0",
+        "csr_waddr_o[14]": "0",
+        "csr_waddr_o[15]": "0",
+        "csr_waddr_o[16]": "0",
+        "csr_waddr_o[17]": "0",
+        "csr_waddr_o[18]": "0",
+        "csr_waddr_o[19]": "0",
+        "csr_waddr_o[20]": "0",
+        "csr_waddr_o[21]": "0",
+        "csr_waddr_o[22]": "0",
+        "csr_waddr_o[23]": "0",
+        "csr_waddr_o[24]": "0",
+        "csr_waddr_o[25]": "0",
+        "csr_waddr_o[26]": "0",
+        "csr_waddr_o[27]": "0",
+        "csr_waddr_o[28]": "0",
+        "csr_waddr_o[29]": "0",
+        "csr_waddr_o[30]": "0",
+        "csr_waddr_o[31]": "0"
+      },
+      "verified": true,
+      "cpu": 4.178
+    },
+    "fast": {
+      "area": 1120.126,
+      "slack_ns": -0.417428,
+      "error": "timing or mapping",
+      "cpu": 2.438
+    },
+    "map": {
+      "area": 460.712,
+      "slack_ns": 0.325663,
+      "constant_outputs": {
+        "csr_raddr_o[12]": "0",
+        "csr_raddr_o[13]": "0",
+        "csr_raddr_o[14]": "0",
+        "csr_raddr_o[15]": "0",
+        "csr_raddr_o[16]": "0",
+        "csr_raddr_o[17]": "0",
+        "csr_raddr_o[18]": "0",
+        "csr_raddr_o[19]": "0",
+        "csr_raddr_o[20]": "0",
+        "csr_raddr_o[21]": "0",
+        "csr_raddr_o[22]": "0",
+        "csr_raddr_o[23]": "0",
+        "csr_raddr_o[24]": "0",
+        "csr_raddr_o[25]": "0",
+        "csr_raddr_o[26]": "0",
+        "csr_raddr_o[27]": "0",
+        "csr_raddr_o[28]": "0",
+        "csr_raddr_o[29]": "0",
+        "csr_raddr_o[30]": "0",
+        "csr_raddr_o[31]": "0",
+        "csr_waddr_o[12]": "0",
+        "csr_waddr_o[13]": "0",
+        "csr_waddr_o[14]": "0",
+        "csr_waddr_o[15]": "0",
+        "csr_waddr_o[16]": "0",
+        "csr_waddr_o[17]": "0",
+        "csr_waddr_o[18]": "0",
+        "csr_waddr_o[19]": "0",
+        "csr_waddr_o[20]": "0",
+        "csr_waddr_o[21]": "0",
+        "csr_waddr_o[22]": "0",
+        "csr_waddr_o[23]": "0",
+        "csr_waddr_o[24]": "0",
+        "csr_waddr_o[25]": "0",
+        "csr_waddr_o[26]": "0",
+        "csr_waddr_o[27]": "0",
+        "csr_waddr_o[28]": "0",
+        "csr_waddr_o[29]": "0",
+        "csr_waddr_o[30]": "0",
+        "csr_waddr_o[31]": "0"
+      },
+      "verified": true,
+      "cpu": 4.296
+    },
+    "area": {
+      "area": 365.484,
+      "slack_ns": 1.046414,
+      "constant_outputs": {
+        "csr_raddr_o[12]": "0",
+        "csr_raddr_o[13]": "0",
+        "csr_raddr_o[14]": "0",
+        "csr_raddr_o[15]": "0",
+        "csr_raddr_o[16]": "0",
+        "csr_raddr_o[17]": "0",
+        "csr_raddr_o[18]": "0",
+        "csr_raddr_o[19]": "0",
+        "csr_raddr_o[20]": "0",
+        "csr_raddr_o[21]": "0",
+        "csr_raddr_o[22]": "0",
+        "csr_raddr_o[23]": "0",
+        "csr_raddr_o[24]": "0",
+        "csr_raddr_o[25]": "0",
+        "csr_raddr_o[26]": "0",
+        "csr_raddr_o[27]": "0",
+        "csr_raddr_o[28]": "0",
+        "csr_raddr_o[29]": "0",
+        "csr_raddr_o[30]": "0",
+        "csr_raddr_o[31]": "0",
+        "csr_waddr_o[12]": "0",
+        "csr_waddr_o[13]": "0",
+        "csr_waddr_o[14]": "0",
+        "csr_waddr_o[15]": "0",
+        "csr_waddr_o[16]": "0",
+        "csr_waddr_o[17]": "0",
+        "csr_waddr_o[18]": "0",
+        "csr_waddr_o[19]": "0",
+        "csr_waddr_o[20]": "0",
+        "csr_waddr_o[21]": "0",
+        "csr_waddr_o[22]": "0",
+        "csr_waddr_o[23]": "0",
+        "csr_waddr_o[24]": "0",
+        "csr_waddr_o[25]": "0",
+        "csr_waddr_o[26]": "0",
+        "csr_waddr_o[27]": "0",
+        "csr_waddr_o[28]": "0",
+        "csr_waddr_o[29]": "0",
+        "csr_waddr_o[30]": "0",
+        "csr_waddr_o[31]": "0"
+      },
+      "verified": true,
+      "cpu": 4.202
+    },
+    "flow": {
+      "frontend_cpu": 0.345,
+      "predicted": 324.786,
+      "area": 324.786,
+      "slack_ns": 1.088071,
+      "constant_outputs": {
+        "csr_raddr_o[12]": "0",
+        "csr_raddr_o[13]": "0",
+        "csr_raddr_o[14]": "0",
+        "csr_raddr_o[15]": "0",
+        "csr_raddr_o[16]": "0",
+        "csr_raddr_o[17]": "0",
+        "csr_raddr_o[18]": "0",
+        "csr_raddr_o[19]": "0",
+        "csr_raddr_o[20]": "0",
+        "csr_raddr_o[21]": "0",
+        "csr_raddr_o[22]": "0",
+        "csr_raddr_o[23]": "0",
+        "csr_raddr_o[24]": "0",
+        "csr_raddr_o[25]": "0",
+        "csr_raddr_o[26]": "0",
+        "csr_raddr_o[27]": "0",
+        "csr_raddr_o[28]": "0",
+        "csr_raddr_o[29]": "0",
+        "csr_raddr_o[30]": "0",
+        "csr_raddr_o[31]": "0",
+        "csr_waddr_o[12]": "0",
+        "csr_waddr_o[13]": "0",
+        "csr_waddr_o[14]": "0",
+        "csr_waddr_o[15]": "0",
+        "csr_waddr_o[16]": "0",
+        "csr_waddr_o[17]": "0",
+        "csr_waddr_o[18]": "0",
+        "csr_waddr_o[19]": "0",
+        "csr_waddr_o[20]": "0",
+        "csr_waddr_o[21]": "0",
+        "csr_waddr_o[22]": "0",
+        "csr_waddr_o[23]": "0",
+        "csr_waddr_o[24]": "0",
+        "csr_waddr_o[25]": "0",
+        "csr_waddr_o[26]": "0",
+        "csr_waddr_o[27]": "0",
+        "csr_waddr_o[28]": "0",
+        "csr_waddr_o[29]": "0",
+        "csr_waddr_o[30]": "0",
+        "csr_waddr_o[31]": "0"
+      },
+      "verified": true,
+      "cpu": 3.873
+    },
+    "17": {
+      "predicted": 324.786,
+      "area": 324.786,
+      "slack_ns": 1.088071,
+      "constant_outputs": {
+        "csr_raddr_o[12]": "0",
+        "csr_raddr_o[13]": "0",
+        "csr_raddr_o[14]": "0",
+        "csr_raddr_o[15]": "0",
+        "csr_raddr_o[16]": "0",
+        "csr_raddr_o[17]": "0",
+        "csr_raddr_o[18]": "0",
+        "csr_raddr_o[19]": "0",
+        "csr_raddr_o[20]": "0",
+        "csr_raddr_o[21]": "0",
+        "csr_raddr_o[22]": "0",
+        "csr_raddr_o[23]": "0",
+        "csr_raddr_o[24]": "0",
+        "csr_raddr_o[25]": "0",
+        "csr_raddr_o[26]": "0",
+        "csr_raddr_o[27]": "0",
+        "csr_raddr_o[28]": "0",
+        "csr_raddr_o[29]": "0",
+        "csr_raddr_o[30]": "0",
+        "csr_raddr_o[31]": "0",
+        "csr_waddr_o[12]": "0",
+        "csr_waddr_o[13]": "0",
+        "csr_waddr_o[14]": "0",
+        "csr_waddr_o[15]": "0",
+        "csr_waddr_o[16]": "0",
+        "csr_waddr_o[17]": "0",
+        "csr_waddr_o[18]": "0",
+        "csr_waddr_o[19]": "0",
+        "csr_waddr_o[20]": "0",
+        "csr_waddr_o[21]": "0",
+        "csr_waddr_o[22]": "0",
+        "csr_waddr_o[23]": "0",
+        "csr_waddr_o[24]": "0",
+        "csr_waddr_o[25]": "0",
+        "csr_waddr_o[26]": "0",
+        "csr_waddr_o[27]": "0",
+        "csr_waddr_o[28]": "0",
+        "csr_waddr_o[29]": "0",
+        "csr_waddr_o[30]": "0",
+        "csr_waddr_o[31]": "0"
+      },
+      "verified": true,
+      "cpu": 3.662
+    },
+    "42": {
+      "predicted": 326.648,
+      "area": 326.648,
+      "slack_ns": 1.248574,
+      "constant_outputs": {
+        "csr_raddr_o[12]": "0",
+        "csr_raddr_o[13]": "0",
+        "csr_raddr_o[14]": "0",
+        "csr_raddr_o[15]": "0",
+        "csr_raddr_o[16]": "0",
+        "csr_raddr_o[17]": "0",
+        "csr_raddr_o[18]": "0",
+        "csr_raddr_o[19]": "0",
+        "csr_raddr_o[20]": "0",
+        "csr_raddr_o[21]": "0",
+        "csr_raddr_o[22]": "0",
+        "csr_raddr_o[23]": "0",
+        "csr_raddr_o[24]": "0",
+        "csr_raddr_o[25]": "0",
+        "csr_raddr_o[26]": "0",
+        "csr_raddr_o[27]": "0",
+        "csr_raddr_o[28]": "0",
+        "csr_raddr_o[29]": "0",
+        "csr_raddr_o[30]": "0",
+        "csr_raddr_o[31]": "0",
+        "csr_waddr_o[12]": "0",
+        "csr_waddr_o[13]": "0",
+        "csr_waddr_o[14]": "0",
+        "csr_waddr_o[15]": "0",
+        "csr_waddr_o[16]": "0",
+        "csr_waddr_o[17]": "0",
+        "csr_waddr_o[18]": "0",
+        "csr_waddr_o[19]": "0",
+        "csr_waddr_o[20]": "0",
+        "csr_waddr_o[21]": "0",
+        "csr_waddr_o[22]": "0",
+        "csr_waddr_o[23]": "0",
+        "csr_waddr_o[24]": "0",
+        "csr_waddr_o[25]": "0",
+        "csr_waddr_o[26]": "0",
+        "csr_waddr_o[27]": "0",
+        "csr_waddr_o[28]": "0",
+        "csr_waddr_o[29]": "0",
+        "csr_waddr_o[30]": "0",
+        "csr_waddr_o[31]": "0"
+      },
+      "verified": true,
+      "cpu": 3.637
+    },
+    "93": {
+      "predicted": 324.786,
+      "area": 324.786,
+      "slack_ns": 1.088071,
+      "constant_outputs": {
+        "csr_raddr_o[12]": "0",
+        "csr_raddr_o[13]": "0",
+        "csr_raddr_o[14]": "0",
+        "csr_raddr_o[15]": "0",
+        "csr_raddr_o[16]": "0",
+        "csr_raddr_o[17]": "0",
+        "csr_raddr_o[18]": "0",
+        "csr_raddr_o[19]": "0",
+        "csr_raddr_o[20]": "0",
+        "csr_raddr_o[21]": "0",
+        "csr_raddr_o[22]": "0",
+        "csr_raddr_o[23]": "0",
+        "csr_raddr_o[24]": "0",
+        "csr_raddr_o[25]": "0",
+        "csr_raddr_o[26]": "0",
+        "csr_raddr_o[27]": "0",
+        "csr_raddr_o[28]": "0",
+        "csr_raddr_o[29]": "0",
+        "csr_raddr_o[30]": "0",
+        "csr_raddr_o[31]": "0",
+        "csr_waddr_o[12]": "0",
+        "csr_waddr_o[13]": "0",
+        "csr_waddr_o[14]": "0",
+        "csr_waddr_o[15]": "0",
+        "csr_waddr_o[16]": "0",
+        "csr_waddr_o[17]": "0",
+        "csr_waddr_o[18]": "0",
+        "csr_waddr_o[19]": "0",
+        "csr_waddr_o[20]": "0",
+        "csr_waddr_o[21]": "0",
+        "csr_waddr_o[22]": "0",
+        "csr_waddr_o[23]": "0",
+        "csr_waddr_o[24]": "0",
+        "csr_waddr_o[25]": "0",
+        "csr_waddr_o[26]": "0",
+        "csr_waddr_o[27]": "0",
+        "csr_waddr_o[28]": "0",
+        "csr_waddr_o[29]": "0",
+        "csr_waddr_o[30]": "0",
+        "csr_waddr_o[31]": "0"
+      },
+      "verified": true,
+      "cpu": 3.62
+    },
+    "twice": {
+      "area": 347.13,
+      "slack_ns": 1.201989,
+      "constant_outputs": {
+        "csr_raddr_o[12]": "0",
+        "csr_raddr_o[13]": "0",
+        "csr_raddr_o[14]": "0",
+        "csr_raddr_o[15]": "0",
+        "csr_raddr_o[16]": "0",
+        "csr_raddr_o[17]": "0",
+        "csr_raddr_o[18]": "0",
+        "csr_raddr_o[19]": "0",
+        "csr_raddr_o[20]": "0",
+        "csr_raddr_o[21]": "0",
+        "csr_raddr_o[22]": "0",
+        "csr_raddr_o[23]": "0",
+        "csr_raddr_o[24]": "0",
+        "csr_raddr_o[25]": "0",
+        "csr_raddr_o[26]": "0",
+        "csr_raddr_o[27]": "0",
+        "csr_raddr_o[28]": "0",
+        "csr_raddr_o[29]": "0",
+        "csr_raddr_o[30]": "0",
+        "csr_raddr_o[31]": "0",
+        "csr_waddr_o[12]": "0",
+        "csr_waddr_o[13]": "0",
+        "csr_waddr_o[14]": "0",
+        "csr_waddr_o[15]": "0",
+        "csr_waddr_o[16]": "0",
+        "csr_waddr_o[17]": "0",
+        "csr_waddr_o[18]": "0",
+        "csr_waddr_o[19]": "0",
+        "csr_waddr_o[20]": "0",
+        "csr_waddr_o[21]": "0",
+        "csr_waddr_o[22]": "0",
+        "csr_waddr_o[23]": "0",
+        "csr_waddr_o[24]": "0",
+        "csr_waddr_o[25]": "0",
+        "csr_waddr_o[26]": "0",
+        "csr_waddr_o[27]": "0",
+        "csr_waddr_o[28]": "0",
+        "csr_waddr_o[29]": "0",
+        "csr_waddr_o[30]": "0",
+        "csr_waddr_o[31]": "0"
+      },
+      "verified": true,
+      "cpu": 5.04
+    },
+    "q8": {
+      "frontend_cpu": 0.383,
+      "predicted": 326.11600000000004,
+      "area": 326.116,
+      "slack_ns": 1.248376,
+      "constant_outputs": {
+        "csr_raddr_o[12]": "0",
+        "csr_raddr_o[13]": "0",
+        "csr_raddr_o[14]": "0",
+        "csr_raddr_o[15]": "0",
+        "csr_raddr_o[16]": "0",
+        "csr_raddr_o[17]": "0",
+        "csr_raddr_o[18]": "0",
+        "csr_raddr_o[19]": "0",
+        "csr_raddr_o[20]": "0",
+        "csr_raddr_o[21]": "0",
+        "csr_raddr_o[22]": "0",
+        "csr_raddr_o[23]": "0",
+        "csr_raddr_o[24]": "0",
+        "csr_raddr_o[25]": "0",
+        "csr_raddr_o[26]": "0",
+        "csr_raddr_o[27]": "0",
+        "csr_raddr_o[28]": "0",
+        "csr_raddr_o[29]": "0",
+        "csr_raddr_o[30]": "0",
+        "csr_raddr_o[31]": "0",
+        "csr_waddr_o[12]": "0",
+        "csr_waddr_o[13]": "0",
+        "csr_waddr_o[14]": "0",
+        "csr_waddr_o[15]": "0",
+        "csr_waddr_o[16]": "0",
+        "csr_waddr_o[17]": "0",
+        "csr_waddr_o[18]": "0",
+        "csr_waddr_o[19]": "0",
+        "csr_waddr_o[20]": "0",
+        "csr_waddr_o[21]": "0",
+        "csr_waddr_o[22]": "0",
+        "csr_waddr_o[23]": "0",
+        "csr_waddr_o[24]": "0",
+        "csr_waddr_o[25]": "0",
+        "csr_waddr_o[26]": "0",
+        "csr_waddr_o[27]": "0",
+        "csr_waddr_o[28]": "0",
+        "csr_waddr_o[29]": "0",
+        "csr_waddr_o[30]": "0",
+        "csr_waddr_o[31]": "0"
+      },
+      "verified": true,
+      "cpu": 3.902
+    },
+    "scalar": {
+      "frontend_cpu": 0.344,
+      "predicted": 324.786,
+      "area": 324.786,
+      "slack_ns": 0.929437,
+      "constant_outputs": {
+        "csr_raddr_o[12]": "0",
+        "csr_raddr_o[13]": "0",
+        "csr_raddr_o[14]": "0",
+        "csr_raddr_o[15]": "0",
+        "csr_raddr_o[16]": "0",
+        "csr_raddr_o[17]": "0",
+        "csr_raddr_o[18]": "0",
+        "csr_raddr_o[19]": "0",
+        "csr_raddr_o[20]": "0",
+        "csr_raddr_o[21]": "0",
+        "csr_raddr_o[22]": "0",
+        "csr_raddr_o[23]": "0",
+        "csr_raddr_o[24]": "0",
+        "csr_raddr_o[25]": "0",
+        "csr_raddr_o[26]": "0",
+        "csr_raddr_o[27]": "0",
+        "csr_raddr_o[28]": "0",
+        "csr_raddr_o[29]": "0",
+        "csr_raddr_o[30]": "0",
+        "csr_raddr_o[31]": "0",
+        "csr_waddr_o[12]": "0",
+        "csr_waddr_o[13]": "0",
+        "csr_waddr_o[14]": "0",
+        "csr_waddr_o[15]": "0",
+        "csr_waddr_o[16]": "0",
+        "csr_waddr_o[17]": "0",
+        "csr_waddr_o[18]": "0",
+        "csr_waddr_o[19]": "0",
+        "csr_waddr_o[20]": "0",
+        "csr_waddr_o[21]": "0",
+        "csr_waddr_o[22]": "0",
+        "csr_waddr_o[23]": "0",
+        "csr_waddr_o[24]": "0",
+        "csr_waddr_o[25]": "0",
+        "csr_waddr_o[26]": "0",
+        "csr_waddr_o[27]": "0",
+        "csr_waddr_o[28]": "0",
+        "csr_waddr_o[29]": "0",
+        "csr_waddr_o[30]": "0",
+        "csr_waddr_o[31]": "0"
+      },
+      "verified": true,
+      "cpu": 3.881
+    }
+  },
+  "ex": {
+    "abc": {
+      "error": "incomplete mapping or timing",
+      "cpu": 28.235,
+      "area": 9610.846,
+      "slack_ns": -2.77669
+    },
+    "fast": {
+      "error": "incomplete mapping or timing",
+      "cpu": 14.395,
+      "area": 15933.134,
+      "slack_ns": -1.88075
+    },
+    "map": {
+      "error": "incomplete mapping or timing",
+      "cpu": 14.265,
+      "area": 10706.766,
+      "slack_ns": -2.259728
+    },
+    "area": {
+      "error": "incomplete mapping or timing",
+      "cpu": 18.082,
+      "area": 9460.024,
+      "slack_ns": -2.872859
+    },
+    "flow": {
+      "frontend_cpu": 11.434,
+      "predicted": 9344.58,
+      "error": "incomplete mapping or timing",
+      "cpu": 16.083,
+      "area": 9344.58,
+      "slack_ns": -2.609722
+    },
+    "17": {
+      "predicted": 8813.644,
+      "error": "incomplete mapping or timing",
+      "cpu": 4.195,
+      "area": 8813.644,
+      "slack_ns": -2.662391
+    },
+    "42": {
+      "predicted": 8835.722,
+      "error": "incomplete mapping or timing",
+      "cpu": 4.052,
+      "area": 8835.722,
+      "slack_ns": -2.625714
+    },
+    "93": {
+      "predicted": 8852.746000000001,
+      "error": "incomplete mapping or timing",
+      "cpu": 3.986,
+      "area": 8852.746,
+      "slack_ns": -2.568286
+    },
+    "twice": {
+      "area": 9386.874,
+      "slack_ns": -2.283769,
+      "error": "timing or mapping",
+      "cpu": 44.846
+    },
+    "q8": {
+      "frontend_cpu": 11.442,
+      "predicted": 8833.062,
+      "area": 8833.062,
+      "slack_ns": -2.618376,
+      "error": "timing or mapping",
+      "cpu": 15.175
+    }
+  },
+  "ctrl": {
+    "abc": {
+      "area": 4.256,
+      "slack_ns": 1.688907,
+      "constant_outputs": {
+        "hold_flag_o[2]": "0"
+      },
+      "verified": true,
+      "cpu": 2.048
+    },
+    "fast": {
+      "area": 5.586,
+      "slack_ns": 1.714748,
+      "constant_outputs": {
+        "hold_flag_o[2]": "0"
+      },
+      "verified": true,
+      "cpu": 1.885
+    },
+    "map": {
+      "area": 5.586,
+      "slack_ns": 1.706716,
+      "constant_outputs": {
+        "hold_flag_o[2]": "0"
+      },
+      "verified": true,
+      "cpu": 1.934
+    },
+    "area": {
+      "area": 4.256,
+      "slack_ns": 1.688907,
+      "constant_outputs": {
+        "hold_flag_o[2]": "0"
+      },
+      "verified": true,
+      "cpu": 2.081
+    },
+    "flow": {
+      "frontend_cpu": 0.168,
+      "predicted": 3.99,
+      "area": 3.99,
+      "slack_ns": 1.573424,
+      "constant_outputs": {
+        "hold_flag_o[2]": "0"
+      },
+      "verified": true,
+      "cpu": 2.204
+    },
+    "17": {
+      "predicted": 3.99,
+      "area": 3.99,
+      "slack_ns": 1.573424,
+      "constant_outputs": {
+        "hold_flag_o[2]": "0"
+      },
+      "verified": true,
+      "cpu": 2.009
+    },
+    "42": {
+      "predicted": 3.99,
+      "area": 3.99,
+      "slack_ns": 1.573424,
+      "constant_outputs": {
+        "hold_flag_o[2]": "0"
+      },
+      "verified": true,
+      "cpu": 2.03
+    },
+    "93": {
+      "predicted": 3.99,
+      "area": 3.99,
+      "slack_ns": 1.573424,
+      "constant_outputs": {
+        "hold_flag_o[2]": "0"
+      },
+      "verified": true,
+      "cpu": 1.998
+    },
+    "twice": {
+      "area": 4.256,
+      "slack_ns": 1.688907,
+      "constant_outputs": {
+        "hold_flag_o[2]": "0"
+      },
+      "verified": true,
+      "cpu": 2.395
+    },
+    "q8": {
+      "frontend_cpu": 0.192,
+      "predicted": 3.99,
+      "area": 3.99,
+      "slack_ns": 1.573424,
+      "constant_outputs": {
+        "hold_flag_o[2]": "0"
+      },
+      "verified": true,
+      "cpu": 2.748
+    },
+    "scalar": {
+      "frontend_cpu": 0.154,
+      "predicted": 3.99,
+      "area": 3.99,
+      "slack_ns": 1.573424,
+      "constant_outputs": {
+        "hold_flag_o[2]": "0"
+      },
+      "verified": true,
+      "cpu": 1.958
+    }
+  },
+  "serv_rf_if": {
+    "abc": {
+      "area": 32.984,
+      "slack_ns": 1.622657,
+      "constant_outputs": {
+        "o_wreg1[2]": "0",
+        "o_wreg1[3]": "0",
+        "o_wreg1[4]": "0",
+        "o_wreg1[5]": "1",
+        "o_rreg0[5]": "0"
+      },
+      "verified": true,
+      "cpu": 2.128
+    },
+    "fast": {
+      "area": 37.24,
+      "slack_ns": 1.625852,
+      "constant_outputs": {
+        "o_wreg1[2]": "0",
+        "o_wreg1[3]": "0",
+        "o_wreg1[4]": "0",
+        "o_wreg1[5]": "1",
+        "o_rreg0[5]": "0"
+      },
+      "verified": true,
+      "cpu": 2.192
+    },
+    "map": {
+      "area": 38.304,
+      "slack_ns": 1.620782,
+      "constant_outputs": {
+        "o_wreg1[2]": "0",
+        "o_wreg1[3]": "0",
+        "o_wreg1[4]": "0",
+        "o_wreg1[5]": "1",
+        "o_rreg0[5]": "0"
+      },
+      "verified": true,
+      "cpu": 2.163
+    },
+    "area": {
+      "area": 32.984,
+      "slack_ns": 1.622657,
+      "constant_outputs": {
+        "o_wreg1[2]": "0",
+        "o_wreg1[3]": "0",
+        "o_wreg1[4]": "0",
+        "o_wreg1[5]": "1",
+        "o_rreg0[5]": "0"
+      },
+      "verified": true,
+      "cpu": 1.999
+    },
+    "flow": {
+      "frontend_cpu": 0.18,
+      "predicted": 33.782000000000004,
+      "area": 33.782,
+      "slack_ns": 1.6375,
+      "constant_outputs": {
+        "o_wreg1[2]": "0",
+        "o_wreg1[3]": "0",
+        "o_wreg1[4]": "0",
+        "o_wreg1[5]": "1",
+        "o_rreg0[5]": "0"
+      },
+      "verified": true,
+      "cpu": 2.27
+    },
+    "17": {
+      "predicted": 33.782000000000004,
+      "area": 33.782,
+      "slack_ns": 1.577234,
+      "constant_outputs": {
+        "o_wreg1[2]": "0",
+        "o_wreg1[3]": "0",
+        "o_wreg1[4]": "0",
+        "o_wreg1[5]": "1",
+        "o_rreg0[5]": "0"
+      },
+      "verified": true,
+      "cpu": 2.253
+    },
+    "42": {
+      "predicted": 33.782000000000004,
+      "area": 33.782,
+      "slack_ns": 1.56966,
+      "constant_outputs": {
+        "o_wreg1[2]": "0",
+        "o_wreg1[3]": "0",
+        "o_wreg1[4]": "0",
+        "o_wreg1[5]": "1",
+        "o_rreg0[5]": "0"
+      },
+      "verified": true,
+      "cpu": 2.151
+    },
+    "93": {
+      "predicted": 33.782000000000004,
+      "area": 33.782,
+      "slack_ns": 1.6375,
+      "constant_outputs": {
+        "o_wreg1[2]": "0",
+        "o_wreg1[3]": "0",
+        "o_wreg1[4]": "0",
+        "o_wreg1[5]": "1",
+        "o_rreg0[5]": "0"
+      },
+      "verified": true,
+      "cpu": 2.202
+    },
+    "twice": {
+      "area": 32.984,
+      "slack_ns": 1.625833,
+      "constant_outputs": {
+        "o_wreg1[2]": "0",
+        "o_wreg1[3]": "0",
+        "o_wreg1[4]": "0",
+        "o_wreg1[5]": "1",
+        "o_rreg0[5]": "0"
+      },
+      "verified": true,
+      "cpu": 2.479
+    },
+    "q8": {
+      "frontend_cpu": 0.164,
+      "predicted": 33.782000000000004,
+      "area": 33.782,
+      "slack_ns": 1.56966,
+      "constant_outputs": {
+        "o_wreg1[2]": "0",
+        "o_wreg1[3]": "0",
+        "o_wreg1[4]": "0",
+        "o_wreg1[5]": "1",
+        "o_rreg0[5]": "0"
+      },
+      "verified": true,
+      "cpu": 2.203
+    },
+    "scalar": {
+      "frontend_cpu": 0.197,
+      "predicted": 33.782000000000004,
+      "area": 33.782,
+      "slack_ns": 1.6375,
+      "constant_outputs": {
+        "o_wreg1[2]": "0",
+        "o_wreg1[3]": "0",
+        "o_wreg1[4]": "0",
+        "o_wreg1[5]": "1",
+        "o_rreg0[5]": "0"
+      },
+      "verified": true,
+      "cpu": 2.267
+    }
+  },
+  "or1200_mem2reg": {
+    "abc": {
+      "area": 120.764,
+      "slack_ns": 1.264994,
+      "verified": true,
+      "cpu": 2.079
+    },
+    "fast": {
+      "area": 198.702,
+      "slack_ns": 1.275931,
+      "verified": true,
+      "cpu": 2.15
+    },
+    "map": {
+      "area": 173.964,
+      "slack_ns": 1.143121,
+      "verified": true,
+      "cpu": 2.03
+    },
+    "area": {
+      "area": 120.764,
+      "slack_ns": 1.264994,
+      "verified": true,
+      "cpu": 1.961
+    },
+    "flow": {
+      "frontend_cpu": 0.246,
+      "predicted": 147.89600000000002,
+      "area": 147.896,
+      "slack_ns": 1.384525,
+      "verified": true,
+      "cpu": 2.31
+    },
+    "17": {
+      "predicted": 142.842,
+      "area": 142.842,
+      "slack_ns": 1.335672,
+      "verified": true,
+      "cpu": 2.07
+    },
+    "42": {
+      "predicted": 141.77800000000002,
+      "area": 141.778,
+      "slack_ns": 1.261353,
+      "verified": true,
+      "cpu": 2.268
+    },
+    "93": {
+      "predicted": 147.89600000000002,
+      "area": 147.896,
+      "slack_ns": 1.384525,
+      "verified": true,
+      "cpu": 2.218
+    },
+    "twice": {
+      "area": 134.064,
+      "slack_ns": 1.275098,
+      "verified": true,
+      "cpu": 2.633
+    },
+    "q8": {
+      "frontend_cpu": 0.24,
+      "predicted": 141.77800000000002,
+      "area": 141.778,
+      "slack_ns": 1.261353,
+      "verified": true,
+      "cpu": 2.22
+    },
+    "scalar": {
+      "frontend_cpu": 0.24,
+      "predicted": 147.89600000000002,
+      "area": 147.896,
+      "slack_ns": 1.384525,
+      "verified": true,
+      "cpu": 2.218
+    }
+  },
+  "or1200_reg2mem": {
+    "abc": {
+      "area": 71.022,
+      "slack_ns": 1.475716,
+      "verified": true,
+      "cpu": 1.717
+    },
+    "fast": {
+      "area": 80.332,
+      "slack_ns": 1.425418,
+      "verified": true,
+      "cpu": 1.707
+    },
+    "map": {
+      "area": 110.124,
+      "slack_ns": 1.533884,
+      "verified": true,
+      "cpu": 1.768
+    },
+    "area": {
+      "area": 71.022,
+      "slack_ns": 1.475716,
+      "verified": true,
+      "cpu": 1.68
+    },
+    "flow": {
+      "frontend_cpu": 0.205,
+      "predicted": 65.702,
+      "area": 65.702,
+      "slack_ns": 1.461369,
+      "verified": true,
+      "cpu": 1.924
+    },
+    "17": {
+      "predicted": 65.436,
+      "area": 65.436,
+      "slack_ns": 1.4591,
+      "verified": true,
+      "cpu": 1.717
+    },
+    "42": {
+      "predicted": 65.17,
+      "area": 65.17,
+      "slack_ns": 1.408313,
+      "verified": true,
+      "cpu": 1.766
+    },
+    "93": {
+      "predicted": 65.17,
+      "area": 65.17,
+      "slack_ns": 1.408313,
+      "verified": true,
+      "cpu": 1.861
+    },
+    "twice": {
+      "area": 71.022,
+      "slack_ns": 1.436192,
+      "verified": true,
+      "cpu": 2.204
+    },
+    "q8": {
+      "frontend_cpu": 0.209,
+      "predicted": 65.17,
+      "area": 65.17,
+      "slack_ns": 1.408313,
+      "verified": true,
+      "cpu": 1.991
+    },
+    "scalar": {
+      "frontend_cpu": 0.181,
+      "predicted": 65.17,
+      "area": 65.17,
+      "slack_ns": 1.408313,
+      "verified": true,
+      "cpu": 2.066
+    }
+  }
+}

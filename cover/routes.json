@@ -1,0 +1,71 @@
+{
+  "hazard3_branchcmp": {
+    "42": {
+      "area": 196,
+      "slack_ns": 1.215023,
+      "cec": true,
+      "violations": 0,
+      "cpu": 22.688
+    },
+    "flow": {
+      "area": 196,
+      "slack_ns": 1.180621,
+      "cec": true,
+      "violations": 0,
+      "cpu": 25.008
+    },
+    "abc": {
+      "area": 197,
+      "slack_ns": 1.239395,
+      "cec": true,
+      "violations": 0,
+      "cpu": 37.271
+    }
+  },
+  "hazard3_shift_barrel": {
+    "abc": {
+      "area": 477,
+      "slack_ns": 0.938197,
+      "cec": true,
+      "violations": 0,
+      "cpu": 30.601
+    },
+    "42": {
+      "area": 469,
+      "slack_ns": 0.939508,
+      "cec": true,
+      "violations": 0,
+      "cpu": 23.464
+    },
+    "flow": {
+      "area": 466,
+      "slack_ns": 0.932679,
+      "cec": true,
+      "violations": 0,
+      "cpu": 73.992
+    }
+  },
+  "or1200_reg2mem": {
+    "flow": {
+      "area": 122,
+      "slack_ns": 1.374433,
+      "cec": true,
+      "violations": 0,
+      "cpu": 38.707
+    },
+    "42": {
+      "area": 121,
+      "slack_ns": 1.313428,
+      "cec": true,
+      "violations": 0,
+      "cpu": 10.604
+    },
+    "abc": {
+      "area": 127,
+      "slack_ns": 1.363187,
+      "cec": true,
+      "violations": 0,
+      "cpu": 22.645
+    }
+  }
+}

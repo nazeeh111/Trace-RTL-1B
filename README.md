@@ -1,12 +1,26 @@
 # Trace-RTL-1B • learned circuit construction
 
-**Experimental CPU research. No billion-parameter checkpoint exists.** The current model constructs shared XOR networks for memory parity checks. Earlier experiments tested RTL rewrite ranking and general Boolean decomposition. The strongest result is a narrow one on memory logic.
+**CPU research release. No billion-parameter checkpoint exists.** The project includes an optimizer for combinational CPU logic, a carry-graph predictor and a memory parity network generator. All use compact models trained from scratch.
+
+[CPU optimizer](cover/README.md) · [Paper](paper/cpu.pdf) · [LaTeX](paper/cpu.tex) · [Demo](cover/walkthrough.mp4) · [Weights](https://huggingface.co/nazeeh111/Trace-RTL-1B/tree/main/cover) · [Clean checks](cover/clean.json)
+
+## CPU datapaths and control
+
+The quantized mapper reduced area after ordinary RTL resynthesis on three of nine pinned CPU blocks. The other six retain their original RTL. Every gain passed independent equivalence checks and pre-layout setup timing. The ALU and execution unit missed timing even in the default flow.
+
+| Accepted block | Area change in µm² | Saving | Setup slack |
+|---|---:|---:|---:|
+| Hazard3 branch comparator | 143.640 → 139.650 | 2.78% | 1.297 ns |
+| tinyriscv decoder | 365.484 → 339.948 | 6.99% | 1.015 ns |
+| OR1200 register to memory | 71.022 → 70.756 | 0.37% | 1.495 ns |
+
+Across all nine blocks the mean saving was **1.13% vs default synthesis** and **0.58% vs the best verified ABC control per block**. Zeroing learned weights saved 0.91% vs default, as did two other training seeds. The learned advantage is small and sensitive to the graph. With standalone Verilog the OR1200 saving disappears. In the separate [arithmetic study](prefix/README.md), a five-network ensemble won one of 14 cases outright and lost on average to a fixed prefix topology.
+
+## Memory parity construction
 
 [Research paper](paper/sharing.pdf) · [Source](paper/sharing.tex) · [Model card](MODEL.md) · [Run the optimizer](parity/README.md) · [Weights](https://huggingface.co/nazeeh111/Trace-RTL-1B) · [36-second walkthrough](parity/walkthrough.mp4)
 
-## What changed
-
-The main model learns the downstream cost of creating a gate from sets of unresolved output equations. It scores all reusable operand pairs, constructs the chosen gate and repeats. There is no runtime finetuning. The input grammar, exact all-input proof checker and fail-closed contract are documented in [parity](parity/README.md). The default is the seed-11 quantized export with 4,225 parameters.
+The parity model learns the downstream cost of creating a gate from sets of unresolved output equations. It scores all reusable operand pairs, constructs the chosen gate and repeats. There is no runtime finetuning. The input grammar, exact all-input proof checker and fail-closed contract are documented in [parity](parity/README.md). The default is the seed-11 quantized export with 4,225 parameters.
 
 | Experiment | Finding |
 |---|---|
