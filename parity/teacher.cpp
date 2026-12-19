@@ -124,3 +124,22 @@ extern "C" float continuation(const int *ptr,int n,int i,int j,int seed){
  for(int it=0;it<32;it++)total+=greedy(s,rng);
  return now+total/32.f;
 }
+// A nonlearned search using the same rollout policy used to form targets.
+extern "C" int rollout_choice(const int *ptr,int n,int seed){
+ V s(ptr,ptr+n);
+ mt19937 r(seed); vector<Action> candidates;int index=0;
+ for(int i=0;i<n;i++)for(int j=i+1;j<n;j++){
+  int k=bits(s[i]&s[j]);if(k<2)continue;
+  candidates.push_back({index++,i*n+j,int(k*1000+r()%2200)});
+ }
+ int count=min(12,index);
+ partial_sort(candidates.begin(),candidates.begin()+count,candidates.end(),[](Action a,Action b){return a.key>b.key;});
+ int best=-1,pick=-1;
+ for(int h=0;h<count;h++){
+  auto [idx,z,key]=candidates[h];int i=z/n,j=z%n;
+  int score=3*(bits(s[i]&s[j])-1); V next=s;pairStep(next,i,j);
+  for(int it=0;it<3;it++)score+=greedy(next,r);
+  if(score>best){best=score;pick=idx;}
+ }
+ return pick;
+}

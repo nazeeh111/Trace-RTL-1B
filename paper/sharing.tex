@@ -1,0 +1,188 @@
+\pdfoutput=1
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\title{Learning Which Parity Gates to Share\\from Counterfactual Circuit Completions}
+\author{Anonymous}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+A locally attractive XOR can prevent several later opportunities to
+reuse logic. We train a small neural network to rank candidate gates
+by the estimated savings after completing a multi-output circuit.
+The model constructs a network in one pass. On eleven memory check
+encoders, it reduces mapped cell area by 17.39\% on average against
+ordinary synthesis and 3.38\% against a rollout heuristic. On five
+additional nonduplicate blocks it gains 1.62\% against a 2,048-restart
+control. Both wins come from one processor family. In one 72-input
+syndrome block, routed cell area falls from 358 to 348 square microns
+against that control. These observations motivate learning decisions
+about shared logic. They do not establish a general advantage on RTL.
+\end{abstract}
+
+\section{A decision that changes the circuit}
+A policy choosing between fixed synthesis scripts cannot invent a
+shared expression missing from the menu. Our earlier two-script
+selector lost to a fixed script. In a separate experiment, a policy
+for small Boolean cuts reduced additive tree cost while failing to
+improve the best fixed graph cost. Even with graph-aware labels, the
+advantage over fixed decomposition with the option to keep an existing
+graph was at most two local AND nodes over 178 real cuts.
+We therefore study a narrower question. Can a learned rule distinguish
+equally reusable pairs of wires by considering the gates that other
+outputs might need later?
+
+ShortCircuit constructs AND-inverter graphs from truth tables
+\cite{short}. Circuit Transformer rewriting already incorporates
+reuse into its search \cite{ctrw}. The local synthesis method eSLIM uses
+SAT to optimize multi-output windows \cite{eslim}. We make no priority
+claim for graph reuse or simulation-guided logic synthesis. Our test
+combines a restricted constructive policy, paired interventions on the
+surrounding circuit and measurement of the resulting physical designs.
+Unlike a test-time training approach such as Alpha-RTL \cite{alpha},
+the learned scores stay frozen on each external repository.
+
+\newpage
+\section{Construction and supervision}
+For $n$ input bits and $m$ parity checks let $A\in\{0,1\}^{m\times n}$
+describe the required output $Ax$ over the binary field. Each live
+signal $v$ has a set $S_v$ of output rows still using it. For a pair
+$u,v$ we compute $C=S_u\cap S_v$. If $|C|\geq 2$, create a signal
+$w=u\oplus v$ and update the sets by
+\begin{equation}
+ S_u\gets S_u\setminus C,\quad S_v\gets S_v\setminus C,\quad S_w\gets C.
+\end{equation}
+Every affected row replaces two operands by their XOR. Other rows
+are unchanged. The number of gates needed to finish the current rows
+independently falls by $|C|$, at a cost of one new gate. We stop when
+no further pair qualifies and merge the shallowest remaining signals
+first in each row. This grammar neither creates arbitrary Boolean
+gates nor explores all equivalent parity networks.
+
+\paragraph{Counterfactual target.}
+At a state $s$, we select twelve distinct candidates using immediate
+reuse plus random noise. For each action $a$, three independent random
+tie-breakings of greedy maximum overlap complete the residual network.
+Writing $G$ for the additional savings produced by such a completion,
+the target and loss are
+\begin{align}
+ Q(s,a)&=|C_a|-1+\tfrac13\sum_{j=1}^3G(s_a,j),\\
+ L(s)&=-\sum_a \operatorname{softmax}(2Q)_a
+                 \log\operatorname{softmax}(f_\theta(s,\cdot))_a .
+\end{align}
+Training visits up to ten states per random source, usually following
+the best sampled label and otherwise exploring. Labels never use
+test-set implementation reports. No reinforcement learning is used.
+
+\paragraph{Model and data.}
+The 32 features include support sizes, counts of competing pairs,
+residual overlaps and counts of lost sharing opportunities. These
+engineered features are a substantial inductive bias. A network with
+64 and 32 tanh units and one output has 4,225 parameters. It scores
+all legal pairs at inference. We use signed eight-bit storage with
+per-tensor scales and floating-point evaluation. Three seeds train for
+12 epochs on 36,000 states with 432,000 action labels. An independent
+random stream supplies 12,000 validation states. Random incidence
+matrices use 10--39 inputs and 5--11 checks. The validation stream tests
+the same synthetic generator. External repositories and circuit
+families are reserved from training. No parameter update uses runtime
+feedback from any benchmark.
+
+\newpage
+\section{Does context affect the decision?}
+For 2,500 random pairs of decisions, two candidate gates have equal
+reuse and equal individual support sizes. We keep their four operand
+masks fixed and resample the fourteen other live masks. We estimate
+each action value with 32 continuations. Of 5,000 contexts, 3,334 have
+an estimated value gap of at least half a gate. On these, removing
+all but the eight local features gives 50.45\% accuracy, a linear
+context model reaches 75.82\% and the primary network reaches 80.23\%.
+For 547 pairs of contexts the preferred action reverses with a large
+gap on both sides. The primary model chooses both correctly in
+62.16\% of those pairs. This tests a response to context under a
+noisy rollout objective. It does not measure a physical optimum.
+
+\section{Mapped evaluation}
+We evaluate eleven non-inverted OpenTitan encoders \cite{ot}. Each
+network receives one final mapping with Yosys 0.33, ABC and Nangate45
+typical cells. The baseline maps the original RTL. For circuit $i$
+with area $A_i$ and candidate area $B_i$ we report the mean of
+$1-\min(A_i,B_i)/A_i$, keeping the source on verification or timing
+failure. Relative comparisons use the comparator's area in the
+denominator before averaging. The table uses all eleven inputs.
+
+\begin{center}
+\begin{tabular}{lrr}
+Generator & Mean saving & Sum of cell areas ($\mu$m$^2$)\\ \hline
+Greedy maximum overlap & 10.59\% & 2275.90\\
+General coding agent & 10.90\% & 2269.51\\
+Overlap with smaller residuals & 13.28\% & 2192.90\\
+Best of 2,048 greedy restarts & 14.22\% & 2194.50\\
+Rollout teacher at inference & 14.49\% & 2180.14\\
+Local features only & 15.07\% & 2156.20\\
+Larger retraining & 15.74\% & 2122.68\\
+Full model, seed 11 & 17.39\% & 2068.42\\
+Full model, seeds 23 and 37 & 16.63--17.43\% & 2074.80--2103.53
+\end{tabular}
+\end{center}
+A general coding agent independently wrote a deterministic generator
+with one trajectory per input, a depth tie-break and no benchmark
+access. It was restricted to the same parity task. Equal mapping
+counts do not imply equal compute. Recorded total generation times
+were 0.18 seconds for the agent's code, 6.14 for the primary network
+and 10.22 for 2,048 restarts. The teacher tries up to twelve pairs
+with three completions each. The larger run changed both the input
+distribution and the model size, so its weaker result cannot isolate
+a scaling effect.
+
+\newpage
+\section{Transfer and physical implementation}
+We froze the primary policy before running seven additional circuits
+from five repositories. Two are equivalent up to permutations of
+input and check bits to OpenTitan cases. Excluding them leaves two
+A2O syndrome blocks, two small RAM functions and a VeeR EL2 cache
+function \cite{a2o,veer,ram}. On these five the model saves 16.24\%
+against normalized equations, 2.38\% against residual-aware overlap,
+and 1.62\% against 2,048 restarts. Both wins over the latter are A2O
+configurations. The other three tie. Against the local-only learned
+model the average advantage is just 0.14\%. These related configurations
+do not support a population-level claim. Native and normalized source
+costs differ. A native comparison with unverified timing receives no
+credit in the full seven-file report.
+
+\paragraph{Verification.}
+We propagate input coefficients and a constant term through the
+elaborated and mapped circuits, accepting only XOR, XNOR, inversion
+and defined wiring. Equality of all coefficients proves equality for
+every binary input by induction over the graph. An independent
+simulator checks zero, a basis and 256 pseudorandom inputs. Five
+compact cases also pass EQY directly. We make no four-state claim.
+
+\paragraph{Physical checks.}
+OpenROAD v2.0-17598 uses a 2 ns virtual clock, 0.1 ns I/O delays,
+0.05 ns input transition and 5 fF load. After detailed routing we
+extract parasitics with OpenRCX, reload the netlist and SPEF for
+timing, and check coefficients again. All reported routes have zero
+final detailed-router violations. In a 64 by 64 $\mu$m outline, the
+32-bit OpenTitan case ties the fixed overlap control at 164 $\mu$m$^2$
+of cells. The 64-bit case changes from 330 to 319. On A2O with 72
+inputs the native wrapper, coding agent, fixed overlap, restart search
+and model use 377, 369, 361, 358 and 348 $\mu$m$^2$ respectively.
+Model slack is 1.351 ns. This is a selected block comparison with
+I/O buffers, no power grid or signoff, and no change to die size.
+No hardware was fabricated.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{short} D. Tsaras et al. ShortCircuit: AlphaZero-Driven Circuit Design. arXiv:2408.09858.
+\bibitem{ctrw} X. Li et al. Logic Synthesis with Generative Deep Neural Networks. arXiv:2406.04699.
+\bibitem{eslim} F. Reichl, F. Slivovsky and S. Szeider. eSLIM. SAT 2024. DOI 10.4230/LIPIcs.SAT.2024.23.
+\bibitem{alpha} P. Zhou et al. Alpha-RTL: Test-Time Training for RTL Hardware Optimization. arXiv:2606.05253.
+\bibitem{ot} lowRISC. OpenTitan SECDED encoders. \texttt{lowRISC/opentitan}, e20344f3.
+\bibitem{a2o} OpenPOWER Foundation. \texttt{a2o}, d8d9fb6a, \texttt{tri\_eccgen.v}.
+\bibitem{veer} CHIPS Alliance. \texttt{Cores-VeeR-EL2}, 8066af6a, \texttt{beh\_lib.sv}.
+\bibitem{ram} iCirav. \texttt{secded\_ram}, 121fecdb, \texttt{ecc\_secded.v}.
+\end{thebibliography}
+\endgroup
+\end{document}

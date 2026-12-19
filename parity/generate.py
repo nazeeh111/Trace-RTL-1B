@@ -68,6 +68,13 @@ def generate(text,mode,trial=0):
             x,pairs=actions([uses[i] for i in active],m)
             if len(x)==0:break
             if mode=='greedy': score=x[:,0].copy()
+            elif mode=='teacher':
+                fn=library().rollout_choice
+                fn.argtypes=[ct.c_void_p,ct.c_int,ct.c_int]
+                a=np.array([uses[i] for i in active],dtype='i')
+                ix=fn(a.ctypes.data,len(a),708+len(log))
+                if not 0<=ix<len(x):raise ValueError('rollout failed')
+                score=np.zeros(len(x));score[ix]=1
             elif mode=='random': score=rng.random(len(x))
             elif mode=='contain': score=x[:,0]*10-x[:,1]-x[:,2]
             else:

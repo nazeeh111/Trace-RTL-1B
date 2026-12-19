@@ -1,0 +1,61 @@
+[WARNING IFP-0028] Core area lower left (3.000, 3.000) snapped to (3.040, 4.200).
+[WARNING DPL-0038] No 1-site fill cells detected.  To remove 1-site gaps use the -disallow_one_site_gaps flag.
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:04, memory = 218.11 (MB), peak = 218.06 (MB)
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 218.17 (MB), peak = 218.06 (MB)
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 218.23 (MB), peak = 218.19 (MB)
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 218.30 (MB), peak = 218.19 (MB)
+[INFO DRT-0199]   Number of violations = 22.
+[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:04, memory = 763.43 (MB), peak = 763.31 (MB)
+[INFO DRT-0199]   Number of violations = 2.
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:03, memory = 763.47 (MB), peak = 763.31 (MB)
+[INFO DRT-0199]   Number of violations = 2.
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:02, memory = 763.47 (MB), peak = 763.31 (MB)
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:12, elapsed time = 00:00:19, memory = 763.53 (MB), peak = 763.31 (MB)
+[INFO DRT-0267] cpu time = 00:00:20, elapsed time = 00:00:30, memory = 763.78 (MB), peak = 763.56 (MB)
+[INFO RCX-0045] Extract 370 nets, 1253 rsegs, 1253 caps, 2338 ccs
+Design area 358 u^2 11% utilization.
+OpenROAD v2.0-17598-ga008522d8 
+Features included (+) or not (-): +Charts +GPU +GUI +Python : None
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+[INFO ODB-0227] LEF file: tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: macro.lef, created 134 library cells
+Startpoint: data_i[15] (input port clocked by virtual)
+Endpoint: data_o[75] (output port clocked by virtual)
+Path Group: virtual
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.100000    0.100000 v input external delay
+   0.000000    0.100000 v data_i[15] (in)
+   0.052918    0.152918 v input7/Z (BUF_X1)
+   0.047009    0.199927 v _169_/ZN (XNOR2_X1)
+   0.059193    0.259121 v _170_/Z (XOR2_X1)
+   0.061195    0.320316 ^ _171_/ZN (XNOR2_X1)
+   0.051533    0.371848 ^ _173_/ZN (XNOR2_X1)
+   0.052007    0.423856 ^ _174_/ZN (XNOR2_X1)
+   0.047760    0.471616 ^ _175_/ZN (XNOR2_X1)
+   0.051832    0.523448 ^ _176_/ZN (XNOR2_X1)
+   0.044352    0.567800 ^ _216_/ZN (XNOR2_X1)
+   0.038642    0.606442 ^ output148/Z (BUF_X1)
+   0.000494    0.606936 ^ data_o[75] (out)
+               0.606936   data arrival time
+
+   2.000000    2.000000   clock virtual (rise edge)
+   0.000000    2.000000   clock network delay (ideal)
+   0.000000    2.000000   clock reconvergence pessimism
+  -0.100000    1.900000   output external delay
+               1.900000   data required time
+-----------------------------------------------------------------
+               1.900000   data required time
+              -0.606936   data arrival time
+-----------------------------------------------------------------
+               1.293064   slack (MET)
+
+
+worst slack 1.293064

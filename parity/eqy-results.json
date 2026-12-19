@@ -1,0 +1,32 @@
+{
+  "22_16.sv": {
+    "source": "b3aba5171bed1333f29ab22e3b38b046d7a1c7de3e2a4cacafdd991ae4f00388",
+    "gate": "8951cf2e7ab2dbd43f2f7d3583a157543d58450adec8c092d46b7a5eaf5a25c7",
+    "partitions": "prim_secded_22_16_enc prim_secded_22_16_enc.data_o : data_o[21:0]\n",
+    "status": "PASS"
+  },
+  "28_22.sv": {
+    "source": "57ccd3b6612da370b14643ce390e0201c027c73a60549e393cf086c8272b8c62",
+    "gate": "232556d8aa45b80196e19264e0ee9071d8f8b292ddc12532818b16f6b6b4298f",
+    "partitions": "prim_secded_28_22_enc prim_secded_28_22_enc.data_o : data_o[27:0]\n",
+    "status": "PASS"
+  },
+  "39_32.sv": {
+    "source": "ae07883656c1f274511bc1ac66136b669bdd6de888c049832e6ba1b7c8771ef7",
+    "gate": "13f7eba35fec09f00b6be2965d6233bcdf8a535709005ee46ef1eb7c4b342012",
+    "partitions": "prim_secded_39_32_enc prim_secded_39_32_enc.data_o : data_o[38:0]\n",
+    "status": "PASS"
+  },
+  "secded_ram8.sv": {
+    "source": "2a556964737f5d5921a1ab8cd9df0a6f653c604ee3f72f355a980042af549da0",
+    "gate": "4a145c80db5685cbdf86fe5ff03640db133cf39aa9913b7ce744a9f9b69b3c76",
+    "partitions": "secded_ram8 secded_ram8.data_o : data_o[12:0]\n",
+    "status": "PASS"
+  },
+  "secded_ram16.sv": {
+    "source": "f6d19cc3cf9ce920fe9bc8d97e27a3ec93f1b4e542c62cd2b7aa7f9afa2e8f51",
+    "gate": "3d7004d73963ff912b6e7362d66b2a659fb5cea2e7f34c6faf35e6cab056b100",
+    "partitions": "secded_ram16 secded_ram16.data_o : data_o[21:0]\n",
+    "status": "PASS"
+  }
+}

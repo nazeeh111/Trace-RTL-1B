@@ -1,6 +1,14 @@
-# Model card • research pilots only
+# Model card • learned memory-check construction
 
-No billion-parameter weights exist in this release. Three small CPU experiments start from random parameters. Neither adapts an external model.
+The default model, parity/models/full-11-q8.npz, is a 4,225-parameter neural scorer for pairs of live wires in binary memory parity logic. It is trained from scratch with listwise rollout targets. It accepts 32 engineered graph features and uses two tanh layers, with 64 and 32 units. Quantized weights are stored as signed int8, with per-tensor scales. Arithmetic during scoring is floating point. The tokenizer for this task is a parser for memory parity equations. It does not consume natural language. This model needs the custom CLI, not a general language-model loader.
+
+Training uses seeded synthetic matrices. Benchmark sources are evaluation-only. The primary model was fixed before the independent evaluation. The main evidence for better performance than strong nonlearned search on those additional circuits comes from two configurations of the same A2O syndrome block. More parameters and more data did not show an advantage in the tested larger configuration. The published exports include all seeds, ablations and the larger run. See parity/README.md and paper/sharing.tex for assumptions, costs, failures and reproduction. The graph decomposition models in decomposition/ are separate experimental candidate generators. Use only the checked workflow for accepting replacements.
+
+The repository name is an aspirational size target. No billion-parameter model, pretrained adaptation, routed chip or tapeout is represented by these weights. Original code and weights are MIT licensed. Upstream evaluation materials retain their own licenses.
+
+## Earlier experiments
+
+No billion-parameter weights exist in this release. The original CPU experiments start from random parameters. Neither adapts an external model.
 
 ## Optimizer
 

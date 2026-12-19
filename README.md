@@ -1,6 +1,26 @@
-# Trace-RTL-1B • CPU pilot
+# Trace-RTL-1B • learned circuit construction
 
-**No 1B checkpoint or full training run.** This repository contains small scratch experiments, an offline optimizer for specific modular expressions, a controlled comparison and a negative transfer result. Read [the paper](paper/main.pdf), [model card](MODEL.md), [cost estimate](CAPACITY.md) and [25-second walkthrough](demo.mp4).
+**Experimental CPU research. No billion-parameter checkpoint exists.** The current model constructs shared XOR networks for memory parity checks. Earlier experiments tested RTL rewrite ranking and general Boolean decomposition. The strongest result is a narrow one on memory logic.
+
+[Research paper](paper/sharing.pdf) · [Source](paper/sharing.tex) · [Model card](MODEL.md) · [Run the optimizer](parity/README.md) · [Weights](https://huggingface.co/nazeeh111/Trace-RTL-1B) · [36-second walkthrough](parity/walkthrough.mp4)
+
+## What changed
+
+The main model learns the downstream cost of creating a gate from sets of unresolved output equations. It scores all reusable operand pairs, constructs the chosen gate and repeats. There is no runtime finetuning. The input grammar, exact all-input proof checker and fail-closed contract are documented in [parity](parity/README.md). The default is the seed-11 quantized export with 4,225 parameters.
+
+| Experiment | Finding |
+|---|---|
+| Eleven OpenTitan encoders | 17.39% mean mapped area reduction from ordinary synthesis, 3.38% relative to a nonlearned rollout search |
+| Five additional nonduplicate blocks | 1.62% smaller on average than 2,048 randomized greedy restarts, with two wins from one family and three ties |
+| A2O 72-input syndrome block | 348 µm² of routed cells with 1.351 ns slack, versus 358 µm² for restarted search and 377 µm² for native logic |
+| Context intervention | 80.23% accuracy on clear rollout preferences, versus 50.45% using just local features |
+| Seven general RTL blocks | The separate [Boolean decomposition model](decomposition/README.md) established no practical whole-design improvement |
+
+The routed comparison is a selected follow-up. Cell area excludes empty die area. No silicon or production signoff is claimed. The model has no demonstrated broad advantage over arbitrary RTL synthesis or commercial agents. See the [prespecified transfer protocol](parity/PROTOCOL.md), [per-design measurements](parity/transfer), [routing receipts](parity/receipts), [summary](parity/summary.json) and [related research](RELATED.md).
+
+## Earlier CPU experiments
+
+Read the [first paper](paper/main.pdf), [cost estimate](CAPACITY.md) and [original walkthrough](demo.mp4). Everything below describes the earlier workflows. For the new model use [the parity instructions](parity/README.md).
 
 ## Updated external evaluation
 

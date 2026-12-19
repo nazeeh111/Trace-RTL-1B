@@ -1,5 +1,6 @@
 """Strict CLI. Only exact, pinned, combinational memory ECC modules qualify."""
 from evaluate import *
+from memory import module
 import argparse
 
 def optimize(src,out,contract=None,policy='full-11'):
@@ -13,7 +14,11 @@ def optimize(src,out,contract=None,policy='full-11'):
         known=set(json.loads((ROOT/'sources.json').read_text()).values())
         known.update(json.loads((ROOT/'independent_sources/expected_sha256.json').read_text()).values())
         if digest(src) not in known:
-            raise ValueError('unsupported RTL')
+            if len(src)>8192:raise ValueError('unsupported source')
+            try:
+                canonical=module(*parse(src.decode('ascii')))
+            except (TypeError,IndexError,UnicodeError):raise ValueError('unsupported source')
+            if canonical.encode()!=src:raise ValueError('noncanonical input')
         if policy not in ('full-11','full-23','full-37','wide-11','arrival','greedy','contain'):
             raise ValueError('invalid policy')
         text=src.decode()
