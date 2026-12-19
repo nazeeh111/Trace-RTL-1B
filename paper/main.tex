@@ -1,0 +1,166 @@
+\pdfoutput=1
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\title{When a Fixed Rewrite Matches Learned Search\\in Combinational RTL Optimization}
+\author{Anonymous}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We test whether a small learned ranking policy improves on a fixed
+factorization rule under formal and timing checks. Four synthetic
+multiplexer circuits show a mean mapped area reduction of 37.44\%
+with positive setup slack. The fixed rule obtains the same result.
+The optimizer leaves every input in two external collections unchanged
+because its grammar is too narrow. We find no incremental benefit from
+counterexample filtering or implementation labels in this setting.
+These are pre-layout measurements of a pilot, with no evidence of
+general RTL optimization or silicon performance.
+\end{abstract}
+
+\section{Question and scope}
+VeriReason uses testbench feedback for generation \cite{veri}.
+ChipSeek-R1 combines functional and hardware rewards \cite{chip}.
+Alpha-RTL investigates training at test time \cite{alpha}.
+We instead freeze each policy before evaluating it. Does offline
+feedback change which candidate receives the first verification slot?
+We separate this question from the benefit of enumerating alternatives.
+
+For unsigned $w$-bit inputs $a,b,c$, the test generator selects between
+two products using $s=b_0$. A handwritten action factors the common
+operand. With $M(s,u,v)=u$ for $s=1$ and $v$ otherwise,
+\begin{equation}
+ M(s,ab,ac)\equiv aM(s,b,c)\pmod {2^w}.
+\end{equation}
+The other actions reverse the branches or drop one branch. Their
+counterexamples make the ranking task unusually easy. Action order is
+fixed, so a constant classifier can succeed. We make no claim about
+learning a general algebraic identity.
+
+\section{Acceptance contract}
+The parser requires a byte match to one of the generated source forms
+and explicit selection of the binary, 2 ns contract. It cannot modify
+sequential logic, interface declarations, external assumptions or reset
+behavior. For candidate $i$ with mapped area $A_i$, worst max-delay
+slack $S_i$ and proof status $P_i$, our reported gain is
+\begin{equation}
+ g_i=\begin{cases}
+ 1-A_i/A_0 & P_i=\mathrm{pass},\quad A_i<A_0,\quad S_i,S_0\geq0,\\
+ 0 & \text{otherwise}.
+ \end{cases}
+\end{equation}
+The CLI repeats the comparison in a fresh directory and requires
+matching metrics, EQY success and exhaustive binary simulation in
+Icarus. Missing evidence keeps the input. No claim covers four-state
+semantics, hold signoff or arbitrary user constraints.
+
+\newpage
+\section{Experiment}
+We assigned separate synthetic source groups before expanding widths.
+Eight training sources cover addition and subtraction of products at
+widths 2--5. Test sources use the mux family at widths 2, 3, 5 and 6.
+Width 4 was used during tool development and excluded. Both generators
+were written for this study. They share structure and are not
+independent samples from a design population.
+
+A 35,136-parameter byte model predicts the next token from a 32-byte
+window. After 200 minibatches of 128 predictions, we train for 30
+updates on action digits. Each training input receives a demonstration
+of action 1 and a second label. This label repeats the demonstration,
+selects the last action surviving counterexample filtering, or selects
+the largest verified area saving. The combined and area conditions
+produce identical labels because the measurement table already excludes
+failed proofs. Only witness presence is used. We did not test learning
+from witness values. Three initialization seeds share the data.
+Weights are rounded to signed eight-bit integers with one scale per
+tensor and expanded for inference.
+
+\begin{center}
+\begin{tabular}{r|rr|rr|r}
+ & \multicolumn{2}{c|}{Cell area ($\mu$m$^2$)}
+ & \multicolumn{2}{c|}{Slack (ns)} & \\
+Bits & Original & Selected & Original & Selected & Gain \\\hline
+2 & 9.044 & 6.916 & 1.686 & 1.643 & 23.53\%\\
+3 & 26.600 & 17.290 & 1.575 & 1.558 & 35.00\%\\
+5 & 104.272 & 57.456 & 1.403 & 1.371 & 44.90\%\\
+6 & 159.600 & 85.652 & 1.334 & 1.285 & 46.33\%
+\end{tabular}
+\end{center}
+Yosys 0.33 and ABC map both sides to Nangate45 typical cells.
+OpenROAD v2.0-17598 uses a virtual 2 ns clock, 0.1 ns input and
+output delays, 0.05 ns transition and 5 fF load. Slack decreased in all
+four cases. No physical routing, wire parasitics or hardware measurements
+enter the table. SAT rejected eight of twelve proposals. All four
+remaining proposals passed EQY and exhaustive simulation.
+
+\section{Coverage}
+All 40 original RTL-OPT inputs \cite{rtl} and 86 Verilog files from
+the Yosys simple tests \cite{yosys} were rejected at the grammar check.
+Each collection therefore has zero realized savings. No external PPA
+measurement was made. Equal weighting across all 130 inputs gives
+$4(0.3744)/130=1.15\%$ realized gain for the fixed rule and supervised
+policy. This mixture depends directly on the artificial test fraction.
+The four synthetic observations do not support a statistical claim of
+transfer. Expanding supported syntax and independent coverage is more
+urgent than optimizing a reward.
+
+\newpage
+\section{First attempts and search}
+All policies use a common lookup table of independently checked
+candidate outcomes. Search takes the best verified result among the
+first two distinct proposals. The frozen general and coding variants
+of Qwen2.5-1.5B-Instruct (Q4\_K\_M) use greedy digit selection in
+llama.cpp b5046 and see the prior witness or gate metrics on retry.
+The agent is limited to choosing from three options. The budget
+matches verification slots, without matching inference FLOPs.
+The table gives unweighted mean area savings in percent on the four
+scored muxes. Standard synthesis defines zero.
+
+\begin{center}
+\begin{tabular}{lrr}
+Policy & First & Best of two\\ \hline
+Standard synthesis & 0.00 & 0.00\\
+Fixed factorization & 37.44 & 37.44\\
+Frozen base (mean of three seeds) & 12.48 & 37.44\\
+Supervised demonstrations & 37.44 & 37.44\\
+Counterexample filter & 37.44 & 37.44\\
+Verified area or combined labels & 37.44 & 37.44\\
+General instruction agent & 0.00 & 0.00\\
+Coding instruction agent & 0.00 & 37.44
+\end{tabular}
+\end{center}
+Only one base seed ranked the valid action first. All supervised arms
+did so for all seeds. The ceiling prevents attributing any gain to
+feedback. We did not pursue reinforcement learning.
+
+\section{Resources and reproducibility}
+Ranker pretraining reached 33,866--41,115 byte predictions/s with
+37 MiB process peak RSS. Training and replay used 2.94 CPU seconds.
+The train and test verification tables cost 41.37 and 17.76 child CPU
+seconds. The two external agents used 609.70 CPU seconds combined.
+A separate 137,856-parameter causal decoder reached 8,048 targets/s
+with 305 MiB peak RSS. Both pilots recovered exactly. No GPU was used.
+At $6ND$ operations, $N=1.012\times10^9$ parameters and
+$D=2\times10^{10}$ tokens imply about $1.21\times10^{20}$ operations.
+At assumed sustained 50--200 TFLOP/s this requires 169--675 accelerator
+hours. We counted the large shape only. The source bundle contains
+the pilot checkpoints, recipes and per-design outcomes.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{veri} Y. Wang et al. VeriReason: Reinforcement Learning with
+Testbench Feedback for Reasoning-Enhanced Verilog Generation.
+arXiv:2505.11849, 2025.
+\bibitem{chip} Z. Chen et al. ChipSeek-R1: Generating Human-Surpassing
+RTL with LLM via Hierarchical Reward-Driven Reinforcement Learning.
+arXiv:2507.04736, 2025.
+\bibitem{alpha} P. Zhou et al. Alpha-RTL: Test-Time Training for RTL
+Hardware Optimization. arXiv:2606.05253, 2026.
+\bibitem{rtl} RTL-OPT: A Benchmark for RTL Code Optimization.
+\texttt{github.com/hkust-zhiyao/RTL-OPT}, commit 25e4bbe.
+\bibitem{yosys} YosysHQ. Yosys simple tests,
+\texttt{github.com/YosysHQ/yosys}, tag yosys-0.33.
+\end{thebibliography}
+\endgroup
+\end{document}

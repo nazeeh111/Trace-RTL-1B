@@ -1,0 +1,17 @@
+# Model card • research pilots only
+
+No billion-parameter weights exist in this release. Two unrelated CPU experiments start from random parameters. Neither adapts an external model.
+
+## Optimizer
+
+The exported NumPy ranker has 35,136 parameters. Byte IDs are unsigned 0–255, left padded with 0 (absent in the grammar), truncated to the last 32. Eight-dimensional embeddings feed a 64-unit tanh hidden layer and 256 logits. ASCII 49–51 index the actions. The supervised targets always favor the first slot. The width often falls outside the window. This is an intentionally weak test of whether further feedback can add value after a perfect demonstration. A fixed rule ties the learned result.
+
+Weights named by seed contain step-100 SGD state (no momentum, batch RNG indexed by step), base next-byte weights, final combined-label weights and signed INT8 exports for each arm. The default CLI uses seed 11 combined. Quantization compresses storage and expands into float32 for scoring. The three fixed actions and accepted grammar are defined in flow.py. Search never incorporates user RTL into the model.
+
+## Separate decoder smoke test
+
+The two-block 137,856-parameter decoder trains on the same eight original arithmetic records. It has four heads, width 64, a 96-position learned table and a byte vocabulary. No decoder result contributes to optimizer gains. The step-20 checkpoint includes AdamW state. The step-40 pilot state is unquantized. Running scale.py also generates and reloads a dynamically quantized TorchScript file locally. Its debug records can include local paths so it is excluded from distribution. Agreement is measured on training prefixes only. The large configuration uses PyTorch meta tensors solely to count parameters.
+
+## Intended use and limitations
+
+Use the optimizer on standalone teaching fixtures with the explicit contract in README. Treat all files from outside the grammar as unsupported. No four-state, sequential, PVT, routed, hold, system integration, safety-critical or production signoff claim. The experiments cannot establish transfer to real projects. No public benchmark enters training. The test sources are synthetic and share generator code with training. External model training contamination is unknown.
