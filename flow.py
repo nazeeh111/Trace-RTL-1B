@@ -41,10 +41,10 @@ def setup(d):
         if digest(b)!=h: raise ValueError("LEF mismatch")
         (d/(f+".lef")).write_bytes(b)
 
-def measure(d,name,top='top'):
+def measure(d,name,top='top',*,mapping='abc -liberty cells.lib'):
+    steps=f'synth -top {top} -noabc\n{mapping}' if mapping else f'hierarchy -top {top}'
     s=run(d,name,['yosys','-s',name+'.ys'],f"""read_verilog {name}.v
-synth -top {top} -noabc
-abc -liberty cells.lib
+{steps}
 clean
 read_liberty -lib -ignore_miss_func cells.lib
 check -assert
@@ -66,7 +66,7 @@ check_setup -verbose
 report_checks -path_delay max -digits 6
 report_worst_slack -max -digits 6
 """)
-    if 'Warning' in t or 'Error' in t or 'slack (MET)' not in t or 'Area for cell type' in s:
+    if 'warning' in t.lower() or 'error' in t.lower() or 'slack (MET)' not in t or 'Area for cell type' in s:
         raise ValueError('incomplete mapping or timing')
     slack=float(re.findall(r'worst slack(?: max)?\s+(-?[\d.]+)',t)[-1])
     if not (0<area<math.inf and 0<=slack<=2):

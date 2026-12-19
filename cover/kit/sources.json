@@ -1,0 +1,52 @@
+{
+  "Hazard3": {
+    "origin": "Wren6991/Hazard3",
+    "commit": "8af992930f71a69b0e06c38734c1094f41a05ca0",
+    "license": "Apache-2.0",
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "hdl/arith/hazard3_alu.v": "41ce9cc63b0e70841656b62b4179103d29cc4e91d5507e80e7d69b4d43e6177f",
+      "hdl/arith/hazard3_branchcmp.v": "8bd4a431d0d1d4fabb4ab7c7b7a85c05698477e083412abb0d45e2f36bf2411b",
+      "hdl/arith/hazard3_onehot_encode.v": "be599236007909aa47da934129af2ce0cc27fd195f2f4dbbb0eb3a2e31c752d6",
+      "hdl/arith/hazard3_onehot_priority.v": "355d6516cb8da6b4da69d227a0d609121fb0dfc6d04582c00d7b4286108f1084",
+      "hdl/arith/hazard3_priority_encode.v": "40e97539f9b74111d5169d80417e1f286d3f088fb668513fdc7e03ae09a30fc7",
+      "hdl/arith/hazard3_shift_barrel.v": "60e9275389fe4f9e5df333bd7d3744a7161a9023ccacef106122e0e2e8f65a14",
+      "hdl/hazard3_config.vh": "97fe2ce66d7575c0e298946a046a2a38417dccbbbff438689fde08253c0ec593",
+      "hdl/hazard3_config_inst.vh": "2a828e076587b4358b4ffd9b6741a01fb4ffd4729b0708e5b523e3b66146b3d4",
+      "hdl/hazard3_ops.vh": "d08330fcecc9c4a3bc398206f87a9dccafa4340253811f7163a384133263222f",
+      "hdl/hazard3_width_const.vh": "f5e473a0fa29b880736b395b5f5b3985ff435a80dddeeb4c07976996f57b73a4"
+    }
+  },
+  "tinyriscv": {
+    "origin": "liangkangnan/tinyriscv",
+    "commit": "7cb8c8aa0676a27bacb574a80ac20a3c4508c939",
+    "license": "Apache-2.0",
+    "files": {
+      "LICENSE": "18b47f3a0cd1c80d666c68ebb3bd7dc2d292daa7d53c1feb414416d8c7be74ec",
+      "rtl/core/ctrl.v": "b251436e1370db58640ec7f1364c488d95db3405c5a6d0cabe90f6aadea071ca",
+      "rtl/core/defines.v": "bec91dc8796ef2d7475fb813a426b6c71efe3c2caeb8fdc9905a1a9101994266",
+      "rtl/core/ex.v": "5f1590f10eed88b47ad398be8893d8405264f759007c6f3ee5d6564b9e6772b6",
+      "rtl/core/id.v": "0dfb4fa2d37431c51e559e67fefd667104966263c878459b95f6fbc27df93dad"
+    }
+  },
+  "serv": {
+    "origin": "olofk/serv",
+    "commit": "f200eb2ed7b69ac1c6b8eddd47654522aeee5ce8",
+    "license": "ISC",
+    "files": {
+      "LICENSE": "d9a1bd691f04280a8369a4aa69b6be20c0e2ee6d164a17ad8a8ef49da8ea0ea9",
+      "rtl/serv_rf_if.v": "63fd0d2ec2f89201b20690c467ebbcae964a85b4570254a95154f832cf0dcb2e"
+    }
+  },
+  "or1200": {
+    "origin": "openrisc/or1200",
+    "commit": "83ac6b42d73f00daa88a996a1f6738d5a639a105",
+    "license": "LGPL-2.1-or-later with header notice",
+    "files": {
+      "rtl/verilog/or1200_defines.v": "60da0bb6a5117dcbc4480f449aaec0544be883ea3d668f70decaffad77472172",
+      "rtl/verilog/or1200_mem2reg.v": "b6375ac18f33d43c7f2bcbb56b77c173b7a641af347b1ba8c9c665ff76c6c479",
+      "rtl/verilog/or1200_reg2mem.v": "681885b1903f1bae38f43e42a56d62bc4b75eabc19acbbcae3f11a9a6cfc1205",
+      "rtl/verilog/timescale.v": "2d9c43f0ce8d1d088ecde127ddbef39445b57a2b514ea3736de13a3d32619c1f"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_arith
+Import def constraint for this timestep: \in_right_nleft
+Import def constraint for this timestep: \in_rotate
+Import def constraint for this timestep: \in_shamt
+Import def constraint for this timestep: \in_din
+Imported 0 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_arith
+Import show expression: \in_din
+Import show expression: \in_right_nleft
+Import show expression: \in_rotate
+Import show expression: \in_shamt
+Import show expression: \trigger
+
+Solving problem with 84 variables and 48 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+

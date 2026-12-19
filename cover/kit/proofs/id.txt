@@ -1,0 +1,36 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_ex_jump_flag_i
+Import def constraint for this timestep: \in_rst
+Import def constraint for this timestep: \in_reg2_rdata_i
+Import def constraint for this timestep: \in_csr_rdata_i
+Import def constraint for this timestep: \in_inst_addr_i
+Import def constraint for this timestep: \in_reg1_rdata_i
+Import def constraint for this timestep: \in_inst_i
+Imported 132 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_csr_rdata_i
+Import show expression: \in_ex_jump_flag_i
+Import show expression: \in_inst_addr_i
+Import show expression: \in_inst_i
+Import show expression: \in_reg1_rdata_i
+Import show expression: \in_reg2_rdata_i
+Import show expression: \in_rst
+Import show expression: \trigger
+
+Solving problem with 39812 variables and 109548 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+

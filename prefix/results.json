@@ -1,0 +1,542 @@
+{
+  "summary": {
+    "default": {
+      "mean_pct": 0.0,
+      "wins": 0,
+      "misses": 6
+    },
+    "depth": {
+      "mean_pct": 0.8271,
+      "wins": 1,
+      "misses": 0
+    },
+    "neural": {
+      "mean_pct": 2.2755,
+      "wins": 4,
+      "misses": 0
+    },
+    "linear": {
+      "mean_pct": 1.7523,
+      "wins": 3,
+      "misses": 0
+    },
+    "random": {
+      "mean_pct": 0.4486,
+      "wins": 1,
+      "misses": 0
+    },
+    "ripple": {
+      "mean_pct": 0.8271,
+      "wins": 1,
+      "misses": 6
+    },
+    "skip2": {
+      "mean_pct": 0.8271,
+      "wins": 1,
+      "misses": 6
+    },
+    "skip4": {
+      "mean_pct": 0.3925,
+      "wins": 1,
+      "misses": 0
+    },
+    "skip8": {
+      "mean_pct": 0.7407,
+      "wins": 2,
+      "misses": 0
+    },
+    "ks": {
+      "mean_pct": 2.577,
+      "wins": 5,
+      "misses": 3
+    },
+    "brent": {
+      "mean_pct": 2.057,
+      "wins": 7,
+      "misses": 6
+    },
+    "skip3": {
+      "mean_pct": 0.1752,
+      "wins": 1,
+      "misses": 0
+    },
+    "seed0": {
+      "mean_pct": 2.2755,
+      "wins": 4,
+      "misses": 1
+    },
+    "seed1": {
+      "mean_pct": 2.2755,
+      "wins": 4,
+      "misses": 0
+    },
+    "seed2": {
+      "mean_pct": 2.2755,
+      "wins": 4,
+      "misses": 0
+    },
+    "seed3": {
+      "mean_pct": 2.2755,
+      "wins": 4,
+      "misses": 0
+    },
+    "seed4": {
+      "mean_pct": 1.6946,
+      "wins": 3,
+      "misses": 0
+    }
+  },
+  "recheck": {
+    "wall": 17.60878227901412,
+    "cpu": 15.000768,
+    "replayed": 4
+  },
+  "designs": [
+    {
+      "n": 16,
+      "op": "add",
+      "default": 88.312,
+      "slack": 1.201112,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 8.1325,
+        "linear": 5.7229,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 7.2289,
+        "ks": 8.1325,
+        "brent": 5.4217,
+        "skip3": 0.0,
+        "seed0": 8.1325,
+        "seed1": 8.1325,
+        "seed2": 8.1325,
+        "seed3": 8.1325,
+        "seed4": 0.0
+      },
+      "area": 81.13,
+      "neural_slack": 1.183733,
+      "sat": true,
+      "replay": {
+        "eqy": true,
+        "gold": {
+          "area": 88.312,
+          "slack_ns": 1.201112
+        },
+        "gate": {
+          "area": 81.13,
+          "slack_ns": 1.183733
+        }
+      }
+    },
+    {
+      "n": 24,
+      "op": "add",
+      "default": 132.468,
+      "slack": 0.904593,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 4.0161,
+        "linear": 7.2289,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 0.0,
+        "ks": 4.0161,
+        "brent": 2.8112,
+        "skip3": 0.0,
+        "seed0": 4.0161,
+        "seed1": 4.0161,
+        "seed2": 4.0161,
+        "seed3": 4.0161,
+        "seed4": 4.0161
+      },
+      "area": 127.148,
+      "neural_slack": 0.931937,
+      "sat": true,
+      "replay": {
+        "eqy": true,
+        "gold": {
+          "area": 132.468,
+          "slack_ns": 0.904593
+        },
+        "gate": {
+          "area": 127.148,
+          "slack_ns": 0.931937
+        }
+      }
+    },
+    {
+      "n": 32,
+      "op": "add",
+      "default": 179.284,
+      "slack": 0.618211,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 0.0,
+        "linear": 0.0,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 0.0,
+        "ks": 7.27,
+        "brent": 2.6706,
+        "skip3": 0.0,
+        "seed0": 0.0,
+        "seed1": 0.0,
+        "seed2": 0.0,
+        "seed3": 0.0,
+        "seed4": 0.0
+      },
+      "area": 189.126,
+      "neural_slack": 0.647337,
+      "sat": true,
+      "replay": {}
+    },
+    {
+      "n": 40,
+      "op": "add",
+      "default": 225.036,
+      "slack": 0.331829,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 0.0,
+        "linear": 0.0,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 0.0,
+        "ks": 0.0,
+        "brent": 2.1277,
+        "skip3": 0.0,
+        "seed0": 0.0,
+        "seed1": 0.0,
+        "seed2": 0.0,
+        "seed3": 0.0,
+        "seed4": 0.0
+      },
+      "area": 238.07,
+      "neural_slack": 0.360939,
+      "sat": true,
+      "replay": {}
+    },
+    {
+      "n": 48,
+      "op": "add",
+      "default": 270.256,
+      "slack": 0.045448,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 0.0,
+        "linear": 0.0,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 0.0,
+        "ks": 0.0,
+        "brent": 1.5748,
+        "skip3": 0.0,
+        "seed0": 0.0,
+        "seed1": 0.0,
+        "seed2": 0.0,
+        "seed3": 0.0,
+        "seed4": 0.0
+      },
+      "area": 295.526,
+      "neural_slack": 0.184197,
+      "sat": true,
+      "replay": {}
+    },
+    {
+      "n": 56,
+      "op": "add",
+      "default": 315.476,
+      "slack": -0.240934,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 0.0,
+        "linear": 0.0,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 0.0,
+        "ks": 0.0,
+        "brent": 0.0,
+        "skip3": 0.0,
+        "seed0": 0.0,
+        "seed1": 0.0,
+        "seed2": 0.0,
+        "seed3": 0.0,
+        "seed4": 0.0
+      },
+      "area": 333.564,
+      "neural_slack": 0.081704,
+      "sat": true,
+      "replay": {}
+    },
+    {
+      "n": 64,
+      "op": "add",
+      "default": 362.292,
+      "slack": -0.527315,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 0.0,
+        "linear": 0.0,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 0.0,
+        "ks": 0.0,
+        "brent": 0.0,
+        "skip3": 0.0,
+        "seed0": 0.0,
+        "seed1": 0.0,
+        "seed2": 0.0,
+        "seed3": 0.0,
+        "seed4": 0.0
+      },
+      "area": 414.162,
+      "neural_slack": 0.170471,
+      "sat": true,
+      "replay": {}
+    },
+    {
+      "n": 72,
+      "op": "add",
+      "default": 455.658,
+      "slack": -0.026084,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 0.0,
+        "linear": 0.0,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 0.0,
+        "ks": 0.0,
+        "brent": 0.0,
+        "skip3": 0.0,
+        "seed0": 0.0,
+        "seed1": 0.0,
+        "seed2": 0.0,
+        "seed3": 0.0,
+        "seed4": 0.0
+      },
+      "area": 475.608,
+      "neural_slack": 0.146395,
+      "sat": true,
+      "replay": {}
+    },
+    {
+      "n": 32,
+      "op": "sub",
+      "default": 200.298,
+      "slack": 0.525281,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 0.0,
+        "linear": 0.0,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 0.0,
+        "ks": 0.0,
+        "brent": 0.0,
+        "skip3": 0.0,
+        "seed0": 0.0,
+        "seed1": 0.0,
+        "seed2": 0.0,
+        "seed3": 0.0,
+        "seed4": 0.0
+      },
+      "area": 200.298,
+      "neural_slack": 0.667659,
+      "sat": true,
+      "replay": {}
+    },
+    {
+      "n": 64,
+      "op": "sub",
+      "default": 409.374,
+      "slack": -0.703434,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 0.0,
+        "linear": 0.0,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 0.0,
+        "ks": 0.0,
+        "brent": 0.0,
+        "skip3": 0.0,
+        "seed0": 0.0,
+        "seed1": 0.0,
+        "seed2": 0.0,
+        "seed3": 0.0,
+        "seed4": 0.0
+      },
+      "area": 448.21,
+      "neural_slack": 0.371148,
+      "sat": true,
+      "replay": {}
+    },
+    {
+      "n": 32,
+      "op": "cin",
+      "default": 183.274,
+      "slack": 0.610632,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 8.1277,
+        "linear": 0.0,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 0.0,
+        "ks": 5.0798,
+        "brent": 2.6125,
+        "skip3": 0.0,
+        "seed0": 8.1277,
+        "seed1": 8.1277,
+        "seed2": 8.1277,
+        "seed3": 8.1277,
+        "seed4": 8.1277
+      },
+      "area": 168.378,
+      "neural_slack": 0.596098,
+      "sat": true,
+      "replay": {
+        "eqy": true,
+        "gold": {
+          "area": 183.274,
+          "slack_ns": 0.610632
+        },
+        "gate": {
+          "area": 168.378,
+          "slack_ns": 0.596098
+        }
+      }
+    },
+    {
+      "n": 64,
+      "op": "cin",
+      "default": 366.282,
+      "slack": -0.534894,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 0.0,
+        "linear": 0.0,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 0.0,
+        "ks": 0.0,
+        "brent": 0.0,
+        "skip3": 0.0,
+        "seed0": 0.0,
+        "seed1": 0.0,
+        "seed2": 0.0,
+        "seed3": 0.0,
+        "seed4": 0.0
+      },
+      "area": 424.27,
+      "neural_slack": 0.281382,
+      "sat": true,
+      "replay": {}
+    },
+    {
+      "n": 32,
+      "op": "addsub",
+      "default": 271.054,
+      "slack": 0.506881,
+      "delta": {
+        "default": 0.0,
+        "depth": 11.58,
+        "neural": 11.58,
+        "linear": 11.58,
+        "random": 6.2807,
+        "ripple": 11.58,
+        "skip2": 11.58,
+        "skip4": 5.4956,
+        "skip8": 3.1403,
+        "ks": 11.58,
+        "brent": 11.58,
+        "skip3": 2.4534,
+        "seed0": 11.58,
+        "seed1": 11.58,
+        "seed2": 11.58,
+        "seed3": 11.58,
+        "seed4": 11.58
+      },
+      "area": 239.666,
+      "neural_slack": 0.557465,
+      "sat": true,
+      "replay": {
+        "eqy": true,
+        "gold": {
+          "area": 271.054,
+          "slack_ns": 0.506881
+        },
+        "gate": {
+          "area": 239.666,
+          "slack_ns": 0.557465
+        }
+      }
+    },
+    {
+      "n": 64,
+      "op": "addsub",
+      "default": 569.24,
+      "slack": -0.652757,
+      "delta": {
+        "default": 0.0,
+        "depth": 0.0,
+        "neural": 0.0,
+        "linear": 0.0,
+        "random": 0.0,
+        "ripple": 0.0,
+        "skip2": 0.0,
+        "skip4": 0.0,
+        "skip8": 0.0,
+        "ks": 0.0,
+        "brent": 0.0,
+        "skip3": 0.0,
+        "seed0": 0.0,
+        "seed1": 0.0,
+        "seed2": 0.0,
+        "seed3": 0.0,
+        "seed4": 0.0
+      },
+      "area": 533.064,
+      "neural_slack": 0.401051,
+      "sat": true,
+      "replay": {}
+    }
+  ]
+}

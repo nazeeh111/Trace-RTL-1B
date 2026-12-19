@@ -1,0 +1,68 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_i_mem_rd
+Import def constraint for this timestep: \in_i_rd_mem_en
+Import def constraint for this timestep: \in_i_csr_rd
+Import def constraint for this timestep: \in_i_rd_csr_en
+Import def constraint for this timestep: \in_i_rd_wen
+Import def constraint for this timestep: \in_i_alu_rd
+Import def constraint for this timestep: \in_i_rd_alu_en
+Import def constraint for this timestep: \in_i_ctrl_rd
+Import def constraint for this timestep: \in_i_cnt_en
+Import def constraint for this timestep: \in_i_csr
+Import def constraint for this timestep: \in_i_csr_en
+Import def constraint for this timestep: \in_i_trap
+Import def constraint for this timestep: \in_i_mret
+Import def constraint for this timestep: \in_i_rdata0
+Import def constraint for this timestep: \in_i_rdata1
+Import def constraint for this timestep: \in_i_bufreg_q
+Import def constraint for this timestep: \in_i_bad_pc
+Import def constraint for this timestep: \in_i_mepc
+Import def constraint for this timestep: \in_i_mtval_pc
+Import def constraint for this timestep: \in_i_csr_addr
+Import def constraint for this timestep: \in_i_rs2_raddr
+Import def constraint for this timestep: \in_i_rs1_raddr
+Import def constraint for this timestep: \in_i_rd_waddr
+Imported 0 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_i_alu_rd
+Import show expression: \in_i_bad_pc
+Import show expression: \in_i_bufreg_q
+Import show expression: \in_i_cnt_en
+Import show expression: \in_i_csr
+Import show expression: \in_i_csr_addr
+Import show expression: \in_i_csr_en
+Import show expression: \in_i_csr_rd
+Import show expression: \in_i_ctrl_rd
+Import show expression: \in_i_mem_rd
+Import show expression: \in_i_mepc
+Import show expression: \in_i_mret
+Import show expression: \in_i_mtval_pc
+Import show expression: \in_i_rd_alu_en
+Import show expression: \in_i_rd_csr_en
+Import show expression: \in_i_rd_mem_en
+Import show expression: \in_i_rd_waddr
+Import show expression: \in_i_rd_wen
+Import show expression: \in_i_rdata0
+Import show expression: \in_i_rdata1
+Import show expression: \in_i_rs1_raddr
+Import show expression: \in_i_rs2_raddr
+Import show expression: \in_i_trap
+Import show expression: \trigger
+
+Solving problem with 78 variables and 48 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+
