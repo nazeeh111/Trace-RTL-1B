@@ -10,6 +10,7 @@ import torch
 
 MODELS={'q35':'aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223',
         'q25':'cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046'}
+MODELS['editor']=MODELS['q35']
 VERSION='13524'
 def sha(x):return hashlib.sha256(x).hexdigest()
 
@@ -50,7 +51,7 @@ class Agent:
         self.diverse=diverse
         self.model=model;self.seed=seed
         self.bin=Path(directory).resolve()/('llama-b'+VERSION)
-        self.gguf=Path(directory).resolve()/(model+'.gguf')
+        self.gguf=Path(directory).resolve()/(('q35' if model=='editor' else model)+'.gguf')
         with self.gguf.open('rb') as f:
             if hashlib.file_digest(f,'sha256').hexdigest()!=MODELS[model]:raise ValueError('model hash')
         self.env=dict(os.environ,LD_LIBRARY_PATH=str(self.bin)+':'+os.environ.get('LD_LIBRARY_PATH',''))
@@ -59,11 +60,20 @@ class Agent:
         if b'commit f863e4313' not in r.stderr+r.stdout or r.returncode:raise ValueError('runtime version')
 
     def request(self,module,feedback):
-        data=prompt(module,self.model,feedback,self.diverse)
+        free=self.model=='editor'
+        if free:
+            import editor
+            data=editor.prompt(module,feedback)
+        else:data=prompt(module,self.model,feedback,self.diverse)
         seed=self.seed+len(feedback)
         argv=[self.cmd,'-m',str(self.gguf),'-ngl','0','-t','1','-tb','1','-c','1024','-n','60',
               '-no-cnv','--temp','0.18' if not feedback else '0.48','--seed',str(seed),
               '--no-warmup','--no-display-prompt','--simple-io','--color','off','--grammar',grammar(feedback,self.diverse),'-p',data]
+        if free:
+            # Discard the grammar, keeping seeds, hardware and budget fixed.
+            argv[argv.index('-n')+1]='96'
+            pos=argv.index('--grammar')
+            del argv[pos:pos+2]
         t=cpu();w=time.monotonic()
         r=subprocess.run(argv,stdout=subprocess.PIPE,stderr=subprocess.PIPE,env=self.env,timeout=660)
         if r.returncode:raise ValueError('model runtime')
@@ -72,7 +82,12 @@ class Agent:
         def field(pattern):
             match=re.search(pattern,perf)
             return int(match[1]) if match else None
-        return dict(program=text,prompt=sha(data.encode()),seed=seed,prefill=field(r'prompt eval time.*?/\s*(\d+) tokens'),
+        receipt={}
+        if free:
+            receipt['completion_sha']=sha(text.encode())
+            try:text=editor.parse(text)
+            except ValueError:text=''
+        return dict(**receipt,program=text,prompt=sha(data.encode()),seed=seed,prefill=field(r'prompt eval time.*?/\s*(\d+) tokens'),
                     generated=field(r'\s+eval time\s+=.*?/\s*(\d+) runs'),cpu=round(cpu()-t,5),wall=round(time.monotonic()-w,5),
                     maxrss_kib=resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
 

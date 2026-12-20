@@ -178,3 +178,46 @@ After the prerequisites above, the following targets in [extension.sh](extension
 | Reversible coordinates | `basis-data`, `basis`, `map-basis` following `order` |
 
 The stages can be long. A released checkpoint with `preview` in its name used a smaller training subset. The development diagnostics cannot authorize a rewrite. The exact certificates from the sharing study cover the specified acyclic price problem only. They give no lower bound on Liberty cell area.
+
+## Does a successful decode need the experts?
+
+The [cross-scale policy](relation/arbitrate.py) learns from problems encountered along a width-four search. The training inputs include the action distributions of a compact Transformer, the wider scratch Transformer and the conditional model, along with distances from a partial Boolean decoder to the required truth table. The target is the set of legal first steps leading to a shortest low-XOR-cost completion within the teacher's horizon. For a state with no such witness at depth two, the likelihood credits both a three-step completion and a longer one. This avoids assigning a false negative label to unresolved actions.
+
+We [collected states](results/stage4/data/visit.json) from the frozen compact policy. We kept 41,072 training states after subsampling unresolved cases and upweighted the latter in the distance loss. A [correction network](results/stage4/training/arbiter-full-191.json) conditioned on the three distributions improves the chance of finishing a program. The causal control replaces the specialist distribution with the unchanged wide model's distribution while keeping the trained correction fixed.
+
+Here is the [paired area experiment](results/stage4/transfer/isolated-early.json) on 512 synthetic windows from 108 parent seeds. The denominator is 3,613.078 µm² of isolated mapped logic. The score credits only a strict reduction for a fully checked solution with timing met on both implementations. All other windows retain their original area. The time column measures the program search on CPU before mapping. These are exploratory, repeatedly consulted transfer problems. They cannot establish generalization to new CPUs.
+
+| Controller | Solved | Smaller and on time | Saved area | Search CPU seconds |
+|---|---:|---:|---:|---:|
+| Symbolic contraction | 114 | 16 | 0.493% | 2.06 |
+| Unchanged wide | 389 | 35 | 1.185% | 26.65 |
+| Conditional 1B | 385 | 35 | 1.156% | 70.09 |
+| Compact | 422 | 41 | 1.200% | 15.56 |
+| Compact with two-step search | 446 | 45 | 1.340% | 25.91 |
+| Conditional 1B with up to three-step search | 424 | 38 | 1.325% | 94.00 |
+| Learned combination, seed 191 | 450 | 42 | 1.414% | 101.08 |
+| Same head with experts disabled | 453 | 44 | 1.524% | 52.11 |
+
+The learned combination gained 0.074 percentage points over [compact two-step search](results/stage4/transfer/endgame-play.json), with a paired 95% parent bootstrap interval of −0.147 to +0.326 points. Disabling expert computation gained 0.110 points over the learned combination, with an interval of +0.007 to +0.237 points. The experts helped on two parents and hurt on six. We used 10,000 resamples with seed 416. Intervals are descriptive and unadjusted for multiple comparisons. The [2,093 distinct graphs](results/stage4/logs/mixed7.txt) took 51.07 CPU seconds to map and check, 94.99 CPU seconds including reconstruction and analysis. This comparison does not justify reinforcement learning or larger independent experts.
+
+### Reconstruct the paired comparison
+
+Start with the expanded 1,200-parent reconstruction described in this document. Set `d` to its `train` subdirectory (containing `relation1200.sqlite` and `charge1200.sqlite`) and `LIB` to the pinned technology file. Use a fresh output directory and retain the same database filenames. The following commands work from the project root with the sparse shards installed.
+
+```sh
+r=forge/relation
+w=forge/weights
+python3 "$r/visit.py" "$d/relation1200.sqlite" "$w/c-coverage-222.safetensors" "$d/visit.sqlite"
+python3 "$r/visit_cache.py" "$d/visit.sqlite" "$w/wide-scratch-327.safetensors" "$d/repair.sqlite"
+python3 "$r/ensemble_cache.py" "$d/repair.sqlite" "$d/ensemble.sqlite"
+python3 "$r/train_arbiter.py" "$d/repair.sqlite" "$d/ensemble.sqlite" "$d/heads" --seeds 191 --methods full
+python3 "$r/arbiter_play.py" "$d/relation1200.sqlite" "$d/heads" "$d/coupled" --seeds 191 --methods full
+python3 "$r/endgame_play.py" "$d/relation1200.sqlite" "$d/heads" "$d/look" \
+  --arm pure contract unchanged standard 10 --arm exact-three contract unchanged standard 13 \
+  --arm compact-two c-coverage-222 unchanged standard 12 --arm compact-three c-coverage-222 unchanged standard 13 \
+  --arm large switch-1b unchanged standard 10 --arm large-three switch-1b unchanged standard 13
+python3 "$r/isolated.py" "$d/relation1200.sqlite" "$d/charge1200.sqlite" "$d/measured" \
+  "$d/coupled" "$d/look" --compare compact sparse compact-two full-191-off
+```
+
+The commands include extra interventions on the same examples. The early report includes the first five completed policies from the combination study and six lookahead controls. Identical graphs are mapped once. Additional policies can change batch boundaries and total elapsed time.

@@ -1,0 +1,608 @@
+{
+  "identity": {
+    "data": "ad150149203f3adf35ff25d0395cbb66281b326407363ef05fcb0491fd08928a",
+    "features": "30c9ca778f2a6250fe5969f89624e03770bbae9a6642a714f507838e2517ffc9",
+    "fold": "dev",
+    "limit": 96,
+    "mapper": "b5d1396e3a5d19bf47301f4dfc94dd82019d5b2fdd58c22607060fa6890e162e",
+    "script": "db0b991ea668cab24631111e3865439554123d58816e26978cb0c856aad3abaf",
+    "step": 8,
+    "weights": {
+      "cold": "9c77be254874cf646588f2aaf1c60ebbc8705442c6f57af1ce766a06c24fe772",
+      "imitation-139": "6415fa360274b5ad9fce5abd452de5576593375198b902e7bf11f8c3753feaed",
+      "physical-139": "a6a0e9cd6157f064b6af15b350747511e0b58813167ce94950b6b78bbf9952a6",
+      "structure-139": "d005539f6cb57db87fb6d7cdf8ebdd2faf8b60f3a331fa1bd9b040ae3e567650"
+    }
+  },
+  "peak_kib": 258476,
+  "results": {
+    "cold-first": {
+      "absent": 0,
+      "contrasts": {
+        "greedy-first": {
+          "delta": -0.0014027033919918363,
+          "interval": [
+            -0.016681773330558928,
+            0.013390134109335329
+          ]
+        },
+        "imitation-139-first": {
+          "delta": 0.005865850548329512,
+          "interval": [
+            -0.009845728263917877,
+            0.02068738554591057
+          ]
+        },
+        "physical-139-first": {
+          "delta": -0.0010201479214486083,
+          "interval": [
+            -0.014866820532877426,
+            0.01207591824153012
+          ]
+        },
+        "structure-139-first": {
+          "delta": -0.002677888293802596,
+          "interval": [
+            -0.018155205869826378,
+            0.01150213698045647
+          ]
+        }
+      },
+      "gain": 0.024738587095128804,
+      "larger": 57,
+      "mean": 0.020265110108130983,
+      "raw_savings": -297.9200000000001,
+      "saved": 51.60400000000001,
+      "trials": 96,
+      "untimed": 0,
+      "wins": 19
+    },
+    "cold-search": {
+      "absent": 0,
+      "contrasts": {
+        "greedy-search": {
+          "delta": -0.009181331293037496,
+          "interval": [
+            -0.025442556461365756,
+            0.006795528242258908
+          ]
+        },
+        "imitation-139-search": {
+          "delta": -0.01517470033154807,
+          "interval": [
+            -0.03032265451249556,
+            -0.0015934787313769028
+          ]
+        },
+        "physical-139-search": {
+          "delta": -0.02129558786023973,
+          "interval": [
+            -0.03753567400191602,
+            -0.004346612634693667
+          ]
+        },
+        "structure-139-search": {
+          "delta": -0.02473858709512879,
+          "interval": [
+            -0.03956544578911101,
+            -0.010210451680927822
+          ]
+        }
+      },
+      "gain": 0.03914817648559042,
+      "larger": 37,
+      "mean": 0.03314602430234918,
+      "raw_savings": -82.19399999999997,
+      "saved": 81.66200000000002,
+      "trials": 253,
+      "untimed": 0,
+      "wins": 30
+    },
+    "greedy-first": {
+      "absent": 0,
+      "contrasts": {
+        "greedy-first": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "imitation-139-first": {
+          "delta": 0.007268553940321348,
+          "interval": [
+            -0.00115075470316796,
+            0.016311546929860476
+          ]
+        },
+        "physical-139-first": {
+          "delta": 0.0003825554705432279,
+          "interval": [
+            -0.010450822511355989,
+            0.010141773552053307
+          ]
+        },
+        "structure-139-first": {
+          "delta": -0.00127518490181076,
+          "interval": [
+            -0.01193109389554746,
+            0.009246052160177794
+          ]
+        }
+      },
+      "gain": 0.026141290487120637,
+      "larger": 27,
+      "mean": 0.022476751959428953,
+      "raw_savings": -55.86,
+      "saved": 54.53,
+      "trials": 96,
+      "untimed": 0,
+      "wins": 19
+    },
+    "greedy-search": {
+      "absent": 0,
+      "contrasts": {
+        "greedy-search": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "imitation-139-search": {
+          "delta": -0.005993369038510574,
+          "interval": [
+            -0.021203824485596212,
+            0.008074334556908442
+          ]
+        },
+        "physical-139-search": {
+          "delta": -0.012114256567202239,
+          "interval": [
+            -0.026251830394840674,
+            0.0013457652594470173
+          ]
+        },
+        "structure-139-search": {
+          "delta": -0.015557255802091297,
+          "interval": [
+            -0.03122592135554271,
+            -0.0005355534186047952
+          ]
+        }
+      },
+      "gain": 0.04832950777862792,
+      "larger": 15,
+      "mean": 0.04370021162190474,
+      "raw_savings": 68.894,
+      "saved": 100.81400000000002,
+      "trials": 272,
+      "untimed": 0,
+      "wins": 39
+    },
+    "imitation-139-first": {
+      "absent": 0,
+      "contrasts": {
+        "greedy-first": {
+          "delta": -0.007268553940321348,
+          "interval": [
+            -0.016311546929860476,
+            0.0011507547031679613
+          ]
+        },
+        "imitation-139-first": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "physical-139-first": {
+          "delta": -0.00688599846977812,
+          "interval": [
+            -0.017947823569191647,
+            0.0024307294166431856
+          ]
+        },
+        "structure-139-first": {
+          "delta": -0.008543738842132107,
+          "interval": [
+            -0.0156141316278806,
+            -0.0033235013205374945
+          ]
+        }
+      },
+      "gain": 0.018872736546799284,
+      "larger": 19,
+      "mean": 0.014028125492071062,
+      "raw_savings": -47.082,
+      "saved": 39.367999999999995,
+      "trials": 96,
+      "untimed": 0,
+      "wins": 9
+    },
+    "imitation-139-search": {
+      "absent": 0,
+      "contrasts": {
+        "greedy-search": {
+          "delta": 0.005993369038510574,
+          "interval": [
+            -0.008074334556908438,
+            0.021203824485596223
+          ]
+        },
+        "imitation-139-search": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "physical-139-search": {
+          "delta": -0.0061208875286916644,
+          "interval": [
+            -0.01687082764645043,
+            0.003732108947836168
+          ]
+        },
+        "structure-139-search": {
+          "delta": -0.009563886763580724,
+          "interval": [
+            -0.018682568954592034,
+            -0.0019073894314617459
+          ]
+        }
+      },
+      "gain": 0.054322876817138495,
+      "larger": 5,
+      "mean": 0.044651327691476235,
+      "raw_savings": 102.67599999999999,
+      "saved": 113.316,
+      "trials": 288,
+      "untimed": 0,
+      "wins": 36
+    },
+    "int8-first": {
+      "absent": 0,
+      "contrasts": {
+        "greedy-first": {
+          "delta": -0.0002550369803621508,
+          "interval": [
+            -0.010012049195525535,
+            0.010744974876877379
+          ]
+        },
+        "imitation-139-first": {
+          "delta": 0.007013516959959197,
+          "interval": [
+            -0.0024212234625684364,
+            0.01820377816732715
+          ]
+        },
+        "physical-139-first": {
+          "delta": 0.0001275184901810771,
+          "interval": [
+            0.0,
+            0.0004122238587159294
+          ]
+        },
+        "structure-139-first": {
+          "delta": -0.0015302218821729107,
+          "interval": [
+            -0.011081274496766545,
+            0.008160575041341007
+          ]
+        }
+      },
+      "gain": 0.025886253506758484,
+      "larger": 22,
+      "mean": 0.02145498782642588,
+      "raw_savings": -19.417999999999992,
+      "saved": 53.998000000000005,
+      "trials": 96,
+      "untimed": 0,
+      "wins": 17
+    },
+    "int8-search": {
+      "absent": 0,
+      "contrasts": {
+        "greedy-search": {
+          "delta": 0.011731701096659013,
+          "interval": [
+            -0.0010610798984863367,
+            0.025637819343721658
+          ]
+        },
+        "imitation-139-search": {
+          "delta": 0.005738332058148439,
+          "interval": [
+            -0.004406142625242341,
+            0.01744352942361489
+          ]
+        },
+        "physical-139-search": {
+          "delta": -0.00038255547054322534,
+          "interval": [
+            -0.0033524003950896955,
+            0.002346676221480789
+          ]
+        },
+        "structure-139-search": {
+          "delta": -0.0038255547054322843,
+          "interval": [
+            -0.013380338497472256,
+            0.005243407637458011
+          ]
+        }
+      },
+      "gain": 0.06006120887528694,
+      "larger": 5,
+      "mean": 0.05204290272497775,
+      "raw_savings": 104.27200000000002,
+      "saved": 125.28600000000003,
+      "trials": 288,
+      "untimed": 0,
+      "wins": 42
+    },
+    "physical-139-first": {
+      "absent": 0,
+      "contrasts": {
+        "greedy-first": {
+          "delta": -0.0003825554705432279,
+          "interval": [
+            -0.010141773552053307,
+            0.010450822511355993
+          ]
+        },
+        "imitation-139-first": {
+          "delta": 0.00688599846977812,
+          "interval": [
+            -0.0024307294166431826,
+            0.017947823569191647
+          ]
+        },
+        "physical-139-first": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "structure-139-first": {
+          "delta": -0.001657740372353988,
+          "interval": [
+            -0.011148819847946108,
+            0.008029208494462715
+          ]
+        }
+      },
+      "gain": 0.025758735016577414,
+      "larger": 22,
+      "mean": 0.021355781477219532,
+      "raw_savings": -22.343999999999998,
+      "saved": 53.73200000000001,
+      "trials": 96,
+      "untimed": 0,
+      "wins": 17
+    },
+    "physical-139-search": {
+      "absent": 0,
+      "contrasts": {
+        "greedy-search": {
+          "delta": 0.012114256567202239,
+          "interval": [
+            -0.0013457652594470165,
+            0.026251830394840674
+          ]
+        },
+        "imitation-139-search": {
+          "delta": 0.0061208875286916644,
+          "interval": [
+            -0.003732108947836167,
+            0.01687082764645043
+          ]
+        },
+        "physical-139-search": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "structure-139-search": {
+          "delta": -0.0034429992348890587,
+          "interval": [
+            -0.012878013993668783,
+            0.004954535956896781
+          ]
+        }
+      },
+      "gain": 0.06044376434583017,
+      "larger": 6,
+      "mean": 0.05127323921463651,
+      "raw_savings": 108.79400000000004,
+      "saved": 126.08400000000003,
+      "trials": 288,
+      "untimed": 0,
+      "wins": 42
+    },
+    "structure-139-first": {
+      "absent": 0,
+      "contrasts": {
+        "greedy-first": {
+          "delta": 0.00127518490181076,
+          "interval": [
+            -0.009246052160177794,
+            0.011931093895547465
+          ]
+        },
+        "imitation-139-first": {
+          "delta": 0.008543738842132107,
+          "interval": [
+            0.0033235013205374945,
+            0.015614131627880602
+          ]
+        },
+        "physical-139-first": {
+          "delta": 0.001657740372353988,
+          "interval": [
+            -0.008029208494462712,
+            0.011148819847946108
+          ]
+        },
+        "structure-139-first": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "gain": 0.027416475388931397,
+      "larger": 28,
+      "mean": 0.02340894598230445,
+      "raw_savings": -16.49200000000001,
+      "saved": 57.19,
+      "trials": 96,
+      "untimed": 0,
+      "wins": 20
+    },
+    "structure-139-search": {
+      "absent": 0,
+      "contrasts": {
+        "greedy-search": {
+          "delta": 0.015557255802091297,
+          "interval": [
+            0.0005355534186048093,
+            0.03122592135554271
+          ]
+        },
+        "imitation-139-search": {
+          "delta": 0.009563886763580724,
+          "interval": [
+            0.0019073894314617478,
+            0.018682568954592034
+          ]
+        },
+        "physical-139-search": {
+          "delta": 0.0034429992348890587,
+          "interval": [
+            -0.0049545359568967775,
+            0.012878013993668787
+          ]
+        },
+        "structure-139-search": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "gain": 0.06388676358071922,
+      "larger": 5,
+      "mean": 0.05218578899306617,
+      "raw_savings": 127.94600000000005,
+      "saved": 133.26600000000002,
+      "trials": 288,
+      "untimed": 0,
+      "wins": 40
+    }
+  },
+  "total": {
+    "cover": 96,
+    "cpu": 58.518037882999984,
+    "distinct": 791,
+    "mapping_cpu": 45.628880241,
+    "source": 2085.9719999999998,
+    "tasks": 96,
+    "valid": 96,
+    "wall": 296.1712310289731
+  },
+  "work": {
+    "cold-first": {
+      "alternatives": 96,
+      "cpu": 1.0407457659999961,
+      "logits": 11615,
+      "solved": 96,
+      "states": 591
+    },
+    "cold-search": {
+      "alternatives": 444,
+      "cpu": 1.7450620440000035,
+      "logits": 25594,
+      "solved": 96,
+      "states": 1855
+    },
+    "greedy-first": {
+      "alternatives": 96,
+      "cpu": 0.39444278199998095,
+      "logits": 7037,
+      "solved": 96,
+      "states": 388
+    },
+    "greedy-search": {
+      "alternatives": 728,
+      "cpu": 1.0125716350000005,
+      "logits": 18338,
+      "solved": 96,
+      "states": 1577
+    },
+    "imitation-139-first": {
+      "alternatives": 96,
+      "cpu": 0.5094284319999991,
+      "logits": 7503,
+      "solved": 96,
+      "states": 343
+    },
+    "imitation-139-search": {
+      "alternatives": 1067,
+      "cpu": 1.5606832150000054,
+      "logits": 23132,
+      "solved": 96,
+      "states": 1850
+    },
+    "int8-first": {
+      "alternatives": 96,
+      "cpu": 0.5951260509999878,
+      "logits": 7419,
+      "solved": 96,
+      "states": 340
+    },
+    "int8-search": {
+      "alternatives": 1133,
+      "cpu": 1.728823603999997,
+      "logits": 24743,
+      "solved": 96,
+      "states": 1835
+    },
+    "physical-139-first": {
+      "alternatives": 96,
+      "cpu": 0.536077127000004,
+      "logits": 7463,
+      "solved": 96,
+      "states": 341
+    },
+    "physical-139-search": {
+      "alternatives": 1119,
+      "cpu": 1.6250983419999923,
+      "logits": 24453,
+      "solved": 96,
+      "states": 1821
+    },
+    "structure-139-first": {
+      "alternatives": 96,
+      "cpu": 0.49709535500001145,
+      "logits": 6905,
+      "solved": 96,
+      "states": 337
+    },
+    "structure-139-search": {
+      "alternatives": 981,
+      "cpu": 1.4540218510000056,
+      "logits": 22004,
+      "solved": 96,
+      "states": 1803
+    }
+  }
+}

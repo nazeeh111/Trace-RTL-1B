@@ -16,7 +16,7 @@ The current [program synthesis release](forge/README.md) includes compact networ
 
 The experimental lora-313 checkpoint trains a rank-12 update to the last feed-forward layer of a separately downloaded TinyLlama 1.1B Chat v1.0 and a circuit-conditioned readout. The frozen transformer is required for that configuration. It performed worse on held-out synthetic program recovery than source supervision. The compact release, the adaptation and the 1B training budget estimate are separate results. No full dense pretraining claim is made. See the [weight licenses](forge/weights/NOTICE).
 
-The supported application is research on trusted standalone two-state combinational modules under one standard-cell library and virtual timing constraint. All external CPU examples in the program synthesis development tables influenced method development. They cannot establish test-set leadership. Claims about sequential equivalence, silicon behavior, hold, power, or alternate constraints would require further verification.
+The [input contract](forge/README.md#run-the-optimizer) permits continuous assignments and a restricted combinational wildcard process. Wide processes require an independent driver translation and a formal check. All clocks, resets, assumptions and unsupported designs must remain intact. The supported application is research on trusted standalone two-state combinational modules under one standard-cell library and virtual timing constraint. All external CPU examples in the program synthesis development tables influenced method development. They cannot establish test-set leadership. Claims about sequential equivalence, silicon behavior, hold, power, or alternate constraints would require further verification.
 
 ## Earlier cut mapper
 

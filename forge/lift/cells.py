@@ -1,7 +1,11 @@
 """Compare isolated lane implementations, including reused data/control inputs."""
 import argparse,sys,sqlite3,time,json
 from pathlib import Path
-from corpus import read,source_hash,digest
+# A second, unrelated corpus module serves Boolean gate synthesis.
+# Resolve word trajectories by package when both decoders are loaded.
+if str(Path(__file__).resolve().parents[1]) not in sys.path:
+    sys.path.append(str(Path(__file__).resolve().parents[1]))
+from lift.corpus import read,source_hash,digest
 from algebra import eval_code,verify
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT/'pairs'))

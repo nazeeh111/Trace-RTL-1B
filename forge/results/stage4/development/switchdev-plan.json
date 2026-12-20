@@ -1,0 +1,120 @@
+{
+  "base": {
+    "ablation": "off",
+    "beam": 8,
+    "contraction": 1,
+    "guard": "paired-f17",
+    "intervention": "preferred",
+    "method": "assemble",
+    "pair": "switch-1b",
+    "price": "phase9",
+    "sites": 80,
+    "word": "word3000"
+  },
+  "bypass": {
+    "ablation": "off",
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "cross_sites": 80,
+    "guard": "paired-f17",
+    "method": "assemble",
+    "pair": "switch-1b",
+    "price": "phase9",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "compact": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "cross_sites": 80,
+    "guard": "paired-f17",
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "correct": {
+    "beam": 8,
+    "contraction": 1,
+    "correction": "triangle-exact-137",
+    "cross": "preferred",
+    "cross_sites": 80,
+    "guard": "paired-f17",
+    "method": "assemble",
+    "pair": "switch-1b",
+    "price": "phase9",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "joint": {
+    "beam": 8,
+    "contraction": 1,
+    "correction": "triangle-exact-137",
+    "guard": "paired-f17",
+    "intervention": "preferred",
+    "method": "assemble",
+    "pair": "switch-1b",
+    "price": "phase9",
+    "sites": 80,
+    "word": "word3000"
+  },
+  "local": {
+    "beam": 4,
+    "contraction": 1,
+    "limit": 7,
+    "method": "relation",
+    "pair": "switch-1b",
+    "sites": 64
+  },
+  "main": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "cross_sites": 80,
+    "guard": "paired-f17",
+    "method": "assemble",
+    "pair": "switch-1b",
+    "price": "phase9",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "normal": {
+    "beam": 8,
+    "contraction": 1,
+    "guard": "paired-f17",
+    "intervention": "preferred",
+    "method": "assemble",
+    "pair": "switch-1b",
+    "price": "phase9",
+    "sites": 80,
+    "word": "word3000"
+  },
+  "ordinary": {
+    "beam": 8,
+    "guard": "paired-f17",
+    "method": "assemble",
+    "price": "phase9",
+    "word": "word3000"
+  },
+  "shuffle": {
+    "ablation": "shuffle",
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "cross_sites": 80,
+    "guard": "paired-f17",
+    "method": "assemble",
+    "pair": "switch-1b",
+    "price": "phase9",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  }
+}

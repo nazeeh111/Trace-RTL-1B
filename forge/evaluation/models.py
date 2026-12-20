@@ -4,6 +4,10 @@ import importlib.util,sys,hashlib,math
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from optimize import Proposer,generate
+# The word decoder imports lift.corpus. Legacy unqualified imports in the
+# joint gate trainer must resolve to its own dataset, as in standalone use.
+sys.path.remove(str(ROOT/'relation'))
+sys.path.insert(0,str(ROOT/'relation'))
 for name in ('opponent','backbone','factor','order','prefix'):
     sys.path.append(str(ROOT/name))
 from study import abc
@@ -113,9 +117,14 @@ class Models:
         def create():
             if role=='agent':
                 if not self.compact:raise ValueError('missing comparison model')
-                return opponent.Agent(self.compact,key)
+                bot=opponent.Agent(self.compact,key)
+                self.meta[key]=opponent.MODELS[key]
+                return bot
             if role=='guard' and key in ('fold','random','entropy','error'):return load_model(key)
             if role=='word' and key in ('uniform','random','analytic'):return None if key=='analytic' else key
+            if role=='writer' and key in ('greedy','uniform'):
+                from rect_policy import Policy as Writer
+                return Writer(key)
             if role=='prefix' and key in ('size','cover'):return key
             if role=='allocation' and key in ('equal','active','derivative','flow'):return key
             if role=='order' and key in ('identity','first','reuse','depend','variation','density'):
@@ -135,6 +144,9 @@ class Models:
             path=ROOT/'weights'/(key+'.safetensors')
             if self.extra and not path.is_file():path=Path(self.extra)/path.name
             self.meta[key]=sha(path)
+            if role=='writer':
+                from rect_policy import Policy as Writer
+                return Writer(path,int8=q8)
             if role=='judge':return Duel(path,q8)
             if role=='pair' and read(path)[0]['kind']=='conditional-ffn-operand-v1':
                 from cached_switch import Policy as ConditionalFFN
@@ -163,7 +175,7 @@ class Models:
     def prepare(self,cfg):
         if cfg['method'] in opponent.MODELS:return {'bot':self.net(cfg['method'],'agent')}
         nets={k:self.net(cfg[k],k,cfg.get('int8',False),cfg.get('ablation','') if k=='pair' else '')
-              for k in ('guard','word','price','pair','judge','predictor','value','factor','order','relative','allocation','prefix') if k in cfg}
+              for k in ('guard','word','price','pair','judge','predictor','value','factor','order','relative','allocation','prefix','writer') if k in cfg}
         if cfg.get('correction'):
             name=cfg['correction']
             if not name.replace('-','').isalnum():raise ValueError('correction')
@@ -173,8 +185,11 @@ class Models:
             tag=('correction',name,id(nets['pair']),bool(cfg.get('int8')),bool(cfg.get('mask')),cfg.get('bypass',''))
             if tag not in self.cache:
                 meta,_=read(path)
-                if meta['kind']=='cross-scale-correction-v1':
-                    from arbitrate import Policy as Adjustment,STEMS
+                if meta['kind'] in ('cross-scale-correction-v1','literal-displacement-v1'):
+                    if meta['kind']=='literal-displacement-v1':
+                        from relay import Policy as Adjustment,STEMS
+                    else:
+                        from arbitrate import Policy as Adjustment,STEMS
                     companion=ROOT/'weights'/(STEMS[1]+'.safetensors')
                     self.meta[STEMS[1]]=sha(companion)
                     if (cfg.get('pair')!=STEMS[2] or
@@ -271,6 +286,28 @@ class Models:
                          sites=cfg.get('code_limit',80),alternatives=cfg.get('alphabets',8),
                          beam=cfg.get('code_beam',4),limit=cfg.get('code_depth',7),growth=cfg.get('growth',1.2))
             encoding=encoder,options
+        bank=None
+        if 'writer' in nets:
+            from rect_infer import generate as broadcast
+            opts=dict(width=cfg.get('leaf_limit',8),cap=cfg.get('bank_limit',120),
+                      maximum=cfg.get('max_matrices',240))
+            bank=broadcast,nets['writer'],opts
+            if kind=='matrix':
+                initial=abc(Compiler(module,1).run(),cfg.get('input_abc',0))
+                new,record=broadcast(initial,nets['writer'],**opts)
+                z=abc(new,cfg.get('abc',1))
+                return z.verilog(top,module['ports']).encode(),dict(sheet_stats=record,graph=z.score())
+        elif kind=='sheets' or cfg.get('sheets'):
+            from sheets import apply as sheet_change
+            opts=dict(width=cfg.get('leaf_limit',8),cap=cfg.get('bank_limit',120),
+                      requests=cfg.get('sheet_requests',64),beam=cfg.get('sheet_beam',4),
+                      flexible=cfg.get('flexible',True),limit=cfg.get('sheet_limit',7))
+            bank=sheet_change,pair,opts
+            if kind=='sheets':
+                initial=abc(Compiler(module,1).run(),cfg.get('input_abc',0))
+                new,record=sheet_change(initial,pair,**opts)
+                z=abc(new,cfg.get('abc',1))
+                return z.verilog(top,module['ports']).encode(),dict(sheet_stats=record,graph=z.score())
         if kind=='encoding':
             from encoding import design
             start=abc(Compiler(module,1).run(),cfg.get('input_abc',0))
@@ -295,7 +332,7 @@ class Models:
             if 'allocation' in nets:
                 if relaxation:raise ValueError('choose one sharing solver')
                 allocation=dict(policy=nets['allocation'],steps=cfg.get('steps',10))
-            proposal,trace=construct(module,top,guard,word,price,beam=beam,limit=limit,encoding=encoding,cross=cross,
+            proposal,trace=construct(module,top,guard,word,price,beam=beam,limit=limit,encoding=encoding,cross=cross,bank=bank,
                     relax=relaxation,allocation=allocation,planner=planner,
                     cycles=cfg.get('cycles',2),rank=cfg.get('rank',0),refresh=cfg.get('refresh',True),
                     specialized=pair,sites=cfg.get('sites',96),divisor=nets.get('factor'),

@@ -14,15 +14,18 @@ TOKEN=re.compile(rb"\s+|[0-9]+'(?:[bB][01_]+|[dD][0-9_]+|[oO][0-7_]+|[hH][a-fA-F
                  rb"|[0-9][0-9_]*|[A-Za-z_]\w*|==|!=|>=|<<|>>|&&|\|\||[+\-*<>=:&~!^|?,{}();\[\]]")
 WORDS={b'begin',b'end',b'case',b'endcase',b'default',b'if',b'else'}
 
-def recognize(source):
-    if not re.search(rb'\balways\b',source):return False
+def translation(source):
+    if not re.search(rb'\balways\b',source):return None
+    from dialect import lexical
+    source=lexical(source)[0]
+    if not re.search(rb'\balways\b',source):return None
     if (not source.isascii() or len(source)>48000 or
         re.search(rb'(?i)[\x00\\$#\x60"]|/\*|<=|===|!==|//[^\n]*(?:translate|synopsys|synthesis|pragma|full_case|parallel_case)',source)):
         raise ValueError('unsafe process construct')
     text=re.sub(rb'//[^\r\n]*',b' ',source)
     match=HEADER.fullmatch(text)
     if not match:raise ValueError('one combinational wildcard process required')
-    ports={};widths={b'input':0,b'output':0}
+    ports={};sizes={};widths={b'input':0,b'output':0}
     kind=None
     for part in match[2].split(b','):
         p=PORT.fullmatch(part)
@@ -30,9 +33,10 @@ def recognize(source):
         if p[1]:
             kind=p[1].split()[0]
             width=int(p[2] or b'0')+1
+        sizes[p[3]]=width
         widths[kind]+=width
         ports[p[3]]=kind
-    if not 1<=widths[b'input']<=16 or not 1<=widths[b'output']<=128:raise ValueError('process port bound')
+    if not 1<=widths[b'input']<=512 or not 1<=widths[b'output']<=128:raise ValueError('process port bound')
     pos=0;tokens=[];body=match[3]
     while pos<len(body):
         token=TOKEN.match(body,pos)
@@ -50,4 +54,9 @@ def recognize(source):
             if tokens[i+1:i+2]!=[b'=']:raise ValueError('read of output register')
             written.add(tok)
     if written!={p for p,v in ports.items() if v==b'output'}:raise ValueError('unassigned output')
-    return True
+    if widths[b'input']<=16:return b''
+    from structured import lower
+    return lower(match,ports,sizes,tokens)
+
+def recognize(source):
+    return translation(source) is not None

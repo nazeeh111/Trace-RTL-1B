@@ -1,0 +1,81 @@
+{
+  "alternative": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "cohort-joint-416",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "collapsed": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "relative": "cohort-collapsed-416",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "joint": {
+    "beam": 8,
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "phase9",
+    "relative": "cohort-joint-416",
+    "word": "word3000"
+  },
+  "mix": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "relative": "cohort-joint-416",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "ordinary": {
+    "beam": 8,
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "phase9",
+    "word": "word3000"
+  },
+  "reference": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "solo": {
+    "beam": 8,
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "cohort-joint-416",
+    "word": "word3000"
+  }
+}

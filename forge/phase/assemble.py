@@ -83,7 +83,7 @@ def mosaic(pool,price,penalty,new=None,relax=None,allocation=None):
 def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
               specialized=None,sites=96,refresh=True,exclude=(),observer=None,
               intervention='reference',iterations=3,divisor=None,cover=1,learned_cost=None,
-              ordering=None,order_width=9,encoding=None,cross=None,relax=None,allocation=None,planner=None):
+              ordering=None,order_width=9,encoding=None,cross=None,relax=None,allocation=None,planner=None,bank=None):
     if not 1<=cycles<=4 or rank<0:raise ValueError('assembly bounds')
     pool,items,obs=build(mod,guard,word,scorer,beam=beam,limit=limit)
     try:
@@ -138,6 +138,13 @@ def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
                 if count:submit('scan-planes',h,dict(stage=0))
                 submit('scan-abc',abc(h,1),dict(stage=0))
                 price_all(True)
+        if bank is not None:
+            rectangles,model,options=bank
+            source=next((h for n,h in items if n=='compiler'),items[0][1])
+            y,sheet_stats=rectangles(source,model,**options)
+            submit('broadcast',y,dict(stage=0,statistics=sheet_stats))
+            submit('broadcast-abc',abc(y,1),dict(stage=0,statistics=sheet_stats))
+            price_all(True)
         if encoding is not None:
             from encoding import design
             source=items[0][1]
@@ -216,6 +223,7 @@ def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
                   seed_graphs=seeds,count=len(lines),queries=queries+len(obs),programs=lines,
                   selection=winner['name'],rank=rank,graph=winner['size'],merged=pool.report(),candidate=sha(output))
         if planner is not None:trace['prefix_stats']=planner.stats()
+        if bank is not None:trace['sheet_stats']=sheet_stats
         if encoding is not None:trace['encoding_stats']=report
         if cross is not None:
             cross_stats['used']=max((t.get('extraction',{}).get('created',0) for t in lines),default=0)

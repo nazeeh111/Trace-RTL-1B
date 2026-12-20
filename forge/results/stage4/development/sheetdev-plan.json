@@ -1,0 +1,32 @@
+{
+  "analytic": {
+    "contraction": 1,
+    "method": "sheets",
+    "pair": "contract"
+  },
+  "compact": {
+    "contraction": 1,
+    "method": "sheets",
+    "pair": "c-coverage-222"
+  },
+  "exact": {
+    "contraction": 1,
+    "flexible": false,
+    "method": "sheets",
+    "pair": "switch-1b"
+  },
+  "frozen": {
+    "ablation": "off",
+    "contraction": 1,
+    "method": "sheets",
+    "pair": "switch-1b"
+  },
+  "independent": {
+    "method": "sheets"
+  },
+  "sparse": {
+    "contraction": 1,
+    "method": "sheets",
+    "pair": "switch-1b"
+  }
+}

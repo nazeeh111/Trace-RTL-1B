@@ -19,10 +19,13 @@ check: all
 	python3 relation/check_mismatch.py
 	python3 relation/check_repair.py
 	python3 relation/check_arbiter.py
+	python3 relation/check_relay.py
 	python3 relation/check_exact.py
 	python3 relation/check_suffix.py
 	python3 relation/check_triangle.py
 	python3 relation/check_bridge.py
+	python3 relation/check_sheets.py
+	python3 relation/check_rect.py
 	python3 relation/check_encoding.py
 	python3 relation/check_crosscut.py
 	python3 choice/check_demand.py
@@ -36,7 +39,9 @@ check: all
 	python3 phase/check_posterior.py
 	python3 phase/check_cohort.py
 	python3 evaluation/check_gate.py
+	python3 opponent/check_editor.py
 	python3 check_procedural.py
+	python3 check_dialect.py
 	python3 checks.py
 	python3 check_diagram.py
 

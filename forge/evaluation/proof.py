@@ -46,11 +46,17 @@ def reference_once(d,source,top,canonical,style,independent):
     ports=frontend(d,'spec',top)
     check_protected(d,'spec',top,ports,canonical)
     all_defined(d,'spec',top,ports)
+    from procedural import translation
+    drivers=translation(spec)
+    additional={}
+    if drivers:
+        from structured import prove
+        additional['process']=prove(d,top,drivers,ports)
     aig(d,'spec',top)
     impl=implement(d,'original',top,style)
     if not impl['cec']:raise ValueError('unverified reference')
     if independent:mapped_proof(d,top)
-    return dict(spec=digest(spec),interface=ports,defined=True,impl=impl,sat=independent)
+    return dict(spec=digest(spec),interface=ports,defined=True,impl=impl,sat=independent,**additional)
 
 def same_impl(a,b):
     return all(a[k]==b[k] for k in ('area','sha','met','slack','constants','cec'))

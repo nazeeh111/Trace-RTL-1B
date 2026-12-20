@@ -36,6 +36,8 @@ def unrestricted(src):
     return re.sub(rb'//\s*synopsys\s+parallel_case[ \t]*(?=\r?\n)',b'',src)
 def check_syntax(src,canonical=False):
     from procedural import recognize
+    from dialect import lexical
+    if not canonical:src=lexical(src)[0]
     if recognize(src):return True
     if len(src)>1_000_000 or re.search(rb"(?i)\b(?:initial|generate|parameter|localparam|genvar|posedge|negedge|assume|assert|restrict|cover|inout|tri|tri0|tri1|wand|wor|specify|defparam|force|release|always\w*|trireg|tran|supply0|supply1|primitive|rand|extern)\b|[\x60#]|\(\*|//[^\n]*(?:translate|full_case|parallel_case)|/\*[^*]*(?:translate|full_case|parallel_case)",src):
         raise ValueError('unsupported syntax or assumption')
@@ -220,12 +222,20 @@ def audit(d,source,candidate,top,*,canonical=False,style='abc',replay=True,proof
             (d/(name+'.v')).write_bytes(src)
         check_syntax(spec,canonical)
         check_syntax(candidate,False)
+        from dialect import lexical
+        if not canonical and lexical(spec)[1]!=lexical(candidate)[1]:
+            raise ValueError('timescale mismatch')
         original=frontend(d,'spec',top)
         rewritten=frontend(d,'candidate',top)
         if original!=rewritten:raise ValueError('interface mismatch')
         check_protected(d,'spec',top,original,canonical)
         check_protected(d,'candidate',top,rewritten,canonical)
         r['interface']=original
+        from procedural import translation
+        drivers=translation(spec)
+        if drivers:
+            from structured import prove
+            r['process']=prove(d,top,drivers,original)
         if proof=='direct':
             for key in ('spec','candidate'):all_defined(d,key,top,original)
             r['all_outputs_defined']=True

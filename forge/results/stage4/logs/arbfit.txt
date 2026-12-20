@@ -1,0 +1,38 @@
+loaded bc9f93442c28fa8c1e22e0c4deea896f7ff1395aa709b28acdad169f7af46a7a {'dev': Counter({'actions': 769450, 'tokens': 88580, 'states': 5753, 'known': 1759}), 'fit': Counter({'actions': 4762720, 'tokens': 588726, 'states': 41072, 'known': 28053}), 'mixed': Counter({'actions': 1610560, 'tokens': 185076, 'states': 12013, 'known': 3357})} [71.745783376, 479.4149967279518] 1812324
+full 191 1 328 1685 0.15797 [23, 153]
+full 191 2 656 1703 0.15483 [46, 265]
+full 191 3 984 1714 0.11845 [67, 345]
+full 191 4 1312 1712 0.10715 [89, 395]
+full 191 5 1640 1717 0.10139 [109, 460]
+test mixed full 191 {'full': 3181, 'base': 2840, 'compact': 3087, 'sparse': 2845, 'average': 2980, 'off': 3179, 'hide': 3119, 'only': 3136, 'head_int8': 3180}
+nosparse 191 1 328 1692 0.16633 [21, 93]
+nosparse 191 2 656 1709 0.15995 [44, 175]
+nosparse 191 3 984 1714 0.12087 [65, 238]
+nosparse 191 4 1312 1709 0.11152 [88, 354]
+nosparse 191 5 1640 1713 0.10398 [111, 465]
+test mixed nosparse 191 {'full': 3204, 'base': 2840, 'compact': 3087, 'sparse': 2845, 'average': 2935, 'off': 3204, 'hide': 3152, 'only': 3158, 'head_int8': 3186}
+compact 191 1 328 1691 0.17427 [23, 97]
+compact 191 2 656 1708 0.16621 [44, 180]
+compact 191 3 984 1717 0.12879 [66, 271]
+compact 191 4 1312 1720 0.11997 [90, 415]
+compact 191 5 1640 1720 0.10932 [114, 547]
+test mixed compact 191 {'full': 3188, 'base': 2840, 'compact': 3087, 'sparse': 2845, 'average': 3087, 'off': 3188, 'hide': 3140, 'only': 3188, 'head_int8': 3181}
+sparse 191 1 328 1657 0.25562 [23, 98]
+sparse 191 2 656 1664 0.2178 [46, 186]
+sparse 191 3 984 1681 0.17428 [67, 285]
+sparse 191 4 1312 1690 0.1612 [90, 368]
+sparse 191 5 1640 1693 0.15334 [112, 439]
+test mixed sparse 191 {'full': 3072, 'base': 2840, 'compact': 3087, 'sparse': 2845, 'average': 2845, 'off': 3050, 'hide': 2915, 'only': 3072, 'head_int8': 3070}
+blend 191 1 328 1644 0.27416 [18, 79]
+blend 191 2 656 1646 0.26806 [34, 158]
+blend 191 3 984 1645 0.24026 [52, 233]
+blend 191 4 1312 1643 0.24737 [71, 326]
+blend 191 5 1640 1645 0.23783 [87, 398]
+test mixed blend 191 {'full': 3143, 'base': 2840, 'compact': 3087, 'sparse': 2845, 'average': 2980, 'off': 3139, 'hide': 3108, 'only': 3087, 'head_int8': 3144}
+prior 191 1 328 1692 0.17413 [23, 125]
+prior 191 2 656 1696 0.17898 [47, 232]
+prior 191 3 984 1702 0.12838 [71, 332]
+prior 191 4 1312 1710 0.13018 [97, 478]
+prior 191 5 1640 1709 0.12162 [123, 595]
+test mixed prior 191 {'full': 3217, 'base': 2840, 'compact': 3087, 'sparse': 2845, 'average': 2980, 'off': 3209, 'hide': 3217, 'only': 3162, 'head_int8': 3207}
+COMPLETE

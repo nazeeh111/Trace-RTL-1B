@@ -13,7 +13,11 @@ from torch import nn
 from torch.nn import functional as fn
 from decoder import F,expand,apply,choices,analytic,instructions
 from algebra import verify,finish
-from corpus import read,source_hash,digest
+# A second, unrelated corpus module serves Boolean gate synthesis.
+# Resolve word trajectories by package when both decoders are loaded.
+if str(Path(__file__).resolve().parents[1]) not in sys.path:
+    sys.path.append(str(Path(__file__).resolve().parents[1]))
+from lift.corpus import read,source_hash,digest
 from cells import isolate,identity,lookup,ROOT
 sys.path.append(str(ROOT/'recover'))
 from package import store,read as tensors,quantize_model

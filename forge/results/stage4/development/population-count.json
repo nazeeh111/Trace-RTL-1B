@@ -1,0 +1,416 @@
+{
+  "6cd4abc4de0f684a0313fbe0818f1ec923cef62d0265539d85605ba9b7f22a66": {
+    "audit": {
+      "accepted": false,
+      "check": {
+        "all_outputs_defined": true,
+        "candidate": "6cd4abc4de0f684a0313fbe0818f1ec923cef62d0265539d85605ba9b7f22a66",
+        "canonical": true,
+        "cec_scope": "proved ABC normal forms",
+        "cpu": 82.167,
+        "diagram": {
+          "assignments": 18446744073709551616,
+          "networks": [
+            {
+              "file": "spec.aig",
+              "gates": 1741,
+              "nodes": 173309,
+              "sha256": "b52bfd2c58e147e8bcfe93559828c94feee933f3eb945928e4284c3ef3f877e4",
+              "steps": 519201
+            },
+            {
+              "file": "candidate.aig",
+              "gates": 537,
+              "nodes": 526590,
+              "sha256": "cd2d1e42554452e9cb7aad3faed826a8778eabf629fd9dd3d62b0b6d82679ec6",
+              "steps": 1814006
+            },
+            {
+              "file": "original_mapped.aig",
+              "gates": 549,
+              "nodes": 2205991,
+              "sha256": "8b1c63ed44b07bd0a8a48a6870917ea1205a385f2825482731690e75b5b4ba39",
+              "steps": 9686393
+            },
+            {
+              "file": "candidate_mapped.aig",
+              "gates": 540,
+              "nodes": 2400915,
+              "sha256": "5238cf3eb47aef9ae9693f2b4ecb490ad24f5a098383cee689bc6056017d1c08",
+              "steps": 10660555
+            },
+            {
+              "file": "spec-normal.aig",
+              "gates": 7071,
+              "nodes": 2405548,
+              "sha256": "10629f9c867468c22eb8453174e390150acc254dfa9cd55df93a380b271d0180",
+              "steps": 10667626
+            },
+            {
+              "file": "candidate-normal.aig",
+              "gates": 7071,
+              "nodes": 2405548,
+              "sha256": "ff578923ad8e0f20230254f501db12d5895490033935ac6db013e5dae7da5af2",
+              "steps": 10674697
+            },
+            {
+              "file": "original_mapped-normal.aig",
+              "gates": 7071,
+              "nodes": 2405548,
+              "sha256": "2eab3e8787abbca52439c7e461066976c8140004204ffb85cf7f10cf04309b8f",
+              "steps": 10681768
+            },
+            {
+              "file": "candidate_mapped-normal.aig",
+              "gates": 7071,
+              "nodes": 2405548,
+              "sha256": "8ae55cd665b0bff1876e1bb6c1a09548203bfa09c4a8e8a1be83d0594ad1c033",
+              "steps": 10688839
+            }
+          ],
+          "order": [
+            "data_i[0]",
+            "data_i[1]",
+            "data_i[2]",
+            "data_i[3]",
+            "data_i[4]",
+            "data_i[5]",
+            "data_i[6]",
+            "data_i[7]",
+            "data_i[8]",
+            "data_i[9]",
+            "data_i[10]",
+            "data_i[11]",
+            "data_i[12]",
+            "data_i[13]",
+            "data_i[14]",
+            "data_i[15]",
+            "data_i[16]",
+            "data_i[17]",
+            "data_i[18]",
+            "data_i[19]",
+            "data_i[20]",
+            "data_i[21]",
+            "data_i[22]",
+            "data_i[23]",
+            "data_i[24]",
+            "data_i[25]",
+            "data_i[26]",
+            "data_i[27]",
+            "data_i[28]",
+            "data_i[29]",
+            "data_i[30]",
+            "data_i[31]",
+            "data_i[32]",
+            "data_i[33]",
+            "data_i[34]",
+            "data_i[35]",
+            "data_i[36]",
+            "data_i[37]",
+            "data_i[38]",
+            "data_i[39]",
+            "data_i[40]",
+            "data_i[41]",
+            "data_i[42]",
+            "data_i[43]",
+            "data_i[44]",
+            "data_i[45]",
+            "data_i[46]",
+            "data_i[47]",
+            "data_i[48]",
+            "data_i[49]",
+            "data_i[50]",
+            "data_i[51]",
+            "data_i[52]",
+            "data_i[53]",
+            "data_i[54]",
+            "data_i[55]",
+            "data_i[56]",
+            "data_i[57]",
+            "data_i[58]",
+            "data_i[59]",
+            "data_i[60]",
+            "data_i[61]",
+            "data_i[62]",
+            "data_i[63]"
+          ],
+          "proved": true,
+          "roots": {
+            "popcount_o[0]": 20036,
+            "popcount_o[1]": 57012,
+            "popcount_o[2]": 120520,
+            "popcount_o[3]": 211064,
+            "popcount_o[4]": 320888,
+            "popcount_o[5]": 342264,
+            "popcount_o[6]": 342200
+          }
+        },
+        "diagram_cpu": 19.7051,
+        "eqy_scope": "proved ABC normal forms",
+        "error": "TimeoutExpired Command '['yosys', '-s', 'binary.ys']' timed out after 420 seconds",
+        "front_cpu": 2.0298,
+        "interface": [
+          [
+            "data_i",
+            "input",
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            "popcount_o",
+            "output",
+            7,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mapping": "abc",
+        "original_impl": {
+          "area": 341.278,
+          "cec": true,
+          "constants": {},
+          "met": true,
+          "sha": "dfc47a1897a6e742963b7c4fb67fa872c23c5f879d61f4488457bd5accdff700",
+          "slack": 0.648439,
+          "sta_cpu": 0.6803,
+          "synth_cpu": 1.2523
+        },
+        "proof": "bdd",
+        "result_impl": {
+          "area": 325.584,
+          "cec": true,
+          "constants": {},
+          "met": true,
+          "sha": "b58034ce66e39190195ad4c329058fe063eb3dbce5b2cfed0bfa8deabc06b81a",
+          "slack": 0.78211,
+          "sta_cpu": 0.6096,
+          "synth_cpu": 2.0009
+        },
+        "sat_scope": "proved ABC normal forms",
+        "source": "fd01d2585a1e4ebffb5207b117fbc3603e217d554a5b9ea5f36ddee356d7d168",
+        "spec": "fd01d2585a1e4ebffb5207b117fbc3603e217d554a5b9ea5f36ddee356d7d168",
+        "top": "cc_popcount",
+        "verified": false,
+        "wall": 592.794
+      },
+      "reason": "TimeoutExpired Command '['yosys', '-s', 'binary.ys']' timed out after 420 seconds"
+    },
+    "names": [
+      "cc_popcount-alone"
+    ]
+  },
+  "837cf95d4c51c1cd580ad9576ac0258b6f25d5c5f790f2c106edd4306fd5d0ca": {
+    "audit": {
+      "accepted": false,
+      "check": {
+        "all_outputs_defined": true,
+        "candidate": "837cf95d4c51c1cd580ad9576ac0258b6f25d5c5f790f2c106edd4306fd5d0ca",
+        "canonical": true,
+        "cec_scope": "proved ABC normal forms",
+        "cpu": 44.618,
+        "diagram": {
+          "assignments": 18446744073709551616,
+          "networks": [
+            {
+              "file": "spec.aig",
+              "gates": 1741,
+              "nodes": 173309,
+              "sha256": "b52bfd2c58e147e8bcfe93559828c94feee933f3eb945928e4284c3ef3f877e4",
+              "steps": 519201
+            },
+            {
+              "file": "candidate.aig",
+              "gates": 599,
+              "nodes": 541537,
+              "sha256": "cafc0c0e124c1eaf3639ccdb8239fbffce2da9e5916dd2dfa04ad28b6f99057b",
+              "steps": 1666326
+            },
+            {
+              "file": "original_mapped.aig",
+              "gates": 549,
+              "nodes": 2220935,
+              "sha256": "8b1c63ed44b07bd0a8a48a6870917ea1205a385f2825482731690e75b5b4ba39",
+              "steps": 9538412
+            },
+            {
+              "file": "candidate_mapped.aig",
+              "gates": 600,
+              "nodes": 2315467,
+              "sha256": "6a54bc4803bf731371569017f25c4ad4d4e855a338ed9ca3b649d12afd406b9f",
+              "steps": 9963990
+            },
+            {
+              "file": "spec-normal.aig",
+              "gates": 7071,
+              "nodes": 2320085,
+              "sha256": "e78164f766e8f58ae3fbdf2723cf76017a9d91da85375b595eabe6f6179419fc",
+              "steps": 9971061
+            },
+            {
+              "file": "candidate-normal.aig",
+              "gates": 7071,
+              "nodes": 2320085,
+              "sha256": "0d46c2461419fba07a9d94e3fb352f80026d6082fa3c29a2f1f3df7af6629c03",
+              "steps": 9978132
+            },
+            {
+              "file": "original_mapped-normal.aig",
+              "gates": 7071,
+              "nodes": 2320085,
+              "sha256": "4654f1f311bc2ba77cfde21ca8b6d2ffa73c665d7d329e1b5baa7e1671dad69a",
+              "steps": 9985203
+            },
+            {
+              "file": "candidate_mapped-normal.aig",
+              "gates": 7071,
+              "nodes": 2320085,
+              "sha256": "377eeee0f98d52c3057c17e900f861dc1251bb54dd6d2a9a08b3fd13323aa0dd",
+              "steps": 9992274
+            }
+          ],
+          "order": [
+            "data_i[0]",
+            "data_i[1]",
+            "data_i[2]",
+            "data_i[3]",
+            "data_i[4]",
+            "data_i[5]",
+            "data_i[6]",
+            "data_i[7]",
+            "data_i[8]",
+            "data_i[9]",
+            "data_i[10]",
+            "data_i[11]",
+            "data_i[12]",
+            "data_i[13]",
+            "data_i[14]",
+            "data_i[15]",
+            "data_i[16]",
+            "data_i[17]",
+            "data_i[18]",
+            "data_i[19]",
+            "data_i[20]",
+            "data_i[21]",
+            "data_i[22]",
+            "data_i[23]",
+            "data_i[24]",
+            "data_i[25]",
+            "data_i[26]",
+            "data_i[27]",
+            "data_i[28]",
+            "data_i[29]",
+            "data_i[30]",
+            "data_i[31]",
+            "data_i[32]",
+            "data_i[33]",
+            "data_i[34]",
+            "data_i[35]",
+            "data_i[36]",
+            "data_i[37]",
+            "data_i[38]",
+            "data_i[39]",
+            "data_i[40]",
+            "data_i[41]",
+            "data_i[42]",
+            "data_i[43]",
+            "data_i[44]",
+            "data_i[45]",
+            "data_i[46]",
+            "data_i[47]",
+            "data_i[48]",
+            "data_i[49]",
+            "data_i[50]",
+            "data_i[51]",
+            "data_i[52]",
+            "data_i[53]",
+            "data_i[54]",
+            "data_i[55]",
+            "data_i[56]",
+            "data_i[57]",
+            "data_i[58]",
+            "data_i[59]",
+            "data_i[60]",
+            "data_i[61]",
+            "data_i[62]",
+            "data_i[63]"
+          ],
+          "proved": true,
+          "roots": {
+            "popcount_o[0]": 20036,
+            "popcount_o[1]": 57012,
+            "popcount_o[2]": 120520,
+            "popcount_o[3]": 211064,
+            "popcount_o[4]": 320888,
+            "popcount_o[5]": 342264,
+            "popcount_o[6]": 342200
+          }
+        },
+        "diagram_cpu": 19.6315,
+        "eligible": false,
+        "eqy_scope": "proved ABC normal forms",
+        "front_cpu": 2.5064,
+        "interface": [
+          [
+            "data_i",
+            "input",
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            "popcount_o",
+            "output",
+            7,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mapping": "abc",
+        "original_impl": {
+          "area": 341.278,
+          "cec": true,
+          "constants": {},
+          "met": true,
+          "sha": "dfc47a1897a6e742963b7c4fb67fa872c23c5f879d61f4488457bd5accdff700",
+          "slack": 0.648439,
+          "sta_cpu": 1.3983,
+          "synth_cpu": 1.3767
+        },
+        "proof": "bdd",
+        "result_impl": {
+          "area": 375.06,
+          "cec": true,
+          "constants": {},
+          "met": true,
+          "sha": "52a4f66dd843b1139d1706ef377219dd53053567fac19d5e97ca59dfda9aa94a",
+          "slack": 0.939551,
+          "sta_cpu": 0.6851,
+          "synth_cpu": 2.357
+        },
+        "sat": true,
+        "sat_cpu": 16.662,
+        "sat_scope": "proved ABC normal forms",
+        "source": "fd01d2585a1e4ebffb5207b117fbc3603e217d554a5b9ea5f36ddee356d7d168",
+        "spec": "fd01d2585a1e4ebffb5207b117fbc3603e217d554a5b9ea5f36ddee356d7d168",
+        "timing_rescue": false,
+        "top": "cc_popcount",
+        "verified": true,
+        "wall": 264.932
+      },
+      "reason": "mapped timing or area criterion not met"
+    },
+    "names": [
+      "cc_popcount-area",
+      "cc_popcount-complex",
+      "cc_popcount-equal",
+      "cc_popcount-merge",
+      "cc_popcount-neural",
+      "cc_popcount-prior"
+    ]
+  }
+}

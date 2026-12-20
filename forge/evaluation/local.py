@@ -69,6 +69,11 @@ def export(source,top,directory,*,contract=None,program='trace',attempts=ATTEMPT
         if (not same_impl(final['original_impl'],base['second']['impl']) or
                 not same_impl(final['result_impl'],choice['verification']['evidence']['check']['result_impl'])):
             raise ValueError('inconsistent implementation on independent replay')
+        if best_of_eight and platform is not None:
+            from physical_comparison import compare
+            check=compare(d/'strongest',src,top,canonical,refs,platform,evidence)
+            receipt['routed_comparator']=check
+            if not check['verified']:raise ValueError('strongest mapped reference not beaten after routing')
         result=candidate
         receipt.update(accepted=True,result=digest(result),reason='verified improvement',
                        gain_vs_comparator=1.-pick['area']/refs[best]['area'])
@@ -120,6 +125,14 @@ def replay(source,top,previous,directory,*,contract=None,benchmark=False,platfor
                 raise ValueError('missing comparator')
             if min(r['area'] for r in refs.values() if r['valid'])<=result['independent']['result_impl']['area']:
                 raise ValueError('no advantage over synthesis')
+            from physical_comparison import compare,winner
+            if winner(refs)!=report['comparator']:raise ValueError('synthesis comparator changed')
+            if platform is not None:
+                check=compare(d/'strongest',src,top,canonical,refs,platform,result)
+                receipt['routed_comparator']=check
+                if not check['verified']:raise ValueError('stronger routed comparator or incomplete check')
+                if report['require_route'] and not consistent(report['routed_comparator']['second'],check['second']):
+                    raise ValueError('alternate route changed')
         receipt.update(accepted=True,result=digest(candidate),reason='verified replay')
     except Exception as err:receipt.update(reason=reason(err))
     receipt.update(cpu=round(cpu()-t,4),wall=round(time.monotonic()-start,4))

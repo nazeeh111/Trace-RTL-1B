@@ -1,0 +1,50 @@
+{
+  "completed": [
+    [
+      "dev",
+      "79aa694bcc1c0abb5c469e54c5cdfffb3cda9eb6884b57679b0477107a10759b"
+    ],
+    [
+      "fit",
+      "d74e845c13563980fe9763ecefc87f521de543431f5258094062e896782c5925"
+    ],
+    [
+      "mixed",
+      "6a1bd7473531466d86de74dd0adeed241d8a7c46cf6f6fe506ed099597773327"
+    ]
+  ],
+  "setup": [
+    "8b82fb8a0eef431dc48ca5b03d61b9b2650bbc4046568215f4beee9d7acace94",
+    "{\"base\": \"41ffee3bdfaf4354c0bf61f739f5edea44ee63ccd3def631be6abc69b450a678\", \"stride\": 5, \"training\": {\"arity\": 12, \"batch\": 96, \"beam\": 4, \"branches\": 7, \"dev\": 768, \"fit\": 12288, \"limit\": 7, \"mixed\": 1536, \"proposer\": \"5c91926482b1022d6d1180e4a5d11095194cdf8130ff95e3b46dc77d45b3701a\", \"stop\": 1190, \"three\": 6}}",
+    "{\"c-coverage-222\": \"5c91926482b1022d6d1180e4a5d11095194cdf8130ff95e3b46dc77d45b3701a\", \"switch-1b\": \"9fc7ce99680171a8fc0cd400b1faed7964e29a6a6236393ea7f33ccfa44e8595\", \"wide-scratch-327\": \"41ffee3bdfaf4354c0bf61f739f5edea44ee63ccd3def631be6abc69b450a678\"}"
+  ],
+  "statistics": {
+    "dev": {
+      "actions": 769450,
+      "buckets": 1517,
+      "cpu": 51.597995385000004,
+      "loads": 735,
+      "states": 5753,
+      "tokens": 88580,
+      "wall": 264.3876505258959
+    },
+    "fit": {
+      "actions": 4762720,
+      "buckets": 9288,
+      "cpu": 351.05721793,
+      "loads": 4176,
+      "states": 41072,
+      "tokens": 588726,
+      "wall": 2027.8483741260134
+    },
+    "mixed": {
+      "actions": 1610560,
+      "buckets": 1822,
+      "cpu": 95.02188794800003,
+      "loads": 734,
+      "states": 12013,
+      "tokens": 185076,
+      "wall": 513.5645916629583
+    }
+  }
+}

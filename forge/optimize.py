@@ -33,17 +33,20 @@ def inspect_source(src,top,path,benchmark=False):
     spec=unrestricted(src) if canonical else src
     process=check_syntax(spec,canonical)
     if not canonical and not process:
+        from dialect import lexical
+        visible=lexical(spec)[0]
         # This small dialect has no elaboration, ambiguous values, special
         # net types, synthesis directives, procedural or timing semantics.
-        if not spec.isascii() or re.search(rb"(?i)\b(?:casex|casez|real|event|wor|wand|uwire|supply0|supply1|force|large|tri\w*|pull\w*|specparam|time|alias|let|fork|wait|config|synthesis|synopsys|pragma|translate_\w*|full_case|parallel_case)\b|[\\$@]|\x00|===|!==|/\*",spec):
+        if not visible.isascii() or re.search(rb"(?i)\b(?:casex|casez|real|event|wor|wand|uwire|supply0|supply1|force|large|tri\w*|pull\w*|specparam|time|alias|let|fork|wait|config|synthesis|synopsys|pragma|translate_\w*|full_case|parallel_case)\b|[\\$@]|\x00|===|!==|/\*",visible):
             raise ValueError('unsupported continuous assignment syntax')
-        if not re.search(rb'\bassign\b',spec):raise ValueError('no continuous assignment')
+        if not re.search(rb'\bassign\b',visible):raise ValueError('no continuous assignment')
     path.mkdir()
     (path/'spec.v').write_bytes(spec)
     interface=frontend(path,'spec',top)
     check_protected(path,'spec',top,interface,canonical)
-    if not canonical and any(a[3:]!=(0,0,0) for a in interface):
-        raise ValueError('use unsigned descending, zero-based ports')
+    if not canonical and any(a[3] not in (0,1) or a[5] not in (0,1) or
+            a[4]<0 or a[4]+a[2]>2**30 for a in interface):
+        raise ValueError('unsupported port index')
     # The ordered source is always the reference for unconditional proofs.
     # A pinned normalization may expose additional mux structure to search.
     (path/'input.v').write_bytes(src)
@@ -222,6 +225,11 @@ def confirm(report,source,candidate,required=False):
             not report.get('all_outputs_defined') or not report.get('verified') or
             not report.get('sat') or not report.get('eligible')):
         return False
+    from procedural import translation
+    drivers=translation(unrestricted(source) if report.get('canonical') else source)
+    if drivers:
+        item=report.get('process',{})
+        if not (item.get('sat') and item.get('defined') and item.get('explicit')==digest(drivers)):return False
     if report.get('proof')=='bdd':
         state=report.get('diagram',{})
         if not report.get('all_outputs_defined') or not state.get('proved') or len(state.get('networks',[]))!=8:
@@ -314,6 +322,8 @@ def optimize(source,top,output,*,weights,contract=None,scorer=None,backbone=None
         candidate,info=generate(mod,top,policy,approach=approach,beam=beam,limit=limit,radix=radix,
                                 abc_id=abc_id,scorer=runner.scorer,prices=runner.prices,blend=blend,discover=discover,paired=aux,
                                 judge=comparator,strength=strength)
+        from dialect import inherit
+        candidate=inherit(source,candidate,canonical)
         rep['infer_cpu']=cpu()-before;rep['proposal']=info
         for tag,decoder in [('model',policy),('paired_model',aux)]:
             if rep.get(tag,{}).get('type')=='conditional-ffn-operand-v1':

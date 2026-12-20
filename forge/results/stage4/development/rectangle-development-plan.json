@@ -1,0 +1,31 @@
+{
+  "greedy": {
+    "method": "matrix",
+    "writer": "greedy"
+  },
+  "imitation": {
+    "method": "matrix",
+    "writer": "rect-preview-imitation-139"
+  },
+  "int8": {
+    "int8": true,
+    "method": "matrix",
+    "writer": "rect-preview-physical-139"
+  },
+  "physical": {
+    "method": "matrix",
+    "writer": "rect-preview-physical-139"
+  },
+  "pool": {
+    "beam": 8,
+    "guard": "paired-f17",
+    "method": "assemble",
+    "price": "phase9",
+    "word": "word3000",
+    "writer": "rect-preview-physical-139"
+  },
+  "structure": {
+    "method": "matrix",
+    "writer": "rect-preview-structure-139"
+  }
+}

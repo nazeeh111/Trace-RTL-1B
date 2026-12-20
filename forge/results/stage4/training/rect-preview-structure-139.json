@@ -1,0 +1,375 @@
+{
+  "run": {
+    "dev_int8": {
+      "actions": 17722,
+      "hit": 711,
+      "loss": 1126.578031539917,
+      "mean": 1.2686689544368435,
+      "measured": 836,
+      "optimal": 711,
+      "states": 888
+    },
+    "final": "d005539f6cb57db87fb6d7cdf8ebdd2faf8b60f3a331fa1bd9b040ae3e567650",
+    "fit_tokens_per_cpu_second": 41959.96192875946,
+    "fit_tokens_per_wall_second": 3968.8602687286825,
+    "identity": {
+      "batch": 96,
+      "config": {
+        "hidden": 40,
+        "mode": "structure"
+      },
+      "data": "8916718a7aa399cda9861fed5668dff86fd378dc1d60c78255136299c99d3918",
+      "epochs": 12,
+      "features": "30c9ca778f2a6250fe5969f89624e03770bbae9a6642a714f507838e2517ffc9",
+      "kind": "broadcast-cover-policy-v1",
+      "parameters": 14682,
+      "rate": 0.003,
+      "seed": 139,
+      "selection": "fixed-final",
+      "training": "adda7d93e8dc967aaa0fc940e5e94ecd13b9848cb25f057d91191f6c4e3d1e0c"
+    },
+    "log": [
+      {
+        "dev": {
+          "actions": 17722,
+          "hit": 681,
+          "loss": 1079.2005400657654,
+          "mean": 1.2153159234974835,
+          "measured": 821,
+          "optimal": 681,
+          "states": 888
+        },
+        "epoch": 1,
+        "fit": {
+          "actions": 20806,
+          "hit": 511,
+          "loss": 1289.5728257894516,
+          "mean": 1.515361722431788,
+          "measured": 638,
+          "optimal": 515,
+          "states": 851
+        },
+        "time": [
+          0.44942030300000013,
+          6.376130633056164
+        ]
+      },
+      {
+        "dev": {
+          "actions": 17722,
+          "hit": 712,
+          "loss": 1078.6606546640396,
+          "mean": 1.214707944441486,
+          "measured": 833,
+          "optimal": 712,
+          "states": 888
+        },
+        "epoch": 2,
+        "fit": {
+          "actions": 20806,
+          "hit": 690,
+          "loss": 862.3817695379257,
+          "mean": 1.0133745823007352,
+          "measured": 789,
+          "optimal": 645,
+          "states": 851
+        },
+        "time": [
+          0.8944282829999999,
+          11.306382866110653
+        ]
+      },
+      {
+        "dev": {
+          "actions": 17722,
+          "hit": 716,
+          "loss": 1016.911018371582,
+          "mean": 1.1451700657337636,
+          "measured": 833,
+          "optimal": 716,
+          "states": 888
+        },
+        "epoch": 3,
+        "fit": {
+          "actions": 20806,
+          "hit": 699,
+          "loss": 789.2948482632637,
+          "mean": 0.927491008534975,
+          "measured": 790,
+          "optimal": 646,
+          "states": 851
+        },
+        "time": [
+          1.3779171790000007,
+          16.86637535202317
+        ]
+      },
+      {
+        "dev": {
+          "actions": 17722,
+          "hit": 718,
+          "loss": 1051.7303051948547,
+          "mean": 1.18438097431853,
+          "measured": 839,
+          "optimal": 718,
+          "states": 888
+        },
+        "epoch": 4,
+        "fit": {
+          "actions": 20806,
+          "hit": 696,
+          "loss": 747.2041963934898,
+          "mean": 0.8780307830710808,
+          "measured": 782,
+          "optimal": 633,
+          "states": 851
+        },
+        "time": [
+          1.9174492389999997,
+          22.78317627601791
+        ]
+      },
+      {
+        "dev": {
+          "actions": 17722,
+          "hit": 716,
+          "loss": 1209.9295582771301,
+          "mean": 1.3625332863481194,
+          "measured": 838,
+          "optimal": 716,
+          "states": 888
+        },
+        "epoch": 5,
+        "fit": {
+          "actions": 20806,
+          "hit": 709,
+          "loss": 732.2084999680519,
+          "mean": 0.8604095181763243,
+          "measured": 789,
+          "optimal": 646,
+          "states": 851
+        },
+        "time": [
+          2.3917031599999987,
+          28.16131530806888
+        ]
+      },
+      {
+        "dev": {
+          "actions": 17722,
+          "hit": 709,
+          "loss": 1119.8553612232208,
+          "mean": 1.2610983797558792,
+          "measured": 838,
+          "optimal": 709,
+          "states": 888
+        },
+        "epoch": 6,
+        "fit": {
+          "actions": 20806,
+          "hit": 721,
+          "loss": 721.0329260230064,
+          "mean": 0.8472772338695728,
+          "measured": 799,
+          "optimal": 656,
+          "states": 851
+        },
+        "time": [
+          2.8634931339999987,
+          32.26849532104097
+        ]
+      },
+      {
+        "dev": {
+          "actions": 17722,
+          "hit": 702,
+          "loss": 1082.7396063804626,
+          "mean": 1.219301358536557,
+          "measured": 837,
+          "optimal": 702,
+          "states": 888
+        },
+        "epoch": 7,
+        "fit": {
+          "actions": 20806,
+          "hit": 736,
+          "loss": 692.8003333210945,
+          "mean": 0.8141014492609806,
+          "measured": 806,
+          "optimal": 672,
+          "states": 851
+        },
+        "time": [
+          3.3135923399999996,
+          35.988583488040604
+        ]
+      },
+      {
+        "dev": {
+          "actions": 17722,
+          "hit": 706,
+          "loss": 1056.6963539123535,
+          "mean": 1.1899733715229206,
+          "measured": 836,
+          "optimal": 706,
+          "states": 888
+        },
+        "epoch": 8,
+        "fit": {
+          "actions": 20806,
+          "hit": 733,
+          "loss": 674.1928091943264,
+          "mean": 0.7922359685009711,
+          "measured": 805,
+          "optimal": 667,
+          "states": 851
+        },
+        "time": [
+          3.7712950559999996,
+          39.56119979301002
+        ]
+      },
+      {
+        "dev": {
+          "actions": 17722,
+          "hit": 703,
+          "loss": 1070.3899722099304,
+          "mean": 1.2053941128490206,
+          "measured": 835,
+          "optimal": 703,
+          "states": 888
+        },
+        "epoch": 9,
+        "fit": {
+          "actions": 20806,
+          "hit": 742,
+          "loss": 662.8045449852943,
+          "mean": 0.7788537543893,
+          "measured": 808,
+          "optimal": 678,
+          "states": 851
+        },
+        "time": [
+          4.329246884,
+          44.70337653008755
+        ]
+      },
+      {
+        "dev": {
+          "actions": 17722,
+          "hit": 714,
+          "loss": 1134.3296313285828,
+          "mean": 1.2773982334781337,
+          "measured": 840,
+          "optimal": 714,
+          "states": 888
+        },
+        "epoch": 10,
+        "fit": {
+          "actions": 20806,
+          "hit": 743,
+          "loss": 643.0645830929279,
+          "mean": 0.7556575594511492,
+          "measured": 808,
+          "optimal": 674,
+          "states": 851
+        },
+        "time": [
+          4.848967123000001,
+          49.401630321051925
+        ]
+      },
+      {
+        "dev": {
+          "actions": 17722,
+          "hit": 700,
+          "loss": 1107.3559155464172,
+          "mean": 1.2470224274171364,
+          "measured": 831,
+          "optimal": 700,
+          "states": 888
+        },
+        "epoch": 11,
+        "fit": {
+          "actions": 20806,
+          "hit": 748,
+          "loss": 637.9666821956635,
+          "mean": 0.7496670766106504,
+          "measured": 812,
+          "optimal": 680,
+          "states": 851
+        },
+        "time": [
+          5.323354436999999,
+          55.38876300607808
+        ]
+      },
+      {
+        "dev": {
+          "actions": 17722,
+          "hit": 707,
+          "loss": 1116.7618198394775,
+          "mean": 1.2576146619813937,
+          "measured": 837,
+          "optimal": 707,
+          "states": 888
+        },
+        "epoch": 12,
+        "fit": {
+          "actions": 20806,
+          "hit": 754,
+          "loss": 634.8393238186836,
+          "mean": 0.7459921548985706,
+          "measured": 810,
+          "optimal": 679,
+          "states": 851
+        },
+        "time": [
+          5.793983750999999,
+          61.11847505008336
+        ]
+      }
+    ],
+    "peak_kib": 331256,
+    "source": {
+      "examples": "8916718a7aa399cda9861fed5668dff86fd378dc1d60c78255136299c99d3918",
+      "meta": {
+        "count": 12,
+        "data": "ad150149203f3adf35ff25d0395cbb66281b326407363ef05fcb0491fd08928a",
+        "step": 12,
+        "version": "9fc7a82b9c789baf1a49bc0b4cafd129e8add59b3d3c922eb158a253c8f7d0e7"
+      },
+      "preview": 144,
+      "sets": {
+        "dev": {
+          "covered": 144,
+          "known": 5348,
+          "programs": 1463,
+          "states": 888,
+          "tasks": 144,
+          "tokens": 17722
+        },
+        "fit": {
+          "covered": 144,
+          "known": 4883,
+          "programs": 1456,
+          "states": 851,
+          "tasks": 144,
+          "tokens": 20806
+        }
+      },
+      "setup": [
+        5.434381945999999,
+        42.37181809497997
+      ]
+    },
+    "time": [
+      5.950243721,
+      62.907732471008785
+    ]
+  },
+  "weights": {
+    "rect-preview-structure-139": "d005539f6cb57db87fb6d7cdf8ebdd2faf8b60f3a331fa1bd9b040ae3e567650",
+    "rect-preview-structure-139-initial": "b410baa59b7a3141022bdce204f4667c4dfaa85350b7ef9772f680684e81e810"
+  }
+}

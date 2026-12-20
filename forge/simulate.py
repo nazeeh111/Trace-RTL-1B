@@ -32,19 +32,27 @@ def vectors(interface,seed,random_count):
                 x|=z<<offset
                 offset+=w
         corpus[x]=None
+    # Some edge-biased draws coincide. Top up with distinct uniform inputs.
+    while len(corpus)<min(1<<n,random_count):
+        corpus[r.getrandbits(n)]=None
     return list(corpus)
 
 def differential(d,top,interface,seed=67421,samples=4096):
     for base in ['spec','candidate']:
-        src=(d/(base+'.v')).read_text()
-        src,n=re.subn(r'\bmodule\s+'+re.escape(top)+r'\b','module sim_'+base,src,count=1)
-        if n!=1:raise ValueError('simulation top')
-        (d/(base+'sim.v')).write_text(src)
+        raw=(d/(base+'.v')).read_bytes()
+        # Locate the declaration outside comments and preserve directive text.
+        from dialect import COMMENT
+        view=COMMENT.sub(lambda m:b' '*len(m[0]),raw)
+        matches=list(re.finditer(rb'\bmodule\s+('+re.escape(top.encode())+rb')\b',view))
+        if len(matches)!=1:raise ValueError('simulation top')
+        i,j=matches[0].span(1)
+        (d/(base+'sim.v')).write_bytes(raw[:i]+b'sim_'+base.encode()+raw[j:])
     ni,no=[sum(x[2] for x in interface if x[1]==direction) for direction in ('input','output')]
-    from procedural import recognize
-    process=recognize((d/'spec.v').read_bytes())
-    if process and ni>16:raise ValueError('exhaustive simulation bound')
-    cases=range(1<<ni) if process else vectors(interface,seed,samples)
+    from procedural import translation
+    drivers=translation((d/'spec.v').read_bytes())
+    exhaustive=drivers==b'' or ni<=12
+    if drivers==b'' and ni>16:raise ValueError('exhaustive simulation bound')
+    cases=range(1<<ni) if exhaustive else vectors(interface,seed,samples)
     num=len(cases)
     text=''.join(f'{v:0{(ni+3)//4}x}\n' for v in cases)
     (d/'vectors.hex').write_text(text)
@@ -77,7 +85,7 @@ endmodule
     if 'warning' in log.lower():raise ValueError('Icarus warning')
     out=run(d,'simulate',['vvp','sim'])
     if not re.fullmatch(r'\s*PASS\s+'+str(num)+r'\s*',out):raise ValueError('incomplete simulation')
-    return dict(count=num,digest=digest(text.encode()),seed=seed,exhaustive=process or ni<=12)
+    return dict(count=num,digest=digest(text.encode()),seed=seed,exhaustive=exhaustive)
 
 if __name__=='__main__':
     for path in sys.argv[1:]:
