@@ -1,5 +1,5 @@
 """Fixed contract for unsigned modular arithmetic. Run tools in a fresh directory."""
-import hashlib, json, math, os, re, shutil, subprocess, time
+import hashlib, json, math, os, re, shutil, subprocess, time, signal
 from pathlib import Path
 
 LIB_SHA = '8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1'
@@ -24,11 +24,22 @@ def identify(src):
 def run(d,name,args,script=None):
     if script is not None:
         (d/args[-1]).write_text(script)
-    p=subprocess.run(args,cwd=d,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,timeout=60)
-    (d/(name+'.log')).write_bytes(p.stdout)
+    # ABC and EQY may start workers. Bound the entire tool invocation, even
+    # when the parent stops responding. Every timeout fails the check.
+    with subprocess.Popen(args,cwd=d,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,
+                          start_new_session=True) as p:
+        try:
+            output,_=p.communicate(timeout=240)
+        except BaseException:
+            try:os.killpg(p.pid,signal.SIGKILL)
+            except ProcessLookupError:pass
+            output,_=p.communicate()
+            (d/(name+'.log')).write_bytes(output)
+            raise
+    (d/(name+'.log')).write_bytes(output)
     if p.returncode:
         raise ValueError(name+' failed')
-    return p.stdout.decode(errors='replace')
+    return output.decode(errors='replace')
 
 def setup(d):
     d.mkdir(parents=True)

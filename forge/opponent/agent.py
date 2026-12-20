@@ -15,7 +15,7 @@ def sha(x):return hashlib.sha256(x).hexdigest()
 
 def grammar(feedback,diverse=True):
     if not diverse:return GRAMMAR
-    prior={t['program'].split()[0] for t in feedback if t['program'].strip()}
+    prior={t['program'].split()[0] for t in feedback if t['program'].strip() and not t.get('error','').startswith('counterexample ')}
     options=[name for name in ARCH if name not in prior]
     if not options:raise ValueError('architecture budget')
     choices=' | '.join('"edit " term' if k=='edit' else json.dumps(k) for k in options)
@@ -34,6 +34,8 @@ Only output the new program."""
     task=describe(module)+f'. Initial AND graph {g.score()[0]} gates, depth {g.score()[1]}.'
     if form:task+=f'\nOptional edit motif ({len(hits)} uses) {form}.'
     if feedback:
+        if any(t.get('error','').startswith('counterexample ') for t in feedback):
+            task+='\nYou may repair an incorrect edit in response to a counterexample.'
         task+='\nObserved trials in square microns and ns. Improve on them. Do not repeat.'
         for row in feedback:
             a,s=row.get('area'),row.get('slack')

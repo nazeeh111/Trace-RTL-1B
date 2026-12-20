@@ -1,0 +1,63 @@
+{
+  "run": {
+    "cumulative_cpu": 12.376,
+    "cumulative_wall": 47.509,
+    "history": [
+      2.396707,
+      2.230896,
+      2.165749,
+      2.118611,
+      2.078521,
+      2.047514
+    ],
+    "meta": {
+      "backbone": null,
+      "code": "a87906a84f22e6567dd91e7edb02f5fe09dbf4c27f49c909cdfe544ab5e5ea2e",
+      "config": {
+        "h": 32,
+        "mode": "off",
+        "rank": 4
+      },
+      "control": {
+        "adapt_lr": 0.00036,
+        "anchor": 0.25,
+        "batch": 24,
+        "epochs": 10,
+        "lr": 0.006,
+        "seed": 911,
+        "stop": 200,
+        "threads": 1
+      },
+      "correction": {
+        "anchor": 0.75,
+        "arm": "imitate",
+        "batch": 48,
+        "epochs": 6,
+        "initial": "805afc6b5c5ab646f49108ba7f03c2673a8c51b074ad2e5e8fc77f4da41da20c",
+        "lr": 0.0015,
+        "measurements": "c05b32a906e23dc4fad8db479ff7de56220f9f2f1d87c75c4fda80179088280e",
+        "program": "ac8da075db794159f9a9120d0aeec8bc370f4d041bd8b45fe435bdbf6bdfdfc6",
+        "seed": 404
+      },
+      "decoder": "a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc",
+      "epoch": 10,
+      "kind": "conditional-rel-v1",
+      "manifest": "ef838c46aee6dbe8aacf47f73cdc81cbcedf5917bb00257a611ce2f428b34046",
+      "parameters": 2785
+    },
+    "rss_kib": 343060,
+    "sha": "038ac7b6f376612ba1a454a04f88d07be3bdfb7378b0ce269b1f461b59e8a888",
+    "stats": {
+      "decisive": 287,
+      "frontiers": 1700,
+      "loss": 121,
+      "separable": 1368,
+      "tie": 1680,
+      "total": 2015,
+      "win": 214
+    }
+  },
+  "weights": {
+    "u-imitate-404": "038ac7b6f376612ba1a454a04f88d07be3bdfb7378b0ce269b1f461b59e8a888"
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "run": {
+    "best": 5,
+    "config": {
+      "batch": 1024,
+      "epochs": 18,
+      "features": "69a3642ff083c26278681b4bb7748d33064e2ad931d4b09f258700f6bc9aaeee",
+      "kind": "aligned-flow-v1",
+      "lr": 0.002,
+      "manifest": "3373978c5bbc0be1eca316e25627a4019d28e620abdf8ab7da9174c3d48e2c62",
+      "seed": 291,
+      "source": "cone",
+      "stop": 600,
+      "weights": 17138,
+      "width": 48
+    },
+    "cpu": 32.77194,
+    "dev": {
+      "and": {
+        "absolute": 0.245029,
+        "accuracy": 0.759429,
+        "cost_regret": 0.487825,
+        "parent_accuracy": 0.744127
+      },
+      "decisive": 9068,
+      "model": {
+        "absolute": 0.178516,
+        "accuracy": 0.815064,
+        "cost_regret": 0.310478,
+        "parent_accuracy": 0.805415
+      },
+      "n": 12660,
+      "potential": {
+        "absolute": 0.189661,
+        "accuracy": 0.79775,
+        "cost_regret": 0.317158,
+        "parent_accuracy": 0.782389
+      },
+      "roots": 64,
+      "signals": 9906,
+      "typed": {
+        "absolute": 0.250193,
+        "accuracy": 0.733624,
+        "cost_regret": 0.549833,
+        "parent_accuracy": 0.694907
+      },
+      "virtual": {
+        "absolute": 0.237538,
+        "accuracy": 0.763509,
+        "cost_regret": 0.489787,
+        "parent_accuracy": 0.746622
+      }
+    },
+    "fit_pairs": 66918,
+    "fit_signals": 55677,
+    "history": [
+      {
+        "cpu": 2.05585,
+        "dev": {
+          "absolute": 0.192256,
+          "accuracy": 0.79764,
+          "cost_regret": 0.31515,
+          "parent_accuracy": 0.774212
+        },
+        "epoch": 1,
+        "loss": 0.757547,
+        "wall": 7.8154
+      },
+      {
+        "cpu": 3.85269,
+        "dev": {
+          "absolute": 0.187114,
+          "accuracy": 0.808337,
+          "cost_regret": 0.330566,
+          "parent_accuracy": 0.796118
+        },
+        "epoch": 2,
+        "loss": 0.703484,
+        "wall": 13.61525
+      },
+      {
+        "cpu": 5.59688,
+        "dev": {
+          "absolute": 0.192542,
+          "accuracy": 0.798412,
+          "cost_regret": 0.399408,
+          "parent_accuracy": 0.789434
+        },
+        "epoch": 3,
+        "loss": 0.685911,
+        "wall": 19.00548
+      },
+      {
+        "cpu": 7.25023,
+        "dev": {
+          "absolute": 0.179881,
+          "accuracy": 0.816387,
+          "cost_regret": 0.311017,
+          "parent_accuracy": 0.806217
+        },
+        "epoch": 4,
+        "loss": 0.676666,
+        "wall": 23.69018
+      },
+      {
+        "cpu": 9.01693,
+        "dev": {
+          "absolute": 0.178516,
+          "accuracy": 0.815064,
+          "cost_regret": 0.310478,
+          "parent_accuracy": 0.805415
+        },
+        "epoch": 5,
+        "loss": 0.670821,
+        "wall": 28.51084
+      },
+      {
+        "cpu": 11.42447,
+        "dev": {
+          "absolute": 0.181006,
+          "accuracy": 0.81352,
+          "cost_regret": 0.329187,
+          "parent_accuracy": 0.805339
+        },
+        "epoch": 6,
+        "loss": 0.666643,
+        "wall": 39.59555
+      },
+      {
+        "cpu": 13.37307,
+        "dev": {
+          "absolute": 0.18155,
+          "accuracy": 0.803154,
+          "cost_regret": 0.354527,
+          "parent_accuracy": 0.795117
+        },
+        "epoch": 7,
+        "loss": 0.662796,
+        "wall": 48.20807
+      },
+      {
+        "cpu": 15.09773,
+        "dev": {
+          "absolute": 0.186458,
+          "accuracy": 0.799735,
+          "cost_regret": 0.366848,
+          "parent_accuracy": 0.794417
+        },
+        "epoch": 8,
+        "loss": 0.660264,
+        "wall": 56.46769
+      },
+      {
+        "cpu": 16.78207,
+        "dev": {
+          "absolute": 0.183838,
+          "accuracy": 0.792126,
+          "cost_regret": 0.37732,
+          "parent_accuracy": 0.795435
+        },
+        "epoch": 9,
+        "loss": 0.658633,
+        "wall": 65.5111
+      },
+      {
+        "cpu": 18.65974,
+        "dev": {
+          "absolute": 0.185432,
+          "accuracy": 0.795434,
+          "cost_regret": 0.379533,
+          "parent_accuracy": 0.793259
+        },
+        "epoch": 10,
+        "loss": 0.65481,
+        "wall": 76.36232
+      },
+      {
+        "cpu": 20.22498,
+        "dev": {
+          "absolute": 0.185422,
+          "accuracy": 0.806903,
+          "cost_regret": 0.346998,
+          "parent_accuracy": 0.803446
+        },
+        "epoch": 11,
+        "loss": 0.652679,
+        "wall": 81.8834
+      },
+      {
+        "cpu": 21.67997,
+        "dev": {
+          "absolute": 0.190281,
+          "accuracy": 0.811976,
+          "cost_regret": 0.35798,
+          "parent_accuracy": 0.812211
+        },
+        "epoch": 12,
+        "loss": 0.651486,
+        "wall": 86.46873
+      },
+      {
+        "cpu": 23.32201,
+        "dev": {
+          "absolute": 0.187908,
+          "accuracy": 0.797089,
+          "cost_regret": 0.360926,
+          "parent_accuracy": 0.796652
+        },
+        "epoch": 13,
+        "loss": 0.649673,
+        "wall": 94.44187
+      },
+      {
+        "cpu": 25.26546,
+        "dev": {
+          "absolute": 0.187032,
+          "accuracy": 0.802492,
+          "cost_regret": 0.354956,
+          "parent_accuracy": 0.804254
+        },
+        "epoch": 14,
+        "loss": 0.647381,
+        "wall": 102.77918
+      },
+      {
+        "cpu": 26.8385,
+        "dev": {
+          "absolute": 0.185953,
+          "accuracy": 0.811976,
+          "cost_regret": 0.337806,
+          "parent_accuracy": 0.798774
+        },
+        "epoch": 15,
+        "loss": 0.646153,
+        "wall": 109.65503
+      },
+      {
+        "cpu": 28.37116,
+        "dev": {
+          "absolute": 0.189649,
+          "accuracy": 0.811866,
+          "cost_regret": 0.342356,
+          "parent_accuracy": 0.803945
+        },
+        "epoch": 16,
+        "loss": 0.645318,
+        "wall": 116.16989
+      },
+      {
+        "cpu": 30.02944,
+        "dev": {
+          "absolute": 0.19034,
+          "accuracy": 0.812748,
+          "cost_regret": 0.335525,
+          "parent_accuracy": 0.806605
+        },
+        "epoch": 17,
+        "loss": 0.644737,
+        "wall": 124.94852
+      },
+      {
+        "cpu": 31.78754,
+        "dev": {
+          "absolute": 0.192941,
+          "accuracy": 0.807896,
+          "cost_regret": 0.352615,
+          "parent_accuracy": 0.812621
+        },
+        "epoch": 18,
+        "loss": 0.64194,
+        "wall": 132.34829
+      }
+    ],
+    "int8": {
+      "and": {
+        "absolute": 0.392119,
+        "accuracy": 0.738445,
+        "cost_regret": 0.462505,
+        "parent_accuracy": 0.627225
+      },
+      "decisive": 54390,
+      "model": {
+        "absolute": 0.397924,
+        "accuracy": 0.739548,
+        "cost_regret": 0.445093,
+        "parent_accuracy": 0.629735
+      },
+      "n": 71132,
+      "potential": {
+        "absolute": 0.425373,
+        "accuracy": 0.742967,
+        "cost_regret": 0.458697,
+        "parent_accuracy": 0.637794
+      },
+      "roots": 120,
+      "signals": 53345,
+      "typed": {
+        "absolute": 0.38808,
+        "accuracy": 0.737755,
+        "cost_regret": 0.450612,
+        "parent_accuracy": 0.620158
+      },
+      "virtual": {
+        "absolute": 0.403174,
+        "accuracy": 0.73235,
+        "cost_regret": 0.461073,
+        "parent_accuracy": 0.613675
+      }
+    },
+    "mixed": {
+      "and": {
+        "absolute": 0.392119,
+        "accuracy": 0.738445,
+        "cost_regret": 0.462505,
+        "parent_accuracy": 0.627225
+      },
+      "decisive": 54390,
+      "model": {
+        "absolute": 0.399898,
+        "accuracy": 0.740568,
+        "cost_regret": 0.442918,
+        "parent_accuracy": 0.633305
+      },
+      "n": 71132,
+      "potential": {
+        "absolute": 0.427133,
+        "accuracy": 0.743583,
+        "cost_regret": 0.457277,
+        "parent_accuracy": 0.641046
+      },
+      "roots": 120,
+      "signals": 53345,
+      "typed": {
+        "absolute": 0.38808,
+        "accuracy": 0.737755,
+        "cost_regret": 0.450612,
+        "parent_accuracy": 0.620158
+      },
+      "virtual": {
+        "absolute": 0.403174,
+        "accuracy": 0.73235,
+        "cost_regret": 0.461073,
+        "parent_accuracy": 0.613675
+      }
+    },
+    "rss_kib": 435924,
+    "setup_cpu": 0.5853,
+    "wall": 136.41002
+  },
+  "weights": {
+    "cone-291": "964ec5db020c1f78b2e8e0e15d763ec8477cd60096caa8a45f778bf3323db41d"
+  }
+}

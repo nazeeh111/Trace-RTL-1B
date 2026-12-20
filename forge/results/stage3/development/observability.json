@@ -1,0 +1,2957 @@
+[
+  {
+    "dag": [
+      1598,
+      47
+    ],
+    "runs": [
+      {
+        "contract": "joint",
+        "cpu": 0.373,
+        "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+        "edited": [
+          1598,
+          47
+        ],
+        "final": [
+          1577,
+          57
+        ],
+        "hist": [],
+        "mapped": {
+          "area": 999.362,
+          "cpu": 7.9769,
+          "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+          "ok": true,
+          "slack": -0.288771,
+          "warning": 0
+        },
+        "policy": "keep",
+        "wall": 1.692
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 5.114,
+        "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+        "edited": [
+          1598,
+          47
+        ],
+        "final": [
+          1577,
+          57
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 67,
+            "expanded": 1428,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 124,
+            "refinement": [
+              {
+                "new_patterns": 57,
+                "pending": 81,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 6,
+                "pending": 10,
+                "proved": 0,
+                "tasks": 81
+              },
+              {
+                "new_patterns": 4,
+                "pending": 7,
+                "proved": 0,
+                "tasks": 10
+              }
+            ],
+            "relaxed": 186,
+            "relaxed_selected": 0,
+            "sat": 124,
+            "saved": 0,
+            "selected": 0,
+            "sites": 186,
+            "solved": 130,
+            "tasks": 187,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 999.362,
+          "cpu": 7.9769,
+          "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+          "ok": true,
+          "slack": -0.288771,
+          "warning": 0
+        },
+        "policy": "learn",
+        "wall": 28.576
+      },
+      {
+        "contract": "random/joint",
+        "cpu": 21.784,
+        "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+        "edited": [
+          1598,
+          47
+        ],
+        "final": [
+          1577,
+          57
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 82,
+            "expanded": 760,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 138,
+            "refinement": [
+              {
+                "new_patterns": 57,
+                "pending": 81,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 24,
+                "pending": 73,
+                "proved": 0,
+                "tasks": 78
+              },
+              {
+                "new_patterns": 1,
+                "pending": 73,
+                "proved": 0,
+                "tasks": 70
+              }
+            ],
+            "relaxed": 186,
+            "relaxed_selected": 0,
+            "sat": 138,
+            "saved": 0,
+            "selected": 0,
+            "sites": 186,
+            "solved": 224,
+            "tasks": 244,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 999.362,
+          "cpu": 7.9769,
+          "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+          "ok": true,
+          "slack": -0.288771,
+          "warning": 0
+        },
+        "policy": "nocx",
+        "wall": 130.022
+      },
+      {
+        "contract": "counterexample/individual",
+        "cpu": 25.818,
+        "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+        "edited": [
+          1598,
+          47
+        ],
+        "final": [
+          1577,
+          57
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 70,
+            "expanded": 1676,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 130,
+            "refinement": [
+              {
+                "new_patterns": 46,
+                "pending": 75,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 22,
+                "pending": 24,
+                "proved": 0,
+                "tasks": 75
+              },
+              {
+                "new_patterns": 2,
+                "pending": 3,
+                "proved": 0,
+                "tasks": 24
+              }
+            ],
+            "relaxed": 186,
+            "relaxed_selected": 0,
+            "sat": 130,
+            "saved": 0,
+            "selected": 0,
+            "sites": 186,
+            "solved": 131,
+            "tasks": 195,
+            "unknown": 1
+          }
+        ],
+        "mapped": {
+          "area": 999.362,
+          "cpu": 7.9769,
+          "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+          "ok": true,
+          "slack": -0.288771,
+          "warning": 0
+        },
+        "policy": "unary",
+        "wall": 152.832
+      },
+      {
+        "contract": "local/joint",
+        "cpu": 1.599,
+        "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+        "edited": [
+          1598,
+          47
+        ],
+        "final": [
+          1577,
+          57
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 0,
+            "expanded": 876,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 1,
+            "refinement": [
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 0,
+                "tasks": 72
+              }
+            ],
+            "relaxed": 0,
+            "relaxed_selected": 0,
+            "sat": 1,
+            "saved": 0,
+            "selected": 0,
+            "sites": 186,
+            "solved": 47,
+            "tasks": 72,
+            "unknown": 1
+          }
+        ],
+        "mapped": {
+          "area": 999.362,
+          "cpu": 7.9769,
+          "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+          "ok": true,
+          "slack": -0.288771,
+          "warning": 0
+        },
+        "policy": "exact",
+        "wall": 5.83
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 21.673,
+        "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+        "edited": [
+          1598,
+          47
+        ],
+        "final": [
+          1577,
+          57
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 55,
+            "expanded": 1363,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 113,
+            "refinement": [
+              {
+                "new_patterns": 43,
+                "pending": 74,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 8,
+                "pending": 14,
+                "proved": 0,
+                "tasks": 74
+              },
+              {
+                "new_patterns": 4,
+                "pending": 4,
+                "proved": 0,
+                "tasks": 14
+              }
+            ],
+            "relaxed": 186,
+            "relaxed_selected": 0,
+            "sat": 113,
+            "saved": 0,
+            "selected": 0,
+            "sites": 186,
+            "solved": 108,
+            "tasks": 184,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 999.362,
+          "cpu": 7.9769,
+          "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+          "ok": true,
+          "slack": -0.288771,
+          "warning": 0
+        },
+        "policy": "simple",
+        "wall": 123.045
+      }
+    ],
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu"
+  },
+  {
+    "dag": [
+      194,
+      21
+    ],
+    "runs": [
+      {
+        "contract": "joint",
+        "cpu": 0.132,
+        "digest": "9df09273257332f81c860f2d941b3dd6d0ba254cfe683a8be5c64e2350a8a267",
+        "edited": [
+          194,
+          21
+        ],
+        "final": [
+          174,
+          25
+        ],
+        "hist": [],
+        "mapped": {
+          "area": 120.232,
+          "cpu": 1.6815,
+          "digest": "9df09273257332f81c860f2d941b3dd6d0ba254cfe683a8be5c64e2350a8a267",
+          "ok": true,
+          "slack": 1.263418,
+          "warning": 0
+        },
+        "policy": "keep",
+        "wall": 0.63
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 1.945,
+        "digest": "9df09273257332f81c860f2d941b3dd6d0ba254cfe683a8be5c64e2350a8a267",
+        "edited": [
+          194,
+          21
+        ],
+        "final": [
+          174,
+          25
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 169,
+            "expanded": 1351,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 245,
+            "refinement": [
+              {
+                "new_patterns": 84,
+                "pending": 101,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 53,
+                "pending": 72,
+                "proved": 0,
+                "tasks": 95
+              },
+              {
+                "new_patterns": 32,
+                "pending": 33,
+                "proved": 0,
+                "tasks": 71
+              }
+            ],
+            "relaxed": 131,
+            "relaxed_selected": 0,
+            "sat": 245,
+            "saved": 0,
+            "selected": 0,
+            "sites": 131,
+            "solved": 217,
+            "tasks": 262,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 120.232,
+          "cpu": 1.6815,
+          "digest": "9df09273257332f81c860f2d941b3dd6d0ba254cfe683a8be5c64e2350a8a267",
+          "ok": true,
+          "slack": 1.263418,
+          "warning": 0
+        },
+        "policy": "learn",
+        "wall": 4.572
+      },
+      {
+        "contract": "random/joint",
+        "cpu": 0.711,
+        "digest": "9df09273257332f81c860f2d941b3dd6d0ba254cfe683a8be5c64e2350a8a267",
+        "edited": [
+          194,
+          21
+        ],
+        "final": [
+          174,
+          25
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 91,
+            "expanded": 159,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 111,
+            "refinement": [
+              {
+                "new_patterns": 84,
+                "pending": 101,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 7,
+                "pending": 100,
+                "proved": 0,
+                "tasks": 88
+              },
+              {
+                "new_patterns": 0,
+                "pending": 100,
+                "proved": 0,
+                "tasks": 87
+              }
+            ],
+            "relaxed": 131,
+            "relaxed_selected": 0,
+            "sat": 111,
+            "saved": 0,
+            "selected": 0,
+            "sites": 131,
+            "solved": 266,
+            "tasks": 271,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 120.232,
+          "cpu": 1.6815,
+          "digest": "9df09273257332f81c860f2d941b3dd6d0ba254cfe683a8be5c64e2350a8a267",
+          "ok": true,
+          "slack": 1.263418,
+          "warning": 0
+        },
+        "policy": "nocx",
+        "wall": 2.379
+      },
+      {
+        "contract": "counterexample/individual",
+        "cpu": 1.737,
+        "digest": "9df09273257332f81c860f2d941b3dd6d0ba254cfe683a8be5c64e2350a8a267",
+        "edited": [
+          194,
+          21
+        ],
+        "final": [
+          174,
+          25
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 192,
+            "expanded": 1344,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 255,
+            "refinement": [
+              {
+                "new_patterns": 84,
+                "pending": 100,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 73,
+                "pending": 75,
+                "proved": 0,
+                "tasks": 94
+              },
+              {
+                "new_patterns": 35,
+                "pending": 35,
+                "proved": 0,
+                "tasks": 75
+              }
+            ],
+            "relaxed": 131,
+            "relaxed_selected": 0,
+            "sat": 255,
+            "saved": 0,
+            "selected": 0,
+            "sites": 131,
+            "solved": 214,
+            "tasks": 265,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 120.232,
+          "cpu": 1.6815,
+          "digest": "9df09273257332f81c860f2d941b3dd6d0ba254cfe683a8be5c64e2350a8a267",
+          "ok": true,
+          "slack": 1.263418,
+          "warning": 0
+        },
+        "policy": "unary",
+        "wall": 5.903
+      },
+      {
+        "contract": "local/joint",
+        "cpu": 10.468,
+        "digest": "c8df38474c1d453ccc3b7b0b8f2c66477d29baf06f911ffd343574661da330a7",
+        "edited": [
+          189,
+          21
+        ],
+        "final": [
+          177,
+          20
+        ],
+        "hist": [
+          {
+            "available": 4,
+            "checks": 1,
+            "counterexamples": 0,
+            "expanded": 1464,
+            "mutual": 0,
+            "nominal": 5,
+            "proposed": 19,
+            "proved": 19,
+            "refinement": [
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 19,
+                "tasks": 96
+              }
+            ],
+            "relaxed": 0,
+            "relaxed_selected": 0,
+            "sat": 20,
+            "saved": 5,
+            "selected": 4,
+            "sites": 131,
+            "solved": 40,
+            "tasks": 96,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 128.212,
+          "cpu": 1.8964,
+          "digest": "c8df38474c1d453ccc3b7b0b8f2c66477d29baf06f911ffd343574661da330a7",
+          "ok": true,
+          "slack": 1.403905,
+          "warning": 0
+        },
+        "policy": "exact",
+        "wall": 59.231
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 2.989,
+        "digest": "d5e4c4b1511a1134b4f6d905d2641f71adc17aca50c2813a6ef3c40799f1722b",
+        "edited": [
+          193,
+          19
+        ],
+        "final": [
+          173,
+          23
+        ],
+        "hist": [
+          {
+            "available": 1,
+            "checks": 1,
+            "counterexamples": 174,
+            "expanded": 1386,
+            "mutual": 1,
+            "nominal": 1,
+            "proposed": 293,
+            "proved": 1,
+            "refinement": [
+              {
+                "new_patterns": 88,
+                "pending": 104,
+                "proved": 1,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 56,
+                "pending": 70,
+                "proved": 1,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 30,
+                "pending": 27,
+                "proved": 1,
+                "tasks": 69
+              }
+            ],
+            "relaxed": 131,
+            "relaxed_selected": 1,
+            "sat": 294,
+            "saved": 1,
+            "selected": 1,
+            "sites": 131,
+            "solved": 224,
+            "tasks": 261,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 119.7,
+          "cpu": 9.5135,
+          "digest": "d5e4c4b1511a1134b4f6d905d2641f71adc17aca50c2813a6ef3c40799f1722b",
+          "ok": true,
+          "slack": 1.276288,
+          "warning": 0
+        },
+        "policy": "simple",
+        "wall": 13.12
+      }
+    ],
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp"
+  },
+  {
+    "dag": [
+      646,
+      14
+    ],
+    "runs": [
+      {
+        "contract": "joint",
+        "cpu": 0.215,
+        "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+        "edited": [
+          646,
+          14
+        ],
+        "final": [
+          646,
+          14
+        ],
+        "hist": [],
+        "mapped": {
+          "area": 403.788,
+          "cpu": 2.3825,
+          "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+          "ok": true,
+          "slack": 1.326375,
+          "warning": 0
+        },
+        "policy": "keep",
+        "wall": 0.691
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 3.093,
+        "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+        "edited": [
+          646,
+          14
+        ],
+        "final": [
+          646,
+          14
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 1,
+            "expanded": 2005,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 1,
+            "refinement": [
+              {
+                "new_patterns": 1,
+                "pending": 1,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 0,
+                "tasks": 1
+              }
+            ],
+            "relaxed": 438,
+            "relaxed_selected": 0,
+            "sat": 1,
+            "saved": 0,
+            "selected": 0,
+            "sites": 438,
+            "solved": 21,
+            "tasks": 97,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 403.788,
+          "cpu": 2.3825,
+          "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+          "ok": true,
+          "slack": 1.326375,
+          "warning": 0
+        },
+        "policy": "learn",
+        "wall": 12.104
+      },
+      {
+        "contract": "random/joint",
+        "cpu": 2.616,
+        "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+        "edited": [
+          646,
+          14
+        ],
+        "final": [
+          646,
+          14
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 1,
+            "expanded": 1993,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 1,
+            "refinement": [
+              {
+                "new_patterns": 1,
+                "pending": 1,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 0,
+                "pending": 1,
+                "proved": 0,
+                "tasks": 1
+              }
+            ],
+            "relaxed": 438,
+            "relaxed_selected": 0,
+            "sat": 1,
+            "saved": 0,
+            "selected": 0,
+            "sites": 438,
+            "solved": 22,
+            "tasks": 97,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 403.788,
+          "cpu": 2.3825,
+          "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+          "ok": true,
+          "slack": 1.326375,
+          "warning": 0
+        },
+        "policy": "nocx",
+        "wall": 9.063
+      },
+      {
+        "contract": "counterexample/individual",
+        "cpu": 2.74,
+        "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+        "edited": [
+          646,
+          14
+        ],
+        "final": [
+          646,
+          14
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 1,
+            "expanded": 2005,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 1,
+            "refinement": [
+              {
+                "new_patterns": 1,
+                "pending": 1,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 0,
+                "tasks": 1
+              }
+            ],
+            "relaxed": 438,
+            "relaxed_selected": 0,
+            "sat": 1,
+            "saved": 0,
+            "selected": 0,
+            "sites": 438,
+            "solved": 21,
+            "tasks": 97,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 403.788,
+          "cpu": 2.3825,
+          "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+          "ok": true,
+          "slack": 1.326375,
+          "warning": 0
+        },
+        "policy": "unary",
+        "wall": 11.407
+      },
+      {
+        "contract": "local/joint",
+        "cpu": 1.708,
+        "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+        "edited": [
+          646,
+          14
+        ],
+        "final": [
+          646,
+          14
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 0,
+            "expanded": 1572,
+            "mutual": 0,
+            "nominal": 0,
+            "refinement": [
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 0,
+                "tasks": 96
+              }
+            ],
+            "relaxed": 0,
+            "relaxed_selected": 0,
+            "sat": 0,
+            "saved": 0,
+            "selected": 0,
+            "sites": 438,
+            "solved": 68,
+            "tasks": 96,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 403.788,
+          "cpu": 2.3825,
+          "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+          "ok": true,
+          "slack": 1.326375,
+          "warning": 0
+        },
+        "policy": "exact",
+        "wall": 4.959
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 1.844,
+        "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+        "edited": [
+          646,
+          14
+        ],
+        "final": [
+          646,
+          14
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 0,
+            "expanded": 1996,
+            "mutual": 0,
+            "nominal": 0,
+            "refinement": [
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 0,
+                "tasks": 96
+              }
+            ],
+            "relaxed": 438,
+            "relaxed_selected": 0,
+            "sat": 0,
+            "saved": 0,
+            "selected": 0,
+            "sites": 438,
+            "solved": 3,
+            "tasks": 96,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 403.788,
+          "cpu": 2.3825,
+          "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+          "ok": true,
+          "slack": 1.326375,
+          "warning": 0
+        },
+        "policy": "simple",
+        "wall": 3.236
+      }
+    ],
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel"
+  },
+  {
+    "dag": [
+      501,
+      9
+    ],
+    "runs": [
+      {
+        "contract": "joint",
+        "cpu": 0.206,
+        "digest": "fe36a9cbb22cb63914e5929743b0ed3952961086101d35d5a8f528ee76278311",
+        "edited": [
+          501,
+          9
+        ],
+        "final": [
+          499,
+          10
+        ],
+        "hist": [],
+        "mapped": {
+          "area": 353.514,
+          "cpu": 4.4784,
+          "digest": "fe36a9cbb22cb63914e5929743b0ed3952961086101d35d5a8f528ee76278311",
+          "ok": true,
+          "slack": 1.044836,
+          "warning": 1
+        },
+        "policy": "keep",
+        "wall": 1.119
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 5.212,
+        "digest": "31a75e002820f99fd2a9c72fff42d7f8390dcabfb9d980560e7825233ee7f65f",
+        "edited": [
+          500,
+          9
+        ],
+        "final": [
+          498,
+          9
+        ],
+        "hist": [
+          {
+            "available": 1,
+            "checks": 1,
+            "counterexamples": 85,
+            "expanded": 1373,
+            "mutual": 0,
+            "nominal": 1,
+            "proposed": 215,
+            "proved": 1,
+            "refined": 1,
+            "refinement": [
+              {
+                "new_patterns": 44,
+                "pending": 109,
+                "proved": 0,
+                "tasks": 72
+              },
+              {
+                "new_patterns": 36,
+                "pending": 62,
+                "proved": 0,
+                "tasks": 93
+              },
+              {
+                "new_patterns": 5,
+                "pending": 5,
+                "proved": 1,
+                "tasks": 55
+              }
+            ],
+            "relaxed": 113,
+            "relaxed_selected": 1,
+            "sat": 216,
+            "saved": 1,
+            "selected": 1,
+            "sites": 113,
+            "solved": 146,
+            "tasks": 220,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 342.342,
+          "cpu": 5.2568,
+          "digest": "31a75e002820f99fd2a9c72fff42d7f8390dcabfb9d980560e7825233ee7f65f",
+          "ok": true,
+          "slack": 0.88347,
+          "warning": 1
+        },
+        "policy": "learn",
+        "wall": 26.62
+      },
+      {
+        "contract": "random/joint",
+        "cpu": 2.557,
+        "digest": "fe36a9cbb22cb63914e5929743b0ed3952961086101d35d5a8f528ee76278311",
+        "edited": [
+          501,
+          9
+        ],
+        "final": [
+          499,
+          10
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 65,
+            "expanded": 224,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 202,
+            "refinement": [
+              {
+                "new_patterns": 44,
+                "pending": 109,
+                "proved": 0,
+                "tasks": 72
+              },
+              {
+                "new_patterns": 18,
+                "pending": 107,
+                "proved": 0,
+                "tasks": 87
+              },
+              {
+                "new_patterns": 3,
+                "pending": 107,
+                "proved": 0,
+                "tasks": 93
+              }
+            ],
+            "relaxed": 113,
+            "relaxed_selected": 0,
+            "sat": 202,
+            "saved": 0,
+            "selected": 0,
+            "sites": 113,
+            "solved": 250,
+            "tasks": 252,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 353.514,
+          "cpu": 4.4784,
+          "digest": "fe36a9cbb22cb63914e5929743b0ed3952961086101d35d5a8f528ee76278311",
+          "ok": true,
+          "slack": 1.044836,
+          "warning": 1
+        },
+        "policy": "nocx",
+        "wall": 11.071
+      },
+      {
+        "contract": "counterexample/individual",
+        "cpu": 8.466,
+        "digest": "6864b03a05213a35ca105342f41d3c56806fb45730a7d6d98bad17a82cc7f3a8",
+        "edited": [
+          500,
+          9
+        ],
+        "final": [
+          497,
+          9
+        ],
+        "hist": [
+          {
+            "available": 1,
+            "checks": 1,
+            "counterexamples": 90,
+            "expanded": 1379,
+            "mutual": 0,
+            "nominal": 1,
+            "proposed": 228,
+            "proved": 1,
+            "refined": 1,
+            "refinement": [
+              {
+                "new_patterns": 44,
+                "pending": 109,
+                "proved": 0,
+                "tasks": 72
+              },
+              {
+                "new_patterns": 37,
+                "pending": 63,
+                "proved": 0,
+                "tasks": 93
+              },
+              {
+                "new_patterns": 9,
+                "pending": 10,
+                "proved": 1,
+                "tasks": 56
+              }
+            ],
+            "relaxed": 113,
+            "relaxed_selected": 1,
+            "sat": 229,
+            "saved": 1,
+            "selected": 1,
+            "sites": 113,
+            "solved": 151,
+            "tasks": 221,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 342.076,
+          "cpu": 3.9689,
+          "digest": "6864b03a05213a35ca105342f41d3c56806fb45730a7d6d98bad17a82cc7f3a8",
+          "ok": true,
+          "slack": 0.888945,
+          "warning": 1
+        },
+        "policy": "unary",
+        "wall": 45.413
+      },
+      {
+        "contract": "local/joint",
+        "cpu": 0.732,
+        "digest": "77869eadea39a5f1b281accceb93133bbef839988018a467b7ef3de6bc29cab1",
+        "edited": [
+          500,
+          9
+        ],
+        "final": [
+          499,
+          10
+        ],
+        "hist": [
+          {
+            "available": 1,
+            "checks": 1,
+            "counterexamples": 0,
+            "expanded": 537,
+            "mutual": 0,
+            "nominal": 1,
+            "proposed": 1,
+            "proved": 1,
+            "refinement": [
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 1,
+                "tasks": 45
+              }
+            ],
+            "relaxed": 0,
+            "relaxed_selected": 0,
+            "sat": 2,
+            "saved": 1,
+            "selected": 1,
+            "sites": 113,
+            "solved": 32,
+            "tasks": 45,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 353.514,
+          "cpu": 4.0996,
+          "digest": "77869eadea39a5f1b281accceb93133bbef839988018a467b7ef3de6bc29cab1",
+          "ok": true,
+          "slack": 1.044836,
+          "warning": 1
+        },
+        "policy": "exact",
+        "wall": 3.534
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 3.176,
+        "digest": "fe36a9cbb22cb63914e5929743b0ed3952961086101d35d5a8f528ee76278311",
+        "edited": [
+          501,
+          9
+        ],
+        "final": [
+          499,
+          10
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 77,
+            "expanded": 1368,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 169,
+            "refinement": [
+              {
+                "new_patterns": 46,
+                "pending": 106,
+                "proved": 0,
+                "tasks": 72
+              },
+              {
+                "new_patterns": 29,
+                "pending": 41,
+                "proved": 0,
+                "tasks": 92
+              },
+              {
+                "new_patterns": 2,
+                "pending": 2,
+                "proved": 0,
+                "tasks": 37
+              }
+            ],
+            "relaxed": 113,
+            "relaxed_selected": 0,
+            "sat": 169,
+            "saved": 0,
+            "selected": 0,
+            "sites": 113,
+            "solved": 133,
+            "tasks": 201,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 353.514,
+          "cpu": 4.4784,
+          "digest": "fe36a9cbb22cb63914e5929743b0ed3952961086101d35d5a8f528ee76278311",
+          "ok": true,
+          "slack": 1.044836,
+          "warning": 1
+        },
+        "policy": "simple",
+        "wall": 20.4
+      }
+    ],
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id"
+  },
+  {
+    "dag": [
+      252,
+      9
+    ],
+    "runs": [
+      {
+        "contract": "joint",
+        "cpu": 0.151,
+        "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+        "edited": [
+          252,
+          9
+        ],
+        "final": [
+          246,
+          9
+        ],
+        "hist": [],
+        "mapped": {
+          "area": 195.776,
+          "cpu": 2.1594,
+          "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+          "ok": true,
+          "slack": 1.314685,
+          "warning": 1
+        },
+        "policy": "keep",
+        "wall": 0.683
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 1.366,
+        "digest": "8a4f041cb1691f5b0b9b7c3a0fb706f091de9744967cdfa669ff3fff6313d38a",
+        "edited": [
+          249,
+          9
+        ],
+        "final": [
+          244,
+          9
+        ],
+        "hist": [
+          {
+            "available": 2,
+            "checks": 1,
+            "counterexamples": 73,
+            "expanded": 1041,
+            "mutual": 0,
+            "nominal": 3,
+            "proposed": 139,
+            "proved": 3,
+            "refined": 1,
+            "refinement": [
+              {
+                "new_patterns": 41,
+                "pending": 51,
+                "proved": 2,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 23,
+                "pending": 33,
+                "proved": 2,
+                "tasks": 51
+              },
+              {
+                "new_patterns": 9,
+                "pending": 11,
+                "proved": 3,
+                "tasks": 33
+              }
+            ],
+            "relaxed": 121,
+            "relaxed_selected": 2,
+            "sat": 140,
+            "saved": 3,
+            "selected": 2,
+            "sites": 121,
+            "solved": 134,
+            "tasks": 180,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 194.446,
+          "cpu": 2.1084,
+          "digest": "8a4f041cb1691f5b0b9b7c3a0fb706f091de9744967cdfa669ff3fff6313d38a",
+          "ok": true,
+          "slack": 1.350675,
+          "warning": 1
+        },
+        "policy": "learn",
+        "wall": 7.311
+      },
+      {
+        "contract": "random/joint",
+        "cpu": 0.816,
+        "digest": "0a4892291695d31fac31e5e41053138a0f63513a3cc799e34b934c72d27c5a7e",
+        "edited": [
+          249,
+          10
+        ],
+        "final": [
+          244,
+          9
+        ],
+        "hist": [
+          {
+            "available": 2,
+            "checks": 1,
+            "counterexamples": 46,
+            "expanded": 596,
+            "mutual": 0,
+            "nominal": 3,
+            "proposed": 82,
+            "proved": 2,
+            "refinement": [
+              {
+                "new_patterns": 41,
+                "pending": 51,
+                "proved": 2,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 5,
+                "pending": 49,
+                "proved": 2,
+                "tasks": 51
+              },
+              {
+                "new_patterns": 0,
+                "pending": 49,
+                "proved": 2,
+                "tasks": 49
+              }
+            ],
+            "relaxed": 121,
+            "relaxed_selected": 2,
+            "sat": 83,
+            "saved": 3,
+            "selected": 2,
+            "sites": 121,
+            "solved": 174,
+            "tasks": 196,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 196.308,
+          "cpu": 2.3658,
+          "digest": "0a4892291695d31fac31e5e41053138a0f63513a3cc799e34b934c72d27c5a7e",
+          "ok": true,
+          "slack": 1.36125,
+          "warning": 1
+        },
+        "policy": "nocx",
+        "wall": 3.47
+      },
+      {
+        "contract": "counterexample/individual",
+        "cpu": 1.427,
+        "digest": "8a4f041cb1691f5b0b9b7c3a0fb706f091de9744967cdfa669ff3fff6313d38a",
+        "edited": [
+          249,
+          9
+        ],
+        "final": [
+          244,
+          9
+        ],
+        "hist": [
+          {
+            "available": 2,
+            "checks": 1,
+            "counterexamples": 52,
+            "expanded": 1048,
+            "mutual": 0,
+            "nominal": 3,
+            "proposed": 98,
+            "proved": 4,
+            "refined": 2,
+            "refinement": [
+              {
+                "new_patterns": 38,
+                "pending": 52,
+                "proved": 2,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 14,
+                "pending": 24,
+                "proved": 4,
+                "tasks": 52
+              },
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 4,
+                "tasks": 24
+              }
+            ],
+            "relaxed": 121,
+            "relaxed_selected": 2,
+            "sat": 99,
+            "saved": 3,
+            "selected": 2,
+            "sites": 121,
+            "solved": 123,
+            "tasks": 172,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 194.446,
+          "cpu": 2.1084,
+          "digest": "8a4f041cb1691f5b0b9b7c3a0fb706f091de9744967cdfa669ff3fff6313d38a",
+          "ok": true,
+          "slack": 1.350675,
+          "warning": 1
+        },
+        "policy": "unary",
+        "wall": 8.485
+      },
+      {
+        "contract": "local/joint",
+        "cpu": 1.114,
+        "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+        "edited": [
+          252,
+          9
+        ],
+        "final": [
+          246,
+          9
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 0,
+            "expanded": 903,
+            "mutual": 0,
+            "nominal": 0,
+            "refinement": [
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 0,
+                "tasks": 91
+              }
+            ],
+            "relaxed": 0,
+            "relaxed_selected": 0,
+            "sat": 0,
+            "saved": 0,
+            "selected": 0,
+            "sites": 121,
+            "solved": 77,
+            "tasks": 91,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 195.776,
+          "cpu": 2.1594,
+          "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+          "ok": true,
+          "slack": 1.314685,
+          "warning": 1
+        },
+        "policy": "exact",
+        "wall": 5.584
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 0.994,
+        "digest": "a2cb8e77649e2a37333937fee148ee31f53dc2e291525eeeca0fcddfb11cea2a",
+        "edited": [
+          250,
+          9
+        ],
+        "final": [
+          245,
+          9
+        ],
+        "hist": [
+          {
+            "available": 1,
+            "checks": 1,
+            "counterexamples": 47,
+            "expanded": 991,
+            "mutual": 0,
+            "nominal": 2,
+            "proposed": 68,
+            "proved": 2,
+            "refined": 1,
+            "refinement": [
+              {
+                "new_patterns": 40,
+                "pending": 47,
+                "proved": 1,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 6,
+                "pending": 8,
+                "proved": 2,
+                "tasks": 47
+              },
+              {
+                "new_patterns": 1,
+                "pending": 1,
+                "proved": 2,
+                "tasks": 8
+              }
+            ],
+            "relaxed": 121,
+            "relaxed_selected": 1,
+            "sat": 69,
+            "saved": 2,
+            "selected": 1,
+            "sites": 121,
+            "solved": 75,
+            "tasks": 151,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 194.978,
+          "cpu": 2.2214,
+          "digest": "a2cb8e77649e2a37333937fee148ee31f53dc2e291525eeeca0fcddfb11cea2a",
+          "ok": true,
+          "slack": 1.360705,
+          "warning": 1
+        },
+        "policy": "simple",
+        "wall": 4.598
+      }
+    ],
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode"
+  },
+  {
+    "dag": [
+      245,
+      7
+    ],
+    "runs": [
+      {
+        "contract": "joint",
+        "cpu": 0.176,
+        "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+        "edited": [
+          245,
+          7
+        ],
+        "final": [
+          244,
+          7
+        ],
+        "hist": [],
+        "mapped": {
+          "area": 140.714,
+          "cpu": 19.6079,
+          "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+          "error": "Command '['sta', '-no_init', '-exit', 'sta.tcl']' timed out after 60 seconds",
+          "ok": false
+        },
+        "policy": "keep",
+        "wall": 0.627
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 3.339,
+        "digest": "5c76ddb8e878cae555ff40ff9ea8f2a5551d84f8bee6b6dd472170b1c5be497a",
+        "edited": [
+          244,
+          7
+        ],
+        "final": [
+          237,
+          7
+        ],
+        "hist": [
+          {
+            "available": 1,
+            "checks": 1,
+            "counterexamples": 1,
+            "expanded": 1657,
+            "mutual": 0,
+            "nominal": 1,
+            "proposed": 2,
+            "proved": 1,
+            "refinement": [
+              {
+                "new_patterns": 1,
+                "pending": 1,
+                "proved": 1,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 1,
+                "tasks": 1
+              }
+            ],
+            "relaxed": 374,
+            "relaxed_selected": 0,
+            "sat": 3,
+            "saved": 1,
+            "selected": 1,
+            "sites": 374,
+            "solved": 27,
+            "tasks": 97,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 131.67,
+          "cpu": 6.3143,
+          "digest": "5c76ddb8e878cae555ff40ff9ea8f2a5551d84f8bee6b6dd472170b1c5be497a",
+          "ok": true,
+          "slack": 1.321119,
+          "warning": 0
+        },
+        "policy": "learn",
+        "wall": 14.533
+      },
+      {
+        "contract": "random/joint",
+        "cpu": 9.765,
+        "digest": "5c76ddb8e878cae555ff40ff9ea8f2a5551d84f8bee6b6dd472170b1c5be497a",
+        "edited": [
+          244,
+          7
+        ],
+        "final": [
+          237,
+          7
+        ],
+        "hist": [
+          {
+            "available": 1,
+            "checks": 1,
+            "counterexamples": 1,
+            "expanded": 1653,
+            "mutual": 0,
+            "nominal": 1,
+            "proposed": 2,
+            "proved": 1,
+            "refinement": [
+              {
+                "new_patterns": 1,
+                "pending": 1,
+                "proved": 1,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 0,
+                "pending": 1,
+                "proved": 1,
+                "tasks": 1
+              }
+            ],
+            "relaxed": 374,
+            "relaxed_selected": 0,
+            "sat": 3,
+            "saved": 1,
+            "selected": 1,
+            "sites": 374,
+            "solved": 28,
+            "tasks": 97,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 131.67,
+          "cpu": 6.3143,
+          "digest": "5c76ddb8e878cae555ff40ff9ea8f2a5551d84f8bee6b6dd472170b1c5be497a",
+          "ok": true,
+          "slack": 1.321119,
+          "warning": 0
+        },
+        "policy": "nocx",
+        "wall": 59.144
+      },
+      {
+        "contract": "counterexample/individual",
+        "cpu": 2.393,
+        "digest": "5c76ddb8e878cae555ff40ff9ea8f2a5551d84f8bee6b6dd472170b1c5be497a",
+        "edited": [
+          244,
+          7
+        ],
+        "final": [
+          237,
+          7
+        ],
+        "hist": [
+          {
+            "available": 1,
+            "checks": 1,
+            "counterexamples": 2,
+            "expanded": 1670,
+            "mutual": 0,
+            "nominal": 1,
+            "proposed": 5,
+            "proved": 1,
+            "refinement": [
+              {
+                "new_patterns": 2,
+                "pending": 2,
+                "proved": 1,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 1,
+                "tasks": 2
+              }
+            ],
+            "relaxed": 374,
+            "relaxed_selected": 0,
+            "sat": 6,
+            "saved": 1,
+            "selected": 1,
+            "sites": 374,
+            "solved": 35,
+            "tasks": 98,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 131.67,
+          "cpu": 6.3143,
+          "digest": "5c76ddb8e878cae555ff40ff9ea8f2a5551d84f8bee6b6dd472170b1c5be497a",
+          "ok": true,
+          "slack": 1.321119,
+          "warning": 0
+        },
+        "policy": "unary",
+        "wall": 9.806
+      },
+      {
+        "contract": "local/joint",
+        "cpu": 1.527,
+        "digest": "5c76ddb8e878cae555ff40ff9ea8f2a5551d84f8bee6b6dd472170b1c5be497a",
+        "edited": [
+          241,
+          8
+        ],
+        "final": [
+          237,
+          7
+        ],
+        "hist": [
+          {
+            "available": 3,
+            "checks": 1,
+            "counterexamples": 0,
+            "expanded": 1300,
+            "mutual": 0,
+            "nominal": 3,
+            "proposed": 16,
+            "proved": 16,
+            "refinement": [
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 16,
+                "tasks": 96
+              }
+            ],
+            "relaxed": 0,
+            "relaxed_selected": 0,
+            "sat": 17,
+            "saved": 4,
+            "selected": 3,
+            "sites": 374,
+            "solved": 72,
+            "tasks": 96,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 131.67,
+          "cpu": 6.3143,
+          "digest": "5c76ddb8e878cae555ff40ff9ea8f2a5551d84f8bee6b6dd472170b1c5be497a",
+          "ok": true,
+          "slack": 1.321119,
+          "warning": 0
+        },
+        "policy": "exact",
+        "wall": 8.446
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 1.437,
+        "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+        "edited": [
+          245,
+          7
+        ],
+        "final": [
+          244,
+          7
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 0,
+            "expanded": 1648,
+            "mutual": 0,
+            "nominal": 0,
+            "refinement": [
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 0,
+                "tasks": 96
+              }
+            ],
+            "relaxed": 374,
+            "relaxed_selected": 0,
+            "sat": 0,
+            "saved": 0,
+            "selected": 0,
+            "sites": 374,
+            "solved": 3,
+            "tasks": 96,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 140.714,
+          "cpu": 19.6079,
+          "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+          "error": "Command '['sta', '-no_init', '-exit', 'sta.tcl']' timed out after 60 seconds",
+          "ok": false
+        },
+        "policy": "simple",
+        "wall": 6.598
+      }
+    ],
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg"
+  },
+  {
+    "dag": [
+      280,
+      15
+    ],
+    "runs": [
+      {
+        "contract": "joint",
+        "cpu": 0.165,
+        "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+        "edited": [
+          280,
+          15
+        ],
+        "final": [
+          276,
+          20
+        ],
+        "hist": [],
+        "mapped": {
+          "area": 251.636,
+          "cpu": 2.8111,
+          "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+          "ok": true,
+          "slack": 1.114015,
+          "warning": 0
+        },
+        "policy": "keep",
+        "wall": 0.684
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 9.377,
+        "digest": "4c31a98c2f1a2172e4adaf4412fc52a90718cb3641ee4fb057cb2cfe5ae04316",
+        "edited": [
+          279,
+          16
+        ],
+        "final": [
+          274,
+          20
+        ],
+        "hist": [
+          {
+            "available": 1,
+            "checks": 1,
+            "counterexamples": 123,
+            "expanded": 1725,
+            "mutual": 0,
+            "nominal": 1,
+            "proposed": 181,
+            "proved": 1,
+            "refined": 1,
+            "refinement": [
+              {
+                "new_patterns": 66,
+                "pending": 91,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 46,
+                "pending": 48,
+                "proved": 1,
+                "tasks": 91
+              },
+              {
+                "new_patterns": 11,
+                "pending": 14,
+                "proved": 1,
+                "tasks": 48
+              }
+            ],
+            "relaxed": 164,
+            "relaxed_selected": 1,
+            "sat": 182,
+            "saved": 1,
+            "selected": 1,
+            "sites": 164,
+            "solved": 164,
+            "tasks": 235,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 241.528,
+          "cpu": 2.3021,
+          "digest": "4c31a98c2f1a2172e4adaf4412fc52a90718cb3641ee4fb057cb2cfe5ae04316",
+          "ok": true,
+          "slack": 1.080875,
+          "warning": 0
+        },
+        "policy": "learn",
+        "wall": 55.914
+      },
+      {
+        "contract": "random/joint",
+        "cpu": 2.678,
+        "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+        "edited": [
+          280,
+          15
+        ],
+        "final": [
+          276,
+          20
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 66,
+            "expanded": 361,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 99,
+            "refinement": [
+              {
+                "new_patterns": 66,
+                "pending": 91,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 0,
+                "pending": 91,
+                "proved": 0,
+                "tasks": 77
+              }
+            ],
+            "relaxed": 164,
+            "relaxed_selected": 0,
+            "sat": 99,
+            "saved": 0,
+            "selected": 0,
+            "sites": 164,
+            "solved": 157,
+            "tasks": 173,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 251.636,
+          "cpu": 2.8111,
+          "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+          "ok": true,
+          "slack": 1.114015,
+          "warning": 0
+        },
+        "policy": "nocx",
+        "wall": 8.867
+      },
+      {
+        "contract": "counterexample/individual",
+        "cpu": 8.443,
+        "digest": "f007d7b79f1f1bb659d4daf43fff8d3b40d60b83b4d267997f7bd64b02cae7f3",
+        "edited": [
+          277,
+          15
+        ],
+        "final": [
+          271,
+          20
+        ],
+        "hist": [
+          {
+            "available": 3,
+            "checks": 1,
+            "counterexamples": 112,
+            "expanded": 1748,
+            "mutual": 0,
+            "nominal": 3,
+            "proposed": 181,
+            "proved": 5,
+            "refined": 4,
+            "refinement": [
+              {
+                "new_patterns": 68,
+                "pending": 93,
+                "proved": 1,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 38,
+                "pending": 41,
+                "proved": 4,
+                "tasks": 93
+              },
+              {
+                "new_patterns": 6,
+                "pending": 8,
+                "proved": 5,
+                "tasks": 41
+              }
+            ],
+            "relaxed": 164,
+            "relaxed_selected": 3,
+            "sat": 182,
+            "saved": 3,
+            "selected": 3,
+            "sites": 164,
+            "solved": 165,
+            "tasks": 230,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 251.104,
+          "cpu": 2.355,
+          "digest": "f007d7b79f1f1bb659d4daf43fff8d3b40d60b83b4d267997f7bd64b02cae7f3",
+          "ok": true,
+          "slack": 1.14535,
+          "warning": 0
+        },
+        "policy": "unary",
+        "wall": 33.238
+      },
+      {
+        "contract": "local/joint",
+        "cpu": 1.4,
+        "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+        "edited": [
+          280,
+          15
+        ],
+        "final": [
+          276,
+          20
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 0,
+            "expanded": 1252,
+            "mutual": 0,
+            "nominal": 0,
+            "refinement": [
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 0,
+                "tasks": 96
+              }
+            ],
+            "relaxed": 0,
+            "relaxed_selected": 0,
+            "sat": 0,
+            "saved": 0,
+            "selected": 0,
+            "sites": 164,
+            "solved": 43,
+            "tasks": 96,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 251.636,
+          "cpu": 2.8111,
+          "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+          "ok": true,
+          "slack": 1.114015,
+          "warning": 0
+        },
+        "policy": "exact",
+        "wall": 6.958
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 4.138,
+        "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+        "edited": [
+          280,
+          15
+        ],
+        "final": [
+          276,
+          20
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 85,
+            "expanded": 1597,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 132,
+            "refinement": [
+              {
+                "new_patterns": 63,
+                "pending": 86,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 20,
+                "pending": 23,
+                "proved": 0,
+                "tasks": 86
+              },
+              {
+                "new_patterns": 2,
+                "pending": 2,
+                "proved": 0,
+                "tasks": 23
+              }
+            ],
+            "relaxed": 164,
+            "relaxed_selected": 0,
+            "sat": 132,
+            "saved": 0,
+            "selected": 0,
+            "sites": 164,
+            "solved": 110,
+            "tasks": 205,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 251.636,
+          "cpu": 2.8111,
+          "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+          "ok": true,
+          "slack": 1.114015,
+          "warning": 0
+        },
+        "policy": "simple",
+        "wall": 22.042
+      }
+    ],
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder"
+  },
+  {
+    "dag": [
+      1389,
+      39
+    ],
+    "runs": [
+      {
+        "contract": "joint",
+        "cpu": 0.467,
+        "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+        "edited": [
+          1389,
+          39
+        ],
+        "final": [
+          1366,
+          49
+        ],
+        "hist": [],
+        "mapped": {
+          "cpu": 9.6456,
+          "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+          "error": "gate\\nmiter -equiv -flatten gold gate miter\\nprep -top miter\\nsat -verify -prove trigger 0']' timed out after 60 seconds",
+          "ok": false
+        },
+        "policy": "keep",
+        "wall": 2.368
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 5.086,
+        "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+        "edited": [
+          1389,
+          39
+        ],
+        "final": [
+          1366,
+          49
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 61,
+            "expanded": 1641,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 117,
+            "refinement": [
+              {
+                "new_patterns": 47,
+                "pending": 62,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 11,
+                "pending": 16,
+                "proved": 0,
+                "tasks": 62
+              },
+              {
+                "new_patterns": 3,
+                "pending": 3,
+                "proved": 0,
+                "tasks": 16
+              }
+            ],
+            "relaxed": 223,
+            "relaxed_selected": 0,
+            "sat": 117,
+            "saved": 0,
+            "selected": 0,
+            "sites": 223,
+            "solved": 109,
+            "tasks": 174,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "cpu": 9.6456,
+          "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+          "error": "gate\\nmiter -equiv -flatten gold gate miter\\nprep -top miter\\nsat -verify -prove trigger 0']' timed out after 60 seconds",
+          "ok": false
+        },
+        "policy": "learn",
+        "wall": 19.21
+      },
+      {
+        "contract": "random/joint",
+        "cpu": 3.936,
+        "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+        "edited": [
+          1389,
+          39
+        ],
+        "final": [
+          1366,
+          49
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 72,
+            "expanded": 1345,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 129,
+            "refinement": [
+              {
+                "new_patterns": 47,
+                "pending": 62,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 16,
+                "pending": 43,
+                "proved": 0,
+                "tasks": 62
+              },
+              {
+                "new_patterns": 9,
+                "pending": 30,
+                "proved": 0,
+                "tasks": 43
+              }
+            ],
+            "relaxed": 223,
+            "relaxed_selected": 0,
+            "sat": 129,
+            "saved": 0,
+            "selected": 0,
+            "sites": 223,
+            "solved": 161,
+            "tasks": 201,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "cpu": 9.6456,
+          "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+          "error": "gate\\nmiter -equiv -flatten gold gate miter\\nprep -top miter\\nsat -verify -prove trigger 0']' timed out after 60 seconds",
+          "ok": false
+        },
+        "policy": "nocx",
+        "wall": 12.677
+      },
+      {
+        "contract": "counterexample/individual",
+        "cpu": 3.251,
+        "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+        "edited": [
+          1389,
+          39
+        ],
+        "final": [
+          1366,
+          49
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 57,
+            "expanded": 1606,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 81,
+            "refinement": [
+              {
+                "new_patterns": 44,
+                "pending": 53,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 11,
+                "pending": 13,
+                "proved": 0,
+                "tasks": 53
+              },
+              {
+                "new_patterns": 2,
+                "pending": 2,
+                "proved": 0,
+                "tasks": 13
+              }
+            ],
+            "relaxed": 223,
+            "relaxed_selected": 0,
+            "sat": 81,
+            "saved": 0,
+            "selected": 0,
+            "sites": 223,
+            "solved": 99,
+            "tasks": 162,
+            "unknown": 1
+          }
+        ],
+        "mapped": {
+          "cpu": 9.6456,
+          "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+          "error": "gate\\nmiter -equiv -flatten gold gate miter\\nprep -top miter\\nsat -verify -prove trigger 0']' timed out after 60 seconds",
+          "ok": false
+        },
+        "policy": "unary",
+        "wall": 11.568
+      },
+      {
+        "contract": "local/joint",
+        "cpu": 1.523,
+        "digest": "ae8f8993d74fda1c80e42820dbbb43e4428318f8ba373f5a7e57bc612ae2ea8d",
+        "edited": [
+          1388,
+          39
+        ],
+        "final": [
+          1367,
+          49
+        ],
+        "hist": [
+          {
+            "available": 1,
+            "checks": 1,
+            "counterexamples": 0,
+            "expanded": 1093,
+            "mutual": 0,
+            "nominal": 1,
+            "proposed": 1,
+            "proved": 1,
+            "refinement": [
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 1,
+                "tasks": 85
+              }
+            ],
+            "relaxed": 0,
+            "relaxed_selected": 0,
+            "sat": 2,
+            "saved": 1,
+            "selected": 1,
+            "sites": 223,
+            "solved": 57,
+            "tasks": 85,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 840.028,
+          "cpu": 5.6832,
+          "digest": "ae8f8993d74fda1c80e42820dbbb43e4428318f8ba373f5a7e57bc612ae2ea8d",
+          "ok": true,
+          "slack": 0.560129,
+          "warning": 0
+        },
+        "policy": "exact",
+        "wall": 5.897
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 2.451,
+        "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+        "edited": [
+          1389,
+          39
+        ],
+        "final": [
+          1366,
+          49
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 40,
+            "expanded": 1390,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 68,
+            "refinement": [
+              {
+                "new_patterns": 33,
+                "pending": 44,
+                "proved": 0,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 7,
+                "pending": 8,
+                "proved": 0,
+                "tasks": 44
+              },
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 0,
+                "tasks": 8
+              }
+            ],
+            "relaxed": 223,
+            "relaxed_selected": 0,
+            "sat": 68,
+            "saved": 0,
+            "selected": 0,
+            "sites": 223,
+            "solved": 79,
+            "tasks": 148,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "cpu": 9.6456,
+          "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+          "error": "gate\\nmiter -equiv -flatten gold gate miter\\nprep -top miter\\nsat -verify -prove trigger 0']' timed out after 60 seconds",
+          "ok": false
+        },
+        "policy": "simple",
+        "wall": 14.032
+      }
+    ],
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu"
+  },
+  {
+    "dag": [
+      163,
+      12
+    ],
+    "runs": [
+      {
+        "contract": "joint",
+        "cpu": 0.142,
+        "digest": "04472df82453c0660b09bbc5738b1be9257646f4d4c6fbc505247961215e5a5f",
+        "edited": [
+          163,
+          12
+        ],
+        "final": [
+          142,
+          12
+        ],
+        "hist": [],
+        "mapped": {
+          "area": 84.854,
+          "cpu": 1.6778,
+          "digest": "04472df82453c0660b09bbc5738b1be9257646f4d4c6fbc505247961215e5a5f",
+          "ok": true,
+          "slack": 1.449733,
+          "warning": 0
+        },
+        "policy": "keep",
+        "wall": 0.73
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 1.598,
+        "digest": "d5d40f3ae79dbb13d3a4c017e7f46415a436f0d846cd82d8c6ecbc2705deb48a",
+        "edited": [
+          153,
+          12
+        ],
+        "final": [
+          138,
+          12
+        ],
+        "hist": [
+          {
+            "available": 4,
+            "checks": 1,
+            "counterexamples": 160,
+            "expanded": 1043,
+            "mutual": 2,
+            "nominal": 10,
+            "proposed": 230,
+            "proved": 7,
+            "refined": 7,
+            "refinement": [
+              {
+                "new_patterns": 71,
+                "pending": 99,
+                "proved": 0,
+                "tasks": 69
+              },
+              {
+                "new_patterns": 61,
+                "pending": 67,
+                "proved": 3,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 28,
+                "pending": 30,
+                "proved": 7,
+                "tasks": 67
+              }
+            ],
+            "relaxed": 101,
+            "relaxed_selected": 3,
+            "sat": 231,
+            "saved": 10,
+            "selected": 4,
+            "sites": 101,
+            "solved": 199,
+            "tasks": 232,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 88.578,
+          "cpu": 1.5942,
+          "digest": "d5d40f3ae79dbb13d3a4c017e7f46415a436f0d846cd82d8c6ecbc2705deb48a",
+          "ok": true,
+          "slack": 1.381667,
+          "warning": 0
+        },
+        "policy": "learn",
+        "wall": 9.12
+      },
+      {
+        "contract": "random/joint",
+        "cpu": 0.615,
+        "digest": "04472df82453c0660b09bbc5738b1be9257646f4d4c6fbc505247961215e5a5f",
+        "edited": [
+          163,
+          12
+        ],
+        "final": [
+          142,
+          12
+        ],
+        "hist": [
+          {
+            "available": 0,
+            "counterexamples": 83,
+            "expanded": 115,
+            "mutual": 0,
+            "nominal": 0,
+            "proposed": 125,
+            "refinement": [
+              {
+                "new_patterns": 71,
+                "pending": 99,
+                "proved": 0,
+                "tasks": 69
+              },
+              {
+                "new_patterns": 12,
+                "pending": 99,
+                "proved": 0,
+                "tasks": 67
+              },
+              {
+                "new_patterns": 0,
+                "pending": 99,
+                "proved": 0,
+                "tasks": 67
+              }
+            ],
+            "relaxed": 101,
+            "relaxed_selected": 0,
+            "sat": 125,
+            "saved": 0,
+            "selected": 0,
+            "sites": 101,
+            "solved": 203,
+            "tasks": 203,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 84.854,
+          "cpu": 1.6778,
+          "digest": "04472df82453c0660b09bbc5738b1be9257646f4d4c6fbc505247961215e5a5f",
+          "ok": true,
+          "slack": 1.449733,
+          "warning": 0
+        },
+        "policy": "nocx",
+        "wall": 2.161
+      },
+      {
+        "contract": "counterexample/individual",
+        "cpu": 1.673,
+        "digest": "1f598d2711bf5919f917e4768bb25173f4964b26391b7261d661218810b8ba25",
+        "edited": [
+          157,
+          13
+        ],
+        "final": [
+          128,
+          12
+        ],
+        "hist": [
+          {
+            "available": 3,
+            "checks": 1,
+            "counterexamples": 146,
+            "expanded": 1066,
+            "mutual": 0,
+            "nominal": 6,
+            "proposed": 219,
+            "proved": 6,
+            "refined": 6,
+            "refinement": [
+              {
+                "new_patterns": 74,
+                "pending": 99,
+                "proved": 0,
+                "tasks": 69
+              },
+              {
+                "new_patterns": 50,
+                "pending": 61,
+                "proved": 4,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 22,
+                "pending": 26,
+                "proved": 6,
+                "tasks": 61
+              }
+            ],
+            "relaxed": 101,
+            "relaxed_selected": 2,
+            "sat": 220,
+            "saved": 6,
+            "selected": 3,
+            "sites": 101,
+            "solved": 187,
+            "tasks": 226,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 91.238,
+          "cpu": 1.5805,
+          "digest": "1f598d2711bf5919f917e4768bb25173f4964b26391b7261d661218810b8ba25",
+          "ok": true,
+          "slack": 1.503274,
+          "warning": 0
+        },
+        "policy": "unary",
+        "wall": 4.263
+      },
+      {
+        "contract": "local/joint",
+        "cpu": 1.101,
+        "digest": "99eb1a97d74367462286039e8d1ce999c94c9a614641140d2fba0cd3aa6440fe",
+        "edited": [
+          157,
+          13
+        ],
+        "final": [
+          127,
+          12
+        ],
+        "hist": [
+          {
+            "available": 5,
+            "checks": 1,
+            "counterexamples": 0,
+            "expanded": 1180,
+            "mutual": 0,
+            "nominal": 6,
+            "proposed": 13,
+            "proved": 13,
+            "refinement": [
+              {
+                "new_patterns": 0,
+                "pending": 0,
+                "proved": 13,
+                "tasks": 96
+              }
+            ],
+            "relaxed": 0,
+            "relaxed_selected": 0,
+            "sat": 14,
+            "saved": 6,
+            "selected": 5,
+            "sites": 101,
+            "solved": 61,
+            "tasks": 96,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 83.524,
+          "cpu": 1.7069,
+          "digest": "99eb1a97d74367462286039e8d1ce999c94c9a614641140d2fba0cd3aa6440fe",
+          "ok": true,
+          "slack": 1.380844,
+          "warning": 0
+        },
+        "policy": "exact",
+        "wall": 4.944
+      },
+      {
+        "contract": "counterexample/joint",
+        "cpu": 1.426,
+        "digest": "0a357b462d420fe5e473ac436bcdf0bf11b94bd0d49f3898139656ce458494e4",
+        "edited": [
+          154,
+          12
+        ],
+        "final": [
+          125,
+          12
+        ],
+        "hist": [
+          {
+            "available": 4,
+            "checks": 1,
+            "counterexamples": 142,
+            "expanded": 965,
+            "mutual": 2,
+            "nominal": 9,
+            "proposed": 211,
+            "proved": 7,
+            "refined": 7,
+            "refinement": [
+              {
+                "new_patterns": 69,
+                "pending": 97,
+                "proved": 0,
+                "tasks": 69
+              },
+              {
+                "new_patterns": 47,
+                "pending": 54,
+                "proved": 6,
+                "tasks": 96
+              },
+              {
+                "new_patterns": 26,
+                "pending": 29,
+                "proved": 7,
+                "tasks": 54
+              }
+            ],
+            "relaxed": 101,
+            "relaxed_selected": 3,
+            "sat": 212,
+            "saved": 9,
+            "selected": 4,
+            "sites": 101,
+            "solved": 180,
+            "tasks": 219,
+            "unknown": 0
+          }
+        ],
+        "mapped": {
+          "area": 68.096,
+          "cpu": 1.4882,
+          "digest": "0a357b462d420fe5e473ac436bcdf0bf11b94bd0d49f3898139656ce458494e4",
+          "ok": true,
+          "slack": 1.306379,
+          "warning": 0
+        },
+        "policy": "simple",
+        "wall": 8.158
+      }
+    ],
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder"
+  }
+]

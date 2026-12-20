@@ -1,0 +1,439 @@
+{
+  "cpu": 177.987,
+  "data": "ae26f3bdbe1499ccce009e58fa60921f43385c636024a560d819f9277041bf9f",
+  "guarded": 480,
+  "kinds": {
+    "blend": 564,
+    "mix": 460
+  },
+  "n": 1024,
+  "paired": {
+    "area vs base": {
+      "common": 548,
+      "gained": 36,
+      "losses": 26,
+      "lost": 9,
+      "mean_fraction": 0.00021965759195287138,
+      "slack_delta": 0.00041282481751824874,
+      "ties": 493,
+      "wins": 29
+    },
+    "area vs fold": {
+      "common": 227,
+      "gained": 357,
+      "losses": 15,
+      "lost": 0,
+      "mean_fraction": 0.02948331612817231,
+      "slack_delta": 0.0023733039647577093,
+      "ties": 173,
+      "wins": 39
+    },
+    "area vs length": {
+      "common": 580,
+      "gained": 4,
+      "losses": 9,
+      "lost": 7,
+      "mean_fraction": 0.0005361467284087261,
+      "slack_delta": 0.0002782120689655179,
+      "ties": 560,
+      "wins": 11
+    },
+    "base vs base": {
+      "common": 557,
+      "gained": 0,
+      "losses": 0,
+      "lost": 0,
+      "mean_fraction": 0.0,
+      "slack_delta": 0.0,
+      "ties": 557,
+      "wins": 0
+    },
+    "base vs fold": {
+      "common": 226,
+      "gained": 331,
+      "losses": 14,
+      "lost": 1,
+      "mean_fraction": 0.02641863999555306,
+      "slack_delta": 0.002395384955752214,
+      "ties": 177,
+      "wins": 35
+    },
+    "base vs length": {
+      "common": 546,
+      "gained": 11,
+      "losses": 27,
+      "lost": 41,
+      "mean_fraction": -0.0037146660171120775,
+      "slack_delta": -0.0002732032967032969,
+      "ties": 493,
+      "wins": 26
+    },
+    "double vs base": {
+      "common": 556,
+      "gained": 28,
+      "losses": 9,
+      "lost": 1,
+      "mean_fraction": -0.00029537684698385883,
+      "slack_delta": 0.00016067266187050325,
+      "ties": 539,
+      "wins": 8
+    },
+    "double vs fold": {
+      "common": 226,
+      "gained": 358,
+      "losses": 14,
+      "lost": 1,
+      "mean_fraction": 0.027984330941774983,
+      "slack_delta": 0.002407517699115046,
+      "ties": 174,
+      "wins": 38
+    },
+    "double vs length": {
+      "common": 561,
+      "gained": 23,
+      "losses": 27,
+      "lost": 26,
+      "mean_fraction": -0.003362630733014512,
+      "slack_delta": -0.0001544331550802156,
+      "ties": 510,
+      "wins": 24
+    },
+    "entropy vs base": {
+      "common": 220,
+      "gained": 3,
+      "losses": 25,
+      "lost": 337,
+      "mean_fraction": -0.013796878626424083,
+      "slack_delta": -0.0005891727272727324,
+      "ties": 174,
+      "wins": 21
+    },
+    "entropy vs fold": {
+      "common": 197,
+      "gained": 26,
+      "losses": 8,
+      "lost": 30,
+      "mean_fraction": 0.03286178131281147,
+      "slack_delta": 0.0025111573604060895,
+      "ties": 163,
+      "wins": 26
+    },
+    "entropy vs length": {
+      "common": 223,
+      "gained": 0,
+      "losses": 22,
+      "lost": 364,
+      "mean_fraction": -0.013730751062589629,
+      "slack_delta": -0.001047022421524669,
+      "ties": 183,
+      "wins": 18
+    },
+    "first vs base": {
+      "common": 548,
+      "gained": 38,
+      "losses": 28,
+      "lost": 9,
+      "mean_fraction": -0.000230450386052373,
+      "slack_delta": 0.0004564178832116783,
+      "ties": 488,
+      "wins": 32
+    },
+    "first vs fold": {
+      "common": 227,
+      "gained": 359,
+      "losses": 15,
+      "lost": 0,
+      "mean_fraction": 0.031304867068665976,
+      "slack_delta": 0.0028808590308370056,
+      "ties": 170,
+      "wins": 42
+    },
+    "first vs length": {
+      "common": 580,
+      "gained": 6,
+      "losses": 9,
+      "lost": 7,
+      "mean_fraction": 4.901329765213287e-06,
+      "slack_delta": 0.00022071551724137852,
+      "ties": 559,
+      "wins": 12
+    },
+    "fold vs base": {
+      "common": 226,
+      "gained": 1,
+      "losses": 35,
+      "lost": 331,
+      "mean_fraction": -0.059505250157905025,
+      "slack_delta": -0.002395384955752214,
+      "ties": 177,
+      "wins": 14
+    },
+    "fold vs fold": {
+      "common": 227,
+      "gained": 0,
+      "losses": 0,
+      "lost": 0,
+      "mean_fraction": 0.0,
+      "slack_delta": 0.0,
+      "ties": 227,
+      "wins": 0
+    },
+    "fold vs length": {
+      "common": 227,
+      "gained": 0,
+      "losses": 39,
+      "lost": 360,
+      "mean_fraction": -0.06231153208025455,
+      "slack_delta": -0.0024316387665198245,
+      "ties": 173,
+      "wins": 15
+    },
+    "int8 vs base": {
+      "common": 545,
+      "gained": 39,
+      "losses": 26,
+      "lost": 12,
+      "mean_fraction": 0.002350141430072998,
+      "slack_delta": 0.0006442550458715595,
+      "ties": 486,
+      "wins": 33
+    },
+    "int8 vs fold": {
+      "common": 227,
+      "gained": 357,
+      "losses": 11,
+      "lost": 0,
+      "mean_fraction": 0.0365263195530104,
+      "slack_delta": 0.0027744052863436135,
+      "ties": 176,
+      "wins": 40
+    },
+    "int8 vs length": {
+      "common": 579,
+      "gained": 5,
+      "losses": 17,
+      "lost": 8,
+      "mean_fraction": 0.001515530634077365,
+      "slack_delta": 0.0005328946459412777,
+      "ties": 543,
+      "wins": 19
+    },
+    "length vs base": {
+      "common": 546,
+      "gained": 41,
+      "losses": 26,
+      "lost": 11,
+      "mean_fraction": -0.00080790005916552,
+      "slack_delta": 0.0002732032967032969,
+      "ties": 493,
+      "wins": 27
+    },
+    "length vs fold": {
+      "common": 227,
+      "gained": 360,
+      "losses": 15,
+      "lost": 0,
+      "mean_fraction": 0.028871470802670593,
+      "slack_delta": 0.0024316387665198245,
+      "ties": 173,
+      "wins": 39
+    },
+    "length vs length": {
+      "common": 587,
+      "gained": 0,
+      "losses": 0,
+      "lost": 0,
+      "mean_fraction": 0.0,
+      "slack_delta": 0.0,
+      "ties": 587,
+      "wins": 0
+    },
+    "rank vs base": {
+      "common": 546,
+      "gained": 34,
+      "losses": 26,
+      "lost": 11,
+      "mean_fraction": 0.0010123338452688614,
+      "slack_delta": 0.0007010622710622721,
+      "ties": 490,
+      "wins": 30
+    },
+    "rank vs fold": {
+      "common": 227,
+      "gained": 353,
+      "losses": 13,
+      "lost": 0,
+      "mean_fraction": 0.03176796246568208,
+      "slack_delta": 0.002671493392070486,
+      "ties": 175,
+      "wins": 39
+    },
+    "rank vs length": {
+      "common": 576,
+      "gained": 4,
+      "losses": 14,
+      "lost": 11,
+      "mean_fraction": 0.0011122015391524477,
+      "slack_delta": 0.0005992934027777787,
+      "ties": 547,
+      "wins": 15
+    },
+    "untrained vs base": {
+      "common": 26,
+      "gained": 0,
+      "losses": 2,
+      "lost": 531,
+      "mean_fraction": 0.02564102564102564,
+      "slack_delta": 0.0025164999999999983,
+      "ties": 21,
+      "wins": 3
+    },
+    "untrained vs fold": {
+      "common": 26,
+      "gained": 0,
+      "losses": 2,
+      "lost": 201,
+      "mean_fraction": -0.012820512820512827,
+      "slack_delta": 0.000735000000000007,
+      "ties": 24,
+      "wins": 0
+    },
+    "untrained vs length": {
+      "common": 26,
+      "gained": 0,
+      "losses": 2,
+      "lost": 561,
+      "mean_fraction": 0.038461538461538464,
+      "slack_delta": 0.0024276538461538433,
+      "ties": 20,
+      "wins": 4
+    }
+  },
+  "policies": {
+    "area": {
+      "beam": 4,
+      "cpu": 14.5723,
+      "expanded": 13484,
+      "failed_nonpositive": 0,
+      "guarded_solved": 350,
+      "new_maps": 162,
+      "policy": "86d8af2d74bd9e386bd37cd68e2f9e3a98c9098235b5c8654647d247b1f0a317",
+      "solved": 584,
+      "timed": 584,
+      "wall": 64.0328
+    },
+    "base": {
+      "beam": 4,
+      "cpu": 16.4742,
+      "expanded": 13573,
+      "failed_nonpositive": 0,
+      "guarded_solved": 338,
+      "new_maps": 296,
+      "policy": "a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc",
+      "solved": 557,
+      "timed": 557,
+      "wall": 76.8002
+    },
+    "double": {
+      "beam": 8,
+      "cpu": 32.6108,
+      "expanded": 25804,
+      "failed_nonpositive": 0,
+      "guarded_solved": 346,
+      "new_maps": 47,
+      "policy": "a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc",
+      "solved": 584,
+      "timed": 584,
+      "wall": 122.787
+    },
+    "entropy": {
+      "beam": 4,
+      "cpu": 5.8152,
+      "expanded": 15410,
+      "failed_nonpositive": 0,
+      "guarded_solved": 139,
+      "new_maps": 62,
+      "policy": "entropy",
+      "solved": 223,
+      "timed": 223,
+      "wall": 11.5956
+    },
+    "first": {
+      "beam": 4,
+      "cpu": 14.4524,
+      "expanded": 13495,
+      "failed_nonpositive": 0,
+      "guarded_solved": 351,
+      "new_maps": 75,
+      "policy": "1f3d87b2a1d0581f57bbae379bf1cfbfd58d807e930736b3c8513f98a932006e",
+      "solved": 586,
+      "timed": 586,
+      "wall": 77.2724
+    },
+    "fold": {
+      "beam": 4,
+      "cpu": 7.4646,
+      "expanded": 15304,
+      "failed_nonpositive": 0,
+      "guarded_solved": 138,
+      "new_maps": 90,
+      "policy": "fold",
+      "solved": 227,
+      "timed": 227,
+      "wall": 19.6096
+    },
+    "int8": {
+      "beam": 4,
+      "cpu": 18.6019,
+      "expanded": 13493,
+      "failed_nonpositive": 0,
+      "guarded_solved": 351,
+      "new_maps": 40,
+      "policy": "bf7b13dbd69c6ab6d21ac74ae5bdeda14664c5d9b05c27d3b48cb407320bbda6",
+      "solved": 584,
+      "timed": 584,
+      "wall": 83.7316
+    },
+    "length": {
+      "beam": 4,
+      "cpu": 14.1001,
+      "expanded": 13451,
+      "failed_nonpositive": 0,
+      "guarded_solved": 353,
+      "new_maps": 27,
+      "policy": "0f9e6e2ae3488eb1ba06f3003eed413719a620161ab46d046451b279c4276486",
+      "solved": 587,
+      "timed": 587,
+      "wall": 70.5767
+    },
+    "rank": {
+      "beam": 4,
+      "cpu": 15.378,
+      "expanded": 13488,
+      "failed_nonpositive": 0,
+      "guarded_solved": 350,
+      "new_maps": 21,
+      "policy": "a0361125b072c2326230700ae4e86eeaa3a7040f756d1a548bdce81aff8d285b",
+      "solved": 580,
+      "timed": 580,
+      "wall": 75.4216
+    },
+    "untrained": {
+      "beam": 4,
+      "cpu": 20.8537,
+      "expanded": 17794,
+      "failed_nonpositive": 0,
+      "guarded_solved": 24,
+      "new_maps": 4,
+      "policy": "669e45e54c92ce811a282b90d8fcbce7f4b7425a812f03a27bd8eb09adcb0420",
+      "solved": 26,
+      "timed": 26,
+      "wall": 117.1057
+    }
+  },
+  "rss_kib": 286768,
+  "split": "mixed",
+  "start": 60,
+  "stop": 240,
+  "wall": 794.491
+}

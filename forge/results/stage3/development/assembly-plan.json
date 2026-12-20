@@ -1,0 +1,41 @@
+{
+  "bare": {
+    "cycles": 1,
+    "guard": "paired-f17",
+    "method": "assemble",
+    "price": "phase8",
+    "refresh": false,
+    "word": "word3000"
+  },
+  "hybrid": {
+    "guard": "paired-f17",
+    "method": "assemble",
+    "pair": "rel-local",
+    "price": "phase8",
+    "word": "word3000"
+  },
+  "neural": {
+    "guard": "paired-f17",
+    "method": "assemble",
+    "price": "phase8",
+    "word": "word3000"
+  },
+  "prior": {
+    "guard": "paired-f17",
+    "method": "assemble",
+    "price": "prices600",
+    "word": "word3000"
+  },
+  "typed": {
+    "guard": "fold",
+    "method": "assemble",
+    "price": "typed",
+    "word": "analytic"
+  },
+  "virtual": {
+    "guard": "fold",
+    "method": "assemble",
+    "price": "virtual",
+    "word": "analytic"
+  }
+}

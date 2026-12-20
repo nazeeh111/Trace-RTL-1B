@@ -10,13 +10,13 @@ Use a local Linux x86-64 host with Python 3.12, GNU C++17 with POPCNT, GNU Make,
 python3 -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.9.1
 python3 -m pip install -r forge/requirements.txt
 export OPENBLAS_NUM_THREADS=1
-make -C forge check
-python3 forge/lift/check.py
 (cd forge/weights && sha256sum -c SHA256SUMS)
 root=$PWD
 d=$(mktemp -d)
 (cd "$d" && sh "$root/forge/fetch.sh")
 export LIB="$d/cells.lib"
+make -C forge check
+python3 forge/lift/check.py
 python3 forge/optimize.py forge/examples/word_ops.v word_ops "$d/example" \
   --weights forge/weights/paired-f17-int8.safetensors --nangate45-2ns
 cat "$d/example/report.json"
@@ -82,3 +82,34 @@ This run [reduced mapped area by 28.72%](results/stage2/word-discovery.json) on 
 `--proof bdd` is an optional alternative for difficult arithmetic cones. It checks exact ordered decision diagrams over all primary inputs on the ordered source, proposal and both netlists before and after normalization. Yosys checks definedness. The separate SAT and EQY arguments in this mode cover the normalized functions. Install SBY from YosysHQ/sby revision `85dd50b92a3acf170954a06f20f49e2162ce5273` for the PDR check. [Population count replay](results/stage2/popcount.json). Construction limits and timeouts keep the source. Neither decision diagrams nor the ordinary SAT path accept unknown-valued outputs.
 
 When `--route` is requested, the default uses OpenROAD design and timing repair. Optional `--minimal` increments drive strength only for cells with electrical violations before setup repair, with unrestricted repair if this fails. Experimental `--targeted` instead temporarily locks electrically clean cells during repair. A tool failure while reconnecting a locked sink retains the source. Both sides always use the same sizing option. Fresh extracted timing, slew, capacitance, routing, equivalence and area checks remain in force. The research parser's exception for protected inputs applies only to digest-pinned benchmark shells with no use of that input in either graph, even in dead gates or aliases. All such ports keep their original interface. Ordinary optimizer inputs containing protected ports are declined.
+
+## Synthesize an observed signal pair
+
+The [joint synthesis study](JOINT.md) reports increased functional recovery and substantial losses against fixed folding on one development decoder. To try the standalone int8 Transformer, use the `$d/blocks` reconstruction above.
+
+```sh
+python3 forge/optimize.py "$d/blocks/designs/riscv_decoder.v" riscv_decoder "$d/decoder" \
+  --benchmark --nangate45-2ns --approach relation --beam 4 --limit 7 \
+  --weights forge/weights/operand-early-int8.safetensors
+```
+
+```python
+from pathlib import Path
+from forge.optimize import CONTRACT, Proposer, optimize
+model = Proposer("forge/weights/operand-early-int8.safetensors")
+rtl, result = optimize(Path("my_logic.v").read_bytes(), "my_logic", "my_run",
+                       contract=CONTRACT, weights=model, approach="relation", beam=4, limit=7)
+```
+
+The inference path generates coupled gates, tests the edits together against all outputs, and checks the emitted RTL again in the independent audit. It never needs the original training store. The `--int8` option on `operand-early.safetensors` quantizes at load time. The `-int8` export is already quantized. This is a 356,577-parameter research model.
+
+For a larger program search with learned area guidance, run
+
+```sh
+python3 forge/optimize.py "$d/blocks/designs/mor1kx_decode.v" mor1kx_decode "$d/compose" \
+  --benchmark --nangate45-2ns --approach assemble --int8 --beam 12 --limit 18 \
+  --weights forge/weights/paired-f17.safetensors --scorer forge/weights/word3000.safetensors \
+  --prices forge/weights/phase9.safetensors
+```
+
+Add `--paired forge/weights/rel-local.safetensors` to add simultaneous changes to the program pool. Use `--route "$d/platform" --guarded` to require both designs to pass the additional routed checks with the same experimental sizing policy. Outputs under `check` or `replay` alone do not indicate final acceptance. See `report.json` and use only `result.v`.

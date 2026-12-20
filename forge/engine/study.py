@@ -15,7 +15,7 @@ def abc(g,k):
         d=Path(td)
         (d/'in.aig').write_bytes(g.binary())
         p=subprocess.run(['yosys-abc','-c',f'read_aiger in.aig; {RECIPES[k]}; strash; write_aiger -s out.aig'],
-                         cwd=d,timeout=8,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+                         cwd=d,timeout=60,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
         if p.returncode or not (d/'out.aig').exists():raise ValueError('ABC graph error')
         return Graph.load((d/'out.aig').read_bytes(),g.n,len(g.out))
 

@@ -1,5 +1,8 @@
 # Reproducing the learned program experiments
 
+For the operand-attention model, its int8 export, the signed cell-cost network, joint intervention experiments and the optional deeper pretrained adaptation, use the [joint program recipe](JOINT.md#reproduce-from-source) and [command script](joint.sh).
+
+
 Start in the repository root with [the pinned environment](README.md) and `LIB` set. All three training datasets below are generated from project code. Third-party CPU projects and RTL-OPT supply no labels or gradients. They are held separately from synthetic training. The normalized CPU modules used to design the compiler are development data. Random generator seeds do not rule out reuse of common Boolean subfunctions. In particular, the 400-task inverse diagnostic is a development test, with no assertion that its functions never appeared in the training stream.
 
 ## Gate policy

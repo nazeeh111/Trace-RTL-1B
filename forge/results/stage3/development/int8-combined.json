@@ -1,0 +1,1667 @@
+{
+  "accepted": true,
+  "baseline": "abc",
+  "contract": "nangate45-2ns-binary-combinational",
+  "cpu": 30.4562,
+  "evidence": {
+    "accepted": true,
+    "check": {
+      "all_outputs_defined": true,
+      "candidate": "2e469aac9d1a4d2d17ceac5e1d6737f17d154f360a6f20bed76244126db1cf6d",
+      "canonical": true,
+      "cpu": 7.309,
+      "eligible": true,
+      "front_cpu": 1.0941,
+      "interface": [
+        [
+          "clk",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "rst",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_insn_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_opc_alu_o",
+          "output",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_opc_alu_secondary_o",
+          "output",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_imm16_o",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_immediate_o",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_immediate_sel_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_immjbr_upper_o",
+          "output",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_rfd_adr_o",
+          "output",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_rfa_adr_o",
+          "output",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_rfb_adr_o",
+          "output",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_rf_wb_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_jbr_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_jr_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_jal_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_bf_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_bnf_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_brcond_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_branch_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_alu_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_lsu_load_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_lsu_store_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_lsu_atomic_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_lsu_length_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_lsu_zext_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_mfspr_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_mtspr_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_rfe_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_setflag_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_add_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_mul_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_mul_signed_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_mul_unsigned_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_div_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_div_signed_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_div_unsigned_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_shift_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_ffl1_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_movhi_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_ext_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_msync_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_fpu_o",
+          "output",
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_adder_do_sub_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_adder_do_carry_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_except_illegal_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_except_syscall_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_except_trap_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_opc_insn_o",
+          "output",
+          6,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 213.598,
+        "cec": true,
+        "cec_cpu": 0.6373,
+        "constants": {
+          "decode_adder_do_carry_o": "0",
+          "decode_op_ext_o": "0",
+          "decode_op_fpu_o[0]": "0",
+          "decode_op_fpu_o[1]": "0",
+          "decode_op_fpu_o[2]": "0",
+          "decode_op_fpu_o[3]": "0",
+          "decode_op_fpu_o[4]": "0",
+          "decode_op_fpu_o[5]": "0",
+          "decode_op_fpu_o[6]": "0",
+          "decode_op_fpu_o[7]": "0"
+        },
+        "met": true,
+        "sha": "cc6320e499bc6a74e44389ae93f76f03afae84f6b9006adc032724decde3f46e",
+        "slack": 1.412895,
+        "sta_cpu": 0.564,
+        "synth_cpu": 1.2302
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 184.072,
+        "cec": true,
+        "cec_cpu": 0.9251,
+        "constants": {
+          "decode_adder_do_carry_o": "0",
+          "decode_op_ext_o": "0",
+          "decode_op_fpu_o[0]": "0",
+          "decode_op_fpu_o[1]": "0",
+          "decode_op_fpu_o[2]": "0",
+          "decode_op_fpu_o[3]": "0",
+          "decode_op_fpu_o[4]": "0",
+          "decode_op_fpu_o[5]": "0",
+          "decode_op_fpu_o[6]": "0",
+          "decode_op_fpu_o[7]": "0"
+        },
+        "met": true,
+        "sha": "2a092535d9ad9f0aaa6e07a192eb1cd62d67dff81658e8893bdbae30623e0494",
+        "slack": 1.344158,
+        "sta_cpu": 0.5491,
+        "synth_cpu": 1.354
+      },
+      "sat": true,
+      "sat_cpu": 0.9556,
+      "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+      "spec": "0f8058030f2e29db9f59fc54d116b47098305b70c33051ebabc3962e80bc4301",
+      "timing_rescue": false,
+      "top": "mor1kx_decode",
+      "verified": true,
+      "wall": 20.622
+    },
+    "independent": {
+      "all_outputs_defined": true,
+      "candidate": "2e469aac9d1a4d2d17ceac5e1d6737f17d154f360a6f20bed76244126db1cf6d",
+      "canonical": true,
+      "cpu": 10.46,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 2.2323,
+      "front_cpu": 1.2826,
+      "interface": [
+        [
+          "clk",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "rst",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_insn_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_opc_alu_o",
+          "output",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_opc_alu_secondary_o",
+          "output",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_imm16_o",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_immediate_o",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_immediate_sel_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_immjbr_upper_o",
+          "output",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_rfd_adr_o",
+          "output",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_rfa_adr_o",
+          "output",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_rfb_adr_o",
+          "output",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_rf_wb_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_jbr_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_jr_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_jal_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_bf_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_bnf_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_brcond_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_branch_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_alu_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_lsu_load_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_lsu_store_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_lsu_atomic_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_lsu_length_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_lsu_zext_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_mfspr_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_mtspr_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_rfe_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_setflag_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_add_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_mul_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_mul_signed_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_mul_unsigned_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_div_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_div_signed_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_div_unsigned_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_shift_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_ffl1_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_movhi_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_ext_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_msync_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_op_fpu_o",
+          "output",
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_adder_do_sub_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_adder_do_carry_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_except_illegal_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_except_syscall_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_except_trap_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "decode_opc_insn_o",
+          "output",
+          6,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 213.598,
+        "cec": true,
+        "cec_cpu": 0.6986,
+        "constants": {
+          "decode_adder_do_carry_o": "0",
+          "decode_op_ext_o": "0",
+          "decode_op_fpu_o[0]": "0",
+          "decode_op_fpu_o[1]": "0",
+          "decode_op_fpu_o[2]": "0",
+          "decode_op_fpu_o[3]": "0",
+          "decode_op_fpu_o[4]": "0",
+          "decode_op_fpu_o[5]": "0",
+          "decode_op_fpu_o[6]": "0",
+          "decode_op_fpu_o[7]": "0"
+        },
+        "met": true,
+        "sha": "cc6320e499bc6a74e44389ae93f76f03afae84f6b9006adc032724decde3f46e",
+        "slack": 1.412895,
+        "sta_cpu": 0.5474,
+        "synth_cpu": 1.3187
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 184.072,
+        "cec": true,
+        "cec_cpu": 0.6578,
+        "constants": {
+          "decode_adder_do_carry_o": "0",
+          "decode_op_ext_o": "0",
+          "decode_op_fpu_o[0]": "0",
+          "decode_op_fpu_o[1]": "0",
+          "decode_op_fpu_o[2]": "0",
+          "decode_op_fpu_o[3]": "0",
+          "decode_op_fpu_o[4]": "0",
+          "decode_op_fpu_o[5]": "0",
+          "decode_op_fpu_o[6]": "0",
+          "decode_op_fpu_o[7]": "0"
+        },
+        "met": true,
+        "sha": "2a092535d9ad9f0aaa6e07a192eb1cd62d67dff81658e8893bdbae30623e0494",
+        "slack": 1.344158,
+        "sta_cpu": 0.5828,
+        "synth_cpu": 1.5162
+      },
+      "sat": true,
+      "sat_cpu": 0.7726,
+      "sim_cpu": 0.8493,
+      "simulation": {
+        "count": 3103,
+        "digest": "bf77af5eec474a9b361e8ea259421b03f78257284845252d64f6bf5260db1b95",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+      "spec": "0f8058030f2e29db9f59fc54d116b47098305b70c33051ebabc3962e80bc4301",
+      "timing_rescue": false,
+      "top": "mor1kx_decode",
+      "verified": true,
+      "wall": 34.492
+    },
+    "mapped_fraction": 0.1382316313823163,
+    "reason": "verified improvement"
+  },
+  "infer_cpu": 8.707809822999991,
+  "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "load_cpu": 3.66239148599999,
+  "model": {
+    "decoder": "a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc",
+    "decoder_precision": "int8",
+    "gate_prices": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762",
+    "quantize": true,
+    "type": "inverse-v1",
+    "word_value": "ec9d0aa4067bd8eace927127e38d6f779f74c3be0af86e94e79f8827925f0925"
+  },
+  "paired_model": {
+    "decoder": "bdf7821c4e02c6efe5863d42d8486a2b6aedb501f37cbdddeddd1c5ef4d08df7",
+    "mode": "local",
+    "projection_model": "a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc",
+    "quantize": true,
+    "type": "conditional-rel-v1"
+  },
+  "proof": "direct",
+  "proposal": {
+    "approach": "assemble",
+    "beam": 12,
+    "candidate": "2e469aac9d1a4d2d17ceac5e1d6737f17d154f360a6f20bed76244126db1cf6d",
+    "count": 22,
+    "cycles": 2,
+    "graph": [
+      253,
+      10
+    ],
+    "limit": 18,
+    "merged": {
+      "aligned_outputs": 2904,
+      "classes": 676,
+      "excluded_outputs": 0,
+      "flexible": 169,
+      "merged": 268,
+      "nodes": 944,
+      "options": 923,
+      "sat": 594,
+      "sources": [
+        [
+          "program",
+          132,
+          132
+        ],
+        [
+          "balanced",
+          132,
+          132
+        ],
+        [
+          "prefix",
+          132,
+          132
+        ],
+        [
+          "refactor",
+          132,
+          132
+        ],
+        [
+          "compiler",
+          132,
+          132
+        ],
+        [
+          "syn2",
+          132,
+          132
+        ],
+        [
+          "orprop",
+          132,
+          132
+        ],
+        [
+          "rewrite",
+          132,
+          132
+        ],
+        [
+          "window-start",
+          132,
+          132
+        ],
+        [
+          "neural-window",
+          132,
+          132
+        ],
+        [
+          "compose-0-0",
+          132,
+          132
+        ],
+        [
+          "compose-0-1",
+          132,
+          132
+        ],
+        [
+          "compose-0-2",
+          132,
+          132
+        ],
+        [
+          "compose-0-0-abc",
+          132,
+          132
+        ],
+        [
+          "compose-0-1-abc",
+          132,
+          132
+        ],
+        [
+          "compose-0-2-abc",
+          132,
+          132
+        ],
+        [
+          "compose-1-0",
+          132,
+          132
+        ],
+        [
+          "compose-1-1",
+          132,
+          132
+        ],
+        [
+          "compose-1-2",
+          132,
+          132
+        ],
+        [
+          "compose-1-0-abc",
+          132,
+          132
+        ],
+        [
+          "compose-1-1-abc",
+          132,
+          132
+        ],
+        [
+          "compose-1-2-abc",
+          132,
+          132
+        ]
+      ],
+      "witness": 47
+    },
+    "programs": [
+      {
+        "name": "program",
+        "predicted_area": 185.630646,
+        "predicted_delay": 0.725211,
+        "risk": 185.6306458,
+        "sha": "93516da0dac0c2d9eb094fc45796c216f2ac6ccc0e47604ee75b47911ae3b1bf",
+        "size": [
+          363,
+          13
+        ],
+        "stage": 0
+      },
+      {
+        "name": "balanced",
+        "predicted_area": 160.284866,
+        "predicted_delay": 0.630887,
+        "risk": 160.2848663,
+        "sha": "06371bb371e85046c254c1990f67aba5fe89cdd4a0ad5ac590f2b59e0752f6ff",
+        "size": [
+          251,
+          11
+        ],
+        "stage": 0
+      },
+      {
+        "name": "prefix",
+        "predicted_area": 186.004486,
+        "predicted_delay": 0.719623,
+        "risk": 186.0044861,
+        "sha": "8c221e37a0da579246fd318d53890d105cb0c26c1397ecca42e827d4dc926520",
+        "size": [
+          366,
+          13
+        ],
+        "stage": 0
+      },
+      {
+        "name": "refactor",
+        "predicted_area": 154.568649,
+        "predicted_delay": 0.635526,
+        "risk": 154.5686493,
+        "sha": "cb9d62b5c2e2cc76533d4ffeb4a381e54251f2dd86405b21f393b8ff04adb5e8",
+        "size": [
+          244,
+          10
+        ],
+        "stage": 0
+      },
+      {
+        "name": "compiler",
+        "predicted_area": 186.67926,
+        "predicted_delay": 0.728719,
+        "risk": 186.6792603,
+        "sha": "87dddd35592816ea4aadd88262376f54d42a9fec2ad8d2d603a84cf0f577aabb",
+        "size": [
+          373,
+          13
+        ],
+        "stage": 0
+      },
+      {
+        "name": "syn2",
+        "predicted_area": 164.452652,
+        "predicted_delay": 0.733977,
+        "risk": 164.452652,
+        "sha": "fe315bc323c8fe42f22bd95aec8cd4809eae8f273b5d78ff4e6395210f4e6cde",
+        "size": [
+          299,
+          10
+        ],
+        "stage": 0
+      },
+      {
+        "name": "orprop",
+        "predicted_area": 187.676544,
+        "predicted_delay": 0.727934,
+        "risk": 187.6765442,
+        "sha": "f76954ed44ce0971a650eb7bbc72c4b43a44c5f17a23ac43e27ab7bc9d82963c",
+        "size": [
+          371,
+          13
+        ],
+        "stage": 0
+      },
+      {
+        "name": "rewrite",
+        "predicted_area": 156.983643,
+        "predicted_delay": 0.626666,
+        "risk": 156.9836426,
+        "sha": "69a365d75f0b314473d0479db677280176857dee006d61a7cc32ebd7e041e9fb",
+        "size": [
+          253,
+          9
+        ],
+        "stage": 0
+      },
+      {
+        "name": "window-start",
+        "predicted_area": 156.995224,
+        "predicted_delay": 0.626969,
+        "risk": 156.995224,
+        "sha": "a61d83a9554eb0e01ac1b393d3175a26cd0eb9e568df059dce85402183755da9",
+        "size": [
+          252,
+          9
+        ],
+        "stage": 0
+      },
+      {
+        "name": "neural-window",
+        "predicted_area": 157.631577,
+        "predicted_delay": 0.62672,
+        "risk": 157.6315765,
+        "sha": "9cffbf040f83af15c775580240c89989022e8fb7fb63718e4ad5ac0eaebfd608",
+        "size": [
+          249,
+          9
+        ],
+        "stage": 0,
+        "statistics": {
+          "available": 3,
+          "checks": 1,
+          "counterexamples": 68,
+          "expanded": 1023,
+          "mutual": 0,
+          "nominal": 3,
+          "proposed": 161,
+          "proved": 4,
+          "refined": 3,
+          "refinement": [
+            {
+              "new_patterns": 36,
+              "pending": 53,
+              "proved": 1,
+              "tasks": 96
+            },
+            {
+              "new_patterns": 19,
+              "pending": 29,
+              "proved": 3,
+              "tasks": 53
+            },
+            {
+              "new_patterns": 13,
+              "pending": 12,
+              "proved": 4,
+              "tasks": 29
+            }
+          ],
+          "relaxed": 121,
+          "relaxed_selected": 2,
+          "sat": 162,
+          "saved": 3,
+          "selected": 3,
+          "sites": 121,
+          "solved": 156,
+          "tasks": 178,
+          "unknown": 0
+        }
+      },
+      {
+        "extraction": {
+          "assigned": 259,
+          "depth_penalty": 0.14,
+          "flexible": 118,
+          "outside_largest": 77,
+          "overlap": {
+            "balanced": 160,
+            "compiler": 113,
+            "neural-window": 160,
+            "orprop": 113,
+            "prefix": 118,
+            "program": 119,
+            "refactor": 182,
+            "rewrite": 162,
+            "syn2": 142,
+            "window-start": 160
+          },
+          "price": 0.7
+        },
+        "name": "compose-0-0",
+        "predicted_area": 147.42276,
+        "predicted_delay": 0.621589,
+        "risk": 147.42276,
+        "sha": "11e57a851f23e2a2d4fa7e268d5f700479cf666fe2e190786229e713febaa7f4",
+        "size": [
+          259,
+          11
+        ],
+        "stage": 1
+      },
+      {
+        "extraction": {
+          "assigned": 268,
+          "depth_penalty": 0.01,
+          "flexible": 121,
+          "outside_largest": 99,
+          "overlap": {
+            "balanced": 148,
+            "compiler": 127,
+            "neural-window": 150,
+            "orprop": 124,
+            "prefix": 129,
+            "program": 132,
+            "refactor": 169,
+            "rewrite": 153,
+            "syn2": 149,
+            "window-start": 152
+          },
+          "price": 1.0
+        },
+        "name": "compose-0-1",
+        "predicted_area": 145.111801,
+        "predicted_delay": 0.722539,
+        "risk": 145.1118011,
+        "sha": "98e5a41be7b5fc1a2128eba1c7ec69724875f60b87c5a2e58ba27c2c94fbab4d",
+        "size": [
+          268,
+          11
+        ],
+        "stage": 1
+      },
+      {
+        "extraction": {
+          "assigned": 255,
+          "depth_penalty": 0.28,
+          "flexible": 118,
+          "outside_largest": 72,
+          "overlap": {
+            "balanced": 165,
+            "compiler": 119,
+            "neural-window": 163,
+            "orprop": 121,
+            "prefix": 124,
+            "program": 125,
+            "refactor": 183,
+            "rewrite": 165,
+            "syn2": 139,
+            "window-start": 163
+          },
+          "price": 0.35
+        },
+        "name": "compose-0-2",
+        "predicted_area": 145.529556,
+        "predicted_delay": 0.846705,
+        "risk": 145.5295563,
+        "sha": "0f745d9ad76a3838f000db42f2fd62536dbfbe34e57be8c7837d7b2574bf1627",
+        "size": [
+          255,
+          11
+        ],
+        "stage": 1
+      },
+      {
+        "extraction": {
+          "assigned": 259,
+          "depth_penalty": 0.14,
+          "flexible": 118,
+          "outside_largest": 77,
+          "overlap": {
+            "balanced": 160,
+            "compiler": 113,
+            "neural-window": 160,
+            "orprop": 113,
+            "prefix": 118,
+            "program": 119,
+            "refactor": 182,
+            "rewrite": 162,
+            "syn2": 142,
+            "window-start": 160
+          },
+          "price": 0.7
+        },
+        "name": "compose-0-0-abc",
+        "predicted_area": 150.510422,
+        "predicted_delay": 0.619363,
+        "risk": 150.5104218,
+        "sha": "0aa50bad99b84fe4553f12ae5f8897328f63ab5cb1a3c536ab09ebb142b8c058",
+        "size": [
+          239,
+          10
+        ],
+        "stage": 1
+      },
+      {
+        "extraction": {
+          "assigned": 268,
+          "depth_penalty": 0.01,
+          "flexible": 121,
+          "outside_largest": 99,
+          "overlap": {
+            "balanced": 148,
+            "compiler": 127,
+            "neural-window": 150,
+            "orprop": 124,
+            "prefix": 129,
+            "program": 132,
+            "refactor": 169,
+            "rewrite": 153,
+            "syn2": 149,
+            "window-start": 152
+          },
+          "price": 1.0
+        },
+        "name": "compose-0-1-abc",
+        "predicted_area": 150.010956,
+        "predicted_delay": 0.724424,
+        "risk": 150.0109558,
+        "sha": "cba2e627bd725a1996174cb9665b6bc4701a72fbc0a0d892ce31c00c73443001",
+        "size": [
+          245,
+          10
+        ],
+        "stage": 1
+      },
+      {
+        "extraction": {
+          "assigned": 255,
+          "depth_penalty": 0.28,
+          "flexible": 118,
+          "outside_largest": 72,
+          "overlap": {
+            "balanced": 165,
+            "compiler": 119,
+            "neural-window": 163,
+            "orprop": 121,
+            "prefix": 124,
+            "program": 125,
+            "refactor": 183,
+            "rewrite": 165,
+            "syn2": 139,
+            "window-start": 163
+          },
+          "price": 0.35
+        },
+        "name": "compose-0-2-abc",
+        "predicted_area": 150.950546,
+        "predicted_delay": 0.587389,
+        "risk": 150.9505463,
+        "sha": "16ecf5100e087d48d6c6863dd95ad71f7f2fa1e2f95d3eed8c2a155837b5c449",
+        "size": [
+          238,
+          9
+        ],
+        "stage": 1
+      },
+      {
+        "extraction": {
+          "assigned": 252,
+          "depth_penalty": 0.15,
+          "flexible": 118,
+          "outside_largest": 42,
+          "overlap": {
+            "balanced": 148,
+            "compiler": 105,
+            "compose-0-0": 210,
+            "compose-0-0-abc": 175,
+            "compose-0-1": 204,
+            "compose-0-1-abc": 162,
+            "compose-0-2": 203,
+            "compose-0-2-abc": 155,
+            "neural-window": 140,
+            "orprop": 106,
+            "prefix": 112,
+            "program": 113,
+            "refactor": 147,
+            "rewrite": 144,
+            "syn2": 144,
+            "window-start": 143
+          },
+          "price": 0.9
+        },
+        "name": "compose-1-0",
+        "predicted_area": 145.595413,
+        "predicted_delay": 0.558511,
+        "risk": 145.5954132,
+        "sha": "6932eaeaecb5b95575fdc6fe61dd474f5ba95ce63f54059e878915a4116bb163",
+        "size": [
+          252,
+          10
+        ],
+        "stage": 2
+      },
+      {
+        "extraction": {
+          "assigned": 251,
+          "depth_penalty": 0.03,
+          "flexible": 125,
+          "outside_largest": 34,
+          "overlap": {
+            "balanced": 158,
+            "compiler": 108,
+            "compose-0-0": 217,
+            "compose-0-0-abc": 177,
+            "compose-0-1": 205,
+            "compose-0-1-abc": 164,
+            "compose-0-2": 214,
+            "compose-0-2-abc": 157,
+            "neural-window": 148,
+            "orprop": 109,
+            "prefix": 111,
+            "program": 112,
+            "refactor": 158,
+            "rewrite": 154,
+            "syn2": 144,
+            "window-start": 153
+          },
+          "price": 0.56
+        },
+        "name": "compose-1-1",
+        "predicted_area": 143.374496,
+        "predicted_delay": 0.556278,
+        "risk": 143.3744965,
+        "sha": "369e0aa27499a2606985b7270d084180a7c9787066e3737902b08324b74932f6",
+        "size": [
+          251,
+          10
+        ],
+        "stage": 2
+      },
+      {
+        "extraction": {
+          "assigned": 253,
+          "depth_penalty": 0.44,
+          "flexible": 122,
+          "outside_largest": 31,
+          "overlap": {
+            "balanced": 150,
+            "compiler": 109,
+            "compose-0-0": 222,
+            "compose-0-0-abc": 173,
+            "compose-0-1": 210,
+            "compose-0-1-abc": 163,
+            "compose-0-2": 216,
+            "compose-0-2-abc": 154,
+            "neural-window": 148,
+            "orprop": 109,
+            "prefix": 113,
+            "program": 113,
+            "refactor": 155,
+            "rewrite": 149,
+            "syn2": 144,
+            "window-start": 150
+          },
+          "price": 0.78
+        },
+        "name": "compose-1-2",
+        "predicted_area": 143.028961,
+        "predicted_delay": 0.553676,
+        "risk": 143.0289612,
+        "sha": "596cd080831a573778999eb17f855ce9463ca5ebab5e71f3a17d32295b12f8e6",
+        "size": [
+          253,
+          10
+        ],
+        "stage": 2
+      },
+      {
+        "extraction": {
+          "assigned": 252,
+          "depth_penalty": 0.15,
+          "flexible": 118,
+          "outside_largest": 42,
+          "overlap": {
+            "balanced": 148,
+            "compiler": 105,
+            "compose-0-0": 210,
+            "compose-0-0-abc": 175,
+            "compose-0-1": 204,
+            "compose-0-1-abc": 162,
+            "compose-0-2": 203,
+            "compose-0-2-abc": 155,
+            "neural-window": 140,
+            "orprop": 106,
+            "prefix": 112,
+            "program": 113,
+            "refactor": 147,
+            "rewrite": 144,
+            "syn2": 144,
+            "window-start": 143
+          },
+          "price": 0.9
+        },
+        "name": "compose-1-0-abc",
+        "predicted_area": 153.011551,
+        "predicted_delay": 0.71043,
+        "risk": 153.0115509,
+        "sha": "899e085174f76847d0f4a229484791db59bcccdb1bf5bd7c276b56c68fd787d2",
+        "size": [
+          235,
+          10
+        ],
+        "stage": 2
+      },
+      {
+        "extraction": {
+          "assigned": 251,
+          "depth_penalty": 0.03,
+          "flexible": 125,
+          "outside_largest": 34,
+          "overlap": {
+            "balanced": 158,
+            "compiler": 108,
+            "compose-0-0": 217,
+            "compose-0-0-abc": 177,
+            "compose-0-1": 205,
+            "compose-0-1-abc": 164,
+            "compose-0-2": 214,
+            "compose-0-2-abc": 157,
+            "neural-window": 148,
+            "orprop": 109,
+            "prefix": 111,
+            "program": 112,
+            "refactor": 158,
+            "rewrite": 154,
+            "syn2": 144,
+            "window-start": 153
+          },
+          "price": 0.56
+        },
+        "name": "compose-1-1-abc",
+        "predicted_area": 148.571365,
+        "predicted_delay": 0.607119,
+        "risk": 148.5713654,
+        "sha": "8d0742c7bb16bf36686d15006fdb74dc85a765fec94a6b090ee63656bcab419a",
+        "size": [
+          235,
+          9
+        ],
+        "stage": 2
+      },
+      {
+        "extraction": {
+          "assigned": 253,
+          "depth_penalty": 0.44,
+          "flexible": 122,
+          "outside_largest": 31,
+          "overlap": {
+            "balanced": 150,
+            "compiler": 109,
+            "compose-0-0": 222,
+            "compose-0-0-abc": 173,
+            "compose-0-1": 210,
+            "compose-0-1-abc": 163,
+            "compose-0-2": 216,
+            "compose-0-2-abc": 154,
+            "neural-window": 148,
+            "orprop": 109,
+            "prefix": 113,
+            "program": 113,
+            "refactor": 155,
+            "rewrite": 149,
+            "syn2": 144,
+            "window-start": 150
+          },
+          "price": 0.78
+        },
+        "name": "compose-1-2-abc",
+        "predicted_area": 149.388779,
+        "predicted_delay": 0.615468,
+        "risk": 149.3887787,
+        "sha": "2698d7d4594dc68021c50bb601a5f8c47b76d5911be93280ad7ae13faf34d6e4",
+        "size": [
+          235,
+          9
+        ],
+        "stage": 2
+      }
+    ],
+    "queries": 22,
+    "rank": 0,
+    "refresh": true,
+    "seed_graphs": 10,
+    "selection": "compose-1-2"
+  },
+  "reason": "verified improvement",
+  "require_routing": false,
+  "result": "2e469aac9d1a4d2d17ceac5e1d6737f17d154f360a6f20bed76244126db1cf6d",
+  "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+  "top": "mor1kx_decode",
+  "wall": 99.0755
+}

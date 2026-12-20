@@ -1,0 +1,57 @@
+{
+  "compiler": [
+    {
+      "method": "compiler",
+      "variant": 1
+    },
+    {
+      "method": "compiler",
+      "variant": 2
+    },
+    {
+      "method": "compiler",
+      "variant": 3
+    }
+  ],
+  "neural": [
+    {
+      "guard": "paired-f17",
+      "method": "assemble",
+      "price": "phase8",
+      "word": "word3000"
+    },
+    {
+      "method": "relation",
+      "pair": "rel-local"
+    },
+    {
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "rel-local",
+      "price": "phase8",
+      "word": "word3000"
+    }
+  ],
+  "q25": [
+    {
+      "method": "q25"
+    },
+    {
+      "method": "q25"
+    },
+    {
+      "method": "q25"
+    }
+  ],
+  "q35": [
+    {
+      "method": "q35"
+    },
+    {
+      "method": "q35"
+    },
+    {
+      "method": "q35"
+    }
+  ]
+}

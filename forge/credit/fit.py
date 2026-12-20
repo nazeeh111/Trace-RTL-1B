@@ -29,15 +29,15 @@ class Score:
         return list(zip(a.tolist(),d.tolist(),[x.numpy() for x in c.split([len(g.gates) for g in graphs])]))
     def __call__(self,g):return self.batch([g])[0]
 
-def pack(rows):
+def pack(rows,joiner=join):
     idx=list(range(len(rows)))
     left,right=zip(*[(i,j) for i in idx for j in idx if j>i and rows[i][0]==rows[j][0]]) if len(set(r[0] for r in rows))<len(rows) else ([],[])
     seed,op,prices,area,delay,graph,dummy=zip(*rows)
-    x=join(graph)
+    x=joiner(graph)
     return (x,torch.from_numpy(np.concatenate(prices)),torch.tensor(area),torch.tensor(delay),
             torch.tensor(left,dtype=torch.long),torch.tensor(right,dtype=torch.long),dummy,seed,op)
 
-def dataset(path,stop,batch,physical=None):
+def dataset(path,stop,batch,physical=None,describe_graph=describe,joiner=join):
     db=sqlite3.connect(f'file:{path}?mode=ro',uri=True)
     if db.execute('select code from info').fetchone()!=(setup(),):raise ValueError('wrong ledger')
     if db.execute('select max(seed) from roots').fetchone()[0]<stop-1:raise ValueError('incomplete ledger')
@@ -73,11 +73,11 @@ def dataset(path,stop,batch,physical=None):
         h.update((key+str(a)+str(s)).encode())
         if physical:h.update(c)
         if cache[fold] and seed!=cache[fold][-1][0] and len(cache[fold])>=batch:
-            maps[fold].append(pack(cache.pop(fold)))
-        cache[fold].append((seed,kind,y,a,2.-s,describe(g),g.score()))
+            maps[fold].append(pack(cache.pop(fold),joiner))
+        cache[fold].append((seed,kind,y,a,2.-s,describe_graph(g),g.score()))
     db.close()
     for fold,r in cache.items():
-        if r:maps[fold].append(pack(r))
+        if r:maps[fold].append(pack(r,joiner))
     if min(len(maps[fold]) for fold in ['fit','dev','mixed'])<1:raise ValueError('empty fold')
     return maps,dict(stats,manifest=h.hexdigest())
 
@@ -131,23 +131,23 @@ def evaluate(model,batches,credit,trade):
         mean_regret=round(stats['model_regret']/max(1,stats['roots']),6),
         nodes_regret=round(stats['nodes_regret']/max(1,stats['roots']),6))
 
-def run(args):
+def run(args,*,factory=Credit,signature=code,kind='circuit-credit-v1',encode=describe,joiner=join,reference=None):
     torch.set_num_threads(1)
     args.out.mkdir(exist_ok=True,parents=True)
     cpu=time.process_time();start=time.monotonic()
-    batches,stats=dataset(args.input,args.stop,args.batch,args.physical)
+    batches,stats=dataset(args.input,args.stop,args.batch,args.physical,encode,joiner)
     print(stats,'data cpu',round(time.process_time()-cpu,3),flush=True)
     torch.manual_seed(args.seed)
     cfg=dict(h=args.width,depth=args.depth)
-    net=Credit(**cfg)
+    net=factory(**cfg)
     config={k:getattr(args,k) for k in ['seed','batch','stop','epochs','lr','trade','credit']}
     key=stats['manifest']
     if args.init:
         base,w=tensors(args.init)
-        if base['features']!=code() or base['config']!=cfg:raise ValueError('base')
+        if base['features']!=signature() or base['config']!=cfg:raise ValueError('base')
         net.load_state_dict(w)
         config['init']=sha(args.init.read_bytes())
-    meta=dict(kind='circuit-credit-v1',features=code(),config=cfg,manifest=key,physical=bool(args.physical),
+    meta=dict(kind=kind,features=signature(),config=cfg,manifest=key,physical=bool(args.physical),
               control=config,parameters=sum(p.numel() for p in net.parameters()))
     opt=torch.optim.AdamW(net.parameters(),lr=args.lr,betas=(.9,.98),weight_decay=.015)
     state=args.out/'resume.pt'
@@ -191,10 +191,11 @@ def run(args):
         meta_best,w=tensors(args.out/'best.safetensors')
         net.load_state_dict(w)
         scores={k:evaluate(m,batches['mixed'],args.credit,args.trade) for k,m in [('float',net),('int8',quantize_model(net))]}
+        if reference is not None:scores['analytic']=evaluate(reference,batches['mixed'],args.credit,args.trade)
         print('mixed',scores,flush=True)
         (args.out/'results.json').write_text(json.dumps(dict(meta=meta_best,stats=stats,history=history,mixed=scores),indent=2)+'\n')
 
-if __name__=='__main__':
+def parser():
     p=argparse.ArgumentParser()
     p.add_argument('input',type=Path)
     p.add_argument('out',type=Path)
@@ -203,4 +204,7 @@ if __name__=='__main__':
     for k,v in [('stop',600),('epochs',16),('batch',40),('seed',313),('depth',2),('width',32),('until',0)]:
         p.add_argument('--'+k,type=int,default=v)
     for k,v in [('lr',.003),('trade',1.),('credit',.9)]:p.add_argument('--'+k,type=float,default=v)
-    run(p.parse_args())
+    return p
+
+if __name__=='__main__':
+    run(parser().parse_args())

@@ -1,0 +1,96 @@
+{
+  "fixed": [
+    {
+      "beam": 4,
+      "int8": true,
+      "limit": 7,
+      "method": "relation",
+      "pair": "contract"
+    }
+  ],
+  "fold": [
+    {
+      "beam": 4,
+      "int8": true,
+      "limit": 7,
+      "method": "relation",
+      "pair": "fold"
+    }
+  ],
+  "full": [
+    {
+      "beam": 4,
+      "int8": false,
+      "limit": 7,
+      "method": "relation",
+      "pair": "scratch2"
+    }
+  ],
+  "initial": [
+    {
+      "beam": 4,
+      "int8": true,
+      "limit": 7,
+      "method": "relation",
+      "pair": "scratchzero"
+    }
+  ],
+  "learned": [
+    {
+      "beam": 4,
+      "int8": true,
+      "limit": 7,
+      "method": "relation",
+      "pair": "scratch2"
+    }
+  ],
+  "local": [
+    {
+      "beam": 4,
+      "feedback": "local",
+      "int8": true,
+      "limit": 7,
+      "method": "relation",
+      "pair": "scratch2"
+    }
+  ],
+  "off": [
+    {
+      "ablation": "mask",
+      "beam": 4,
+      "int8": true,
+      "limit": 7,
+      "method": "relation",
+      "pair": "scratch2"
+    }
+  ],
+  "predecessor": [
+    {
+      "beam": 4,
+      "int8": true,
+      "limit": 7,
+      "method": "relation",
+      "pair": "base:paired-f17"
+    }
+  ],
+  "random": [
+    {
+      "beam": 4,
+      "feedback": "random",
+      "int8": true,
+      "limit": 7,
+      "method": "relation",
+      "pair": "scratch2"
+    }
+  ],
+  "unary": [
+    {
+      "beam": 4,
+      "int8": true,
+      "limit": 7,
+      "method": "relation",
+      "pair": "scratch2",
+      "relation": "individual"
+    }
+  ]
+}

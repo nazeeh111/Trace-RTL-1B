@@ -1,0 +1,24 @@
+{"accepted": true, "reason": "verified improvement", "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf", "result": "a52f6a8bcf3999b0756442aff6013dfabb5a446b7a8594d71c83da29841d254c", "cpu": 22.9367, "wall": 88.7911}
+inputs {'count': 512, 'manifest': '9af8f713ce64f567428ffffb3f5c2a1482a3aea882c0c7bd5c90122e279fd97e', 'start': 240, 'stop': 400, 'split': 'mixed', 'contexts': 132, 'profile': 'd3c91c81b1f83eca5924f09cbc469eadc63c46831d8bc41fdd206106875859b3', 'decoder': 'a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc', 'quantized': False, 'sources': {'mix': 341, 'blend': 171}, 'arms': {}}
+pure {'coupled': 242, 'solved': 420, 'cheaper': 94, 'equal': 325, 'worse': 1, 'joint_solved': 188, 'mutual': 97, 'mutual_cheaper': 52, 'expanded': 7016, 'n': 512, 'cost': 29408, 'retained': 28287, 'model': 'ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e', 'beam': 4, 'extra': 0, 'contraction': 'c1', 'relation': 'joint', 'limit': 7, 'nominal': 0.0381189, 'cpu': 16.4299, 'wall': 96.3588, 'mode': 'operand', 'prepare_cpu': 0.0219}
+mask {'coupled': 242, 'solved': 73, 'cheaper': 32, 'equal': 38, 'worse': 3, 'joint_solved': 45, 'mutual': 39, 'mutual_cheaper': 27, 'expanded': 7268, 'n': 512, 'cost': 29408, 'retained': 29062, 'model': 'ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e', 'beam': 4, 'extra': 0, 'contraction': 'c1', 'relation': 'joint', 'limit': 7, 'nominal': 0.0117655, 'cpu': 11.7124, 'wall': 74.0646, 'mode': 'operand-disabled', 'prepare_cpu': 0.0176}
+int8 {'coupled': 242, 'solved': 420, 'cheaper': 91, 'equal': 327, 'worse': 2, 'joint_solved': 191, 'mutual': 99, 'mutual_cheaper': 50, 'expanded': 7024, 'n': 512, 'cost': 29408, 'retained': 28320, 'model': 'ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e', 'beam': 4, 'extra': 0, 'contraction': 'c1', 'relation': 'joint', 'limit': 7, 'nominal': 0.0369967, 'cpu': 15.9584, 'wall': 105.2178, 'mode': 'operand-int8', 'prepare_cpu': 0.0801}
+tasks 512 circuits 1946 cpu 20.314 {'code': 'c163ba48d031a2b63162d07d48626460634ffb913d936d16514c4f8ebf62ea6c', 'identity': '9afb394d179ff7638ace911ae4a6ee7f94e2b8415843b8ca752b3b889556abec', 'batch': 96, 'timed': True}
+0 96 cpu 22.055 wall 91.424
+960 96 cpu 37.137 wall 174.692
+1920 26 cpu 51.594 wall 243.238
+pure {'cost': 3471.3, 'request': 3465.182, 'keep': 3448.69, 'win': 32, 'loss': 24, 'untimed': 0, 'miss': 0, 'gain': 0.0065134, 'raw': 0.0017625}
+mask {'cost': 3471.3, 'request': 3461.192, 'keep': 3459.596, 'win': 13, 'loss': 2, 'untimed': 0, 'miss': 0, 'gain': 0.0033716, 'raw': 0.0029119}
+int8 {'cost': 3471.3, 'request': 3467.044, 'keep': 3447.094, 'win': 33, 'loss': 23, 'untimed': 0, 'miss': 0, 'gain': 0.0069732, 'raw': 0.0012261}
+base {'cost': 3471.3, 'request': 3459.862, 'keep': 3447.094, 'win': 25, 'loss': 20, 'untimed': 0, 'miss': 0, 'gain': 0.0069732, 'raw': 0.003295}
+cost-101 {'cost': 3471.3, 'request': 3455.34, 'keep': 3440.178, 'win': 33, 'loss': 24, 'untimed': 0, 'miss': 0, 'gain': 0.0089655, 'raw': 0.0045977}
+nominal-101 {'cost': 3471.3, 'request': 3458.266, 'keep': 3442.04, 'win': 35, 'loss': 25, 'untimed': 0, 'miss': 0, 'gain': 0.0084291, 'raw': 0.0037548}
+imitate-101 {'cost': 3471.3, 'request': 3456.67, 'keep': 3449.488, 'win': 25, 'loss': 12, 'untimed': 0, 'miss': 0, 'gain': 0.0062835, 'raw': 0.0042146}
+cost-404 {'cost': 3471.3, 'request': 3455.872, 'keep': 3442.04, 'win': 32, 'loss': 23, 'untimed': 0, 'miss': 0, 'gain': 0.0084291, 'raw': 0.0044444}
+nominal-404 {'cost': 3471.3, 'request': 3457.202, 'keep': 3441.774, 'win': 35, 'loss': 23, 'untimed': 0, 'miss': 0, 'gain': 0.0085057, 'raw': 0.0040613}
+imitate-404 {'cost': 3471.3, 'request': 3461.99, 'keep': 3454.542, 'win': 24, 'loss': 11, 'untimed': 0, 'miss': 0, 'gain': 0.0048276, 'raw': 0.002682}
+cost-607 {'cost': 3471.3, 'request': 3455.606, 'keep': 3441.508, 'win': 31, 'loss': 23, 'untimed': 0, 'miss': 0, 'gain': 0.0085824, 'raw': 0.0045211}
+nominal-607 {'cost': 3471.3, 'request': 3456.138, 'keep': 3441.508, 'win': 36, 'loss': 24, 'untimed': 0, 'miss': 0, 'gain': 0.0085824, 'raw': 0.0043678}
+imitate-607 {'cost': 3471.3, 'request': 3457.468, 'keep': 3451.35, 'win': 22, 'loss': 11, 'untimed': 0, 'miss': 0, 'gain': 0.0057471, 'raw': 0.0039847}
+original {'cost': 3471.3, 'request': 3459.33, 'keep': 3449.222, 'win': 21, 'loss': 14, 'untimed': 0, 'miss': 0, 'gain': 0.0063602, 'raw': 0.0034483}
+triple {'cost': 3471.3, 'request': 3456.138, 'keep': 3445.232, 'win': 28, 'loss': 19, 'untimed': 0, 'miss': 0, 'gain': 0.0075096, 'raw': 0.0043678}

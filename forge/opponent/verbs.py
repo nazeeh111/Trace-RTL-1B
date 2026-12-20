@@ -93,10 +93,11 @@ def edit(g,trial):
     args=list(range(2,2*n+1,2))
     a=compile_expr(parse(original),t,args)
     b=compile_expr(tree,t,args)
-    _,_,(x,y)=t.tables([a,b])
+    _,variables,(x,y)=t.tables([a,b])
     if x!=y:
         i=((x^y)&-(x^y)).bit_length()-1
-        raise ValueError('counterexample '+','.join(f'{LETTERS[k]}={i>>k&1}' for k in range(n))+f' wanted {x>>i&1}')
+        values={v//2-1:i>>j&1 for j,(v,col) in enumerate(variables)}
+        raise ValueError('counterexample '+','.join(f'{LETTERS[k]}={values.get(k,0)}' for k in range(n))+f' wanted {x>>i&1}')
     replace=dict(rows)
     h=Graph(g.n)
     m=[2*k for k in range(h.n+1)]
@@ -139,7 +140,7 @@ def execute(module,program):
             d=Path(td)
             (d/'raw.aig').write_bytes(g.binary())
             proc=subprocess.run(['yosys-abc','-c',f'read_aiger raw.aig; {recipe}; strash; write_aiger -s final.aig'],
-                                timeout=20,cwd=d,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+                                timeout=60,cwd=d,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
             if proc.returncode or not (d/'final.aig').is_file():raise ValueError('ABC error')
             g=Graph.load((d/'final.aig').read_bytes(),g.n,len(g.out))
     return g

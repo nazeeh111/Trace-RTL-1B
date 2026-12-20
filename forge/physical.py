@@ -10,7 +10,7 @@ def route(src,d,platform,name='candidate',side=None,density=.40,repair=False,tar
     top=data['top'];validate(top)
     if name not in ('candidate','original') or not data.get('verified'):raise ValueError('require verified source')
     if not .30<=density<=.65:raise ValueError('placement density')
-    if targeted not in (False,True,'minimal'):raise ValueError('sizing mode')
+    if targeted not in (False,True,'minimal','guarded'):raise ValueError('sizing mode')
     if targeted and not repair:raise ValueError('targeted requires repair')
     if side is None:side=max(64,8*ceil((sqrt(data['original_impl']['area']/.29)+6)/8))
     if type(side) is not int or not 32<=side<=1024:raise ValueError('die size')
@@ -76,13 +76,16 @@ report_checks -digits 6
 report_worst_slack -max -digits 6
 """)
         if targeted:
-            policy=Path(__file__).with_name('minimal.tcl' if targeted=='minimal' else 'targeted.tcl').read_text()
+            policy=Path(__file__).with_name('minimal.tcl' if targeted in ('minimal','guarded') else 'targeted.tcl').read_text()
+            if targeted=='guarded':
+                more=Path(__file__).with_name('margin.tcl').read_text()
+                policy=policy.replace('  if {![dict size $drivers]}',more+'  if {![dict size $drivers]}')
             r['sizing_sha']=digest(policy.encode())
             body=body.replace('repair_design -slew_margin 10 -cap_margin 10',policy)
         (d/'route.tcl').write_text(base+STEPS.split('check_setup')[0]+body)
         with (d/'route.log').open('w') as f:
             status=subprocess.run(['openroad','-no_init','-threads','1','-exit','route.tcl'],
-                                  cwd=d,stdout=f,stderr=subprocess.STDOUT,timeout=3600)
+                                  cwd=d,stdout=f,stderr=subprocess.STDOUT,timeout=10800)
         log=(d/'route.log').read_text()
         if status.returncode:raise ValueError('physical run failed')
         if repair:
@@ -144,5 +147,6 @@ if __name__=='__main__':
     size=p.add_mutually_exclusive_group()
     size.add_argument('--targeted',action='store_true')
     size.add_argument('--minimal',action='store_const',const='minimal',dest='targeted')
+    size.add_argument('--guarded',action='store_const',const='guarded',dest='targeted')
     args=p.parse_args()
     print(json.dumps(route(args.src,args.output,args.platform,args.name,args.side,repair=args.repair,targeted=args.targeted)))

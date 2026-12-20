@@ -6,6 +6,9 @@ from flow import digest,setup,run
 
 BASIC='abc -liberty cells.lib'
 MAPS={'abc':BASIC,'area':BASIC+' -script +strash;ifraig;scorr;dc2;&get,-n;&dch,-f;&nf,-a;&put',
+      'choices':BASIC+' -script +strash;ifraig;dc2;balance;dch;amap,-F,4,-A,8,-m',
+      'relaxed':BASIC+' -script +strash;ifraig;scorr;dc2;&get,-n;&dch;&nf,-C,32,-F,8,-R,150;&put',
+      'explore':BASIC+' -script +strash;ifraig;&get,-n;&syn2;&put;dc2;balance;dch;map,-a',
       'map':BASIC+' -script +strash;dc2;map','fast':BASIC+' -fast',
       'twice':BASIC+'\nclean\nread_liberty -ignore_miss_func cells.lib\nflatten\nopt\ntechmap\nopt\n'+BASIC}
 STEPS='''create_clock -name virtual -period 2.0
@@ -77,6 +80,24 @@ def check_protected(d,name,top,interface,canonical=False):
         if (direction!='input' or any(type(b)!=int for b in bits)
                 or (bits & used) or (bits & rest)):
             raise ValueError('connected clock, reset or test port')
+
+def all_defined(d,name,top,interface):
+    """Is there a binary input that makes any output bit undefined?"""
+    validate(top)
+    outputs=[x[0] for x in interface if x[1]=='output']
+    if not outputs or not all(re.fullmatch(r'[A-Za-z_]\w*',x) for x in outputs):
+        raise ValueError('invalid definedness query')
+    # Yosys parses a comma list as a concatenation, so this is one
+    # existential check across the complete output vector.
+    result=run(d,name+'defined',['yosys','-s',name+'defined.ys'],f'''read_verilog -noautowire {name}.v
+hierarchy -check -top {top}
+proc
+check -assert
+sat -enable_undef -set-def-inputs -set-any-undef {','.join(outputs)}
+''')
+    if ('Warning:' in result or result.count('Import any_undef constraint')!=1 or
+            result.count('SAT solving finished - no model found.')!=1):
+        raise ValueError('possibly undefined output')
 
 def source_sat(d,top):
     result=run(d,'binary',['yosys','-s','binary.ys'],f'''read_verilog -noautowire spec.v
@@ -203,6 +224,9 @@ def audit(d,source,candidate,top,*,canonical=False,style='abc',replay=True,proof
         check_protected(d,'spec',top,original,canonical)
         check_protected(d,'candidate',top,rewritten,canonical)
         r['interface']=original
+        if proof=='direct':
+            for key in ('spec','candidate'):all_defined(d,key,top,original)
+            r['all_outputs_defined']=True
         aig(d,'spec',top)
         r['front_cpu']=round(cpu()-t,4)
         r['original_impl']=implement(d,'original',top,style,prove=proof=='direct')

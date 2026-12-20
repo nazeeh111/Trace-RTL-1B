@@ -59,7 +59,7 @@ def realize(pool,choices,limit=None):
         return None,bad
     return g.prune(),None
 
-def flow(pool,price,rounds=3,penalty=.14):
+def flow(pool,price,rounds=3,penalty=.14,*,prior=None,strength=0.):
     """Common deterministic fanout-weighted baseline and MIP warm start."""
     nodes=available(pool)
     roots=[k>>1 for k in pool.out if k>>1>pool.n]
@@ -81,7 +81,10 @@ def flow(pool,price,rounds=3,penalty=.14):
                 if u not in ranks or v not in ranks:continue
                 value=cost(r,price)+ranks[u]+ranks[v]
                 height=1+max(heights[u],heights[v])
-                quality=value+penalty*height
+                # Only bias the local competition. Propagating an advantage
+                # recursively would charge it again at every ancestor.
+                delta=0. if prior is None else prior.get((j,(a,b,p)),0.)
+                quality=value+penalty*height+strength*(.55+value)*delta
                 options.append((quality,value,height,(a,b,p)))
             options.sort()
             _,v,h,_=options[0]

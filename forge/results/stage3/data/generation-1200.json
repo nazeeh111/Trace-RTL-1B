@@ -1,0 +1,65 @@
+{
+  "families": {
+    "align": {
+      "count": 112,
+      "cpu": 524.7797,
+      "impl": 440,
+      "split": "train"
+    },
+    "arith": {
+      "count": 120,
+      "cpu": 1041.0902,
+      "impl": 720,
+      "split": "train"
+    },
+    "blend": {
+      "count": 120,
+      "cpu": 1272.2679,
+      "impl": 720,
+      "split": "validation"
+    },
+    "logic": {
+      "count": 120,
+      "cpu": 692.5187,
+      "impl": 586,
+      "split": "train"
+    },
+    "mix": {
+      "count": 120,
+      "cpu": 1123.573,
+      "impl": 720,
+      "split": "validation"
+    },
+    "prefix": {
+      "count": 106,
+      "cpu": 630.6698,
+      "impl": 627,
+      "split": "train"
+    },
+    "priority": {
+      "count": 120,
+      "cpu": 692.5983,
+      "impl": 597,
+      "split": "train"
+    },
+    "router": {
+      "count": 120,
+      "cpu": 662.1132,
+      "impl": 584,
+      "split": "train"
+    },
+    "table": {
+      "count": 120,
+      "cpu": 354.4897,
+      "impl": 359,
+      "split": "train"
+    },
+    "test": {
+      "count": 120,
+      "cpu": 847.1077,
+      "impl": 719,
+      "split": "train"
+    }
+  },
+  "stop": 1200
+}

@@ -1,0 +1,163 @@
+"""One proposal interface for learned programs and control algorithms."""
+from pathlib import Path
+import importlib.util,sys,hashlib,math
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT))
+from optimize import Proposer,generate
+for name in ('opponent','backbone'):
+    sys.path.append(str(ROOT/name))
+from study import abc
+from compiler import Compiler
+from assemble import construct,Typed
+from virtual import Analytic
+from package import read,sha,quantize_model
+from deep import Policy,Backbone
+from fit import Score as GraphScore
+from charge import Score as CellScore
+from learn import Scorer
+from observe import apply
+from search import configure
+from build import load_model
+from graph import Graph
+import torch
+
+def load(path,name):
+    spec=importlib.util.spec_from_file_location(name,ROOT/path)
+    module=importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+codex=load('agent/rewrite.py','independent_agent')
+opponent=load('opponent/agent.py','local_agent')
+
+def compiler(module,top,mode):
+    # Use the independent proposal algorithm, including its no-change
+    # threshold, with a shared, pre-parsed front end and common time budget.
+    comp=Compiler(module,mode)
+    g=comp.run()
+    if not 0<g.score()[0]<=30000:return None,{}
+    original=codex.size(g,top,comp.ports)
+    options=[(original,g)] if mode==1 else []
+    for index in ([1,2,3] if mode==1 else [mode]):
+        from study import RECIPES
+        if RECIPES[index]!=codex.RECIPES[index]:raise ValueError('recipe mismatch')
+        h=abc(g,index)
+        options.append((codex.size(h,top,comp.ports),h))
+    metric,chosen=min(options,key=lambda p:codex.score(p[0]))
+    trace=dict(mode=mode,original=original,selected=metric,choices=[s for s,_ in options])
+    arithmetic={'add','neg','sub','le','lt','ge','gt','mul'}
+    if (mode==1 and not comp.override and not arithmetic.intersection(comp.kind.values())
+            and (metric[0]>.92*original[0] or metric[1]>.92*original[1])):
+        return None,trace
+    return chosen.verilog(top,comp.ports,mode!=3).encode(),trace
+
+def bind(path,role,quantized=False,base=None):
+    meta,weights=read(path)
+    kind=meta['kind']
+    if role=='price':
+        factory={'circuit-credit-v1':GraphScore,'signed-cut-charge-v1':CellScore}[kind]
+        return factory(path,quantized)
+    if role=='word':return Scorer(path,quantized)
+    if role=='guard':return Proposer(path,int8=quantized).model
+    if role=='pair':
+        if kind=='conditional-rel-v1':
+            return Policy(path,ROOT/'weights/paired-f17.safetensors',base,quantized=quantized)
+        if kind=='operand-attention-v1':
+            from operand import Policy as OperandPolicy
+            return OperandPolicy(path,ROOT/'weights/paired-f17.safetensors',q8=quantized)
+        if kind=='pair-rel-v1':
+            from network_joint import obtain
+            return obtain(('q8:' if quantized else '')+str(path))
+        raise ValueError('invalid paired weights')
+    raise ValueError('policy role')
+
+class Models:
+    def __init__(self,compact=None,backbone=None,extra=None):
+        torch.set_num_threads(1)
+        self.compact=compact
+        self.backbone=backbone
+        self.extra=extra
+        self.cache={};self.meta={}
+    def net(self,key,role,q8=False,ablation=''):
+        tag=(key,role,q8,ablation)
+        if tag in self.cache:return self.cache[tag]
+        if key=='none':return None
+        def create():
+            if role=='agent':
+                if not self.compact:raise ValueError('missing comparison model')
+                return opponent.Agent(self.compact,key)
+            if role=='guard' and key in ('fold','random','entropy','error'):return load_model(key)
+            if role=='word' and key in ('uniform','random','analytic'):return None if key=='analytic' else key
+            if role=='price' and key in ('virtual','unit','typed'):
+                return Analytic() if key=='virtual' else Typed(key=='unit')
+            if role=='judge':
+                if key in ('typed','virtual','nodes'):return key
+                from duel import Duel
+            if role=='pair' and key in ('fold','entropy','contract'):return key
+            if role=='pair' and key.startswith('base:'):return ('base',self.net(key[5:],'guard',q8))
+            if not key.replace('-','').isalnum():raise ValueError('model key')
+            path=ROOT/'weights'/(key+'.safetensors')
+            if self.extra and not path.is_file():path=Path(self.extra)/path.name
+            self.meta[key]=sha(path)
+            if role=='judge':return Duel(path,q8)
+            base=None
+            if role=='pair' and read(path)[0].get('backbone') and ablation!='off':
+                if not self.backbone:raise ValueError('missing pinned backbone')
+                if ('backbone',q8) not in self.cache:
+                    self.cache['backbone',q8]=Backbone(Path(self.backbone),q8)
+                base=self.cache['backbone',q8]
+            if ablation:
+                if ablation=='mask' and role=='pair' and read(path)[0]['kind']=='operand-attention-v1':
+                    from operand import Policy as OperandPolicy
+                    return OperandPolicy(path,ROOT/'weights/paired-f17.safetensors',q8=q8,ablate=True)
+                if ablation not in ('remove','off') or role!='pair':raise ValueError('ablation')
+                return Policy(path,ROOT/'weights/paired-f17.safetensors',base,quantized=q8,
+                               remove=ablation=='remove',off=ablation=='off')
+            return bind(path,role,q8,base)
+        self.cache[tag]=create()
+        return self.cache[tag]
+    def prepare(self,cfg):
+        if cfg['method'] in opponent.MODELS:return {'bot':self.net(cfg['method'],'agent')}
+        return {k:self.net(cfg[k],k,cfg.get('int8',False),cfg.get('ablation','') if k=='pair' else '')
+                for k in ('guard','word','price','pair','judge') if k in cfg}
+    def propose(self,cfg,module,top,history):
+        kind=cfg['method']
+        nets=self.prepare(cfg)
+        if kind=='compiler':return compiler(module,top,cfg['variant'])
+        if kind in opponent.MODELS:
+            trial=nets['bot'].request(module,history)
+            try:out=opponent.emit(module,top,trial['program'])
+            except (ValueError,ArithmeticError,KeyError,IndexError) as error:
+                # The motif checker is exhaustive over independent leaves.
+                # Only its short, structured failures can enter the next prompt.
+                import re
+                note=str(error)
+                if re.fullmatch(r'counterexample [a-e]=[01](?:,[a-e]=[01]){0,4} wanted [01]',note):
+                    trial['error']=note
+                else:trial['error']='invalid synthesis program'
+                return None,trial
+            return out,trial
+        guard=nets.get('guard')
+        word=nets.get('word')
+        price=nets.get('price')
+        pair=('contract',cfg.get('contraction',2),nets['pair']) if 'pair' in nets else None
+        beam=cfg.get('beam',12)
+        limit=cfg.get('limit',18)
+        if kind=='weave':
+            from compete import weave
+            return weave(module,top,guard,word,price,nets['judge'],beam=beam,limit=limit,
+                         strength=cfg.get('strength',1.35),blend=cfg.get('blend',.6),penalty=cfg.get('penalty',.1),
+                         cycles=cfg.get('cycles',2),abc_id=cfg.get('abc',1))
+        if kind=='assemble':
+            return construct(module,top,guard,word,price,beam=beam,limit=limit,
+                    cycles=cfg.get('cycles',2),rank=cfg.get('rank',0),refresh=cfg.get('refresh',True),
+                    specialized=pair,sites=cfg.get('sites',96))
+        if kind=='relation':
+            start=abc(Compiler(module,1).run(),1)
+            out,stats,edits=apply(start,pair,amount=cfg.get('sites',96),samples=cfg.get('samples',192),
+                    iterations=cfg.get('iterations',3),beam=cfg.get('beam',4),limit=cfg.get('limit',7),
+                    relation=cfg.get('relation','joint'),feedback=cfg.get('feedback','counterexample'))
+            z=abc(out,cfg.get('abc',1))
+            return z.verilog(top,module['ports']).encode(),dict(stats=stats,edits=edits,graph=z.score())
+        return generate(module,top,guard,approach=kind,scorer=word,prices=price,
+                blend=cfg.get('blend',.65),discover=cfg.get('discover',0),beam=beam,limit=limit,
+                abc_id=cfg.get('abc',1),radix=cfg.get('radix'))

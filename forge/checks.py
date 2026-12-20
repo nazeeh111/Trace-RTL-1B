@@ -12,7 +12,7 @@ from stream import features
 from align import Arena,N
 from complete import prove
 from localcost import canonical
-from audit import check_protected,validate,check_syntax,parse_timing
+from audit import all_defined,frontend,check_protected,validate,check_syntax,parse_timing
 
 class Checks(unittest.TestCase):
     @classmethod
@@ -84,6 +84,17 @@ class Checks(unittest.TestCase):
                 m['ports']['out']['bits']=[3]
                 iface[0]=(port,'output',1,0,0,0)
                 self.assertRaises(ValueError,check,True)
+    def test_each_output_must_be_defined(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)
+            for expr,valid in [('a[2:0]',True),("a[1]?3'bx10:3'b010",False),
+                               ("a[0]?a[2:0]:a[5:3]",True)]:
+                src='module top(input [5:0] a,output b,output [2:0] y,output z); assign b=a[0]; assign y='+expr+'; assign z=^a; endmodule\n'
+                (path/'spec.v').write_text(src)
+                ports=frontend(path,'spec','top')
+                if valid:all_defined(path,'spec','top',ports)
+                else:self.assertRaises(ValueError,all_defined,path,'spec','top',ports)
+
     def test_rejections(self):
         for src in ['initial x=0','assume(y)','always @* y=a','assign y=1\'bx','\x60include "file"']:
             self.assertRaises(ValueError,check_syntax,('module top; '+src+'; endmodule').encode())
