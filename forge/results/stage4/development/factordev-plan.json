@@ -1,0 +1,63 @@
+{
+  "assemble": {
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "phase9",
+    "word": "word3000"
+  },
+  "cover": {
+    "abc": 1,
+    "cover": 1,
+    "factor": "factor-shared-71",
+    "method": "factor"
+  },
+  "greedy": {
+    "cover": 1,
+    "factor": "greedy",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "phase9",
+    "word": "word3000"
+  },
+  "joint": {
+    "abc": 1,
+    "factor": "factor-shared-71",
+    "guard": "paired-f17",
+    "method": "factor",
+    "word": "word3000"
+  },
+  "nolearn": {
+    "cover": 1,
+    "factor": "greedy",
+    "guard": "fold",
+    "int8": true,
+    "method": "assemble",
+    "price": "typed",
+    "word": "analytic"
+  },
+  "one-step": {
+    "cover": 1,
+    "factor": "lookahead",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "phase9",
+    "word": "word3000"
+  },
+  "plain": {
+    "abc": 1,
+    "factor": "factor-shared-71",
+    "method": "factor"
+  },
+  "selective": {
+    "cover": 1,
+    "factor": "factor-shared-71",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "phase9",
+    "word": "word3000"
+  }
+}

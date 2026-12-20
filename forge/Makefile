@@ -1,7 +1,7 @@
 CXX ?= c++
 TRACEFLAGS = -O3 -std=c++17 -mpopcnt -fPIC -shared
 .PHONY: all check
-all: order/orders.so factor/oracle.so phase/cover.so relation/contract.so relation/terminal.so libdiagram.so lift/front.so recover/sample.so recover/libtutor.so recover/libcofactor.so
+all: choice/libdemand.so relation/suffix.so order/orders.so factor/oracle.so phase/cover.so relation/contract.so relation/terminal.so libdiagram.so lift/front.so recover/sample.so recover/libtutor.so recover/libcofactor.so
 
 recover/sample.so: recover/sample.cpp
 	$(CXX) $(TRACEFLAGS) $< -o $@
@@ -17,11 +17,18 @@ check: all
 	python3 relation/check_set.py
 	python3 relation/check_switch.py
 	python3 relation/check_exact.py
+	python3 relation/check_suffix.py
+	python3 relation/check_triangle.py
+	python3 relation/check_bridge.py
+	python3 relation/check_encoding.py
+	python3 relation/check_crosscut.py
+	python3 choice/check_demand.py
 	python3 factor/check_factor.py
 	python3 order/check_order.py
 	python3 phase/virtual.py
 	python3 phase/check_fields.py
 	python3 phase/check_posterior.py
+	python3 phase/check_cohort.py
 	python3 evaluation/check_gate.py
 	python3 check_procedural.py
 	python3 checks.py
@@ -46,4 +53,10 @@ factor/oracle.so: factor/oracle.cpp
 	$(CXX) $(TRACEFLAGS) $< -o $@
 
 order/orders.so: order/orders.cpp
+	$(CXX) $(TRACEFLAGS) $< -o $@
+
+relation/suffix.so: relation/suffix.cpp
+	$(CXX) $(TRACEFLAGS) $< -o $@
+
+choice/libdemand.so: choice/demand.cpp
 	$(CXX) $(TRACEFLAGS) $< -o $@

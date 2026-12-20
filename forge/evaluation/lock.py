@@ -32,7 +32,7 @@ def manifest():
     for name,entries in recipe['plans'].items():
         if not name.replace('-','').isalnum() or not 1<=len(entries)<=ATTEMPTS:raise ValueError('invalid plan')
         for cfg in entries:
-            for role in ('guard','pair','price','word','judge','predictor','value','factor','order'):
+            for role in ('guard','pair','price','word','judge','predictor','value','factor','order','relative','correction'):
                 key=cfg.get(role,'none').split(':')[-1]
                 if key in ('none','fold','entropy','random','analytic','uniform','virtual','unit','typed','contract','nodes','blend','greedy','equal','lookahead','swap','size','support','natural','influence'):continue
                 if 'forge/weights/'+key+'.safetensors' not in inventory:raise ValueError('missing weights '+key)

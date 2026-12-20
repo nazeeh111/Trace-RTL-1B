@@ -1,0 +1,48 @@
+{
+  "factor": {
+    "factor": "factor-shared-71",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "order": "order-paired-17",
+    "price": "phase9",
+    "word": "word3000"
+  },
+  "initial": {
+    "method": "order",
+    "order": "order-paired-17-initial",
+    "variables": 10
+  },
+  "int8": {
+    "int8": true,
+    "method": "order",
+    "order": "order-paired-17",
+    "variables": 10
+  },
+  "joint": {
+    "guard": "paired-f17",
+    "method": "order",
+    "order": "order-paired-17",
+    "variables": 10,
+    "word": "word3000"
+  },
+  "paired": {
+    "method": "order",
+    "order": "order-paired-17",
+    "variables": 10
+  },
+  "partition": {
+    "method": "order",
+    "order": "order-paired-17",
+    "stages": 5,
+    "variables": 10
+  },
+  "selector": {
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "order": "order-paired-17",
+    "price": "phase9",
+    "word": "word3000"
+  }
+}

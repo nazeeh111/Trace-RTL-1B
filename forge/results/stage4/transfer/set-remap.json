@@ -1,0 +1,267 @@
+{
+  "batches": [
+    {
+      "cpu": 1.4854,
+      "net": "c89c3b545d347b671471899ce2c526beb658dcdbc089ca15070cac02163c0862",
+      "wall": 8.1738
+    },
+    {
+      "cpu": 1.3708,
+      "net": "e82e80e710a0aa3ea9ef11ef35eff6f1907a567156cb8823d28564e89944a3a1",
+      "wall": 8.6875
+    },
+    {
+      "cpu": 1.4359,
+      "net": "dfdcc588b6b98b7f029946cd2fb80b5e20c5a11a3828e0dca4c275a46671a658",
+      "wall": 13.0324
+    },
+    {
+      "cpu": 1.5428,
+      "net": "5c2579d2e8a5a1e3521e75cb72714cb98de4ea7c1220929c3c4163fb5fd17720",
+      "wall": 6.4562
+    },
+    {
+      "cpu": 1.5351,
+      "net": "5509f387c7f9d5e752d95f9b123513c00c32d7e9ea46ad5b31215c34530ca94c",
+      "wall": 8.8594
+    },
+    {
+      "cpu": 1.4807,
+      "net": "f515a617c3f45cd63ed6596bc15093700f7a4584dad2447e632a17ccee4b763e",
+      "wall": 10.3606
+    },
+    {
+      "cpu": 1.4835,
+      "net": "b4b1fc6eb23dc79599cdd433bcc9bc21605840c99251a7203f012c9a99290fc5",
+      "wall": 9.0493
+    },
+    {
+      "cpu": 1.4495,
+      "net": "7378b7355b272b0d51258f897c67941ec59f7db65d4888b5071385d56f7d414a",
+      "wall": 8.0919
+    },
+    {
+      "cpu": 1.5857,
+      "net": "0191ddd9f737cc3544155a4d95fde013f9a5915e38289d5d4b25f4d9a45eabe1",
+      "wall": 8.2125
+    },
+    {
+      "cpu": 1.4842,
+      "net": "d6be54734fad9e1cb5e438a9b68d1c2d80aaa169fae5cc01fe695c78913efc70",
+      "wall": 7.8145
+    },
+    {
+      "cpu": 1.4409,
+      "net": "1ca1e31e9ff4bf4637a20b644e1c73051447bb211803df896c12ce918ed659a7",
+      "wall": 6.5383
+    },
+    {
+      "cpu": 1.7186,
+      "net": "905cf0ef4bc5d27eb5f0c4bdc373ceb9fcbde1d4cb67f48b679ab5f766f767cc",
+      "wall": 9.119
+    },
+    {
+      "cpu": 1.5015,
+      "net": "365e688a0541407be7a1297f9b98237fd23ed0878afcf40cdaccb61b6d79c62b",
+      "wall": 10.0209
+    },
+    {
+      "cpu": 1.5564,
+      "net": "719ae68f7a681658be8220164124debff7fec4a0e0d83ae73019d9efeffe94d4",
+      "wall": 11.3847
+    },
+    {
+      "cpu": 1.4259,
+      "net": "c3162c7c305019a157a047b8381192c0b052dffbaddf1aa53e8e142b7a50dc39",
+      "wall": 8.7915
+    },
+    {
+      "cpu": 1.3868,
+      "net": "5b1d1dcdec9332fad0faf6f964dccfe7213539df1999e4fff5073d6c5391a9cc",
+      "wall": 10.4997
+    },
+    {
+      "cpu": 1.4104,
+      "net": "1166e69a57c2153d1b0421588334545e6630a3258965941aefae970ed71fac00",
+      "wall": 8.7076
+    },
+    {
+      "cpu": 1.6271,
+      "net": "b676c804a3b82d65ba55b30ba9840c849f0f91613acdf061d74bd66c7cf9f4ad",
+      "wall": 15.1942
+    },
+    {
+      "cpu": 1.3616,
+      "net": "717346ebc2e1dadabf20cf918f5c626ac33f5bec8f4c7e501ebbddfd0d563b51",
+      "wall": 8.4155
+    }
+  ],
+  "execution_cpu": 73.7043,
+  "execution_wall": 595.6674,
+  "measured": 1783,
+  "n": 512,
+  "peak_kib": 74564,
+  "settings": {
+    "batch": 96,
+    "code": "c163ba48d031a2b63162d07d48626460634ffb913d936d16514c4f8ebf62ea6c",
+    "identity": "61eb5925f6cab519e42e571985b04add78520ca0c5de4611a85ecd05e7e8b5c5",
+    "timed": true
+  },
+  "summary": {
+    "embedding-441": {
+      "cost": 3447.36,
+      "gain": 0.0089506,
+      "keep": 3416.504,
+      "loss": 30,
+      "miss": 0,
+      "raw": 0.0036265,
+      "request": 3434.858,
+      "untimed": 0,
+      "win": 37
+    },
+    "embedding-724": {
+      "cost": 3447.36,
+      "gain": 0.0084877,
+      "keep": 3418.1,
+      "loss": 31,
+      "miss": 0,
+      "raw": 0.001929,
+      "request": 3440.71,
+      "untimed": 0,
+      "win": 39
+    },
+    "embedding-817": {
+      "cost": 3447.36,
+      "gain": 0.0093364,
+      "keep": 3415.174,
+      "loss": 30,
+      "miss": 0,
+      "raw": 0.0042438,
+      "request": 3432.73,
+      "untimed": 0,
+      "win": 37
+    },
+    "int8": {
+      "cost": 3447.36,
+      "gain": 0.0068673,
+      "keep": 3423.686,
+      "loss": 26,
+      "miss": 0,
+      "raw": 0.0023148,
+      "request": 3439.38,
+      "untimed": 0,
+      "win": 31
+    },
+    "mask": {
+      "cost": 3447.36,
+      "gain": 0.0080247,
+      "keep": 3419.696,
+      "loss": 31,
+      "miss": 0,
+      "raw": 0.0027778,
+      "request": 3437.784,
+      "untimed": 0,
+      "win": 34
+    },
+    "off-441": {
+      "cost": 3447.36,
+      "gain": 0.0089506,
+      "keep": 3416.504,
+      "loss": 32,
+      "miss": 0,
+      "raw": 0.0037037,
+      "request": 3434.592,
+      "untimed": 0,
+      "win": 36
+    },
+    "off-724": {
+      "cost": 3447.36,
+      "gain": 0.0078704,
+      "keep": 3420.228,
+      "loss": 30,
+      "miss": 0,
+      "raw": 0.0024691,
+      "request": 3438.848,
+      "untimed": 0,
+      "win": 33
+    },
+    "off-817": {
+      "cost": 3447.36,
+      "gain": 0.0076389,
+      "keep": 3421.026,
+      "loss": 36,
+      "miss": 0,
+      "raw": 0.0010802,
+      "request": 3443.636,
+      "untimed": 0,
+      "win": 31
+    },
+    "permute": {
+      "cost": 3447.36,
+      "gain": 0.0076389,
+      "keep": 3421.026,
+      "loss": 32,
+      "miss": 0,
+      "raw": 0.002392,
+      "request": 3439.114,
+      "untimed": 0,
+      "win": 33
+    },
+    "remove": {
+      "cost": 3447.36,
+      "gain": 0.0090278,
+      "keep": 3416.238,
+      "loss": 33,
+      "miss": 0,
+      "raw": 0.0037809,
+      "request": 3434.326,
+      "untimed": 0,
+      "win": 38
+    },
+    "set-441": {
+      "cost": 3447.36,
+      "gain": 0.0075617,
+      "keep": 3421.292,
+      "loss": 32,
+      "miss": 0,
+      "raw": 0.0020833,
+      "request": 3440.178,
+      "untimed": 0,
+      "win": 32
+    },
+    "set-724": {
+      "cost": 3447.36,
+      "gain": 0.0087191,
+      "keep": 3417.302,
+      "loss": 30,
+      "miss": 0,
+      "raw": 0.0036265,
+      "request": 3434.858,
+      "untimed": 0,
+      "win": 35
+    },
+    "set-817": {
+      "cost": 3447.36,
+      "gain": 0.0084105,
+      "keep": 3418.366,
+      "loss": 37,
+      "miss": 0,
+      "raw": 0.0023148,
+      "request": 3439.38,
+      "untimed": 0,
+      "win": 35
+    },
+    "shuffle": {
+      "cost": 3447.36,
+      "gain": 0.0074074,
+      "keep": 3421.824,
+      "loss": 37,
+      "miss": 0,
+      "raw": 0.0013889,
+      "request": 3442.572,
+      "untimed": 0,
+      "win": 34
+    }
+  },
+  "total_measurement_cpu": 28.2828
+}

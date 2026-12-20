@@ -1,5 +1,7 @@
 # Reproducing the learned program experiments
 
+For the sparse billion-parameter model, see [architecture, audit and recipe](SPARSE.md). The [measured CPU and storage costs](../CAPACITY.md) distinguish training the sparse model from projections for a dense language model.
+
 Use the [extended recipe](EXTENSION.md#reconstruction) and [stage commands](extension.sh) for the full compact training runs, factor and order networks, conditional feed-forward experiment, repeated controls, proof feedback, area supervision and filtered processor replays. All training RTL examples can be regenerated locally. Third-party CPU blocks are evaluation inputs only.
 
 For the operand-attention model, its int8 export, the signed cell-cost network, joint intervention experiments and the optional deeper pretrained adaptation, use the [joint program recipe](JOINT.md#reproduce-from-source) and [command script](joint.sh).

@@ -15,28 +15,44 @@ python3 relation/check_switch.py
 Gradient, order invariance, two independent routers, float and int8 replay, damaged export checks passed.
 python3 relation/check_exact.py
 bounded relation synthesis agrees with independent enumeration on 1173 questions
+python3 relation/check_suffix.py
+74 native minimum-length and first-action tests passed
+python3 relation/check_triangle.py
+48 signed action permutations, scalar contractions, masked decoder and int8 inference passed
+python3 relation/check_bridge.py
+150 projected relations and three scalar encoding replays passed
+python3 relation/check_encoding.py
+checked 52 cofactor matrices 207 realizations 33 non-Cartesian cases 6 complete subgraph changes
+python3 relation/check_crosscut.py
+{'considered': 433, 'removed': 304, 'outside': 212, 'extended': 380, 'tasks': 295, 'expanded': 2404, 'solved': 118, 'vertices': 210, 'extracted': 38, 'selected': 6, 'tried': 200, 'aligned': 200, 'added': 207, 'new_choices': 73, 'reuse': 89, 'cross': 76}
+python3 choice/check_demand.py
+demand 1058 extractions {'tested': 96, 'improved': 62, 'changed': 1054}
 python3 factor/check_factor.py
 matched exact 309 resource bounds 91 symmetries 143 covers 1044 rewrites 2367 circuits 315
 python3 order/check_order.py
 Cofactor, multi-output reconstruction and 912 exhaustive ordering checks passed.
 python3 phase/virtual.py
-signed virtual mappings 8659 CPU 0.7324
+signed virtual mappings 8659 CPU 1.14
 python3 phase/check_fields.py
 amortized area conserved across 48 graphs with repeated pins
 antisymmetric comparison verified in float and dynamic int8
 tested permutation and zero dependence on auxiliary predictions for 20 scratch states
 python3 phase/check_posterior.py
 sequential and direct prediction agree, positive costs sum to area, cache resets
+python3 phase/check_cohort.py
+Five equivalent implementations, signed choices, charges and batch permutations passed
 python3 evaluation/check_gate.py
-.....
+......
 ----------------------------------------------------------------------
-Ran 5 tests in 15.097s
+Ran 6 tests in 15.288s
 
 OK
+python3 check_procedural.py
+process proof and exhaustive replay passed, differing circuit rejected
 python3 checks.py
 ........
 ----------------------------------------------------------------------
-Ran 8 tests in 1.120s
+Ran 8 tests in 0.767s
 
 OK
 python3 check_diagram.py
@@ -86,12 +102,17 @@ factor-local-508.safetensors: OK
 factor-local-71-final.safetensors: OK
 factor-local-71-initial.safetensors: OK
 factor-local-71.safetensors: OK
+factor-local-871-final.safetensors: OK
+factor-local-871-initial.safetensors: OK
+factor-local-871.safetensors: OK
 factor-pair-508-final.safetensors: OK
 factor-pair-508-initial.safetensors: OK
 factor-pair-508.safetensors: OK
 factor-pair-71-final.safetensors: OK
 factor-pair-71-initial.safetensors: OK
 factor-pair-71.safetensors: OK
+factor-pair-871-initial.safetensors: OK
+factor-pair-871.safetensors: OK
 factor-shared-508-final.safetensors: OK
 factor-shared-508-initial.safetensors: OK
 factor-shared-508.safetensors: OK
@@ -127,6 +148,21 @@ operand-prior-327.safetensors: OK
 operand-scratch-327-initial.safetensors: OK
 operand-scratch-327-int8.safetensors: OK
 operand-scratch-327.safetensors: OK
+order-linear-17-initial.safetensors: OK
+order-linear-17.safetensors: OK
+order-linear-504-initial.safetensors: OK
+order-linear-504.safetensors: OK
+order-local-17-final.safetensors: OK
+order-local-17-initial.safetensors: OK
+order-local-17.safetensors: OK
+order-local-504-final.safetensors: OK
+order-local-504-initial.safetensors: OK
+order-local-504.safetensors: OK
+order-paired-17-initial.safetensors: OK
+order-paired-17.safetensors: OK
+order-paired-504-final.safetensors: OK
+order-paired-504-initial.safetensors: OK
+order-paired-504.safetensors: OK
 p-place-313-initial.safetensors: OK
 p-place-313.safetensors: OK
 p-place-788-initial.safetensors: OK
@@ -164,12 +200,26 @@ prices600-initial.safetensors: OK
 prices600.safetensors: OK
 r-effect-103-initial.safetensors: OK
 r-effect-103.safetensors: OK
+r-effect-421-initial.safetensors: OK
+r-effect-421.safetensors: OK
+r-effect-963-initial.safetensors: OK
+r-effect-963.safetensors: OK
 r-nominal-103-initial.safetensors: OK
 r-nominal-103.safetensors: OK
 r-regression-103-initial.safetensors: OK
 r-regression-103.safetensors: OK
+r-regression-421-initial.safetensors: OK
+r-regression-421.safetensors: OK
+r-regression-963-initial.safetensors: OK
+r-regression-963.safetensors: OK
+r-shuffle-103-initial.safetensors: OK
+r-shuffle-103.safetensors: OK
 r-structure-103-initial.safetensors: OK
 r-structure-103.safetensors: OK
+r-structure-421-initial.safetensors: OK
+r-structure-421.safetensors: OK
+r-structure-963-initial.safetensors: OK
+r-structure-963.safetensors: OK
 regression-211-final.safetensors: OK
 regression-211-initial.safetensors: OK
 regression-211.safetensors: OK
@@ -210,25 +260,43 @@ s-embedding-441.safetensors: OK
 s-embedding-724-final.safetensors: OK
 s-embedding-724-initial.safetensors: OK
 s-embedding-724.safetensors: OK
+s-embedding-817-final.safetensors: OK
+s-embedding-817-initial.safetensors: OK
+s-embedding-817.safetensors: OK
 s-off-441-final.safetensors: OK
 s-off-441-initial.safetensors: OK
 s-off-441.safetensors: OK
 s-off-724-final.safetensors: OK
 s-off-724-initial.safetensors: OK
 s-off-724.safetensors: OK
+s-off-817-final.safetensors: OK
+s-off-817-initial.safetensors: OK
+s-off-817.safetensors: OK
 s-set-441-final.safetensors: OK
 s-set-441-initial.safetensors: OK
 s-set-441.safetensors: OK
 s-set-724-final.safetensors: OK
 s-set-724-initial.safetensors: OK
 s-set-724.safetensors: OK
+s-set-817-final.safetensors: OK
+s-set-817-initial.safetensors: OK
+s-set-817.safetensors: OK
 single-area.safetensors: OK
 single-first.safetensors: OK
 single-length.safetensors: OK
 single-rank-int8.safetensors: OK
 single-rank.safetensors: OK
 source-313.safetensors: OK
+switch-smoke16/experts-0000.safetensors: OK
+switch-smoke16/experts-0001.safetensors: OK
+switch-smoke16.safetensors: OK
 target-313.safetensors: OK
+triangle-exact-137-final.safetensors: OK
+triangle-exact-137-initial.safetensors: OK
+triangle-exact-137.safetensors: OK
+triangle-witness-137-final.safetensors: OK
+triangle-witness-137-initial.safetensors: OK
+triangle-witness-137.safetensors: OK
 u-cost-101.safetensors: OK
 u-cost-404.safetensors: OK
 u-cost-607.safetensors: OK
@@ -260,7 +328,7 @@ word3000-initial.safetensors: OK
 word3000.safetensors: OK
 .......
 ----------------------------------------------------------------------
-Ran 7 tests in 65.202s
+Ran 7 tests in 102.152s
 
 OK
 DONE

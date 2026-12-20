@@ -1,0 +1,117 @@
+{
+  "base": "41ffee3bdfaf4354c0bf61f739f5edea44ee63ccd3def631be6abc69b450a678",
+  "bytes": 13522064,
+  "changed": {
+    "max": 821203,
+    "median": 820625.0,
+    "min": 819938,
+    "sum": 13129768
+  },
+  "counts": {
+    "active": 1287121,
+    "experts": 16,
+    "per_expert": 822400,
+    "shared": 464721,
+    "total": 13623121,
+    "trainable": 13158400
+  },
+  "cpu": 0.7561917929999997,
+  "distance": {
+    "max": 2.9157812202975837,
+    "median": 2.3867595821895558,
+    "min": 1.7063050447280648,
+    "sum": 36.95064072011339
+  },
+  "distinct": 16,
+  "gpu_seconds": 0,
+  "index": "21a77d2ebfea602cd66a80f89661ec45bc4a5a075732cbfab89456f1dc3471be",
+  "peak_kib": 277864,
+  "route_checks": {
+    "dev": {
+      "actions": 41955,
+      "effective": 15.23238940996672,
+      "histogram": [
+        43,
+        20,
+        42,
+        47,
+        33,
+        29,
+        39,
+        48,
+        22,
+        31,
+        29,
+        38,
+        22,
+        16,
+        29,
+        20
+      ],
+      "manifest": "2f24b7bed79a59186575752a26bb4f78ab1124f50fa22755d270374890170de7",
+      "routes": 16,
+      "states": 508,
+      "tokens": 6102
+    },
+    "fit": {
+      "actions": 126245,
+      "effective": 15.73012885308815,
+      "histogram": [
+        127,
+        97,
+        100,
+        119,
+        108,
+        109,
+        99,
+        99,
+        99,
+        99,
+        97,
+        98,
+        71,
+        72,
+        66,
+        67
+      ],
+      "manifest": "3849b40feba6bd2e3f077d97aa7253c963b1e02e0942511c4dc43f6a9968c55e",
+      "routes": 16,
+      "states": 1527,
+      "tokens": 18354
+    },
+    "mixed": {
+      "actions": 43755,
+      "effective": 14.532874905691008,
+      "histogram": [
+        43,
+        23,
+        32,
+        53,
+        19,
+        31,
+        69,
+        30,
+        34,
+        33,
+        16,
+        46,
+        23,
+        18,
+        29,
+        12
+      ],
+      "manifest": "ad4354bbbb87539dc633d08a5ec7be0f0f9b005827fa8522f6818c5c52e9a820",
+      "routes": 16,
+      "states": 511,
+      "tokens": 6248
+    }
+  },
+  "samples": {
+    "max": 127,
+    "median": 99.0,
+    "min": 66,
+    "sum": 1527
+  },
+  "shards": 2,
+  "wall": 3.774447300005704
+}

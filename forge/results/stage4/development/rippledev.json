@@ -1,0 +1,3172 @@
+[
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 11.1131,
+    "digest": "47505170ee05424ac6b049a0da2bde189a77767f7cd97db7dc56c3d10edfe27a",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "effect",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 1004.682,
+      "cpu": 8.6094,
+      "digest": "47505170ee05424ac6b049a0da2bde189a77767f7cd97db7dc56c3d10edfe27a",
+      "ok": true,
+      "slack": -0.281937,
+      "warning": 0
+    },
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu",
+    "trace": {
+      "graph": [
+        1578,
+        57
+      ],
+      "stats": [
+        {
+          "available": 29,
+          "checks": 21,
+          "choices": 1771,
+          "countertrend": 23,
+          "expanded": 1863,
+          "graphs": 642,
+          "inconclusive": 10,
+          "joint": 30,
+          "mutual": 10,
+          "nongreedy": 137,
+          "offers": 157,
+          "plans": 483,
+          "sat": 16,
+          "saved": -17,
+          "selected": 24,
+          "solved": 81,
+          "tasks": 88,
+          "unknown": 10
+        }
+      ]
+    },
+    "wall": 71.4683
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-scratch-327",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 7.9012,
+    "digest": "168829c9d81442c571587b58535fd04f6b4d973892a6fa9b3f5c35b811ca273f",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "final",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 1012.928,
+      "cpu": 8.8716,
+      "digest": "168829c9d81442c571587b58535fd04f6b4d973892a6fa9b3f5c35b811ca273f",
+      "ok": true,
+      "slack": 0.088459,
+      "warning": 0
+    },
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu",
+    "trace": {
+      "graph": [
+        1577,
+        57
+      ],
+      "stats": [
+        {
+          "available": 32,
+          "checks": 11,
+          "choices": 1347,
+          "countertrend": 32,
+          "expanded": 1870,
+          "graphs": 535,
+          "inconclusive": 5,
+          "joint": 30,
+          "mutual": 16,
+          "nongreedy": 112,
+          "offers": 112,
+          "plans": 398,
+          "sat": 11,
+          "saved": -16,
+          "selected": 32,
+          "solved": 79,
+          "tasks": 88,
+          "unknown": 5
+        }
+      ]
+    },
+    "wall": 33.198
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "fold",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 4.8884,
+    "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "fold",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 999.362,
+      "cpu": 9.0545,
+      "digest": "6908a2283bc46c00682a113d6753cfb7752bdb2a93aff56c12942aa8f28cb50a",
+      "ok": true,
+      "slack": -0.288771,
+      "warning": 0
+    },
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu",
+    "trace": {
+      "graph": [
+        1577,
+        57
+      ],
+      "stats": [
+        {
+          "available": 10,
+          "checks": 11,
+          "choices": 162,
+          "countertrend": 5,
+          "expanded": 2034,
+          "graphs": 113,
+          "inconclusive": 10,
+          "joint": 30,
+          "mutual": 5,
+          "nongreedy": 47,
+          "offers": 57,
+          "plans": 81,
+          "sat": 11,
+          "saved": 0,
+          "selected": 5,
+          "solved": 22,
+          "tasks": 88,
+          "unknown": 10
+        }
+      ]
+    },
+    "wall": 37.6995
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103-initial"
+    },
+    "cpu": 8.2197,
+    "digest": "116e2e1186e2134210da82c1328e1ee8e514a6142ac1dc9c8cc705a11bb65374",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "initial",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 1001.756,
+      "cpu": 8.1772,
+      "digest": "116e2e1186e2134210da82c1328e1ee8e514a6142ac1dc9c8cc705a11bb65374",
+      "ok": true,
+      "slack": -0.27794,
+      "warning": 0
+    },
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu",
+    "trace": {
+      "graph": [
+        1579,
+        56
+      ],
+      "stats": [
+        {
+          "available": 23,
+          "checks": 17,
+          "choices": 1771,
+          "countertrend": 20,
+          "expanded": 1863,
+          "graphs": 642,
+          "inconclusive": 3,
+          "joint": 30,
+          "mutual": 10,
+          "nongreedy": 88,
+          "offers": 108,
+          "plans": 483,
+          "sat": 11,
+          "saved": 4,
+          "selected": 22,
+          "solved": 81,
+          "tasks": 88,
+          "unknown": 3
+        }
+      ]
+    },
+    "wall": 45.4546
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "int8": true,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 9.6314,
+    "digest": "fb8dee7c2dfc88a4192dc0555dd2b8350ae7fbd4705fad5a695d5c4034bdd14c",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "int8",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 1012.928,
+      "cpu": 7.9737,
+      "digest": "fb8dee7c2dfc88a4192dc0555dd2b8350ae7fbd4705fad5a695d5c4034bdd14c",
+      "ok": true,
+      "slack": 0.088459,
+      "warning": 0
+    },
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu",
+    "trace": {
+      "graph": [
+        1577,
+        57
+      ],
+      "stats": [
+        {
+          "available": 33,
+          "checks": 23,
+          "choices": 1761,
+          "countertrend": 30,
+          "expanded": 1865,
+          "graphs": 632,
+          "inconclusive": 5,
+          "joint": 30,
+          "mutual": 13,
+          "nongreedy": 159,
+          "offers": 184,
+          "plans": 475,
+          "sat": 15,
+          "saved": -11,
+          "selected": 31,
+          "solved": 79,
+          "tasks": 88,
+          "unknown": 5
+        }
+      ]
+    },
+    "wall": 53.1253
+  },
+  {
+    "cfg": {
+      "alpha": 0.15,
+      "beam": 6,
+      "limit": 7,
+      "margin": 0.03,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 12.9434,
+    "digest": "519ff4307552e7395f560a88c8d4c16a5e6eec21b3d5aabfed8a3d9599c4a450",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "weighted",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 1003.884,
+      "cpu": 8.8739,
+      "digest": "519ff4307552e7395f560a88c8d4c16a5e6eec21b3d5aabfed8a3d9599c4a450",
+      "ok": true,
+      "slack": -0.311213,
+      "warning": 0
+    },
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu",
+    "trace": {
+      "graph": [
+        1578,
+        57
+      ],
+      "stats": [
+        {
+          "available": 41,
+          "checks": 23,
+          "choices": 1771,
+          "countertrend": 35,
+          "expanded": 1863,
+          "graphs": 642,
+          "inconclusive": 15,
+          "joint": 30,
+          "mutual": 13,
+          "nongreedy": 289,
+          "offers": 299,
+          "plans": 483,
+          "sat": 23,
+          "saved": -16,
+          "selected": 37,
+          "solved": 81,
+          "tasks": 88,
+          "unknown": 15
+        }
+      ]
+    },
+    "wall": 116.0796
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 7.5285,
+    "digest": "5a457221ccb61e84c47e7b17fc160120054b9988a94e660ad3bbf4459e7a405f",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "effect",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 120.232,
+      "cpu": 1.6863,
+      "digest": "5a457221ccb61e84c47e7b17fc160120054b9988a94e660ad3bbf4459e7a405f",
+      "ok": true,
+      "slack": 1.297457,
+      "warning": 0
+    },
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp",
+    "trace": {
+      "graph": [
+        174,
+        25
+      ],
+      "stats": [
+        {
+          "available": 7,
+          "checks": 7,
+          "choices": 704,
+          "countertrend": 1,
+          "expanded": 2914,
+          "graphs": 659,
+          "joint": 96,
+          "mutual": 0,
+          "nongreedy": 105,
+          "offers": 147,
+          "plans": 554,
+          "sat": 3,
+          "saved": 5,
+          "selected": 6,
+          "solved": 103,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 43.4783
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-scratch-327",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 7.8702,
+    "digest": "7ca148a88cc81a03cc3f41694c3e02c674ea25702bab5b50faf0d60f92d676df",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "final",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 120.498,
+      "cpu": 1.7261,
+      "digest": "7ca148a88cc81a03cc3f41694c3e02c674ea25702bab5b50faf0d60f92d676df",
+      "ok": true,
+      "slack": 1.2485,
+      "warning": 0
+    },
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp",
+    "trace": {
+      "graph": [
+        175,
+        25
+      ],
+      "stats": [
+        {
+          "available": 6,
+          "checks": 7,
+          "choices": 588,
+          "countertrend": 0,
+          "expanded": 2938,
+          "graphs": 583,
+          "joint": 96,
+          "mutual": 0,
+          "nongreedy": 90,
+          "offers": 141,
+          "plans": 479,
+          "sat": 3,
+          "saved": 5,
+          "selected": 5,
+          "solved": 103,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 54.8398
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "fold",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 2.9663,
+    "digest": "fe80654eb53816df2beabb096f831a3ab9344c1a99ea3f32d3297af3eeaf38bf",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "fold",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 121.828,
+      "cpu": 1.53,
+      "digest": "fe80654eb53816df2beabb096f831a3ab9344c1a99ea3f32d3297af3eeaf38bf",
+      "ok": true,
+      "slack": 1.331262,
+      "warning": 0
+    },
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp",
+    "trace": {
+      "graph": [
+        180,
+        22
+      ],
+      "stats": [
+        {
+          "available": 6,
+          "checks": 1,
+          "choices": 250,
+          "countertrend": 5,
+          "expanded": 3033,
+          "graphs": 317,
+          "joint": 96,
+          "mutual": 1,
+          "nongreedy": 38,
+          "offers": 54,
+          "plans": 252,
+          "sat": 1,
+          "saved": -6,
+          "selected": 6,
+          "solved": 59,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 14.8547
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103-initial"
+    },
+    "cpu": 7.4863,
+    "digest": "862e55a9f626822f05eb80b1f1fb561ca17a5c7d3cc7b20a9d437c1da2162a1c",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "initial",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 123.158,
+      "cpu": 1.6824,
+      "digest": "862e55a9f626822f05eb80b1f1fb561ca17a5c7d3cc7b20a9d437c1da2162a1c",
+      "ok": true,
+      "slack": 1.365677,
+      "warning": 0
+    },
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp",
+    "trace": {
+      "graph": [
+        178,
+        24
+      ],
+      "stats": [
+        {
+          "available": 7,
+          "checks": 7,
+          "choices": 704,
+          "countertrend": 2,
+          "expanded": 2914,
+          "graphs": 659,
+          "joint": 96,
+          "mutual": 0,
+          "nongreedy": 31,
+          "offers": 108,
+          "plans": 554,
+          "sat": 3,
+          "saved": 5,
+          "selected": 6,
+          "solved": 103,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 32.2206
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "int8": true,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 7.0943,
+    "digest": "cf6255d5678564bc17d8ae7e494e66a29c5e48160f8be406db26756ad1179e95",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "int8",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 118.636,
+      "cpu": 1.5399,
+      "digest": "cf6255d5678564bc17d8ae7e494e66a29c5e48160f8be406db26756ad1179e95",
+      "ok": true,
+      "slack": 1.285659,
+      "warning": 0
+    },
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp",
+    "trace": {
+      "graph": [
+        175,
+        25
+      ],
+      "stats": [
+        {
+          "available": 7,
+          "checks": 7,
+          "choices": 691,
+          "countertrend": 2,
+          "expanded": 2904,
+          "graphs": 649,
+          "joint": 96,
+          "mutual": 0,
+          "nongreedy": 126,
+          "offers": 174,
+          "plans": 546,
+          "sat": 3,
+          "saved": 2,
+          "selected": 6,
+          "solved": 102,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 17.2254
+  },
+  {
+    "cfg": {
+      "alpha": 0.15,
+      "beam": 6,
+      "limit": 7,
+      "margin": 0.03,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 7.2109,
+    "digest": "5a457221ccb61e84c47e7b17fc160120054b9988a94e660ad3bbf4459e7a405f",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "weighted",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 120.232,
+      "cpu": 1.6863,
+      "digest": "5a457221ccb61e84c47e7b17fc160120054b9988a94e660ad3bbf4459e7a405f",
+      "ok": true,
+      "slack": 1.297457,
+      "warning": 0
+    },
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp",
+    "trace": {
+      "graph": [
+        174,
+        25
+      ],
+      "stats": [
+        {
+          "available": 6,
+          "checks": 7,
+          "choices": 704,
+          "countertrend": 0,
+          "expanded": 2914,
+          "graphs": 659,
+          "joint": 96,
+          "mutual": 0,
+          "nongreedy": 200,
+          "offers": 258,
+          "plans": 554,
+          "sat": 3,
+          "saved": 5,
+          "selected": 5,
+          "solved": 103,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 55.0848
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 9.4537,
+    "digest": "b1244dc77e704b9ef18dbc6450b2e0abb20701ead5ae33c29e88f5d082d4b417",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "effect",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 403.788,
+      "cpu": 2.5204,
+      "digest": "b1244dc77e704b9ef18dbc6450b2e0abb20701ead5ae33c29e88f5d082d4b417",
+      "ok": true,
+      "slack": 1.35195,
+      "warning": 0
+    },
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel",
+    "trace": {
+      "graph": [
+        646,
+        14
+      ],
+      "stats": [
+        {
+          "available": 27,
+          "checks": 29,
+          "choices": 1860,
+          "countertrend": 21,
+          "expanded": 3366,
+          "graphs": 841,
+          "joint": 7,
+          "mutual": 0,
+          "nongreedy": 241,
+          "offers": 241,
+          "plans": 521,
+          "sat": 9,
+          "saved": -22,
+          "selected": 21,
+          "solved": 100,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 61.526
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-scratch-327",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 8.9615,
+    "digest": "c165b62497cebaca4a121614aa6e73200cab2986294bc915f75eaaf4273ec322",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "final",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 403.788,
+      "cpu": 2.0753,
+      "digest": "c165b62497cebaca4a121614aa6e73200cab2986294bc915f75eaaf4273ec322",
+      "ok": true,
+      "slack": 1.351976,
+      "warning": 0
+    },
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel",
+    "trace": {
+      "graph": [
+        646,
+        14
+      ],
+      "stats": [
+        {
+          "available": 26,
+          "checks": 29,
+          "choices": 1503,
+          "countertrend": 20,
+          "expanded": 3370,
+          "graphs": 758,
+          "joint": 7,
+          "mutual": 0,
+          "nongreedy": 187,
+          "offers": 187,
+          "plans": 446,
+          "sat": 9,
+          "saved": -24,
+          "selected": 20,
+          "solved": 97,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 70.6678
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "fold",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 849.2421,
+    "digest": "d4c837871cd8deb0bf65f8881cf3886a2060dfab5438beaa049ccbd0fe867427",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "fold",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 403.788,
+      "cpu": 2.6489,
+      "digest": "d4c837871cd8deb0bf65f8881cf3886a2060dfab5438beaa049ccbd0fe867427",
+      "ok": true,
+      "slack": 1.326375,
+      "warning": 0
+    },
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel",
+    "trace": {
+      "graph": [
+        646,
+        14
+      ],
+      "stats": [
+        {
+          "available": 3,
+          "checks": 1,
+          "choices": 488,
+          "countertrend": 3,
+          "expanded": 3457,
+          "graphs": 224,
+          "joint": 7,
+          "mutual": 0,
+          "nongreedy": 7,
+          "offers": 7,
+          "plans": 114,
+          "sat": 1,
+          "saved": -3,
+          "selected": 3,
+          "solved": 33,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 6096.877
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103-initial"
+    },
+    "cpu": 8.4178,
+    "digest": "87c73a18796ca388e4540424fdc0bbb3dfc37929663488dfe0491c487cd270cc",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "initial",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 400.862,
+      "cpu": 2.0375,
+      "digest": "87c73a18796ca388e4540424fdc0bbb3dfc37929663488dfe0491c487cd270cc",
+      "ok": true,
+      "slack": 1.35176,
+      "warning": 0
+    },
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel",
+    "trace": {
+      "graph": [
+        646,
+        14
+      ],
+      "stats": [
+        {
+          "available": 15,
+          "checks": 1,
+          "choices": 1860,
+          "countertrend": 15,
+          "expanded": 3366,
+          "graphs": 841,
+          "joint": 7,
+          "mutual": 0,
+          "nongreedy": 49,
+          "offers": 49,
+          "plans": 521,
+          "sat": 1,
+          "saved": -2,
+          "selected": 15,
+          "solved": 100,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 38.8256
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "int8": true,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 8.905,
+    "digest": "594d3410bf3761baed91eb1ffa6c88dd4405c8d4643f922159d58475f9d5056f",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "int8",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 401.394,
+      "cpu": 2.4647,
+      "digest": "594d3410bf3761baed91eb1ffa6c88dd4405c8d4643f922159d58475f9d5056f",
+      "ok": true,
+      "slack": 1.349911,
+      "warning": 0
+    },
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel",
+    "trace": {
+      "graph": [
+        646,
+        14
+      ],
+      "stats": [
+        {
+          "available": 25,
+          "checks": 11,
+          "choices": 1818,
+          "countertrend": 23,
+          "expanded": 3370,
+          "graphs": 809,
+          "joint": 7,
+          "mutual": 0,
+          "nongreedy": 257,
+          "offers": 257,
+          "plans": 497,
+          "sat": 4,
+          "saved": -21,
+          "selected": 23,
+          "solved": 100,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 51.6316
+  },
+  {
+    "cfg": {
+      "alpha": 0.15,
+      "beam": 6,
+      "limit": 7,
+      "margin": 0.03,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 9.6327,
+    "digest": "0fb33afc9a9b7279dbaf0b0048585459281ab1af720fcfc9ff214eb065a29996",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "weighted",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 403.788,
+      "cpu": 2.198,
+      "digest": "0fb33afc9a9b7279dbaf0b0048585459281ab1af720fcfc9ff214eb065a29996",
+      "ok": true,
+      "slack": 1.35195,
+      "warning": 0
+    },
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel",
+    "trace": {
+      "graph": [
+        646,
+        14
+      ],
+      "stats": [
+        {
+          "available": 29,
+          "checks": 23,
+          "choices": 1860,
+          "countertrend": 23,
+          "expanded": 3366,
+          "graphs": 841,
+          "joint": 7,
+          "mutual": 0,
+          "nongreedy": 492,
+          "offers": 492,
+          "plans": 521,
+          "sat": 6,
+          "saved": -22,
+          "selected": 23,
+          "solved": 100,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 111.7745
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 5.3199,
+    "digest": "387f8661f4abdc7dda1472cf10c7367f2d4b53d40d5d97286515decac141222c",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "effect",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 335.958,
+      "cpu": 4.0738,
+      "digest": "387f8661f4abdc7dda1472cf10c7367f2d4b53d40d5d97286515decac141222c",
+      "ok": true,
+      "slack": 0.830803,
+      "warning": 1
+    },
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id",
+    "trace": {
+      "graph": [
+        499,
+        10
+      ],
+      "stats": [
+        {
+          "available": 8,
+          "checks": 7,
+          "choices": 2196,
+          "countertrend": 7,
+          "expanded": 1725,
+          "graphs": 616,
+          "joint": 11,
+          "mutual": 1,
+          "nongreedy": 47,
+          "offers": 50,
+          "plans": 525,
+          "sat": 3,
+          "saved": -2,
+          "selected": 7,
+          "solved": 88,
+          "tasks": 88,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 28.0994
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-scratch-327",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 5.2017,
+    "digest": "60bf95e1e676223d4f7d6edf6d95c4db0214d4460183b804cc5ac7181074a4d2",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "final",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 344.736,
+      "cpu": 4.775,
+      "digest": "60bf95e1e676223d4f7d6edf6d95c4db0214d4460183b804cc5ac7181074a4d2",
+      "ok": true,
+      "slack": 0.739726,
+      "warning": 1
+    },
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id",
+    "trace": {
+      "graph": [
+        499,
+        10
+      ],
+      "stats": [
+        {
+          "available": 6,
+          "checks": 7,
+          "choices": 1882,
+          "countertrend": 4,
+          "expanded": 1766,
+          "graphs": 552,
+          "joint": 11,
+          "mutual": 0,
+          "nongreedy": 30,
+          "offers": 33,
+          "plans": 465,
+          "sat": 2,
+          "saved": -2,
+          "selected": 4,
+          "solved": 86,
+          "tasks": 88,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 37.867
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "fold",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 2.8614,
+    "digest": "f50faa4e70a2f449ed1727607083d639fa10ab3d947cd6046ab5617fe90a0475",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "fold",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 340.48,
+      "cpu": 4.071,
+      "digest": "f50faa4e70a2f449ed1727607083d639fa10ab3d947cd6046ab5617fe90a0475",
+      "ok": true,
+      "slack": 0.999085,
+      "warning": 1
+    },
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id",
+    "trace": {
+      "graph": [
+        498,
+        10
+      ],
+      "stats": [
+        {
+          "available": 4,
+          "checks": 5,
+          "choices": 1286,
+          "countertrend": 2,
+          "expanded": 1827,
+          "graphs": 367,
+          "joint": 11,
+          "mutual": 0,
+          "nongreedy": 24,
+          "offers": 25,
+          "plans": 300,
+          "sat": 2,
+          "saved": 0,
+          "selected": 3,
+          "solved": 67,
+          "tasks": 88,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 28.3615
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103-initial"
+    },
+    "cpu": 5.1868,
+    "digest": "f86ab158d3ee2e6c5d6386868dc9a0fe0fe02dda35c5c81b9ff8e7695420eafb",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "initial",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 350.056,
+      "cpu": 4.2739,
+      "digest": "f86ab158d3ee2e6c5d6386868dc9a0fe0fe02dda35c5c81b9ff8e7695420eafb",
+      "ok": true,
+      "slack": 0.987457,
+      "warning": 1
+    },
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id",
+    "trace": {
+      "graph": [
+        499,
+        10
+      ],
+      "stats": [
+        {
+          "available": 5,
+          "checks": 1,
+          "choices": 2196,
+          "countertrend": 4,
+          "expanded": 1725,
+          "graphs": 616,
+          "joint": 11,
+          "mutual": 1,
+          "nongreedy": 61,
+          "offers": 67,
+          "plans": 525,
+          "sat": 1,
+          "saved": 1,
+          "selected": 5,
+          "solved": 88,
+          "tasks": 88,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 32.1644
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "int8": true,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 5.4758,
+    "digest": "ab5daa3bb97fd1fb12e53e2c2eea3ee73ee2451546ee2e759abae69debb375fa",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "int8",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 352.716,
+      "cpu": 4.1986,
+      "digest": "ab5daa3bb97fd1fb12e53e2c2eea3ee73ee2451546ee2e759abae69debb375fa",
+      "ok": true,
+      "slack": 1.043962,
+      "warning": 1
+    },
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id",
+    "trace": {
+      "graph": [
+        499,
+        10
+      ],
+      "stats": [
+        {
+          "available": 8,
+          "checks": 3,
+          "choices": 2058,
+          "countertrend": 8,
+          "expanded": 1729,
+          "graphs": 594,
+          "inconclusive": 1,
+          "joint": 11,
+          "mutual": 1,
+          "nongreedy": 70,
+          "offers": 73,
+          "plans": 504,
+          "sat": 3,
+          "saved": -4,
+          "selected": 8,
+          "solved": 88,
+          "tasks": 88,
+          "unknown": 1
+        }
+      ]
+    },
+    "wall": 28.5839
+  },
+  {
+    "cfg": {
+      "alpha": 0.15,
+      "beam": 6,
+      "limit": 7,
+      "margin": 0.03,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 5.2369,
+    "digest": "2da64022a06cd19a79c836ace0d95e0c6b75fd55b1d0ca990f6fcc8b33a25913",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "weighted",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 341.012,
+      "cpu": 4.0193,
+      "digest": "2da64022a06cd19a79c836ace0d95e0c6b75fd55b1d0ca990f6fcc8b33a25913",
+      "ok": true,
+      "slack": 0.743097,
+      "warning": 1
+    },
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id",
+    "trace": {
+      "graph": [
+        498,
+        10
+      ],
+      "stats": [
+        {
+          "available": 15,
+          "checks": 15,
+          "choices": 2196,
+          "countertrend": 13,
+          "expanded": 1725,
+          "graphs": 616,
+          "joint": 11,
+          "mutual": 1,
+          "nongreedy": 418,
+          "offers": 424,
+          "plans": 525,
+          "sat": 6,
+          "saved": -7,
+          "selected": 13,
+          "solved": 88,
+          "tasks": 88,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 28.5541
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 5.2913,
+    "digest": "b7b9fd67b95c84091849a990e5dbec22e68a675ee1ea8451dea967a41deffea5",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "effect",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 194.446,
+      "cpu": 2.0721,
+      "digest": "b7b9fd67b95c84091849a990e5dbec22e68a675ee1ea8451dea967a41deffea5",
+      "ok": true,
+      "slack": 1.302688,
+      "warning": 1
+    },
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode",
+    "trace": {
+      "graph": [
+        241,
+        9
+      ],
+      "stats": [
+        {
+          "available": 11,
+          "checks": 1,
+          "choices": 1066,
+          "countertrend": 11,
+          "expanded": 2270,
+          "graphs": 889,
+          "joint": 18,
+          "mutual": 1,
+          "nongreedy": 73,
+          "offers": 73,
+          "plans": 776,
+          "sat": 1,
+          "saved": -7,
+          "selected": 11,
+          "solved": 126,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 60.2306
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-scratch-327",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 5.1857,
+    "digest": "ea2607d66285921d30eeffd1fc8bd429014240c3e679535bc6af460e5681447d",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "final",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 192.584,
+      "cpu": 2.2786,
+      "digest": "ea2607d66285921d30eeffd1fc8bd429014240c3e679535bc6af460e5681447d",
+      "ok": true,
+      "slack": 1.300364,
+      "warning": 1
+    },
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode",
+    "trace": {
+      "graph": [
+        246,
+        9
+      ],
+      "stats": [
+        {
+          "available": 12,
+          "checks": 1,
+          "choices": 948,
+          "countertrend": 12,
+          "expanded": 2349,
+          "graphs": 817,
+          "joint": 18,
+          "mutual": 1,
+          "nongreedy": 86,
+          "offers": 86,
+          "plans": 706,
+          "sat": 1,
+          "saved": -9,
+          "selected": 12,
+          "solved": 124,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 36.121
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "fold",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 3.4985,
+    "digest": "3b82cc04c2c153486a87664f989b6fc1871fae6c9ba934c104da71b8651886a8",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "fold",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 192.584,
+      "cpu": 2.158,
+      "digest": "3b82cc04c2c153486a87664f989b6fc1871fae6c9ba934c104da71b8651886a8",
+      "ok": true,
+      "slack": 1.300364,
+      "warning": 1
+    },
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode",
+    "trace": {
+      "graph": [
+        246,
+        9
+      ],
+      "stats": [
+        {
+          "available": 5,
+          "checks": 1,
+          "choices": 545,
+          "countertrend": 5,
+          "expanded": 2445,
+          "graphs": 520,
+          "joint": 18,
+          "mutual": 0,
+          "nongreedy": 41,
+          "offers": 41,
+          "plans": 446,
+          "sat": 1,
+          "saved": -3,
+          "selected": 5,
+          "solved": 91,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 26.7361
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103-initial"
+    },
+    "cpu": 5.8282,
+    "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "initial",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 195.776,
+      "cpu": 2.0371,
+      "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+      "ok": true,
+      "slack": 1.314685,
+      "warning": 1
+    },
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode",
+    "trace": {
+      "graph": [
+        246,
+        9
+      ],
+      "stats": [
+        {
+          "available": 6,
+          "checks": 1,
+          "choices": 1066,
+          "countertrend": 6,
+          "expanded": 2270,
+          "graphs": 889,
+          "joint": 18,
+          "mutual": 1,
+          "nongreedy": 37,
+          "offers": 38,
+          "plans": 776,
+          "sat": 1,
+          "saved": -2,
+          "selected": 6,
+          "solved": 126,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 23.1149
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "int8": true,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 5.464,
+    "digest": "311fbfed2406f2b2e9211ff645b448483d30e0060d9f5edf5d7ad88978c10868",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "int8",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 194.446,
+      "cpu": 2.2056,
+      "digest": "311fbfed2406f2b2e9211ff645b448483d30e0060d9f5edf5d7ad88978c10868",
+      "ok": true,
+      "slack": 1.302688,
+      "warning": 1
+    },
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode",
+    "trace": {
+      "graph": [
+        241,
+        9
+      ],
+      "stats": [
+        {
+          "available": 10,
+          "checks": 1,
+          "choices": 1081,
+          "countertrend": 10,
+          "expanded": 2267,
+          "graphs": 905,
+          "joint": 18,
+          "mutual": 1,
+          "nongreedy": 72,
+          "offers": 72,
+          "plans": 786,
+          "sat": 1,
+          "saved": -5,
+          "selected": 10,
+          "solved": 128,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 31.8708
+  },
+  {
+    "cfg": {
+      "alpha": 0.15,
+      "beam": 6,
+      "limit": 7,
+      "margin": 0.03,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 5.2318,
+    "digest": "b7b9fd67b95c84091849a990e5dbec22e68a675ee1ea8451dea967a41deffea5",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "weighted",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 194.446,
+      "cpu": 2.0721,
+      "digest": "b7b9fd67b95c84091849a990e5dbec22e68a675ee1ea8451dea967a41deffea5",
+      "ok": true,
+      "slack": 1.302688,
+      "warning": 1
+    },
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode",
+    "trace": {
+      "graph": [
+        241,
+        9
+      ],
+      "stats": [
+        {
+          "available": 14,
+          "checks": 1,
+          "choices": 1066,
+          "countertrend": 14,
+          "expanded": 2270,
+          "graphs": 889,
+          "joint": 18,
+          "mutual": 1,
+          "nongreedy": 192,
+          "offers": 192,
+          "plans": 776,
+          "sat": 1,
+          "saved": -8,
+          "selected": 14,
+          "solved": 126,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 19.4363
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 6.5898,
+    "digest": "b0aba8330833c2686e4a85bae6f826686f298a04ec91f49cb45dfa0df6b2e3f3",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "effect",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 131.67,
+      "cpu": 1.7499,
+      "digest": "b0aba8330833c2686e4a85bae6f826686f298a04ec91f49cb45dfa0df6b2e3f3",
+      "ok": true,
+      "slack": 1.289795,
+      "warning": 0
+    },
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg",
+    "trace": {
+      "graph": [
+        243,
+        7
+      ],
+      "stats": [
+        {
+          "available": 12,
+          "checks": 1,
+          "choices": 2468,
+          "countertrend": 12,
+          "expanded": 2673,
+          "graphs": 978,
+          "joint": 13,
+          "mutual": 4,
+          "nongreedy": 89,
+          "offers": 94,
+          "plans": 795,
+          "sat": 1,
+          "saved": -5,
+          "selected": 12,
+          "solved": 120,
+          "tasks": 123,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 29.9675
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-scratch-327",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 6.0811,
+    "digest": "6a42dbff119f85addea0827fe24e76d8afdf1a1a5151f362bbb71624c735e10f",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "final",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 140.182,
+      "cpu": 1.9383,
+      "digest": "6a42dbff119f85addea0827fe24e76d8afdf1a1a5151f362bbb71624c735e10f",
+      "ok": true,
+      "slack": 1.289563,
+      "warning": 0
+    },
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg",
+    "trace": {
+      "graph": [
+        243,
+        7
+      ],
+      "stats": [
+        {
+          "available": 16,
+          "checks": 1,
+          "choices": 2089,
+          "countertrend": 15,
+          "expanded": 2704,
+          "graphs": 865,
+          "joint": 13,
+          "mutual": 7,
+          "nongreedy": 121,
+          "offers": 126,
+          "plans": 694,
+          "sat": 1,
+          "saved": -5,
+          "selected": 16,
+          "solved": 120,
+          "tasks": 123,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 14.9867
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "fold",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 3.4749,
+    "digest": "61ada7d7d91961db9ba731e51944bac440ae42f05533877497e7d4d40832cc4a",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "fold",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 135.926,
+      "cpu": 1.8121,
+      "digest": "61ada7d7d91961db9ba731e51944bac440ae42f05533877497e7d4d40832cc4a",
+      "ok": true,
+      "slack": 1.355263,
+      "warning": 0
+    },
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg",
+    "trace": {
+      "graph": [
+        238,
+        7
+      ],
+      "stats": [
+        {
+          "available": 9,
+          "checks": 1,
+          "choices": 1713,
+          "countertrend": 7,
+          "expanded": 2836,
+          "graphs": 578,
+          "joint": 13,
+          "mutual": 1,
+          "nongreedy": 88,
+          "offers": 93,
+          "plans": 451,
+          "sat": 1,
+          "saved": -1,
+          "selected": 9,
+          "solved": 92,
+          "tasks": 123,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 23.9055
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103-initial"
+    },
+    "cpu": 6.4278,
+    "digest": "496ec1bca7ca988b07fbcae8e93c4ed5c7f1904ebc1ac09835a624fc99cac9cf",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "initial",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 131.936,
+      "cpu": 2.2829,
+      "digest": "496ec1bca7ca988b07fbcae8e93c4ed5c7f1904ebc1ac09835a624fc99cac9cf",
+      "ok": true,
+      "slack": 1.32218,
+      "warning": 0
+    },
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg",
+    "trace": {
+      "graph": [
+        236,
+        7
+      ],
+      "stats": [
+        {
+          "available": 10,
+          "checks": 1,
+          "choices": 2468,
+          "countertrend": 7,
+          "expanded": 2673,
+          "graphs": 978,
+          "joint": 13,
+          "mutual": 0,
+          "nongreedy": 26,
+          "offers": 42,
+          "plans": 795,
+          "sat": 1,
+          "saved": -4,
+          "selected": 10,
+          "solved": 120,
+          "tasks": 123,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 34.457
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "int8": true,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 6.94,
+    "digest": "882463ea3a11b2c2be161b33c70edca58aae3dfad81ea73dbf659771f20aca85",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "int8",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 135.926,
+      "cpu": 1.9135,
+      "digest": "882463ea3a11b2c2be161b33c70edca58aae3dfad81ea73dbf659771f20aca85",
+      "ok": true,
+      "slack": 1.289729,
+      "warning": 0
+    },
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg",
+    "trace": {
+      "graph": [
+        243,
+        7
+      ],
+      "stats": [
+        {
+          "available": 15,
+          "checks": 1,
+          "choices": 2435,
+          "countertrend": 15,
+          "expanded": 2681,
+          "graphs": 970,
+          "joint": 13,
+          "mutual": 6,
+          "nongreedy": 105,
+          "offers": 110,
+          "plans": 787,
+          "sat": 1,
+          "saved": -7,
+          "selected": 15,
+          "solved": 120,
+          "tasks": 123,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 63.2468
+  },
+  {
+    "cfg": {
+      "alpha": 0.15,
+      "beam": 6,
+      "limit": 7,
+      "margin": 0.03,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 6.993,
+    "digest": "096a5454ed01b770b7098a33c4f87b6ac9daa05209968cbea74f53048f636e18",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "weighted",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 134.862,
+      "cpu": 2.0295,
+      "digest": "096a5454ed01b770b7098a33c4f87b6ac9daa05209968cbea74f53048f636e18",
+      "ok": true,
+      "slack": 1.260504,
+      "warning": 0
+    },
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg",
+    "trace": {
+      "graph": [
+        243,
+        7
+      ],
+      "stats": [
+        {
+          "available": 17,
+          "checks": 1,
+          "choices": 2468,
+          "countertrend": 17,
+          "expanded": 2673,
+          "graphs": 978,
+          "joint": 13,
+          "mutual": 4,
+          "nongreedy": 440,
+          "offers": 456,
+          "plans": 795,
+          "sat": 1,
+          "saved": -9,
+          "selected": 17,
+          "solved": 120,
+          "tasks": 123,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 37.7099
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 6.9151,
+    "digest": "14cd9d64001274f350065571149a19602e153df8250b3adaac7eca56c334af99",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "effect",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 223.174,
+      "cpu": 2.2806,
+      "digest": "14cd9d64001274f350065571149a19602e153df8250b3adaac7eca56c334af99",
+      "ok": true,
+      "slack": 1.022794,
+      "warning": 0
+    },
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder",
+    "trace": {
+      "graph": [
+        279,
+        16
+      ],
+      "stats": [
+        {
+          "available": 8,
+          "checks": 1,
+          "choices": 1331,
+          "countertrend": 8,
+          "expanded": 2805,
+          "graphs": 882,
+          "joint": 31,
+          "mutual": 3,
+          "nongreedy": 139,
+          "offers": 139,
+          "plans": 755,
+          "sat": 1,
+          "saved": -4,
+          "selected": 8,
+          "solved": 126,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 45.3453
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-scratch-327",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 7.1274,
+    "digest": "5842783ef0dd49fe4eabb260282dd09a28dfd942424b6cd338507954b76a48ae",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "final",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 213.066,
+      "cpu": 2.1606,
+      "digest": "5842783ef0dd49fe4eabb260282dd09a28dfd942424b6cd338507954b76a48ae",
+      "ok": true,
+      "slack": 0.979408,
+      "warning": 0
+    },
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder",
+    "trace": {
+      "graph": [
+        275,
+        20
+      ],
+      "stats": [
+        {
+          "available": 10,
+          "checks": 1,
+          "choices": 989,
+          "countertrend": 10,
+          "expanded": 2886,
+          "graphs": 710,
+          "joint": 31,
+          "mutual": 2,
+          "nongreedy": 114,
+          "offers": 114,
+          "plans": 587,
+          "sat": 1,
+          "saved": -9,
+          "selected": 10,
+          "solved": 121,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 33.247
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "fold",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 3.1791,
+    "digest": "819499994741080ea7d3d28190592dd9322a3d0e0ecd3615164da2ea04a9e5e2",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "fold",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 253.232,
+      "cpu": 2.2828,
+      "digest": "819499994741080ea7d3d28190592dd9322a3d0e0ecd3615164da2ea04a9e5e2",
+      "ok": true,
+      "slack": 1.084227,
+      "warning": 0
+    },
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder",
+    "trace": {
+      "graph": [
+        274,
+        20
+      ],
+      "stats": [
+        {
+          "available": 6,
+          "checks": 1,
+          "choices": 239,
+          "countertrend": 6,
+          "expanded": 3071,
+          "graphs": 179,
+          "joint": 31,
+          "mutual": 0,
+          "nongreedy": 31,
+          "offers": 31,
+          "plans": 138,
+          "sat": 1,
+          "saved": -3,
+          "selected": 6,
+          "solved": 42,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 19.3525
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103-initial"
+    },
+    "cpu": 6.2866,
+    "digest": "6166947096f52852a38229194a516634d2d7202962f2db639e7bb77bc493603b",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "initial",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 229.558,
+      "cpu": 2.2739,
+      "digest": "6166947096f52852a38229194a516634d2d7202962f2db639e7bb77bc493603b",
+      "ok": true,
+      "slack": 1.019349,
+      "warning": 0
+    },
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder",
+    "trace": {
+      "graph": [
+        277,
+        17
+      ],
+      "stats": [
+        {
+          "available": 8,
+          "checks": 1,
+          "choices": 1331,
+          "countertrend": 8,
+          "expanded": 2805,
+          "graphs": 882,
+          "joint": 31,
+          "mutual": 1,
+          "nongreedy": 64,
+          "offers": 64,
+          "plans": 755,
+          "sat": 1,
+          "saved": 0,
+          "selected": 8,
+          "solved": 126,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 30.8654
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "int8": true,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 7.2994,
+    "digest": "650870eec1b14a53ac7fa5d129a8106a22c9e041e5fe54368a2ac07e2ade948c",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "int8",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 232.75,
+      "cpu": 2.2093,
+      "digest": "650870eec1b14a53ac7fa5d129a8106a22c9e041e5fe54368a2ac07e2ade948c",
+      "ok": true,
+      "slack": 0.997184,
+      "warning": 0
+    },
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder",
+    "trace": {
+      "graph": [
+        280,
+        14
+      ],
+      "stats": [
+        {
+          "available": 10,
+          "checks": 1,
+          "choices": 1298,
+          "countertrend": 10,
+          "expanded": 2816,
+          "graphs": 861,
+          "joint": 31,
+          "mutual": 2,
+          "nongreedy": 142,
+          "offers": 142,
+          "plans": 734,
+          "sat": 1,
+          "saved": -7,
+          "selected": 10,
+          "solved": 126,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 65.9664
+  },
+  {
+    "cfg": {
+      "alpha": 0.15,
+      "beam": 6,
+      "limit": 7,
+      "margin": 0.03,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 6.9881,
+    "digest": "569fb9e7ebc48029383ddccb0a3e14d890281b08fbaf10a95e760b6f4b3a7c64",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "weighted",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 237.804,
+      "cpu": 2.4213,
+      "digest": "569fb9e7ebc48029383ddccb0a3e14d890281b08fbaf10a95e760b6f4b3a7c64",
+      "ok": true,
+      "slack": 0.776071,
+      "warning": 0
+    },
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder",
+    "trace": {
+      "graph": [
+        280,
+        14
+      ],
+      "stats": [
+        {
+          "available": 10,
+          "checks": 1,
+          "choices": 1331,
+          "countertrend": 10,
+          "expanded": 2805,
+          "graphs": 882,
+          "joint": 31,
+          "mutual": 3,
+          "nongreedy": 324,
+          "offers": 324,
+          "plans": 755,
+          "sat": 1,
+          "saved": -6,
+          "selected": 10,
+          "solved": 126,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 32.9622
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 8.4539,
+    "digest": "f47a6a59e024679e033b692189aac5a9239a3e7d3e162300ea503e3d1fb9910d",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "effect",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 843.486,
+      "cpu": 6.2627,
+      "digest": "f47a6a59e024679e033b692189aac5a9239a3e7d3e162300ea503e3d1fb9910d",
+      "ok": true,
+      "slack": 0.893686,
+      "warning": 0
+    },
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu",
+    "trace": {
+      "graph": [
+        1375,
+        43
+      ],
+      "stats": [
+        {
+          "available": 57,
+          "checks": 23,
+          "choices": 1971,
+          "countertrend": 53,
+          "expanded": 2277,
+          "graphs": 866,
+          "inconclusive": 1,
+          "joint": 40,
+          "mutual": 33,
+          "nongreedy": 190,
+          "offers": 212,
+          "plans": 574,
+          "sat": 11,
+          "saved": -56,
+          "selected": 55,
+          "solved": 89,
+          "tasks": 103,
+          "unknown": 1
+        }
+      ]
+    },
+    "wall": 68.5098
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-scratch-327",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 7.8427,
+    "digest": "46bf0294f2dd39741dd0bf1eab51b4db705ba2aa21836ccaef0f260d289c9e6b",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "final",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 842.156,
+      "cpu": 6.5166,
+      "digest": "46bf0294f2dd39741dd0bf1eab51b4db705ba2aa21836ccaef0f260d289c9e6b",
+      "ok": true,
+      "slack": 0.815334,
+      "warning": 0
+    },
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu",
+    "trace": {
+      "graph": [
+        1375,
+        45
+      ],
+      "stats": [
+        {
+          "available": 33,
+          "checks": 13,
+          "choices": 1540,
+          "countertrend": 32,
+          "expanded": 2258,
+          "graphs": 777,
+          "inconclusive": 1,
+          "joint": 40,
+          "mutual": 17,
+          "nongreedy": 165,
+          "offers": 166,
+          "plans": 500,
+          "sat": 7,
+          "saved": -34,
+          "selected": 32,
+          "solved": 89,
+          "tasks": 103,
+          "unknown": 1
+        }
+      ]
+    },
+    "wall": 57.3961
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "fold",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 3.7969,
+    "digest": "7210b3b574366c60eb51b313a4a56bc72cd943a66cc15a6c569600e7f40bb08e",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "fold",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 840.56,
+      "cpu": 6.8302,
+      "digest": "7210b3b574366c60eb51b313a4a56bc72cd943a66cc15a6c569600e7f40bb08e",
+      "ok": true,
+      "slack": 0.572257,
+      "warning": 0
+    },
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu",
+    "trace": {
+      "graph": [
+        1367,
+        49
+      ],
+      "stats": [
+        {
+          "available": 11,
+          "checks": 9,
+          "choices": 311,
+          "countertrend": 5,
+          "expanded": 2491,
+          "graphs": 148,
+          "joint": 40,
+          "mutual": 7,
+          "nongreedy": 54,
+          "offers": 66,
+          "plans": 109,
+          "sat": 2,
+          "saved": 0,
+          "selected": 8,
+          "solved": 22,
+          "tasks": 103,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 21.5143
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103-initial"
+    },
+    "cpu": 7.7926,
+    "digest": "4c7b668c2a5cb6ac8462f5d3eba3e5f6067e4074760cfb45864988919ec47784",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "initial",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 848.008,
+      "cpu": 5.9592,
+      "digest": "4c7b668c2a5cb6ac8462f5d3eba3e5f6067e4074760cfb45864988919ec47784",
+      "ok": true,
+      "slack": 0.827664,
+      "warning": 0
+    },
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu",
+    "trace": {
+      "graph": [
+        1365,
+        48
+      ],
+      "stats": [
+        {
+          "available": 42,
+          "checks": 1,
+          "choices": 1971,
+          "countertrend": 39,
+          "expanded": 2277,
+          "graphs": 866,
+          "joint": 40,
+          "mutual": 27,
+          "nongreedy": 141,
+          "offers": 165,
+          "plans": 574,
+          "sat": 1,
+          "saved": 0,
+          "selected": 42,
+          "solved": 89,
+          "tasks": 103,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 70.9224
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "int8": true,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 8.8424,
+    "digest": "40baeebb9254ecfbb2b9c8ede8d7bf7fba906eb69b4f33ebceaed3846b7eb587",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "int8",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 834.708,
+      "cpu": 6.9651,
+      "digest": "40baeebb9254ecfbb2b9c8ede8d7bf7fba906eb69b4f33ebceaed3846b7eb587",
+      "ok": true,
+      "slack": 0.599583,
+      "warning": 0
+    },
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu",
+    "trace": {
+      "graph": [
+        1376,
+        44
+      ],
+      "stats": [
+        {
+          "available": 37,
+          "checks": 21,
+          "choices": 1920,
+          "countertrend": 33,
+          "expanded": 2263,
+          "graphs": 848,
+          "inconclusive": 1,
+          "joint": 40,
+          "mutual": 14,
+          "nongreedy": 172,
+          "offers": 195,
+          "plans": 558,
+          "sat": 10,
+          "saved": -30,
+          "selected": 35,
+          "solved": 91,
+          "tasks": 103,
+          "unknown": 1
+        }
+      ]
+    },
+    "wall": 60.5648
+  },
+  {
+    "cfg": {
+      "alpha": 0.15,
+      "beam": 6,
+      "limit": 7,
+      "margin": 0.03,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 9.6328,
+    "digest": "1fad4441ad8178f98bb305b7e5d738f443763c79838a49ef4a0c154aeeb31aae",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "weighted",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 839.496,
+      "cpu": 6.5973,
+      "digest": "1fad4441ad8178f98bb305b7e5d738f443763c79838a49ef4a0c154aeeb31aae",
+      "ok": true,
+      "slack": 0.827844,
+      "warning": 0
+    },
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu",
+    "trace": {
+      "graph": [
+        1372,
+        44
+      ],
+      "stats": [
+        {
+          "available": 64,
+          "checks": 23,
+          "choices": 1971,
+          "countertrend": 62,
+          "expanded": 2277,
+          "graphs": 866,
+          "inconclusive": 4,
+          "joint": 40,
+          "mutual": 35,
+          "nongreedy": 357,
+          "offers": 370,
+          "plans": 574,
+          "sat": 14,
+          "saved": -62,
+          "selected": 62,
+          "solved": 89,
+          "tasks": 103,
+          "unknown": 4
+        }
+      ]
+    },
+    "wall": 104.0318
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 6.1499,
+    "digest": "ac876c5c5d2f159187116af15512855c77b6769f785c92d6cb22bfd721421a24",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "effect",
+    "rss_kib": 277804,
+    "screen": {
+      "area": 83.79,
+      "cpu": 1.4418,
+      "digest": "ac876c5c5d2f159187116af15512855c77b6769f785c92d6cb22bfd721421a24",
+      "ok": true,
+      "slack": 1.41012,
+      "warning": 0
+    },
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder",
+    "trace": {
+      "graph": [
+        129,
+        12
+      ],
+      "stats": [
+        {
+          "available": 10,
+          "checks": 1,
+          "choices": 739,
+          "countertrend": 5,
+          "expanded": 2636,
+          "graphs": 863,
+          "joint": 51,
+          "mutual": 0,
+          "nongreedy": 87,
+          "offers": 139,
+          "plans": 734,
+          "sat": 1,
+          "saved": 4,
+          "selected": 10,
+          "solved": 122,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 29.6033
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-scratch-327",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 6.1391,
+    "digest": "2b219016b1036ead02043d958860afc11b6f64a18aa71d026f94c5e46587728f",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "final",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 78.47,
+      "cpu": 1.3433,
+      "digest": "2b219016b1036ead02043d958860afc11b6f64a18aa71d026f94c5e46587728f",
+      "ok": true,
+      "slack": 1.474216,
+      "warning": 0
+    },
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder",
+    "trace": {
+      "graph": [
+        119,
+        13
+      ],
+      "stats": [
+        {
+          "available": 9,
+          "checks": 1,
+          "choices": 634,
+          "countertrend": 4,
+          "expanded": 2704,
+          "graphs": 756,
+          "joint": 51,
+          "mutual": 0,
+          "nongreedy": 79,
+          "offers": 116,
+          "plans": 634,
+          "sat": 1,
+          "saved": 5,
+          "selected": 9,
+          "solved": 120,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 49.0793
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "fold",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 3.4181,
+    "digest": "6ee7ea2374f76380e31d032ef03366e724b9eff65d177cfa34dba894b04d9ee6",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "fold",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 97.356,
+      "cpu": 1.4507,
+      "digest": "6ee7ea2374f76380e31d032ef03366e724b9eff65d177cfa34dba894b04d9ee6",
+      "ok": true,
+      "slack": 1.431374,
+      "warning": 0
+    },
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder",
+    "trace": {
+      "graph": [
+        134,
+        12
+      ],
+      "stats": [
+        {
+          "available": 9,
+          "checks": 1,
+          "choices": 394,
+          "countertrend": 3,
+          "expanded": 2867,
+          "graphs": 505,
+          "joint": 51,
+          "mutual": 0,
+          "nongreedy": 43,
+          "offers": 72,
+          "plans": 415,
+          "sat": 1,
+          "saved": 5,
+          "selected": 9,
+          "solved": 90,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 17.5329
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103-initial"
+    },
+    "cpu": 5.871,
+    "digest": "404de7eaf135371ca3df40453845da4493bbb83a766c9d5ab2d0f01b219951fd",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "initial",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 99.218,
+      "cpu": 1.5559,
+      "digest": "404de7eaf135371ca3df40453845da4493bbb83a766c9d5ab2d0f01b219951fd",
+      "ok": true,
+      "slack": 1.439844,
+      "warning": 0
+    },
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder",
+    "trace": {
+      "graph": [
+        133,
+        13
+      ],
+      "stats": [
+        {
+          "available": 9,
+          "checks": 9,
+          "choices": 739,
+          "countertrend": 2,
+          "expanded": 2636,
+          "graphs": 863,
+          "joint": 51,
+          "mutual": 1,
+          "nongreedy": 84,
+          "offers": 155,
+          "plans": 734,
+          "sat": 4,
+          "saved": 5,
+          "selected": 8,
+          "solved": 122,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 37.197
+  },
+  {
+    "cfg": {
+      "beam": 6,
+      "int8": true,
+      "limit": 7,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 6.6795,
+    "digest": "d1381246a52e9401ba0f7deb448d45996e61d67a0a1f801b85edef94b004f66d",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "int8",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 79.534,
+      "cpu": 1.4005,
+      "digest": "d1381246a52e9401ba0f7deb448d45996e61d67a0a1f801b85edef94b004f66d",
+      "ok": true,
+      "slack": 1.390494,
+      "warning": 0
+    },
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder",
+    "trace": {
+      "graph": [
+        118,
+        13
+      ],
+      "stats": [
+        {
+          "available": 9,
+          "checks": 1,
+          "choices": 721,
+          "countertrend": 4,
+          "expanded": 2643,
+          "graphs": 852,
+          "joint": 51,
+          "mutual": 0,
+          "nongreedy": 88,
+          "offers": 140,
+          "plans": 723,
+          "sat": 1,
+          "saved": 6,
+          "selected": 9,
+          "solved": 122,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 27.1862
+  },
+  {
+    "cfg": {
+      "alpha": 0.15,
+      "beam": 6,
+      "limit": 7,
+      "margin": 0.03,
+      "method": "intervention",
+      "pair": "operand-early",
+      "sites": 128,
+      "value": "r-effect-103"
+    },
+    "cpu": 6.2613,
+    "digest": "5b3cc398352bf5c9ef483a54526b3fc90ab2b5ab912d13cd8df2f44544127bb3",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "operand-scratch-327": "a16ab4e632682679603396faca2fe5e69019085a12cd9365e3a5fac9faae61df",
+      "r-effect-103": "9cc8f85f02414958baf392277fc32fc6307204c1e3e316ab356c8a5b34fd780f",
+      "r-effect-103-initial": "b7d75cca50d913f601dc8b60f0af78338d2e5df8fc5f884845202255b765eb84"
+    },
+    "name": "weighted",
+    "rss_kib": 283300,
+    "screen": {
+      "area": 86.45,
+      "cpu": 1.629,
+      "digest": "5b3cc398352bf5c9ef483a54526b3fc90ab2b5ab912d13cd8df2f44544127bb3",
+      "ok": true,
+      "slack": 1.475987,
+      "warning": 0
+    },
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder",
+    "trace": {
+      "graph": [
+        129,
+        12
+      ],
+      "stats": [
+        {
+          "available": 11,
+          "checks": 1,
+          "choices": 739,
+          "countertrend": 7,
+          "expanded": 2636,
+          "graphs": 863,
+          "joint": 51,
+          "mutual": 0,
+          "nongreedy": 207,
+          "offers": 266,
+          "plans": 734,
+          "sat": 1,
+          "saved": 3,
+          "selected": 11,
+          "solved": 122,
+          "tasks": 128,
+          "unknown": 0
+        }
+      ]
+    },
+    "wall": 54.7327
+  }
+]

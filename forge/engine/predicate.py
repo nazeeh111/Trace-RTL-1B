@@ -9,7 +9,12 @@ ROOT=Path(__file__).resolve().parents[1]
 for name in ['agent','recover']:
     sys.path.append(str(ROOT/name))
 from graph import Graph
-from build import Task,decode,key
+from build import Task,decode as direct_decode,key
+
+def decode(tasks,model,beam=4,seed=19):
+    if hasattr(model,'separate'):
+        return model.separate(tasks,beam,seed)
+    return direct_decode(tasks,model,beam=beam,seed=seed)
 
 def sat(v):
     j=(v>>1)+1

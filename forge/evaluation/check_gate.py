@@ -24,6 +24,29 @@ class Gate(unittest.TestCase):
             with self.assertRaises(FileExistsError):export(src,'demo',d/'0')
             original(d/'unsupported','abc',src,'trace','ineligible',True)
             self.assertEqual((d/'unsupported/result.v').read_bytes(),src)
+    def test_final_receipt_failure_keeps_source(self):
+        from unittest.mock import patch
+        import optimize
+        src=b'module demo(input a, output y); assign y=a; endmodule\n'
+        new=src+b'\n'
+        write=optimize.write
+        def failed(path,report):
+            if report.get('accepted'):raise OSError('synthetic storage failure')
+            write(path,report)
+        with tempfile.TemporaryDirectory() as folder:
+            proposer=object.__new__(optimize.Proposer)
+            proposer.meta={'type':'inverse-v1'}
+            dest=Path(folder)/'trial'
+            with (patch.object(optimize,'write',failed),
+                  patch.object(optimize,'inspect_source',return_value=({},False)),
+                  patch.object(optimize.Proposer,'condition',return_value=object()),
+                  patch.object(optimize,'generate',return_value=(new,{})),
+                  patch.object(optimize,'certify',return_value={'accepted':True,'reason':'test'})):
+                proposer.scorer=proposer.prices=None
+                with self.assertRaisesRegex(OSError,'synthetic storage failure'):
+                    optimize.optimize(src,'demo',dest,contract=CONTRACT,weights=proposer)
+            self.assertEqual((dest/'result.v').read_bytes(),src)
+            self.assertFalse(json.loads((dest/'report.json').read_text())['accepted'])
     def test_manifest(self):
         with tempfile.TemporaryDirectory() as folder:
             d=Path(folder)

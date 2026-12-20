@@ -1,0 +1,3262 @@
+{
+  "config": {
+    "batch": 96,
+    "cases": 512,
+    "code": "7dba8e31bfcd39e7b4c25820408e012e7759a8e1b1bbf1745c30365dedbc5579",
+    "corpus": "ad6426ac83d45d1a409a74be0b0d5e7251f32afc536356fa0e8742cbce0a1d45",
+    "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "mapper": "b5d1396e3a5d19bf47301f4dfc94dd82019d5b2fdd58c22607060fa6890e162e",
+    "parents": 38,
+    "references": [
+      "early-full",
+      "frozen-full",
+      "wide-full",
+      "early-counterexample"
+    ],
+    "replicates": 10000,
+    "seed": 416,
+    "sources": "f7e16990b1d562d3ebbf25bdc160ce78fa2b1aea91cb17588b328e9d86b568f5"
+  },
+  "details": "2867481ab8363142a3c6e0e2dc7015599b6e11fb8eb0491c103209791f47d69c",
+  "mapping": {
+    "cpu": 76.775789,
+    "wall": 477.48082224617247
+  },
+  "peak_kib": 101064,
+  "results": {
+    "contract-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 1,
+          "difference": -0.003334091081306358,
+          "interval": [
+            -0.007151306750966276,
+            0.00015550821478425115
+          ],
+          "worse": 7
+        },
+        "early-full": {
+          "better": 0,
+          "difference": -0.006365082973403047,
+          "interval": [
+            -0.010163142711439933,
+            -0.002999297897063738
+          ],
+          "worse": 15
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.006061983784193377,
+          "interval": [
+            -0.011260901796266615,
+            -0.001720997054374795
+          ],
+          "worse": 12
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.005910434189588544,
+          "interval": [
+            -0.01076311966930437,
+            -0.001755825244435461
+          ],
+          "worse": 11
+        }
+      },
+      "counts": {
+        "different": 56,
+        "lost": 6,
+        "untimed": 0,
+        "win": 3
+      },
+      "gain": 0.0012123967568386756,
+      "interval": [
+        0.0,
+        0.002956002030553484
+      ],
+      "raw": -0.00037887398651208616
+    },
+    "contract-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 4,
+          "difference": -0.0008335227703265891,
+          "interval": [
+            -0.004045863223375591,
+            0.0024617404684653603
+          ],
+          "worse": 6
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.0038645146624232784,
+          "interval": [
+            -0.00647536406701076,
+            -0.001090935834218964
+          ],
+          "worse": 13
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.0035614154732136077,
+          "interval": [
+            -0.008370210746799809,
+            0.0
+          ],
+          "worse": 7
+        },
+        "wide-full": {
+          "better": 2,
+          "difference": -0.0034098658786087745,
+          "interval": [
+            -0.007791070762308574,
+            -6.99335171586567e-05
+          ],
+          "worse": 7
+        }
+      },
+      "counts": {
+        "different": 104,
+        "lost": 17,
+        "untimed": 0,
+        "win": 16
+      },
+      "gain": 0.0037129650678184444,
+      "interval": [
+        0.0013442366586303514,
+        0.0066018456316805875
+      ],
+      "raw": -0.0019701447298628477
+    },
+    "contract-random": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.004016064257028113,
+          "interval": [
+            -0.007551729698049388,
+            -0.0008835944672731225
+          ],
+          "worse": 8
+        },
+        "early-full": {
+          "better": 0,
+          "difference": -0.007047056149124802,
+          "interval": [
+            -0.010856685695604436,
+            -0.003627986822494975
+          ],
+          "worse": 16
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.0067439569599151315,
+          "interval": [
+            -0.012157676753471337,
+            -0.0019607801350870245
+          ],
+          "worse": 12
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.006592407365310298,
+          "interval": [
+            -0.011674666541066497,
+            -0.002036752529970287
+          ],
+          "worse": 11
+        }
+      },
+      "counts": {
+        "different": 46,
+        "lost": 4,
+        "untimed": 0,
+        "win": 2
+      },
+      "gain": 0.0005304235811169206,
+      "interval": [
+        0.0,
+        0.001364037551151408
+      ],
+      "raw": -0.0005304235811169206
+    },
+    "counterexample-101-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 2,
+          "difference": -0.000303099189209669,
+          "interval": [
+            -0.0014957129173055908,
+            0.0009509121485253851
+          ],
+          "worse": 3
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.0033340910813063583,
+          "interval": [
+            -0.00584079778601092,
+            -0.0011179581279391153
+          ],
+          "worse": 12
+        },
+        "frozen-full": {
+          "better": 3,
+          "difference": -0.0030309918920966876,
+          "interval": [
+            -0.006459758601261941,
+            0.00016902707471527404
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 3,
+          "difference": -0.0028794422974918544,
+          "interval": [
+            -0.006119303653497637,
+            9.92933153674964e-05
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 282,
+        "lost": 16,
+        "untimed": 0,
+        "win": 18
+      },
+      "gain": 0.0042433886489353645,
+      "interval": [
+        0.0015237544445103868,
+        0.0071558221143729036
+      ],
+      "raw": -0.0003030991892096694
+    },
+    "counterexample-101-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 13,
+          "difference": 0.003106766689399106,
+          "interval": [
+            0.0011857366468450042,
+            0.0050785111782152064
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 1,
+          "difference": 7.57747973024166e-05,
+          "interval": [
+            -0.0003483592652059322,
+            0.0006195816985335917
+          ],
+          "worse": 2
+        },
+        "frozen-full": {
+          "better": 10,
+          "difference": 0.00037887398651208735,
+          "interval": [
+            -0.003392050882440206,
+            0.0033360829975337416
+          ],
+          "worse": 4
+        },
+        "wide-full": {
+          "better": 9,
+          "difference": 0.0005304235811169206,
+          "interval": [
+            -0.0027535563085294037,
+            0.003152552430871675
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 423,
+        "lost": 28,
+        "untimed": 0,
+        "win": 30
+      },
+      "gain": 0.007653254527544139,
+      "interval": [
+        0.00436544437585931,
+        0.01132499495429781
+      ],
+      "raw": 0.00022732439190725168
+    },
+    "counterexample-404-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 2,
+          "difference": 0.000303099189209669,
+          "interval": [
+            -0.00032903057359808007,
+            0.001241700410702741
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.0027278927028870203,
+          "interval": [
+            -0.0046582623871975455,
+            -0.000978709999408882
+          ],
+          "worse": 12
+        },
+        "frozen-full": {
+          "better": 3,
+          "difference": -0.0024247935136773495,
+          "interval": [
+            -0.00571626412652816,
+            0.0004298148122673602
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 3,
+          "difference": -0.0022732439190725163,
+          "interval": [
+            -0.005261438660970909,
+            0.00039411185611473476
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 283,
+        "lost": 17,
+        "untimed": 0,
+        "win": 19
+      },
+      "gain": 0.0048495870273547025,
+      "interval": [
+        0.0017107849069371997,
+        0.00819849973765951
+      ],
+      "raw": -5.0602661444479885e-19
+    },
+    "counterexample-404-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 13,
+          "difference": 0.0030309918920966893,
+          "interval": [
+            0.001143098260097598,
+            0.004967387067355072
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 1,
+          "difference": 0.0,
+          "interval": [
+            -0.000455688301219487,
+            0.0005665089237521821
+          ],
+          "worse": 3
+        },
+        "frozen-full": {
+          "better": 10,
+          "difference": 0.00030309918920967075,
+          "interval": [
+            -0.003441632615069808,
+            0.003255700193615417
+          ],
+          "worse": 4
+        },
+        "wide-full": {
+          "better": 9,
+          "difference": 0.00045464878381450396,
+          "interval": [
+            -0.002811164224962487,
+            0.0030767723365892987
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 427,
+        "lost": 30,
+        "untimed": 0,
+        "win": 29
+      },
+      "gain": 0.007577479730241723,
+      "interval": [
+        0.004283019343226559,
+        0.011264757709439183
+      ],
+      "raw": -0.00022732439190725168
+    },
+    "counterexample-607-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 2,
+          "difference": 0.000303099189209669,
+          "interval": [
+            -0.00032903057359808007,
+            0.001241700410702741
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.0027278927028870203,
+          "interval": [
+            -0.0046582623871975455,
+            -0.000978709999408882
+          ],
+          "worse": 12
+        },
+        "frozen-full": {
+          "better": 3,
+          "difference": -0.0024247935136773495,
+          "interval": [
+            -0.00571626412652816,
+            0.0004298148122673602
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 3,
+          "difference": -0.0022732439190725163,
+          "interval": [
+            -0.005261438660970909,
+            0.00039411185611473476
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 282,
+        "lost": 18,
+        "untimed": 0,
+        "win": 19
+      },
+      "gain": 0.0048495870273547025,
+      "interval": [
+        0.0017107849069371997,
+        0.00819849973765951
+      ],
+      "raw": -0.00037887398651208665
+    },
+    "counterexample-607-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 13,
+          "difference": 0.003409865878608775,
+          "interval": [
+            0.0013492533321768304,
+            0.005531133547463076
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 2,
+          "difference": 0.0003788739865120856,
+          "interval": [
+            -0.0002659375565287856,
+            0.0012072180279190784
+          ],
+          "worse": 2
+        },
+        "frozen-full": {
+          "better": 10,
+          "difference": 0.0006819731757217564,
+          "interval": [
+            -0.003190751615462063,
+            0.003937122496210413
+          ],
+          "worse": 4
+        },
+        "wide-full": {
+          "better": 9,
+          "difference": 0.0008335227703265896,
+          "interval": [
+            -0.002601934625482866,
+            0.0037599497676722208
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 424,
+        "lost": 28,
+        "untimed": 0,
+        "win": 30
+      },
+      "gain": 0.007956353716753808,
+      "interval": [
+        0.004505124038457003,
+        0.011717661519362673
+      ],
+      "raw": 0.0006061983784193378
+    },
+    "early-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "worse": 0
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.0030309918920966893,
+          "interval": [
+            -0.005034813672770675,
+            -0.0011405164714051376
+          ],
+          "worse": 14
+        },
+        "frozen-full": {
+          "better": 2,
+          "difference": -0.0027278927028870185,
+          "interval": [
+            -0.005588656401791063,
+            -0.0003809090349959132
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 2,
+          "difference": -0.0025763431082821853,
+          "interval": [
+            -0.005198573028289163,
+            -0.00040447966646365376
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 269,
+        "lost": 14,
+        "untimed": 0,
+        "win": 17
+      },
+      "gain": 0.0045464878381450335,
+      "interval": [
+        0.0014438411572238647,
+        0.008058473710627108
+      ],
+      "raw": 7.577479730241673e-05
+    },
+    "early-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 14,
+          "difference": 0.0030309918920966893,
+          "interval": [
+            0.0011405164714051374,
+            0.005034813672770674
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 0,
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "worse": 0
+        },
+        "frozen-full": {
+          "better": 10,
+          "difference": 0.00030309918920967075,
+          "interval": [
+            -0.003393465900153688,
+            0.0032277337222233866
+          ],
+          "worse": 3
+        },
+        "wide-full": {
+          "better": 10,
+          "difference": 0.00045464878381450396,
+          "interval": [
+            -0.002801384336754172,
+            0.0030621542509888687
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 404,
+        "lost": 22,
+        "untimed": 0,
+        "win": 31
+      },
+      "gain": 0.007577479730241723,
+      "interval": [
+        0.004257415009354913,
+        0.011300001593378543
+      ],
+      "raw": 0.0015154959460483446
+    },
+    "early-random": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.0015154959460483446,
+          "interval": [
+            -0.003483198737549281,
+            -0.00015346485588090298
+          ],
+          "worse": 4
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.004546487838145034,
+          "interval": [
+            -0.007527032021373209,
+            -0.00199530039259291
+          ],
+          "worse": 15
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.004243388648935363,
+          "interval": [
+            -0.0075042980653400515,
+            -0.001206748511784777
+          ],
+          "worse": 11
+        },
+        "wide-full": {
+          "better": 1,
+          "difference": -0.0040918390543305296,
+          "interval": [
+            -0.007150001747752595,
+            -0.0012762484111764553
+          ],
+          "worse": 10
+        }
+      },
+      "counts": {
+        "different": 165,
+        "lost": 9,
+        "untimed": 0,
+        "win": 12
+      },
+      "gain": 0.003030991892096689,
+      "interval": [
+        0.000994103180569567,
+        0.005516889177537578
+      ],
+      "raw": -0.0002273243919072522
+    },
+    "edge-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 1,
+          "difference": -0.0021974691217700993,
+          "interval": [
+            -0.004543169576691653,
+            -0.00010070859195614086
+          ],
+          "worse": 5
+        },
+        "early-full": {
+          "better": 0,
+          "difference": -0.005228461013866788,
+          "interval": [
+            -0.007525453293478516,
+            -0.002966510145295817
+          ],
+          "worse": 16
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.004925361824657118,
+          "interval": [
+            -0.009262164668237155,
+            -0.0015975390863299797
+          ],
+          "worse": 12
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.004773812230052285,
+          "interval": [
+            -0.008659467322043687,
+            -0.001627920747108331
+          ],
+          "worse": 11
+        }
+      },
+      "counts": {
+        "different": 86,
+        "lost": 6,
+        "untimed": 0,
+        "win": 8
+      },
+      "gain": 0.0023490187163749342,
+      "interval": [
+        0.0007380796252163375,
+        0.004219112070134361
+      ],
+      "raw": 0.0012123967568386756
+    },
+    "edge-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 3,
+          "difference": -0.0005304235811169206,
+          "interval": [
+            -0.003891228332953342,
+            0.0027156297909922255
+          ],
+          "worse": 4
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.00356141547321361,
+          "interval": [
+            -0.0059098774835846775,
+            -0.0011611126866074755
+          ],
+          "worse": 13
+        },
+        "frozen-full": {
+          "better": 3,
+          "difference": -0.003258316284003939,
+          "interval": [
+            -0.008463245008545334,
+            0.00011319401325081649
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 2,
+          "difference": -0.003106766689399106,
+          "interval": [
+            -0.007817293566895757,
+            -7.798016903096453e-05
+          ],
+          "worse": 7
+        }
+      },
+      "counts": {
+        "different": 185,
+        "lost": 11,
+        "untimed": 0,
+        "win": 15
+      },
+      "gain": 0.004016064257028113,
+      "interval": [
+        0.0012172184579212016,
+        0.00749153414198826
+      ],
+      "raw": 0.0015154959460483446
+    },
+    "edge-random": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 1,
+          "difference": -0.003106766689399106,
+          "interval": [
+            -0.006402227767692717,
+            -0.0002245156080669267
+          ],
+          "worse": 6
+        },
+        "early-full": {
+          "better": 0,
+          "difference": -0.006137758581495795,
+          "interval": [
+            -0.009858866728644913,
+            -0.003057373094354903
+          ],
+          "worse": 16
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.0058346593922861244,
+          "interval": [
+            -0.01051638054644269,
+            -0.001705328305651404
+          ],
+          "worse": 12
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.005683109797681291,
+          "interval": [
+            -0.010058098256746766,
+            -0.0017641692321209098
+          ],
+          "worse": 11
+        }
+      },
+      "counts": {
+        "different": 65,
+        "lost": 5,
+        "untimed": 0,
+        "win": 5
+      },
+      "gain": 0.0014397211487459274,
+      "interval": [
+        0.00035774800151421867,
+        0.0027140803674001305
+      ],
+      "raw": 0.00037887398651208616
+    },
+    "exact-101-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.000303099189209669,
+          "interval": [
+            -0.000732877242853605,
+            0.0
+          ],
+          "worse": 2
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.0033340910813063583,
+          "interval": [
+            -0.005271570239621358,
+            -0.0015613069032425757
+          ],
+          "worse": 14
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.0030309918920966876,
+          "interval": [
+            -0.006058607156800696,
+            -0.0005918610664922442
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 1,
+          "difference": -0.0028794422974918544,
+          "interval": [
+            -0.005627374047875974,
+            -0.0006125083505133026
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 267,
+        "lost": 14,
+        "untimed": 0,
+        "win": 16
+      },
+      "gain": 0.0042433886489353645,
+      "interval": [
+        0.0013032917502211981,
+        0.007570096117196365
+      ],
+      "raw": -0.00037887398651208665
+    },
+    "exact-101-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 16,
+          "difference": 0.0031825414867015225,
+          "interval": [
+            0.0013231625417032104,
+            0.005150786607616461
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 2,
+          "difference": 0.0001515495946048332,
+          "interval": [
+            -0.00016278096248869918,
+            0.0005626472825078818
+          ],
+          "worse": 1
+        },
+        "frozen-full": {
+          "better": 11,
+          "difference": 0.00045464878381450396,
+          "interval": [
+            -0.003276944639954907,
+            0.003343514049336044
+          ],
+          "worse": 2
+        },
+        "wide-full": {
+          "better": 12,
+          "difference": 0.0006061983784193372,
+          "interval": [
+            -0.0026579085782278823,
+            0.0032115965438099087
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 413,
+        "lost": 25,
+        "untimed": 0,
+        "win": 32
+      },
+      "gain": 0.007729029324846556,
+      "interval": [
+        0.004425504346262014,
+        0.011457948600316988
+      ],
+      "raw": 0.0012123967568386756
+    },
+    "exact-404-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 1,
+          "difference": -7.577479730241747e-05,
+          "interval": [
+            -0.0006480485131526905,
+            0.0005676993276367274
+          ],
+          "worse": 2
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.0031067666893991068,
+          "interval": [
+            -0.005086295228022206,
+            -0.0013105157305142536
+          ],
+          "worse": 13
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.002803667500189436,
+          "interval": [
+            -0.00592932302443051,
+            -0.00018547026978267455
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 1,
+          "difference": -0.002652117905584603,
+          "interval": [
+            -0.0054805546230357,
+            -0.00024988600475018316
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 269,
+        "lost": 14,
+        "untimed": 0,
+        "win": 17
+      },
+      "gain": 0.004470713040842616,
+      "interval": [
+        0.0014120024153473148,
+        0.007852822499200274
+      ],
+      "raw": -0.00015154959460483497
+    },
+    "exact-404-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 17,
+          "difference": 0.00356141547321361,
+          "interval": [
+            0.001636062286019136,
+            0.005572104199606755
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 6,
+          "difference": 0.0005304235811169206,
+          "interval": [
+            7.546089084744936e-05,
+            0.001063166124476527
+          ],
+          "worse": 1
+        },
+        "frozen-full": {
+          "better": 12,
+          "difference": 0.0008335227703265913,
+          "interval": [
+            -0.0029878991156625473,
+            0.0038863435169908976
+          ],
+          "worse": 2
+        },
+        "wide-full": {
+          "better": 13,
+          "difference": 0.0009850723649314245,
+          "interval": [
+            -0.0023837193050877843,
+            0.003737529457443769
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 410,
+        "lost": 27,
+        "untimed": 0,
+        "win": 36
+      },
+      "gain": 0.008107903311358643,
+      "interval": [
+        0.004767454926172746,
+        0.011762148823146343
+      ],
+      "raw": 0.0013639463514435101
+    },
+    "exact-607-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 1,
+          "difference": -0.00022732439190725155,
+          "interval": [
+            -0.0008716359274970455,
+            0.0004932687311055277
+          ],
+          "worse": 3
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.003258316284003941,
+          "interval": [
+            -0.005447818597310523,
+            -0.0013493208687830342
+          ],
+          "worse": 13
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.00295521709479427,
+          "interval": [
+            -0.006264861433411892,
+            -0.0001879323923329532
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 1,
+          "difference": -0.002803667500189437,
+          "interval": [
+            -0.005836998858924539,
+            -0.00026628768837143004
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 270,
+        "lost": 14,
+        "untimed": 0,
+        "win": 16
+      },
+      "gain": 0.004319163446237782,
+      "interval": [
+        0.0012370606552248471,
+        0.007718362899524052
+      ],
+      "raw": -0.0003030991892096694
+    },
+    "exact-607-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 17,
+          "difference": 0.0038645146624232797,
+          "interval": [
+            0.0017418933952887143,
+            0.006078226781344484
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 5,
+          "difference": 0.0008335227703265904,
+          "interval": [
+            0.00015473528985655768,
+            0.0017800118984010146
+          ],
+          "worse": 0
+        },
+        "frozen-full": {
+          "better": 12,
+          "difference": 0.0011366219595362612,
+          "interval": [
+            -0.002822446864034656,
+            0.004485740105022198
+          ],
+          "worse": 2
+        },
+        "wide-full": {
+          "better": 13,
+          "difference": 0.0012881715541410944,
+          "interval": [
+            -0.0022176143659400627,
+            0.0043559204136808674
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 410,
+        "lost": 27,
+        "untimed": 0,
+        "win": 36
+      },
+      "gain": 0.008411002500568313,
+      "interval": [
+        0.0049358701903133755,
+        0.01216264334456438
+      ],
+      "raw": 0.001591270743350762
+    },
+    "final-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.0011366219595362586,
+          "interval": [
+            -0.001954057981435296,
+            -0.00035798114321153394
+          ],
+          "worse": 6
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.004167613851632948,
+          "interval": [
+            -0.006367208063374123,
+            -0.0022055255953305052
+          ],
+          "worse": 15
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.003864514662423277,
+          "interval": [
+            -0.007236141722627312,
+            -0.001009725671364997
+          ],
+          "worse": 10
+        },
+        "wide-full": {
+          "better": 1,
+          "difference": -0.003712965067818444,
+          "interval": [
+            -0.0068167478322740125,
+            -0.001024056468033515
+          ],
+          "worse": 9
+        }
+      },
+      "counts": {
+        "different": 227,
+        "lost": 14,
+        "untimed": 0,
+        "win": 13
+      },
+      "gain": 0.003409865878608775,
+      "interval": [
+        0.0009022861212845442,
+        0.0062071737415796534
+      ],
+      "raw": -0.001212396756838676
+    },
+    "final-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 9,
+          "difference": 0.0008335227703265904,
+          "interval": [
+            -0.0008278162828706581,
+            0.0024687711370542788
+          ],
+          "worse": 2
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.002197469121770099,
+          "interval": [
+            -0.0035587681392445186,
+            -0.00081467075827633
+          ],
+          "worse": 9
+        },
+        "frozen-full": {
+          "better": 6,
+          "difference": -0.001894369932560428,
+          "interval": [
+            -0.005865106982787093,
+            0.0014354544947297644
+          ],
+          "worse": 7
+        },
+        "wide-full": {
+          "better": 5,
+          "difference": -0.001742820337955595,
+          "interval": [
+            -0.0052803775082772035,
+            0.0012973842083866861
+          ],
+          "worse": 5
+        }
+      },
+      "counts": {
+        "different": 382,
+        "lost": 22,
+        "untimed": 0,
+        "win": 24
+      },
+      "gain": 0.005380010608471624,
+      "interval": [
+        0.002608384668264408,
+        0.008465620810464486
+      ],
+      "raw": 0.0009092975676290067
+    },
+    "final-random": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.0017428203379555966,
+          "interval": [
+            -0.0028260611949497746,
+            -0.0006847279160983351
+          ],
+          "worse": 8
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.004773812230052286,
+          "interval": [
+            -0.0071428882582829254,
+            -0.0026168422552739694
+          ],
+          "worse": 16
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.004470713040842615,
+          "interval": [
+            -0.007766638017532906,
+            -0.001588117367806199
+          ],
+          "worse": 12
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.004319163446237782,
+          "interval": [
+            -0.007364502465072902,
+            -0.0016262476388078958
+          ],
+          "worse": 11
+        }
+      },
+      "counts": {
+        "different": 147,
+        "lost": 11,
+        "untimed": 0,
+        "win": 10
+      },
+      "gain": 0.002803667500189437,
+      "interval": [
+        0.0005569121516844446,
+        0.005427788075741614
+      ],
+      "raw": -0.0010608471622338418
+    },
+    "finalq-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 3,
+          "difference": -0.0017428203379555966,
+          "interval": [
+            -0.004381244252660037,
+            8.47888995492073e-05
+          ],
+          "worse": 5
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.004773812230052286,
+          "interval": [
+            -0.008241138792705032,
+            -0.002037640704295851
+          ],
+          "worse": 14
+        },
+        "frozen-full": {
+          "better": 2,
+          "difference": -0.004470713040842615,
+          "interval": [
+            -0.008364686190615688,
+            -0.0008103115833270934
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 3,
+          "difference": -0.004319163446237782,
+          "interval": [
+            -0.0080388274615127,
+            -0.0008345593198827511
+          ],
+          "worse": 9
+        }
+      },
+      "counts": {
+        "different": 225,
+        "lost": 14,
+        "untimed": 0,
+        "win": 14
+      },
+      "gain": 0.002803667500189437,
+      "interval": [
+        0.0009831374403003615,
+        0.005059287931108967
+      ],
+      "raw": -0.0013639463514435106
+    },
+    "finalq-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 11,
+          "difference": 0.0030309918920966893,
+          "interval": [
+            0.000602139974249709,
+            0.005928470424553315
+          ],
+          "worse": 2
+        },
+        "early-full": {
+          "better": 7,
+          "difference": 0.0,
+          "interval": [
+            -0.0020388053520461412,
+            0.002108519307669603
+          ],
+          "worse": 9
+        },
+        "frozen-full": {
+          "better": 8,
+          "difference": 0.00030309918920967075,
+          "interval": [
+            -0.0035658594182792526,
+            0.0038098068030833084
+          ],
+          "worse": 5
+        },
+        "wide-full": {
+          "better": 8,
+          "difference": 0.00045464878381450396,
+          "interval": [
+            -0.0029742473703300676,
+            0.0036427141292316757
+          ],
+          "worse": 4
+        }
+      },
+      "counts": {
+        "different": 366,
+        "lost": 21,
+        "untimed": 0,
+        "win": 31
+      },
+      "gain": 0.007577479730241723,
+      "interval": [
+        0.0034282212061677365,
+        0.012084107051863385
+      ],
+      "raw": 0.003258316284003941
+    },
+    "finalq-random": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 2,
+          "difference": -0.002576343108282186,
+          "interval": [
+            -0.005599722639167093,
+            -0.00040653546438320775
+          ],
+          "worse": 7
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.0056073350003788755,
+          "interval": [
+            -0.009488907634420484,
+            -0.0025602890971782605
+          ],
+          "worse": 16
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.005304235811169205,
+          "interval": [
+            -0.009411102631091172,
+            -0.001440541221790944
+          ],
+          "worse": 12
+        },
+        "wide-full": {
+          "better": 1,
+          "difference": -0.0051526862165643715,
+          "interval": [
+            -0.009108508530238408,
+            -0.0014766300663360211
+          ],
+          "worse": 11
+        }
+      },
+      "counts": {
+        "different": 142,
+        "lost": 7,
+        "untimed": 0,
+        "win": 9
+      },
+      "gain": 0.0019701447298628473,
+      "interval": [
+        0.00031864765953091667,
+        0.004289667345443182
+      ],
+      "raw": -0.0009092975676290073
+    },
+    "fold-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 2,
+          "difference": -0.002652117905584603,
+          "interval": [
+            -0.005724953617905951,
+            0.00016234102202557782
+          ],
+          "worse": 7
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.005683109797681292,
+          "interval": [
+            -0.009375279428000009,
+            -0.0024007635784688056
+          ],
+          "worse": 14
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.005380010608471621,
+          "interval": [
+            -0.010288707945263147,
+            -0.0008945607972747746
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 2,
+          "difference": -0.005228461013866788,
+          "interval": [
+            -0.009884189473846254,
+            -0.0009500543251203837
+          ],
+          "worse": 9
+        }
+      },
+      "counts": {
+        "different": 62,
+        "lost": 9,
+        "untimed": 0,
+        "win": 9
+      },
+      "gain": 0.0018943699325604307,
+      "interval": [
+        0.000666597702855727,
+        0.0033590068126095073
+      ],
+      "raw": -0.0009092975676290067
+    },
+    "fold-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 3,
+          "difference": -0.0007577479730241721,
+          "interval": [
+            -0.003797892920915495,
+            0.002308443457111379
+          ],
+          "worse": 5
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.0037887398651208614,
+          "interval": [
+            -0.005973066970920784,
+            -0.00151441634980094
+          ],
+          "worse": 13
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.0034856406759111907,
+          "interval": [
+            -0.00830090175616257,
+            -0.00035628905722885336
+          ],
+          "worse": 7
+        },
+        "wide-full": {
+          "better": 2,
+          "difference": -0.0033340910813063574,
+          "interval": [
+            -0.0076707555705500755,
+            -0.00038293635597763664
+          ],
+          "worse": 7
+        }
+      },
+      "counts": {
+        "different": 134,
+        "lost": 14,
+        "untimed": 0,
+        "win": 16
+      },
+      "gain": 0.0037887398651208614,
+      "interval": [
+        0.0012183941215524437,
+        0.006947055569357967
+      ],
+      "raw": 0.0005304235811169206
+    },
+    "fold-random": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 1,
+          "difference": -0.0028794422974918544,
+          "interval": [
+            -0.006168799749828978,
+            6.782729712960168e-05
+          ],
+          "worse": 7
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.005910434189588544,
+          "interval": [
+            -0.009906967353270596,
+            -0.0024987617958043455
+          ],
+          "worse": 15
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.005607335000378873,
+          "interval": [
+            -0.010636390472635999,
+            -0.000993688024390555
+          ],
+          "worse": 10
+        },
+        "wide-full": {
+          "better": 1,
+          "difference": -0.00545578540577404,
+          "interval": [
+            -0.010233553458843619,
+            -0.0010830703458790303
+          ],
+          "worse": 9
+        }
+      },
+      "counts": {
+        "different": 46,
+        "lost": 5,
+        "untimed": 0,
+        "win": 7
+      },
+      "gain": 0.001667045540653179,
+      "interval": [
+        0.0004394194522960617,
+        0.003158594764910525
+      ],
+      "raw": 0.00022732439190725168
+    },
+    "frozen-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 5,
+          "difference": 0.0006819731757217546,
+          "interval": [
+            -0.0020462983396396482,
+            0.00327631112876985
+          ],
+          "worse": 3
+        },
+        "early-full": {
+          "better": 3,
+          "difference": -0.0023490187163749347,
+          "interval": [
+            -0.0058838211912192444,
+            0.0008841505983118644
+          ],
+          "worse": 13
+        },
+        "frozen-full": {
+          "better": 3,
+          "difference": -0.002045919527165264,
+          "interval": [
+            -0.004887385312304872,
+            0.0010472520166838197
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 3,
+          "difference": -0.0018943699325604307,
+          "interval": [
+            -0.0046629785724692065,
+            0.0010276920397709912
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 129,
+        "lost": 8,
+        "untimed": 0,
+        "win": 14
+      },
+      "gain": 0.005228461013866788,
+      "interval": [
+        0.00192070911213731,
+        0.009159549303511276
+      ],
+      "raw": 0.0039402894597256955
+    },
+    "frozen-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 9,
+          "difference": 0.0027278927028870185,
+          "interval": [
+            0.0003809090349959131,
+            0.005588656401791062
+          ],
+          "worse": 2
+        },
+        "early-full": {
+          "better": 3,
+          "difference": -0.00030309918920967075,
+          "interval": [
+            -0.0032277337222233874,
+            0.003393465900153685
+          ],
+          "worse": 10
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "worse": 0
+        },
+        "wide-full": {
+          "better": 3,
+          "difference": 0.0001515495946048332,
+          "interval": [
+            -0.0005761815590751136,
+            0.000763951229589819
+          ],
+          "worse": 1
+        }
+      },
+      "counts": {
+        "different": 229,
+        "lost": 26,
+        "untimed": 0,
+        "win": 22
+      },
+      "gain": 0.007274380541032052,
+      "interval": [
+        0.0025706658438657062,
+        0.012639167079179364
+      ],
+      "raw": 0.000833522770326589
+    },
+    "frozen-random": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 4,
+          "difference": 7.57747973024166e-05,
+          "interval": [
+            -0.0023528973355756793,
+            0.002339441549157593
+          ],
+          "worse": 4
+        },
+        "early-full": {
+          "better": 3,
+          "difference": -0.0029552170947942727,
+          "interval": [
+            -0.006588647154194176,
+            0.00040813619509432066
+          ],
+          "worse": 13
+        },
+        "frozen-full": {
+          "better": 2,
+          "difference": -0.002652117905584602,
+          "interval": [
+            -0.006031872614183866,
+            0.0006244329089872391
+          ],
+          "worse": 10
+        },
+        "wide-full": {
+          "better": 2,
+          "difference": -0.0025005683109797687,
+          "interval": [
+            -0.005827945448395905,
+            0.0006812239556698936
+          ],
+          "worse": 9
+        }
+      },
+      "counts": {
+        "different": 99,
+        "lost": 2,
+        "untimed": 0,
+        "win": 12
+      },
+      "gain": 0.00462226263544745,
+      "interval": [
+        0.0013965118139517923,
+        0.008405290960354618
+      ],
+      "raw": 0.004319163446237782
+    },
+    "imitate-101-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 13,
+          "difference": 0.0030309918920966893,
+          "interval": [
+            0.0014783848618866624,
+            0.004753157886361159
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 5,
+          "difference": 0.0,
+          "interval": [
+            -0.001126299095833859,
+            0.001014208137312898
+          ],
+          "worse": 4
+        },
+        "frozen-full": {
+          "better": 9,
+          "difference": 0.00030309918920967075,
+          "interval": [
+            -0.002787808131228883,
+            0.0027812448818538404
+          ],
+          "worse": 2
+        },
+        "wide-full": {
+          "better": 10,
+          "difference": 0.00045464878381450396,
+          "interval": [
+            -0.0022198504280746133,
+            0.0026314614597195713
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 404,
+        "lost": 23,
+        "untimed": 0,
+        "win": 33
+      },
+      "gain": 0.007577479730241723,
+      "interval": [
+        0.004032251713703326,
+        0.011396964595836466
+      ],
+      "raw": 0.0013639463514435097
+    },
+    "imitate-404-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 12,
+          "difference": 0.0030309918920966893,
+          "interval": [
+            0.0013828971322674113,
+            0.004843296709937987
+          ],
+          "worse": 2
+        },
+        "early-full": {
+          "better": 6,
+          "difference": 0.0,
+          "interval": [
+            -0.0012322892403860656,
+            0.0010960375762668207
+          ],
+          "worse": 5
+        },
+        "frozen-full": {
+          "better": 7,
+          "difference": 0.00030309918920967075,
+          "interval": [
+            -0.002871781638624348,
+            0.0029369086678182415
+          ],
+          "worse": 2
+        },
+        "wide-full": {
+          "better": 8,
+          "difference": 0.00045464878381450396,
+          "interval": [
+            -0.002297412248620766,
+            0.002811588180747842
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 404,
+        "lost": 24,
+        "untimed": 0,
+        "win": 32
+      },
+      "gain": 0.007577479730241723,
+      "interval": [
+        0.003955025625871235,
+        0.011455890226125788
+      ],
+      "raw": 0.0012881715541410925
+    },
+    "imitate-607-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 13,
+          "difference": 0.0030309918920966893,
+          "interval": [
+            0.0014783848618866624,
+            0.004753157886361159
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 5,
+          "difference": 0.0,
+          "interval": [
+            -0.001126299095833859,
+            0.001014208137312898
+          ],
+          "worse": 4
+        },
+        "frozen-full": {
+          "better": 9,
+          "difference": 0.00030309918920967075,
+          "interval": [
+            -0.002787808131228883,
+            0.0027812448818538404
+          ],
+          "worse": 2
+        },
+        "wide-full": {
+          "better": 10,
+          "difference": 0.00045464878381450396,
+          "interval": [
+            -0.0022198504280746133,
+            0.0026314614597195713
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 402,
+        "lost": 22,
+        "untimed": 0,
+        "win": 33
+      },
+      "gain": 0.007577479730241723,
+      "interval": [
+        0.004032251713703326,
+        0.011396964595836466
+      ],
+      "raw": 0.001515495946048344
+    },
+    "int8-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.00022732439190725155,
+          "interval": [
+            -0.0005968617877834763,
+            0.0
+          ],
+          "worse": 2
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.003258316284003941,
+          "interval": [
+            -0.005420500455926383,
+            -0.0012635855493792817
+          ],
+          "worse": 14
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.00295521709479427,
+          "interval": [
+            -0.005881538557598879,
+            -0.0005918610664922442
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 1,
+          "difference": -0.002803667500189437,
+          "interval": [
+            -0.0054979810970357795,
+            -0.0006125083505133026
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 254,
+        "lost": 16,
+        "untimed": 0,
+        "win": 16
+      },
+      "gain": 0.004319163446237782,
+      "interval": [
+        0.001235747539445891,
+        0.007822870903231693
+      ],
+      "raw": -0.0007577479730241728
+    },
+    "int8-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 12,
+          "difference": 0.0025763431082821853,
+          "interval": [
+            0.0006260057168647535,
+            0.00492904362488833
+          ],
+          "worse": 2
+        },
+        "early-full": {
+          "better": 3,
+          "difference": -0.00045464878381450396,
+          "interval": [
+            -0.0018154594448542222,
+            0.0006494065618829104
+          ],
+          "worse": 3
+        },
+        "frozen-full": {
+          "better": 8,
+          "difference": -0.0001515495946048332,
+          "interval": [
+            -0.003699540018176224,
+            0.0028836833038438097
+          ],
+          "worse": 4
+        },
+        "wide-full": {
+          "better": 8,
+          "difference": 0.0,
+          "interval": [
+            -0.0031072893009193997,
+            0.0026984680087224176
+          ],
+          "worse": 3
+        }
+      },
+      "counts": {
+        "different": 405,
+        "lost": 21,
+        "untimed": 0,
+        "win": 31
+      },
+      "gain": 0.007122830946427219,
+      "interval": [
+        0.004131877399313154,
+        0.01017335882187715
+      ],
+      "raw": 0.001591270743350762
+    },
+    "int8-random": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.0017428203379555966,
+          "interval": [
+            -0.0036591305155386266,
+            -0.0003375513663887121
+          ],
+          "worse": 6
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.004773812230052286,
+          "interval": [
+            -0.0077879783834246775,
+            -0.0021408953601201003
+          ],
+          "worse": 15
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.004470713040842615,
+          "interval": [
+            -0.007779830805664028,
+            -0.0013896739463142942
+          ],
+          "worse": 11
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.004319163446237782,
+          "interval": [
+            -0.007409573870043789,
+            -0.0014620758224935053
+          ],
+          "worse": 10
+        }
+      },
+      "counts": {
+        "different": 158,
+        "lost": 10,
+        "untimed": 0,
+        "win": 11
+      },
+      "gain": 0.002803667500189437,
+      "interval": [
+        0.0008293787334871654,
+        0.005297579093179678
+      ],
+      "raw": -0.0003030991892096694
+    },
+    "mapped-101-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 11,
+          "difference": 0.0021974691217700997,
+          "interval": [
+            0.00038975087043234487,
+            0.004171727334465417
+          ],
+          "worse": 2
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.0008335227703265896,
+          "interval": [
+            -0.0019802168788307386,
+            8.386520627247382e-05
+          ],
+          "worse": 4
+        },
+        "frozen-full": {
+          "better": 6,
+          "difference": -0.0005304235811169188,
+          "interval": [
+            -0.004053233176122113,
+            0.002169712596592621
+          ],
+          "worse": 3
+        },
+        "wide-full": {
+          "better": 6,
+          "difference": -0.0003788739865120856,
+          "interval": [
+            -0.003428770650567959,
+            0.001995610861175535
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 409,
+        "lost": 25,
+        "untimed": 0,
+        "win": 27
+      },
+      "gain": 0.006743956959915133,
+      "interval": [
+        0.0037019806629594847,
+        0.009953255303993262
+      ],
+      "raw": 0.00015154959460483445
+    },
+    "mapped-404-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 13,
+          "difference": 0.002500568310979768,
+          "interval": [
+            0.0007599913966392364,
+            0.0044786952129463676
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.0005304235811169214,
+          "interval": [
+            -0.0013035051075289599,
+            8.804463904786374e-05
+          ],
+          "worse": 3
+        },
+        "frozen-full": {
+          "better": 9,
+          "difference": -0.00022732439190725068,
+          "interval": [
+            -0.0037801963816720004,
+            0.002514705811016048
+          ],
+          "worse": 3
+        },
+        "wide-full": {
+          "better": 9,
+          "difference": -7.577479730241747e-05,
+          "interval": [
+            -0.003161032266876377,
+            0.0023507649525623354
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 410,
+        "lost": 25,
+        "untimed": 0,
+        "win": 28
+      },
+      "gain": 0.007047056149124801,
+      "interval": [
+        0.004096007068302367,
+        0.0102264537901682
+      ],
+      "raw": 0.0003030991892096689
+    },
+    "mapped-607-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 14,
+          "difference": 0.002955217094794271,
+          "interval": [
+            0.001049063713912214,
+            0.005055273850761254
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -7.577479730241834e-05,
+          "interval": [
+            -0.0008977603604058469,
+            0.0008109967606799755
+          ],
+          "worse": 2
+        },
+        "frozen-full": {
+          "better": 9,
+          "difference": 0.0002273243919072524,
+          "interval": [
+            -0.0035088141954555964,
+            0.003397315342937477
+          ],
+          "worse": 3
+        },
+        "wide-full": {
+          "better": 9,
+          "difference": 0.0003788739865120856,
+          "interval": [
+            -0.002909235689854721,
+            0.003231844337198177
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 416,
+        "lost": 22,
+        "untimed": 0,
+        "win": 29
+      },
+      "gain": 0.0075017049329393045,
+      "interval": [
+        0.0043031625411463865,
+        0.01079442152418245
+      ],
+      "raw": 0.0018185951352580134
+    },
+    "mask-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 1,
+          "difference": -0.003106766689399106,
+          "interval": [
+            -0.006315054885019435,
+            -7.37263751880867e-05
+          ],
+          "worse": 8
+        },
+        "early-full": {
+          "better": 0,
+          "difference": -0.006137758581495795,
+          "interval": [
+            -0.009000513801475962,
+            -0.0033449635222891766
+          ],
+          "worse": 16
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.0058346593922861244,
+          "interval": [
+            -0.010782483400932723,
+            -0.002020155299526253
+          ],
+          "worse": 13
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.005683109797681291,
+          "interval": [
+            -0.010242505269860322,
+            -0.002053616174207889
+          ],
+          "worse": 12
+        }
+      },
+      "counts": {
+        "different": 58,
+        "lost": 5,
+        "untimed": 0,
+        "win": 4
+      },
+      "gain": 0.0014397211487459274,
+      "interval": [
+        0.0,
+        0.0032928290614327145
+      ],
+      "raw": 0.0006819731757217551
+    },
+    "mask-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 2,
+          "difference": -0.0014397211487459272,
+          "interval": [
+            -0.004736544514776273,
+            0.0018743143735582479
+          ],
+          "worse": 6
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.004470713040842617,
+          "interval": [
+            -0.007109797120404646,
+            -0.0018218433632126055
+          ],
+          "worse": 14
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.004167613851632945,
+          "interval": [
+            -0.009202291786665295,
+            -0.0005957231637702992
+          ],
+          "worse": 8
+        },
+        "wide-full": {
+          "better": 2,
+          "difference": -0.004016064257028112,
+          "interval": [
+            -0.008680637490875682,
+            -0.0006344499591826194
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 97,
+        "lost": 8,
+        "untimed": 0,
+        "win": 13
+      },
+      "gain": 0.0031067666893991063,
+      "interval": [
+        0.000865365963056906,
+        0.005958996985780039
+      ],
+      "raw": 0.0013639463514435101
+    },
+    "mask-random": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.004319163446237782,
+          "interval": [
+            -0.007852480828591852,
+            -0.0011853734688832879
+          ],
+          "worse": 9
+        },
+        "early-full": {
+          "better": 0,
+          "difference": -0.007350155338334471,
+          "interval": [
+            -0.01111621382378555,
+            -0.003981948500132732
+          ],
+          "worse": 17
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.0070470561491248005,
+          "interval": [
+            -0.012462581700138527,
+            -0.0023282760052717186
+          ],
+          "worse": 13
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.006895506554519967,
+          "interval": [
+            -0.011946086073873183,
+            -0.002370816987033726
+          ],
+          "worse": 12
+        }
+      },
+      "counts": {
+        "different": 45,
+        "lost": 3,
+        "untimed": 0,
+        "win": 1
+      },
+      "gain": 0.00022732439190725168,
+      "interval": [
+        0.0,
+        0.0007627308522893053
+      ],
+      "raw": -0.00037887398651208616
+    },
+    "nominal-101-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 11,
+          "difference": 0.0024247935136773513,
+          "interval": [
+            0.0004641481594444098,
+            0.004925292655011781
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.000606198378419338,
+          "interval": [
+            -0.0016482855360986197,
+            0.0006088045096354773
+          ],
+          "worse": 7
+        },
+        "frozen-full": {
+          "better": 6,
+          "difference": -0.0003030991892096673,
+          "interval": [
+            -0.0037609907732955097,
+            0.00235680361828513
+          ],
+          "worse": 4
+        },
+        "wide-full": {
+          "better": 5,
+          "difference": -0.00015154959460483407,
+          "interval": [
+            -0.003137808151298359,
+            0.00214678866554855
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 415,
+        "lost": 28,
+        "untimed": 0,
+        "win": 25
+      },
+      "gain": 0.006971281351822385,
+      "interval": [
+        0.00361214552599708,
+        0.010685758829188815
+      ],
+      "raw": -0.00015154959460483445
+    },
+    "nominal-404-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 11,
+          "difference": 0.002500568310979768,
+          "interval": [
+            0.0005138074278340512,
+            0.004988377476000754
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 1,
+          "difference": -0.0005304235811169214,
+          "interval": [
+            -0.0015298240431566384,
+            0.0006422446640713169
+          ],
+          "worse": 6
+        },
+        "frozen-full": {
+          "better": 6,
+          "difference": -0.00022732439190725068,
+          "interval": [
+            -0.0036944825719175895,
+            0.002466520280725794
+          ],
+          "worse": 4
+        },
+        "wide-full": {
+          "better": 5,
+          "difference": -7.577479730241747e-05,
+          "interval": [
+            -0.0030910702939599987,
+            0.0022859217907676014
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 416,
+        "lost": 27,
+        "untimed": 0,
+        "win": 25
+      },
+      "gain": 0.007047056149124801,
+      "interval": [
+        0.00366865295958911,
+        0.010753672788445518
+      ],
+      "raw": 0.00022732439190725168
+    },
+    "nominal-607-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 13,
+          "difference": 0.002803667500189437,
+          "interval": [
+            0.0007979431781491662,
+            0.005268444044456547
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.0002273243919072524,
+          "interval": [
+            -0.0012282986011912164,
+            0.000908838277580101
+          ],
+          "worse": 4
+        },
+        "frozen-full": {
+          "better": 7,
+          "difference": 7.577479730241834e-05,
+          "interval": [
+            -0.0034617801537754267,
+            0.00280673616680032
+          ],
+          "worse": 3
+        },
+        "wide-full": {
+          "better": 7,
+          "difference": 0.00022732439190725155,
+          "interval": [
+            -0.002847545962072909,
+            0.002612106802638748
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 418,
+        "lost": 28,
+        "untimed": 0,
+        "win": 28
+      },
+      "gain": 0.00735015533833447,
+      "interval": [
+        0.004052591940710477,
+        0.010984937519099566
+      ],
+      "raw": 0.00037887398651208616
+    },
+    "random-101-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 2,
+          "difference": 7.57747973024166e-05,
+          "interval": [
+            -0.00034928625595196007,
+            0.00056501265105509
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.0029552170947942727,
+          "interval": [
+            -0.00482349041184464,
+            -0.0012492143620229555
+          ],
+          "worse": 13
+        },
+        "frozen-full": {
+          "better": 3,
+          "difference": -0.002652117905584602,
+          "interval": [
+            -0.005778364657532373,
+            -7.962263127178e-05
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 3,
+          "difference": -0.0025005683109797687,
+          "interval": [
+            -0.005331353135313528,
+            -9.437906073351765e-05
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 298,
+        "lost": 20,
+        "untimed": 0,
+        "win": 18
+      },
+      "gain": 0.00462226263544745,
+      "interval": [
+        0.0016358095148241865,
+        0.00792482524927813
+      ],
+      "raw": -0.0009092975676290073
+    },
+    "random-101-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 12,
+          "difference": 0.0030309918920966893,
+          "interval": [
+            0.000953283168126128,
+            0.005213172770623296
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 3,
+          "difference": 0.0,
+          "interval": [
+            -0.0009119719389122269,
+            0.0008187982639229624
+          ],
+          "worse": 4
+        },
+        "frozen-full": {
+          "better": 9,
+          "difference": 0.00030309918920967075,
+          "interval": [
+            -0.003463050515147515,
+            0.003102234750385452
+          ],
+          "worse": 4
+        },
+        "wide-full": {
+          "better": 8,
+          "difference": 0.00045464878381450396,
+          "interval": [
+            -0.002822118617288858,
+            0.002919996347972381
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 430,
+        "lost": 29,
+        "untimed": 0,
+        "win": 30
+      },
+      "gain": 0.007577479730241723,
+      "interval": [
+        0.0040979750741723915,
+        0.011606711742307377
+      ],
+      "raw": -0.00037887398651208616
+    },
+    "random-404-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 2,
+          "difference": 7.57747973024166e-05,
+          "interval": [
+            -0.00034928625595196007,
+            0.00056501265105509
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.0029552170947942727,
+          "interval": [
+            -0.00482349041184464,
+            -0.0012492143620229555
+          ],
+          "worse": 13
+        },
+        "frozen-full": {
+          "better": 3,
+          "difference": -0.002652117905584602,
+          "interval": [
+            -0.005778364657532373,
+            -7.962263127178e-05
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 3,
+          "difference": -0.0025005683109797687,
+          "interval": [
+            -0.005331353135313528,
+            -9.437906073351765e-05
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 295,
+        "lost": 21,
+        "untimed": 0,
+        "win": 18
+      },
+      "gain": 0.00462226263544745,
+      "interval": [
+        0.0016358095148241865,
+        0.00792482524927813
+      ],
+      "raw": -0.0009850723649314245
+    },
+    "random-404-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 12,
+          "difference": 0.0032583162840039417,
+          "interval": [
+            0.0011538642303085937,
+            0.005473572997007351
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 4,
+          "difference": 0.0002273243919072524,
+          "interval": [
+            -0.0006192868891023905,
+            0.000981605380193158
+          ],
+          "worse": 3
+        },
+        "frozen-full": {
+          "better": 9,
+          "difference": 0.0005304235811169232,
+          "interval": [
+            -0.0032917201120536087,
+            0.003434798713798165
+          ],
+          "worse": 4
+        },
+        "wide-full": {
+          "better": 8,
+          "difference": 0.0006819731757217564,
+          "interval": [
+            -0.0026405387746217006,
+            0.003231427914072501
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 431,
+        "lost": 26,
+        "untimed": 0,
+        "win": 32
+      },
+      "gain": 0.007804804122148975,
+      "interval": [
+        0.004250970581082601,
+        0.01180946419210233
+      ],
+      "raw": 0.0009850723649314239
+    },
+    "random-607-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 2,
+          "difference": 7.57747973024166e-05,
+          "interval": [
+            -0.00034928625595196007,
+            0.00056501265105509
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.0029552170947942727,
+          "interval": [
+            -0.00482349041184464,
+            -0.0012492143620229555
+          ],
+          "worse": 13
+        },
+        "frozen-full": {
+          "better": 3,
+          "difference": -0.002652117905584602,
+          "interval": [
+            -0.005778364657532373,
+            -7.962263127178e-05
+          ],
+          "worse": 9
+        },
+        "wide-full": {
+          "better": 3,
+          "difference": -0.0025005683109797687,
+          "interval": [
+            -0.005331353135313528,
+            -9.437906073351765e-05
+          ],
+          "worse": 8
+        }
+      },
+      "counts": {
+        "different": 300,
+        "lost": 21,
+        "untimed": 0,
+        "win": 18
+      },
+      "gain": 0.00462226263544745,
+      "interval": [
+        0.0016358095148241865,
+        0.00792482524927813
+      ],
+      "raw": -0.0009850723649314245
+    },
+    "random-607-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 13,
+          "difference": 0.0033340910813063574,
+          "interval": [
+            0.0012066731336882461,
+            0.005584959005429686
+          ],
+          "worse": 1
+        },
+        "early-full": {
+          "better": 4,
+          "difference": 0.00030309918920966815,
+          "interval": [
+            -0.00038562115350512316,
+            0.001015615267455395
+          ],
+          "worse": 3
+        },
+        "frozen-full": {
+          "better": 10,
+          "difference": 0.0006061983784193389,
+          "interval": [
+            -0.0031756683370456422,
+            0.003521472588738374
+          ],
+          "worse": 4
+        },
+        "wide-full": {
+          "better": 9,
+          "difference": 0.0007577479730241721,
+          "interval": [
+            -0.002589546036055133,
+            0.0033363298629907746
+          ],
+          "worse": 2
+        }
+      },
+      "counts": {
+        "different": 432,
+        "lost": 30,
+        "untimed": 0,
+        "win": 32
+      },
+      "gain": 0.007880578919451391,
+      "interval": [
+        0.00438558920357586,
+        0.011914038993262538
+      ],
+      "raw": -7.577479730241723e-05
+    },
+    "sat-both": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.004319163446237782,
+          "interval": [
+            -0.007852480828591852,
+            -0.0011853734688832879
+          ],
+          "worse": 9
+        },
+        "early-full": {
+          "better": 0,
+          "difference": -0.007350155338334471,
+          "interval": [
+            -0.01111621382378555,
+            -0.003981948500132732
+          ],
+          "worse": 17
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.0070470561491248005,
+          "interval": [
+            -0.012462581700138527,
+            -0.0023282760052717186
+          ],
+          "worse": 13
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.006895506554519967,
+          "interval": [
+            -0.011946086073873183,
+            -0.002370816987033726
+          ],
+          "worse": 12
+        }
+      },
+      "counts": {
+        "different": 9,
+        "lost": 0,
+        "untimed": 0,
+        "win": 1
+      },
+      "gain": 0.00022732439190725168,
+      "interval": [
+        0.0,
+        0.0007627308522893053
+      ],
+      "raw": 0.00022732439190725168
+    },
+    "sat-cold": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.004167613851632947,
+          "interval": [
+            -0.0076980940110889925,
+            -0.0010519970278164018
+          ],
+          "worse": 9
+        },
+        "early-full": {
+          "better": 0,
+          "difference": -0.007198605743729636,
+          "interval": [
+            -0.010977741589699053,
+            -0.003889061515350176
+          ],
+          "worse": 17
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.006895506554519966,
+          "interval": [
+            -0.012335467686246923,
+            -0.0021312558080361934
+          ],
+          "worse": 12
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.006743956959915132,
+          "interval": [
+            -0.011808720844834671,
+            -0.0021677268709517014
+          ],
+          "worse": 11
+        }
+      },
+      "counts": {
+        "different": 9,
+        "lost": 0,
+        "untimed": 0,
+        "win": 2
+      },
+      "gain": 0.00037887398651208616,
+      "interval": [
+        0.0,
+        0.0009690086907696087
+      ],
+      "raw": 0.00037887398651208616
+    },
+    "sat-heuristic": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.004319163446237782,
+          "interval": [
+            -0.007852480828591852,
+            -0.0011853734688832879
+          ],
+          "worse": 9
+        },
+        "early-full": {
+          "better": 0,
+          "difference": -0.007350155338334471,
+          "interval": [
+            -0.01111621382378555,
+            -0.003981948500132732
+          ],
+          "worse": 17
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.0070470561491248005,
+          "interval": [
+            -0.012462581700138527,
+            -0.0023282760052717186
+          ],
+          "worse": 13
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.006895506554519967,
+          "interval": [
+            -0.011946086073873183,
+            -0.002370816987033726
+          ],
+          "worse": 12
+        }
+      },
+      "counts": {
+        "different": 10,
+        "lost": 0,
+        "untimed": 0,
+        "win": 1
+      },
+      "gain": 0.00022732439190725168,
+      "interval": [
+        0.0,
+        0.0007627308522893053
+      ],
+      "raw": 0.00022732439190725168
+    },
+    "sat-phase": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.004167613851632947,
+          "interval": [
+            -0.0076980940110889925,
+            -0.0010519970278164018
+          ],
+          "worse": 9
+        },
+        "early-full": {
+          "better": 0,
+          "difference": -0.007198605743729636,
+          "interval": [
+            -0.010977741589699053,
+            -0.003889061515350176
+          ],
+          "worse": 17
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.006895506554519966,
+          "interval": [
+            -0.012335467686246923,
+            -0.0021312558080361934
+          ],
+          "worse": 12
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.006743956959915132,
+          "interval": [
+            -0.011808720844834671,
+            -0.0021677268709517014
+          ],
+          "worse": 11
+        }
+      },
+      "counts": {
+        "different": 8,
+        "lost": 0,
+        "untimed": 0,
+        "win": 2
+      },
+      "gain": 0.00037887398651208616,
+      "interval": [
+        0.0,
+        0.0009690086907696087
+      ],
+      "raw": 0.00037887398651208616
+    },
+    "sat-witness": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 0,
+          "difference": -0.004319163446237782,
+          "interval": [
+            -0.007852480828591852,
+            -0.0011853734688832879
+          ],
+          "worse": 9
+        },
+        "early-full": {
+          "better": 0,
+          "difference": -0.007350155338334471,
+          "interval": [
+            -0.01111621382378555,
+            -0.003981948500132732
+          ],
+          "worse": 17
+        },
+        "frozen-full": {
+          "better": 0,
+          "difference": -0.0070470561491248005,
+          "interval": [
+            -0.012462581700138527,
+            -0.0023282760052717186
+          ],
+          "worse": 13
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": -0.006895506554519967,
+          "interval": [
+            -0.011946086073873183,
+            -0.002370816987033726
+          ],
+          "worse": 12
+        }
+      },
+      "counts": {
+        "different": 10,
+        "lost": 0,
+        "untimed": 0,
+        "win": 1
+      },
+      "gain": 0.00022732439190725168,
+      "interval": [
+        0.0,
+        0.0007627308522893053
+      ],
+      "raw": 0.00022732439190725168
+    },
+    "wide-counterexample": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 7,
+          "difference": 0.0024247935136773513,
+          "interval": [
+            0.0008895286329598813,
+            0.004120290803703974
+          ],
+          "worse": 0
+        },
+        "early-full": {
+          "better": 3,
+          "difference": -0.000606198378419338,
+          "interval": [
+            -0.0028018847676737476,
+            0.0020198159574775507
+          ],
+          "worse": 11
+        },
+        "frozen-full": {
+          "better": 5,
+          "difference": -0.0003030991892096673,
+          "interval": [
+            -0.0021203060541367196,
+            0.0015416078441553298
+          ],
+          "worse": 7
+        },
+        "wide-full": {
+          "better": 5,
+          "difference": -0.00015154959460483407,
+          "interval": [
+            -0.001849577558241196,
+            0.001530858302469874
+          ],
+          "worse": 6
+        }
+      },
+      "counts": {
+        "different": 181,
+        "lost": 14,
+        "untimed": 0,
+        "win": 20
+      },
+      "gain": 0.006971281351822385,
+      "interval": [
+        0.002617558772990981,
+        0.011760465151052332
+      ],
+      "raw": 0.0036371902705160265
+    },
+    "wide-full": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 8,
+          "difference": 0.0025763431082821853,
+          "interval": [
+            0.00040447966646365343,
+            0.005198573028289162
+          ],
+          "worse": 2
+        },
+        "early-full": {
+          "better": 2,
+          "difference": -0.00045464878381450396,
+          "interval": [
+            -0.0030621542509888687,
+            0.0028013843367541715
+          ],
+          "worse": 10
+        },
+        "frozen-full": {
+          "better": 1,
+          "difference": -0.0001515495946048332,
+          "interval": [
+            -0.0007639512295898191,
+            0.0005761815590751132
+          ],
+          "worse": 3
+        },
+        "wide-full": {
+          "better": 0,
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "worse": 0
+        }
+      },
+      "counts": {
+        "different": 253,
+        "lost": 27,
+        "untimed": 0,
+        "win": 20
+      },
+      "gain": 0.007122830946427219,
+      "interval": [
+        0.0026443562128012662,
+        0.012113757220053077
+      ],
+      "raw": 0.0006819731757217545
+    },
+    "wide-random": {
+      "contrasts": {
+        "early-counterexample": {
+          "better": 3,
+          "difference": -0.00022732439190725155,
+          "interval": [
+            -0.0019896061535366796,
+            0.0014529894575859208
+          ],
+          "worse": 4
+        },
+        "early-full": {
+          "better": 3,
+          "difference": -0.003258316284003941,
+          "interval": [
+            -0.006438249392657421,
+            -8.583262541387542e-05
+          ],
+          "worse": 13
+        },
+        "frozen-full": {
+          "better": 2,
+          "difference": -0.00295521709479427,
+          "interval": [
+            -0.005960679334003678,
+            -0.00016209123005768149
+          ],
+          "worse": 10
+        },
+        "wide-full": {
+          "better": 2,
+          "difference": -0.002803667500189437,
+          "interval": [
+            -0.00570860896594911,
+            -0.0001242028096020161
+          ],
+          "worse": 9
+        }
+      },
+      "counts": {
+        "different": 129,
+        "lost": 5,
+        "untimed": 0,
+        "win": 11
+      },
+      "gain": 0.004319163446237782,
+      "interval": [
+        0.001217082663064071,
+        0.008053854750595939
+      ],
+      "raw": 0.003409865878608775
+    }
+  },
+  "source_area": 3510.4019999999996,
+  "times": [
+    103.32136299999999,
+    662.4646038460196
+  ],
+  "unique": 3242,
+  "units": {
+    "gain": "fraction of total reference area",
+    "interval": "percentile, parent-seed bootstrap"
+  }
+}

@@ -1,0 +1,32 @@
+set-441 379 119 0.0495391 20.1668
+shuffle 379 123 0.0508419 18.2077
+permute 380 119 0.0494414 19.2927
+remove 410 133 0.0537081 15.3961
+mask 375 120 0.0504837 20.6309
+int8 364 106 0.0442302 21.2788
+embedding-441 375 109 0.044621 19.9245
+off-441 389 125 0.0509722 19.5074
+set-724 379 120 0.049474 20.3589
+embedding-724 382 118 0.0479432 19.056
+off-724 366 121 0.0502231 20.4055
+set-817 383 123 0.0506791 18.9781
+embedding-817 379 119 0.0464775 19.3784
+off-817 369 125 0.0518842 20.7081
+tasks 512 circuits 1783 cpu 45.351 {'code': 'c163ba48d031a2b63162d07d48626460634ffb913d936d16514c4f8ebf62ea6c', 'identity': '61eb5925f6cab519e42e571985b04add78520ca0c5de4611a85ecd05e7e8b5c5', 'batch': 96, 'timed': True}
+0 96 cpu 46.839 wall 426.052
+960 96 cpu 61.667 wall 513.246
+set-441 {'cost': 3447.36, 'request': 3440.178, 'keep': 3421.292, 'win': 32, 'loss': 32, 'untimed': 0, 'miss': 0, 'gain': 0.0075617, 'raw': 0.0020833}
+shuffle {'cost': 3447.36, 'request': 3442.572, 'keep': 3421.824, 'win': 34, 'loss': 37, 'untimed': 0, 'miss': 0, 'gain': 0.0074074, 'raw': 0.0013889}
+permute {'cost': 3447.36, 'request': 3439.114, 'keep': 3421.026, 'win': 33, 'loss': 32, 'untimed': 0, 'miss': 0, 'gain': 0.0076389, 'raw': 0.002392}
+remove {'cost': 3447.36, 'request': 3434.326, 'keep': 3416.238, 'win': 38, 'loss': 33, 'untimed': 0, 'miss': 0, 'gain': 0.0090278, 'raw': 0.0037809}
+mask {'cost': 3447.36, 'request': 3437.784, 'keep': 3419.696, 'win': 34, 'loss': 31, 'untimed': 0, 'miss': 0, 'gain': 0.0080247, 'raw': 0.0027778}
+int8 {'cost': 3447.36, 'request': 3439.38, 'keep': 3423.686, 'win': 31, 'loss': 26, 'untimed': 0, 'miss': 0, 'gain': 0.0068673, 'raw': 0.0023148}
+embedding-441 {'cost': 3447.36, 'request': 3434.858, 'keep': 3416.504, 'win': 37, 'loss': 30, 'untimed': 0, 'miss': 0, 'gain': 0.0089506, 'raw': 0.0036265}
+off-441 {'cost': 3447.36, 'request': 3434.592, 'keep': 3416.504, 'win': 36, 'loss': 32, 'untimed': 0, 'miss': 0, 'gain': 0.0089506, 'raw': 0.0037037}
+set-724 {'cost': 3447.36, 'request': 3434.858, 'keep': 3417.302, 'win': 35, 'loss': 30, 'untimed': 0, 'miss': 0, 'gain': 0.0087191, 'raw': 0.0036265}
+embedding-724 {'cost': 3447.36, 'request': 3440.71, 'keep': 3418.1, 'win': 39, 'loss': 31, 'untimed': 0, 'miss': 0, 'gain': 0.0084877, 'raw': 0.001929}
+off-724 {'cost': 3447.36, 'request': 3438.848, 'keep': 3420.228, 'win': 33, 'loss': 30, 'untimed': 0, 'miss': 0, 'gain': 0.0078704, 'raw': 0.0024691}
+set-817 {'cost': 3447.36, 'request': 3439.38, 'keep': 3418.366, 'win': 35, 'loss': 37, 'untimed': 0, 'miss': 0, 'gain': 0.0084105, 'raw': 0.0023148}
+embedding-817 {'cost': 3447.36, 'request': 3432.73, 'keep': 3415.174, 'win': 37, 'loss': 30, 'untimed': 0, 'miss': 0, 'gain': 0.0093364, 'raw': 0.0042438}
+off-817 {'cost': 3447.36, 'request': 3443.636, 'keep': 3421.026, 'win': 31, 'loss': 36, 'untimed': 0, 'miss': 0, 'gain': 0.0076389, 'raw': 0.0010802}
+COMPLETE

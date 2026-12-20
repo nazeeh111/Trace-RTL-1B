@@ -25,6 +25,26 @@ class Typed:
         return sum(costs),None,costs
     def batch(self,graphs):return [self(g) for g in graphs]
 
+class Together:
+    """Price each gate from its own cone and competing implementations."""
+    def __init__(self,primary,relative,mix):
+        if not 0<=mix<=1:raise ValueError('price blend')
+        self.primary,self.relative,self.mix=primary,relative,mix
+        self.compare_all=True
+    def batch(self,graphs):
+        import numpy as np
+        local=self.primary.batch(graphs)
+        relative=self.relative.batch(graphs)
+        rows=[]
+        for (a,d,v),(b,t,w) in zip(local,relative,strict=True):
+            u=self.mix
+            if min(a,b)<=0:raise ArithmeticError('empty price')
+            total=math.exp((1.-u)*math.log(a)+u*math.log(b))
+            charges=(1.-u)*np.asarray(v,np.float64)/a+u*np.asarray(w,np.float64)/b
+            charges*=total/charges.sum()
+            rows.append((total,t if d is None else (1.-u)*d+u*t,charges))
+        return rows
+
 def risk(g,a,d):
     # A common structural backstop discourages extreme depth. Only measured
     # timing on the real implementation can make an output eligible.
@@ -36,8 +56,12 @@ def risk(g,a,d):
         value*=1.+.78*max(0.,float(d)-1.72)
     return value*(1.+max(0,level-38)*.003)
 
-def mosaic(pool,price,penalty):
+def mosaic(pool,price,penalty,new=None,relax=None):
     assignments=flow(pool,price,rounds=4,penalty=penalty)
+    demand_stats={}
+    if relax is not None:
+        from demand import optimize
+        assignments,demand_stats=optimize(pool,assignments,price,penalty,**relax)
     g,bad=realize(pool,assignments)
     if bad:raise ArithmeticError('invalid extraction')
     hist=Counter()
@@ -45,14 +69,15 @@ def mosaic(pool,price,penalty):
     for k,op in assignments.items():
         if len(pool.candidates[k])>1:count+=1
         hist.update(pool.candidates[k][op][3])
-    return g,dict(flexible=count,assigned=len(assignments),
+    return g,dict(flexible=count,assigned=len(assignments),demand=demand_stats,
+            created=sum((j,k) in new for j,k in assignments.items()) if new else 0,
             outside_largest=len(assignments)-max(hist.values(),default=0),
             overlap=dict(sorted(hist.items())),price=price,depth_penalty=penalty)
 
 def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
               specialized=None,sites=96,refresh=True,exclude=(),observer=None,
               intervention='reference',iterations=3,divisor=None,cover=1,learned_cost=None,
-              ordering=None,order_width=9):
+              ordering=None,order_width=9,encoding=None,cross=None,relax=None):
     if not 1<=cycles<=4 or rank<0:raise ValueError('assembly bounds')
     pool,items,obs=build(mod,guard,word,scorer,beam=beam,limit=limit)
     try:
@@ -80,6 +105,27 @@ def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
             for (name,h,note),(a,d,c) in zip(group,results,strict=True):
                 k=pool.insert(h,name,c) if add else len(h.out)
                 enter(name,h,a,d,k,note)
+        created=None
+        if cross is not None:
+            from crosscut import expand
+            pair,opts,origin=cross
+            ids={name:j for j,(name,h) in enumerate(items)}
+            if origin=='preferred':
+                chosen=min(lines,key=lambda e:(e['risk'],e['size'],e['name']))['name']
+                index=ids[chosen]
+            elif origin in ('program','compiler'):index=ids.get(origin,0)
+            else:raise ValueError('unknown cut source')
+            label,src=items[index]
+            cross_stats,created=expand(pool,src,pool.models[index],pair,**opts)
+            cross_stats['source']=label
+        if encoding is not None:
+            from encoding import design
+            source=items[0][1]
+            encoder,options=encoding
+            y,report=design(source,encoder,**options)
+            submit('encoded',y,dict(stage=0,statistics=report))
+            submit('encoded-abc',abc(y,1),dict(stage=0,statistics=report))
+            price_all(True)
         if ordering is not None:
             from reorder import bind as ordered
             for j in (0,5):
@@ -123,7 +169,7 @@ def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
             grid=[(.7,.14),(1.,.01),(.35,.28)] if turn%2==0 else [(.9,.15),(.56,.03),(.78,.44)]
             proposals=[]
             for i,(mix,depth) in enumerate(grid):
-                h,details=mosaic(pool,mix,depth)
+                h,details=mosaic(pool,mix,depth,created,relax)
                 label=f'compose-{turn}-{i}'
                 submit(label,h,dict(stage=turn+1,extraction=details))
                 proposals.append((label,h,details))
@@ -134,6 +180,14 @@ def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
                            dict(stage=turn+1,extraction=details))
             price_all(refresh)
         if not lines:raise ArithmeticError('empty search')
+        if getattr(scorer,'compare_all',False):
+            # Build one comparable context for the final decision. The
+            # earlier contexts priced gates when they entered the pool.
+            prices=scorer.batch([retained[r['sha']] for r in lines])
+            queries+=len(lines)
+            for r,(area,delay,_) in zip(lines,prices,strict=True):
+                r.update(risk=round(risk(retained[r['sha']],area,delay),7),predicted_area=round(float(area),6),
+                         predicted_delay=round(float(delay),6) if delay is not None else None)
         order=sorted([r for r in lines if r['sha'] not in exclude],key=lambda e:(e['risk'],e['size'],e['name']))
         if rank>=len(order):raise ValueError('no further distinct proposal')
         winner=order[rank]
@@ -141,6 +195,11 @@ def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
         trace=dict(approach='assemble',beam=beam,limit=limit,cycles=cycles,refresh=refresh,
                   seed_graphs=seeds,count=len(lines),queries=queries+len(obs),programs=lines,
                   selection=winner['name'],rank=rank,graph=winner['size'],merged=pool.report(),candidate=sha(output))
+        if encoding is not None:trace['encoding_stats']=report
+        if cross is not None:
+            cross_stats['used']=max((t.get('extraction',{}).get('created',0) for t in lines),default=0)
+            cross_stats['before_abc']=winner.get('extraction',{}).get('created',0)
+            trace['cross_stats']=cross_stats
         if observer:
             trace['moments']=observer.record(retained[winner['sha']])
             if trace['moments']['graph']!=winner['sha']:raise ArithmeticError('wrong conditioned graph')

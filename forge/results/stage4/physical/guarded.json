@@ -187,6 +187,38 @@
     "violations": 0,
     "wall": 7510.534
   },
+  "gd3-rv-none-candidate": {
+    "area": 970.9,
+    "cec": true,
+    "cpu": 311.552,
+    "density": 0.4,
+    "electrical_violations": 0,
+    "extraction": "1ae23edbb4fe42c4461ce240f1c2be365d15889d4878faa94f04ef5f49c6240c",
+    "input": "candidate",
+    "mapped": "75bf8b5d64e6653ccf122081e14cded81cd29de7b54edbae467ec258b8ebe18d",
+    "meets": true,
+    "placement_slack": [
+      0.335272,
+      0.699621
+    ],
+    "reload_buffers": true,
+    "repair": true,
+    "reported_area": 971,
+    "routed.def": "a1d93054e2da6217022891fd58e3a7ef518072a88bd82526cf58a871307f703f",
+    "routed.spef": "c55880f9b4604423452bc7839ae6a049afd3061646bbc5f62deb3895b2690e81",
+    "routed.v": "2213711a3f3a634c4dac451d0956b9098ce1575cb83eafb9f39054ec639fd689",
+    "side": 72,
+    "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+    "slack": 0.69352,
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "spec": "4f9b32ede206c2a0ea46dc26f243f22379eba45c15dfdb2f33bb822ed54a8e4a",
+    "targeted": "guarded",
+    "tie_pins": 0,
+    "top": "riscv_alu",
+    "verified": true,
+    "violations": 0,
+    "wall": 2767.998
+  },
   "gd3-rv-total17-candidate": {
     "area": 890.834,
     "cec": true,

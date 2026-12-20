@@ -1,0 +1,20 @@
+dev 015c4204f5a393344611c9b33df5b0df15f409ee911bdc31d08e0b0743edd647 {'actions': 2070, 'disjoint': 0, 'more': 32, 'multiple': 42, 'solved': 49, 'states': 126, 'tasks': 64, 'teacher_extra': 5, 'teacher_miss': 0, 'terminal': 2, 'three': 22, 'tokens': 442, 'two': 27, 'unknown_2': 56, 'unknown_3': 19, 'cpu': 0.6718305159999995, 'wall': 2.694288335973397} 220560
+fit 4b5ae5f813656d92c511355bb11d2a7f24cf4f410dc23ac8f7f93a66f89d1d5e {'actions': 7065, 'disjoint': 13, 'more': 80, 'multiple': 149, 'solved': 186, 'states': 512, 'tasks': 256, 'teacher_extra': 32, 'teacher_miss': 13, 'terminal': 11, 'three': 81, 'tokens': 1620, 'two': 105, 'unknown_2': 217, 'unknown_3': 98, 'cpu': 2.9258079080000003, 'wall': 20.524370728002395} 222864
+mixed 5e4460204d2f59a20621424300636169955acbf9a376fb4ca3fe09428197bc6d {'actions': 1560, 'disjoint': 1, 'more': 19, 'multiple': 35, 'solved': 44, 'states': 128, 'tasks': 64, 'teacher_extra': 1, 'teacher_miss': 1, 'terminal': 0, 'three': 26, 'tokens': 374, 'two': 18, 'unknown_2': 64, 'unknown_3': 20, 'cpu': 0.6431489489999995, 'wall': 3.6273418749915436} 222992
+loaded {'fit': Counter({'actions': 7065, 'tokens': 1620, 'states': 186}), 'dev': Counter({'actions': 2070, 'tokens': 442, 'states': 49}), 'mixed': Counter({'actions': 1560, 'tokens': 374, 'states': 44})} [0.45000321900000007, 2.4518594999681227]
+loaded {'fit': Counter({'actions': 7065, 'tokens': 1620, 'states': 186}), 'dev': Counter({'actions': 2070, 'tokens': 442, 'states': 49}), 'mixed': Counter({'actions': 1560, 'tokens': 374, 'states': 44})} [0.5738223710000003, 2.375547553994693]
+recovered exact 137 0 1
+137 exact 1 48 0.11624 [0, 1]
+137 exact 2 48 0.11623 [0, 2]
+transfer 137 exact {'selected': 43, 'base': 43, 'mask': 43, 'quant': 43}
+137 local 1 48 0.11624 [0, 0]
+137 local 2 48 0.11622 [0, 1]
+transfer 137 local {'selected': 43, 'base': 43, 'mask': 43, 'quant': 43}
+137 witness 1 48 0.11625 [0, 1]
+137 witness 2 48 0.11625 [0, 1]
+transfer 137 witness {'selected': 43, 'base': 43, 'mask': 43, 'quant': 43}
+loaded {'fit': Counter({'actions': 7065, 'tokens': 1620, 'states': 186}), 'dev': Counter({'actions': 2070, 'tokens': 442, 'states': 49}), 'mixed': Counter({'actions': 1560, 'tokens': 374, 'states': 44})} [0.5123458480000003, 2.56579480698565]
+137 exact 1 48 0.11624 [0, 1]
+137 exact 2 48 0.11623 [0, 2]
+transfer 137 exact {'selected': 43, 'base': 43, 'mask': 43, 'quant': 43}
+COMPLETE

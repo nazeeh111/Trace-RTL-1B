@@ -329,12 +329,14 @@ def optimize(source,top,output,*,weights,contract=None,scorer=None,backbone=None
         if decision['accepted']:
             tmp=d/'result.partial'
             tmp.write_bytes(candidate)
-            tmp.replace(out)
             rep.update(accepted=True,result=digest(candidate))
     except Exception as err:
         rep['reason']=type(err).__name__+' '+str(err)[:200]
     rep.update(cpu=round(cpu()-t,4),wall=round(time.monotonic()-tic,4))
+    # Keep the source at the result path until the final receipt exists.
+    # Readers must also check the result digest against the receipt.
     write(path,rep)
+    if rep['accepted']:tmp.replace(out)
     return out.read_bytes(),rep
 
 if __name__=='__main__':

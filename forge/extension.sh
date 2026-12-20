@@ -226,6 +226,7 @@ d="$p/ckpt/switch-final"
 "${c[@]}" "$p/ckpt/switch-final-direct" --stripe 8
 for f in policy.safetensors policy/experts-0000.safetensors policy/experts-0001.safetensors;do cmp "$d/$f" "$p/ckpt/switch-final-direct/$f";done
 path="$p/ckpt/switch-final/policy.safetensors"
+python3 -u forge/relation/audit_sparsity.py "$p/ckpt/switch-final/policy.safetensors" forge/weights/wide-scratch-327.safetensors "$p/ckpt/switch-final/report.json" "$p/auditpilot.json" --data "$p/train/switch-dry.sqlite"
 base=forge/weights/wide-scratch-327.safetensors
 arms=(--arm normal "$path" on --arm bypass "$path" off --arm shuffled "$path" shuffle --arm quant "$path" int8)
 python3 -u forge/relation/switch_eval.py dev "$p/train/switch-dry.sqlite" "$base" "$p/switchdrydev" "${arms[@]}"
@@ -250,6 +251,7 @@ cmd=(python3 -u forge/relation/switch_fit.py "$p/train/switch.sqlite" forge/weig
 "${cmd[@]}"
   ;;
   sparse-test)
+python3 -u forge/relation/audit_sparsity.py "$p/ckpt/switch1b/policy.safetensors" forge/weights/wide-scratch-327.safetensors "$p/ckpt/switch1b/report.json" "$p/audit1b.json" --data "$p/train/switch.sqlite"
 base=forge/weights/wide-scratch-327.safetensors
 index="$p/ckpt/switch1b/policy.safetensors"
 arms=(--arm s1b "$index" on --arm s1b-off "$index" off --arm s1b-shuffle "$index" shuffle --arm s32 "$p/ckpt/switch32/policy.safetensors" on --arm s1 "$p/ckpt/switch1/policy.safetensors" on)
@@ -294,8 +296,54 @@ python3 -u forge/order/map_comparison.py factor "$p/train/factors.sqlite" "$p/ma
   isolated)
 python3 -u forge/relation/isolated.py "$p/train/relation.sqlite" "$p/train/charge.sqlite" "$p/isolated-panel" "$p/panelctl" "$p/panelscale" "$p/panelcost" "$p/panelteach" "$p/advice" --compare early-full frozen-full wide-full early-counterexample
   ;;
+  coverage-repeats)
+python3 -u forge/relation/continuation.py "$p/train/relation1200.sqlite" "$p/train/bank1200.sqlite" forge/weights/operand-early.safetensors "$p/ckpt/comp1190" --seed 453 --modes coverage marginal
+d="$p/ckpt/comp1190"
+python3 -u forge/relation/profiled.py "$p/train/relation1200.sqlite" forge/weights/paired-f17.safetensors "$p/cov453" --start 600 --stop 1190 --count 1536 --arm coverage-453 "$d/coverage-453/best.safetensors" operand --arm marginal-453 "$d/marginal-453/best.safetensors" operand
+python3 -u forge/relation/continuation.py "$p/train/relation1200.sqlite" "$p/train/bank1200.sqlite" forge/weights/operand-early.safetensors "$p/ckpt/comp1190" --seed 832 --modes coverage marginal
+d="$p/ckpt/comp1190"
+python3 -u forge/relation/profiled.py "$p/train/relation1200.sqlite" forge/weights/paired-f17.safetensors "$p/cov832" --start 600 --stop 1190 --count 1536 --arm coverage-832 "$d/coverage-832/best.safetensors" operand --arm marginal-832 "$d/marginal-832/best.safetensors" operand
+  ;;
+  contrast)
+c=(python3 -u forge/phase/contrast.py "$p/train/charge1200.sqlite" "$p/train/contrast.sqlite")
+"${c[@]}" --until 4
+"${c[@]}"
+c=(python3 -u forge/phase/learn_cohort.py "$p/train/contrast.sqlite")
+d="$p/ckpt/cohort-dry"
+o=(--stop 100 --seeds 416 --epochs 3)
+"${c[@]}" "$d" "${o[@]}" --modes joint --until 1
+"${c[@]}" "$d" "${o[@]}" --modes joint collapsed private
+"${c[@]}" "$p/ckpt/cohort-direct" "${o[@]}" --modes joint
+for f in initial final best; do cmp "$d/joint-416/$f.safetensors" "$p/ckpt/cohort-direct/joint-416/$f.safetensors";done
+c=(python3 -u forge/phase/learn_cohort.py "$p/train/contrast.sqlite" "$p/ckpt/cohort")
+"${c[@]}" --modes joint --seeds 416 --until 3
+"${c[@]}"
+  ;;
+  suffix-pilot)
+s="$p/train/suffix-dry.sqlite"
+python3 -u forge/relation/collect_suffix.py "$p/train/relation1200.sqlite" "$s" --dev 64 --fit 256 --mixed 64
+c=(python3 -u forge/relation/train_triangle.py "$s" forge/weights/wide-scratch-327.safetensors)
+"${c[@]}" "$p/ckpt/triangle-recovery" --epochs 2 --seeds 137 --modes exact --until 1
+"${c[@]}" "$p/ckpt/triangle-recovery" --epochs 2 --seeds 137 --modes exact local witness
+"${c[@]}" "$p/ckpt/triangle-recovery-direct" --epochs 2 --seeds 137 --modes exact
+for file in best final;do cmp "$p/ckpt/triangle-recovery/exact-137/$file.safetensors" "$p/ckpt/triangle-recovery-direct/exact-137/$file.safetensors";done
+  ;;
+  exact-suffix)
+c=(python3 -u forge/relation/collect_suffix.py "$p/train/relation1200.sqlite" "$p/train/suffix.sqlite")
+"${c[@]}" --until 2
+"${c[@]}"
+c=(python3 -u forge/relation/train_triangle.py "$p/train/suffix.sqlite" forge/weights/wide-scratch-327.safetensors "$p/ckpt/triangle")
+"${c[@]}" --until 5 --seeds 137 --modes exact
+"${c[@]}"
+python3 -u forge/relation/triangle_transfer.py "$p/train/relation1200.sqlite" forge/weights/wide-scratch-327.safetensors "$p/ckpt/triangle" "$p/triangle-trial"
+python3 -u forge/relation/isolated.py "$p/train/relation1200.sqlite" "$p/train/charge1200.sqlite" "$p/triangle-mapped" "$p/triangle-trial" --compare base exact-137 witness-137
+  ;;
+  isolated-adapt)
+python3 -u forge/relation/isolated.py "$p/train/relation.sqlite" "$p/train/charge.sqlite" "$p/isolated-adapter" "$p/deeptest" "$p/train/joint" "$p/train/conditional" --compare trained wide deep disabled
+python3 -u forge/relation/isolated.py "$p/train/relation1200.sqlite" "$p/train/charge1200.sqlite" "$p/isolated-set" "$p/settransfer" --compare set-441 off-441 embedding-441
+  ;;
   isolated-scale)
-python3 -u forge/relation/isolated.py "$p/train/relation1200.sqlite" "$p/train/charge1200.sqlite" "$p/isolated-expanded" "$p/fullscale" "$p/fullfixed" "$p/fullcomp" "$p/sw-program" --compare original triple early large s1b
+python3 -u forge/relation/isolated.py "$p/train/relation1200.sqlite" "$p/train/charge1200.sqlite" "$p/isolated-expanded" "$p/fullscale" "$p/fullfixed" "$p/fullcomp" "$p/sw-program" "$p/cov453" "$p/cov832" --compare original triple early large s1b
   ;;
   map-order)
 arms=()
@@ -309,5 +357,5 @@ d="$p/ckpt/orders/paired-17"
 arms+=(--arm mask "$d/best.safetensors" mask --arm initial "$d/initial.safetensors" normal --arm int8 "$d/best.safetensors" int8)
 python3 -u forge/order/map_comparison.py order "$p/train/orders.sqlite" "$p/maporder" --count 512 "${arms[@]}"
   ;;
-  *) echo "Choose generate, standalone, scale, context, feedback, labels, cost, value, phase, placed, adapt, set, factor, sparse-pilot, sparse, sparse-test, order, map-factor, map-order, isolated or isolated-scale" >&2; exit 2;;
+  *) echo "Choose generate, standalone, scale, context, feedback, labels, cost, value, phase, placed, adapt, set, factor, sparse-pilot, sparse, sparse-test, order, map-factor, map-order, contrast, suffix-pilot, exact-suffix, coverage-repeats, isolated, isolated-adapt or isolated-scale" >&2; exit 2;;
 esac

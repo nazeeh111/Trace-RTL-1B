@@ -1,0 +1,6387 @@
+{
+  "by_family": {
+    "decompose": {
+      "balanced": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-equal": {
+            "benefit": -39.899999999999984,
+            "loss": 67,
+            "win": 0
+          },
+          "vs-greedy": {
+            "benefit": -37.24,
+            "loss": 64,
+            "win": 0
+          },
+          "vs-initial": {
+            "benefit": -31.919999999999995,
+            "loss": 56,
+            "win": 0
+          },
+          "vs-int8": {
+            "benefit": -41.229999999999976,
+            "loss": 70,
+            "win": 0
+          },
+          "vs-local-508": {
+            "benefit": -41.49599999999998,
+            "loss": 70,
+            "win": 0
+          },
+          "vs-local-71": {
+            "benefit": -40.431999999999974,
+            "loss": 68,
+            "win": 0
+          },
+          "vs-local-871": {
+            "benefit": -44.15599999999997,
+            "loss": 73,
+            "win": 0
+          },
+          "vs-lookahead": {
+            "benefit": -38.569999999999986,
+            "loss": 63,
+            "win": 0
+          },
+          "vs-mask": {
+            "benefit": -37.772000000000006,
+            "loss": 65,
+            "win": 0
+          },
+          "vs-pair-508": {
+            "benefit": -36.707999999999984,
+            "loss": 61,
+            "win": 0
+          },
+          "vs-pair-71": {
+            "benefit": -40.431999999999974,
+            "loss": 67,
+            "win": 0
+          },
+          "vs-pair-871": {
+            "benefit": -38.835999999999984,
+            "loss": 62,
+            "win": 0
+          },
+          "vs-shared-508": {
+            "benefit": -43.357999999999976,
+            "loss": 70,
+            "win": 0
+          },
+          "vs-shared-71": {
+            "benefit": -41.76199999999997,
+            "loss": 71,
+            "win": 0
+          },
+          "vs-shared-871": {
+            "benefit": -42.55999999999999,
+            "loss": 65,
+            "win": 0
+          }
+        },
+        "equal": 440,
+        "gain": 0.0,
+        "kept": 4267.7040000000015,
+        "larger": 0,
+        "late": 0,
+        "logic_cost": 0,
+        "proposed": 4267.7040000000015,
+        "raw_gain": 0.0,
+        "reference_cost": 0,
+        "slack_after": 753.0144309999987,
+        "slack_before": 753.0144309999987,
+        "smaller": 0
+      },
+      "equal": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 39.899999999999984,
+            "loss": 0,
+            "win": 67
+          },
+          "vs-equal": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-greedy": {
+            "benefit": 2.66,
+            "loss": 9,
+            "win": 12
+          },
+          "vs-initial": {
+            "benefit": 7.980000000000002,
+            "loss": 26,
+            "win": 37
+          },
+          "vs-int8": {
+            "benefit": -1.3300000000000018,
+            "loss": 31,
+            "win": 27
+          },
+          "vs-local-508": {
+            "benefit": -1.5959999999999983,
+            "loss": 24,
+            "win": 18
+          },
+          "vs-local-71": {
+            "benefit": -0.5319999999999983,
+            "loss": 23,
+            "win": 21
+          },
+          "vs-local-871": {
+            "benefit": -4.2559999999999985,
+            "loss": 28,
+            "win": 16
+          },
+          "vs-lookahead": {
+            "benefit": 1.33,
+            "loss": 11,
+            "win": 13
+          },
+          "vs-mask": {
+            "benefit": 2.128,
+            "loss": 31,
+            "win": 34
+          },
+          "vs-pair-508": {
+            "benefit": 3.192,
+            "loss": 10,
+            "win": 18
+          },
+          "vs-pair-71": {
+            "benefit": -0.532,
+            "loss": 14,
+            "win": 15
+          },
+          "vs-pair-871": {
+            "benefit": 1.064,
+            "loss": 10,
+            "win": 18
+          },
+          "vs-shared-508": {
+            "benefit": -3.458000000000002,
+            "loss": 28,
+            "win": 22
+          },
+          "vs-shared-71": {
+            "benefit": -1.8620000000000019,
+            "loss": 32,
+            "win": 26
+          },
+          "vs-shared-871": {
+            "benefit": -2.660000000000002,
+            "loss": 27,
+            "win": 25
+          }
+        },
+        "equal": 327,
+        "gain": 0.009349289454001375,
+        "kept": 4227.804000000002,
+        "larger": 46,
+        "late": 0,
+        "logic_cost": 2218,
+        "proposed": 4258.660000000002,
+        "raw_gain": 0.0021191722762402554,
+        "reference_cost": 0,
+        "slack_after": 752.9381789999991,
+        "slack_before": 753.0144309999987,
+        "smaller": 67
+      },
+      "greedy": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 37.24,
+            "loss": 0,
+            "win": 64
+          },
+          "vs-equal": {
+            "benefit": -2.66,
+            "loss": 12,
+            "win": 9
+          },
+          "vs-greedy": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-initial": {
+            "benefit": 5.320000000000002,
+            "loss": 25,
+            "win": 36
+          },
+          "vs-int8": {
+            "benefit": -3.990000000000002,
+            "loss": 32,
+            "win": 23
+          },
+          "vs-local-508": {
+            "benefit": -4.2559999999999985,
+            "loss": 29,
+            "win": 16
+          },
+          "vs-local-71": {
+            "benefit": -3.1919999999999984,
+            "loss": 26,
+            "win": 18
+          },
+          "vs-local-871": {
+            "benefit": -6.915999999999999,
+            "loss": 31,
+            "win": 15
+          },
+          "vs-lookahead": {
+            "benefit": -1.33,
+            "loss": 4,
+            "win": 3
+          },
+          "vs-mask": {
+            "benefit": -0.532,
+            "loss": 34,
+            "win": 32
+          },
+          "vs-pair-508": {
+            "benefit": 0.532,
+            "loss": 15,
+            "win": 20
+          },
+          "vs-pair-71": {
+            "benefit": -3.192,
+            "loss": 21,
+            "win": 17
+          },
+          "vs-pair-871": {
+            "benefit": -1.596,
+            "loss": 16,
+            "win": 19
+          },
+          "vs-shared-508": {
+            "benefit": -6.118000000000002,
+            "loss": 32,
+            "win": 20
+          },
+          "vs-shared-71": {
+            "benefit": -4.522000000000002,
+            "loss": 35,
+            "win": 23
+          },
+          "vs-shared-871": {
+            "benefit": -5.320000000000002,
+            "loss": 30,
+            "win": 23
+          }
+        },
+        "equal": 328,
+        "gain": 0.008726003490401535,
+        "kept": 4230.464000000001,
+        "larger": 48,
+        "late": 0,
+        "logic_cost": 2207,
+        "proposed": 4262.118000000001,
+        "raw_gain": 0.0013089005235602524,
+        "reference_cost": 0,
+        "slack_after": 752.9997689999991,
+        "slack_before": 753.0144309999987,
+        "smaller": 64
+      },
+      "initial": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 31.919999999999995,
+            "loss": 0,
+            "win": 56
+          },
+          "vs-equal": {
+            "benefit": -7.980000000000002,
+            "loss": 37,
+            "win": 26
+          },
+          "vs-greedy": {
+            "benefit": -5.320000000000002,
+            "loss": 36,
+            "win": 25
+          },
+          "vs-initial": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-int8": {
+            "benefit": -9.310000000000004,
+            "loss": 45,
+            "win": 26
+          },
+          "vs-local-508": {
+            "benefit": -9.576,
+            "loss": 41,
+            "win": 30
+          },
+          "vs-local-71": {
+            "benefit": -8.512,
+            "loss": 40,
+            "win": 30
+          },
+          "vs-local-871": {
+            "benefit": -12.236,
+            "loss": 48,
+            "win": 29
+          },
+          "vs-lookahead": {
+            "benefit": -6.650000000000002,
+            "loss": 36,
+            "win": 24
+          },
+          "vs-mask": {
+            "benefit": -5.852000000000002,
+            "loss": 37,
+            "win": 27
+          },
+          "vs-pair-508": {
+            "benefit": -4.788000000000002,
+            "loss": 32,
+            "win": 29
+          },
+          "vs-pair-71": {
+            "benefit": -8.512000000000002,
+            "loss": 42,
+            "win": 26
+          },
+          "vs-pair-871": {
+            "benefit": -6.916000000000002,
+            "loss": 36,
+            "win": 28
+          },
+          "vs-shared-508": {
+            "benefit": -11.438000000000004,
+            "loss": 42,
+            "win": 25
+          },
+          "vs-shared-71": {
+            "benefit": -9.842000000000004,
+            "loss": 44,
+            "win": 26
+          },
+          "vs-shared-871": {
+            "benefit": -10.640000000000004,
+            "loss": 41,
+            "win": 27
+          }
+        },
+        "equal": 312,
+        "gain": 0.007479431563200967,
+        "kept": 4235.784000000002,
+        "larger": 72,
+        "late": 0,
+        "logic_cost": 1897,
+        "proposed": 4298.826000000002,
+        "raw_gain": -0.007292445774121248,
+        "reference_cost": 0,
+        "slack_after": 753.4980429999994,
+        "slack_before": 753.0144309999987,
+        "smaller": 56
+      },
+      "int8": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 41.229999999999976,
+            "loss": 0,
+            "win": 70
+          },
+          "vs-equal": {
+            "benefit": 1.3300000000000018,
+            "loss": 27,
+            "win": 31
+          },
+          "vs-greedy": {
+            "benefit": 3.990000000000002,
+            "loss": 23,
+            "win": 32
+          },
+          "vs-initial": {
+            "benefit": 9.310000000000004,
+            "loss": 26,
+            "win": 45
+          },
+          "vs-int8": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-local-508": {
+            "benefit": -0.26599999999999646,
+            "loss": 23,
+            "win": 22
+          },
+          "vs-local-71": {
+            "benefit": 0.7980000000000036,
+            "loss": 25,
+            "win": 26
+          },
+          "vs-local-871": {
+            "benefit": -2.9259999999999966,
+            "loss": 29,
+            "win": 22
+          },
+          "vs-lookahead": {
+            "benefit": 2.660000000000002,
+            "loss": 22,
+            "win": 28
+          },
+          "vs-mask": {
+            "benefit": 3.458000000000002,
+            "loss": 34,
+            "win": 34
+          },
+          "vs-pair-508": {
+            "benefit": 4.522000000000002,
+            "loss": 22,
+            "win": 34
+          },
+          "vs-pair-71": {
+            "benefit": 0.7980000000000018,
+            "loss": 24,
+            "win": 28
+          },
+          "vs-pair-871": {
+            "benefit": 2.394000000000002,
+            "loss": 23,
+            "win": 31
+          },
+          "vs-shared-508": {
+            "benefit": -2.128,
+            "loss": 16,
+            "win": 13
+          },
+          "vs-shared-71": {
+            "benefit": -0.532,
+            "loss": 4,
+            "win": 2
+          },
+          "vs-shared-871": {
+            "benefit": -1.33,
+            "loss": 13,
+            "win": 15
+          }
+        },
+        "equal": 324,
+        "gain": 0.009660932435801906,
+        "kept": 4226.474,
+        "larger": 46,
+        "late": 0,
+        "logic_cost": 2271,
+        "proposed": 4255.734000000001,
+        "raw_gain": 0.002804786836200557,
+        "reference_cost": 0,
+        "slack_after": 752.7002189999989,
+        "slack_before": 753.0144309999987,
+        "smaller": 70
+      },
+      "local-508": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 41.49599999999998,
+            "loss": 0,
+            "win": 70
+          },
+          "vs-equal": {
+            "benefit": 1.5959999999999983,
+            "loss": 18,
+            "win": 24
+          },
+          "vs-greedy": {
+            "benefit": 4.2559999999999985,
+            "loss": 16,
+            "win": 29
+          },
+          "vs-initial": {
+            "benefit": 9.576,
+            "loss": 30,
+            "win": 41
+          },
+          "vs-int8": {
+            "benefit": 0.26599999999999646,
+            "loss": 22,
+            "win": 23
+          },
+          "vs-local-508": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-local-71": {
+            "benefit": 1.064,
+            "loss": 8,
+            "win": 10
+          },
+          "vs-local-871": {
+            "benefit": -2.66,
+            "loss": 15,
+            "win": 9
+          },
+          "vs-lookahead": {
+            "benefit": 2.9259999999999984,
+            "loss": 16,
+            "win": 26
+          },
+          "vs-mask": {
+            "benefit": 3.7239999999999984,
+            "loss": 30,
+            "win": 34
+          },
+          "vs-pair-508": {
+            "benefit": 4.7879999999999985,
+            "loss": 10,
+            "win": 19
+          },
+          "vs-pair-71": {
+            "benefit": 1.0639999999999983,
+            "loss": 13,
+            "win": 16
+          },
+          "vs-pair-871": {
+            "benefit": 2.6599999999999984,
+            "loss": 10,
+            "win": 19
+          },
+          "vs-shared-508": {
+            "benefit": -1.8620000000000037,
+            "loss": 23,
+            "win": 19
+          },
+          "vs-shared-71": {
+            "benefit": -0.26600000000000357,
+            "loss": 23,
+            "win": 22
+          },
+          "vs-shared-871": {
+            "benefit": -1.0640000000000036,
+            "loss": 19,
+            "win": 19
+          }
+        },
+        "equal": 325,
+        "gain": 0.009723261032161368,
+        "kept": 4226.208000000002,
+        "larger": 45,
+        "late": 0,
+        "logic_cost": 2275,
+        "proposed": 4255.734000000002,
+        "raw_gain": 0.0028047868362003348,
+        "reference_cost": 0,
+        "slack_after": 752.9952279999987,
+        "slack_before": 753.0144309999987,
+        "smaller": 70
+      },
+      "local-71": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 40.431999999999974,
+            "loss": 0,
+            "win": 68
+          },
+          "vs-equal": {
+            "benefit": 0.5319999999999983,
+            "loss": 21,
+            "win": 23
+          },
+          "vs-greedy": {
+            "benefit": 3.1919999999999984,
+            "loss": 18,
+            "win": 26
+          },
+          "vs-initial": {
+            "benefit": 8.512,
+            "loss": 30,
+            "win": 40
+          },
+          "vs-int8": {
+            "benefit": -0.7980000000000036,
+            "loss": 26,
+            "win": 25
+          },
+          "vs-local-508": {
+            "benefit": -1.064,
+            "loss": 10,
+            "win": 8
+          },
+          "vs-local-71": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-local-871": {
+            "benefit": -3.724,
+            "loss": 11,
+            "win": 1
+          },
+          "vs-lookahead": {
+            "benefit": 1.8619999999999983,
+            "loss": 18,
+            "win": 23
+          },
+          "vs-mask": {
+            "benefit": 2.6599999999999984,
+            "loss": 31,
+            "win": 33
+          },
+          "vs-pair-508": {
+            "benefit": 3.7239999999999984,
+            "loss": 11,
+            "win": 19
+          },
+          "vs-pair-71": {
+            "benefit": -1.7763568394002505e-15,
+            "loss": 16,
+            "win": 17
+          },
+          "vs-pair-871": {
+            "benefit": 1.5959999999999983,
+            "loss": 11,
+            "win": 17
+          },
+          "vs-shared-508": {
+            "benefit": -2.9260000000000037,
+            "loss": 27,
+            "win": 20
+          },
+          "vs-shared-71": {
+            "benefit": -1.3300000000000036,
+            "loss": 26,
+            "win": 23
+          },
+          "vs-shared-871": {
+            "benefit": -2.1280000000000037,
+            "loss": 24,
+            "win": 21
+          }
+        },
+        "equal": 324,
+        "gain": 0.009473946646721076,
+        "kept": 4227.272000000004,
+        "larger": 48,
+        "late": 0,
+        "logic_cost": 2266,
+        "proposed": 4260.788000000003,
+        "raw_gain": 0.0016205435053598949,
+        "reference_cost": 0,
+        "slack_after": 753.1161289999989,
+        "slack_before": 753.0144309999987,
+        "smaller": 68
+      },
+      "local-871": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 44.15599999999997,
+            "loss": 0,
+            "win": 73
+          },
+          "vs-equal": {
+            "benefit": 4.2559999999999985,
+            "loss": 16,
+            "win": 28
+          },
+          "vs-greedy": {
+            "benefit": 6.915999999999999,
+            "loss": 15,
+            "win": 31
+          },
+          "vs-initial": {
+            "benefit": 12.236,
+            "loss": 29,
+            "win": 48
+          },
+          "vs-int8": {
+            "benefit": 2.9259999999999966,
+            "loss": 22,
+            "win": 29
+          },
+          "vs-local-508": {
+            "benefit": 2.66,
+            "loss": 9,
+            "win": 15
+          },
+          "vs-local-71": {
+            "benefit": 3.724,
+            "loss": 1,
+            "win": 11
+          },
+          "vs-local-871": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-lookahead": {
+            "benefit": 5.5859999999999985,
+            "loss": 13,
+            "win": 27
+          },
+          "vs-mask": {
+            "benefit": 6.383999999999999,
+            "loss": 28,
+            "win": 38
+          },
+          "vs-pair-508": {
+            "benefit": 7.447999999999999,
+            "loss": 10,
+            "win": 27
+          },
+          "vs-pair-71": {
+            "benefit": 3.7239999999999984,
+            "loss": 15,
+            "win": 26
+          },
+          "vs-pair-871": {
+            "benefit": 5.3199999999999985,
+            "loss": 12,
+            "win": 28
+          },
+          "vs-shared-508": {
+            "benefit": 0.7979999999999965,
+            "loss": 22,
+            "win": 24
+          },
+          "vs-shared-71": {
+            "benefit": 2.3939999999999966,
+            "loss": 22,
+            "win": 27
+          },
+          "vs-shared-871": {
+            "benefit": 1.5959999999999965,
+            "loss": 19,
+            "win": 26
+          }
+        },
+        "equal": 326,
+        "gain": 0.010346546995761652,
+        "kept": 4223.548000000002,
+        "larger": 41,
+        "late": 0,
+        "logic_cost": 2271,
+        "proposed": 4253.606000000002,
+        "raw_gain": 0.003303415607080473,
+        "reference_cost": 0,
+        "slack_after": 753.0167339999988,
+        "slack_before": 753.0144309999987,
+        "smaller": 73
+      },
+      "lookahead": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 38.569999999999986,
+            "loss": 0,
+            "win": 63
+          },
+          "vs-equal": {
+            "benefit": -1.33,
+            "loss": 13,
+            "win": 11
+          },
+          "vs-greedy": {
+            "benefit": 1.33,
+            "loss": 3,
+            "win": 4
+          },
+          "vs-initial": {
+            "benefit": 6.650000000000002,
+            "loss": 24,
+            "win": 36
+          },
+          "vs-int8": {
+            "benefit": -2.660000000000002,
+            "loss": 28,
+            "win": 22
+          },
+          "vs-local-508": {
+            "benefit": -2.9259999999999984,
+            "loss": 26,
+            "win": 16
+          },
+          "vs-local-71": {
+            "benefit": -1.8619999999999983,
+            "loss": 23,
+            "win": 18
+          },
+          "vs-local-871": {
+            "benefit": -5.5859999999999985,
+            "loss": 27,
+            "win": 13
+          },
+          "vs-lookahead": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-mask": {
+            "benefit": 0.798,
+            "loss": 33,
+            "win": 30
+          },
+          "vs-pair-508": {
+            "benefit": 1.862,
+            "loss": 15,
+            "win": 21
+          },
+          "vs-pair-71": {
+            "benefit": -1.862,
+            "loss": 22,
+            "win": 20
+          },
+          "vs-pair-871": {
+            "benefit": -0.266,
+            "loss": 17,
+            "win": 22
+          },
+          "vs-shared-508": {
+            "benefit": -4.788000000000002,
+            "loss": 28,
+            "win": 19
+          },
+          "vs-shared-71": {
+            "benefit": -3.192000000000002,
+            "loss": 31,
+            "win": 22
+          },
+          "vs-shared-871": {
+            "benefit": -3.990000000000002,
+            "loss": 26,
+            "win": 22
+          }
+        },
+        "equal": 330,
+        "gain": 0.009037646472201621,
+        "kept": 4229.134000000001,
+        "larger": 47,
+        "late": 0,
+        "logic_cost": 2220,
+        "proposed": 4260.256000000001,
+        "raw_gain": 0.0017452006980803736,
+        "reference_cost": 0,
+        "slack_after": 753.0065189999991,
+        "slack_before": 753.0144309999987,
+        "smaller": 63
+      },
+      "mask": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 37.772000000000006,
+            "loss": 0,
+            "win": 65
+          },
+          "vs-equal": {
+            "benefit": -2.128,
+            "loss": 34,
+            "win": 31
+          },
+          "vs-greedy": {
+            "benefit": 0.532,
+            "loss": 32,
+            "win": 34
+          },
+          "vs-initial": {
+            "benefit": 5.852000000000002,
+            "loss": 27,
+            "win": 37
+          },
+          "vs-int8": {
+            "benefit": -3.458000000000002,
+            "loss": 34,
+            "win": 34
+          },
+          "vs-local-508": {
+            "benefit": -3.7239999999999984,
+            "loss": 34,
+            "win": 30
+          },
+          "vs-local-71": {
+            "benefit": -2.6599999999999984,
+            "loss": 33,
+            "win": 31
+          },
+          "vs-local-871": {
+            "benefit": -6.383999999999999,
+            "loss": 38,
+            "win": 28
+          },
+          "vs-lookahead": {
+            "benefit": -0.798,
+            "loss": 30,
+            "win": 33
+          },
+          "vs-mask": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-pair-508": {
+            "benefit": 1.064,
+            "loss": 27,
+            "win": 37
+          },
+          "vs-pair-71": {
+            "benefit": -2.66,
+            "loss": 31,
+            "win": 33
+          },
+          "vs-pair-871": {
+            "benefit": -1.064,
+            "loss": 27,
+            "win": 33
+          },
+          "vs-shared-508": {
+            "benefit": -5.586000000000002,
+            "loss": 37,
+            "win": 33
+          },
+          "vs-shared-71": {
+            "benefit": -3.990000000000002,
+            "loss": 35,
+            "win": 32
+          },
+          "vs-shared-871": {
+            "benefit": -4.788000000000002,
+            "loss": 35,
+            "win": 31
+          }
+        },
+        "equal": 311,
+        "gain": 0.00885066068312157,
+        "kept": 4229.932000000001,
+        "larger": 64,
+        "late": 0,
+        "logic_cost": 2086,
+        "proposed": 4278.876000000001,
+        "raw_gain": -0.002617801047120283,
+        "reference_cost": 0,
+        "slack_after": 753.2514039999992,
+        "slack_before": 753.0144309999987,
+        "smaller": 65
+      },
+      "pair-508": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 36.707999999999984,
+            "loss": 0,
+            "win": 61
+          },
+          "vs-equal": {
+            "benefit": -3.192,
+            "loss": 18,
+            "win": 10
+          },
+          "vs-greedy": {
+            "benefit": -0.532,
+            "loss": 20,
+            "win": 15
+          },
+          "vs-initial": {
+            "benefit": 4.788000000000002,
+            "loss": 29,
+            "win": 32
+          },
+          "vs-int8": {
+            "benefit": -4.522000000000002,
+            "loss": 34,
+            "win": 22
+          },
+          "vs-local-508": {
+            "benefit": -4.7879999999999985,
+            "loss": 19,
+            "win": 10
+          },
+          "vs-local-71": {
+            "benefit": -3.7239999999999984,
+            "loss": 19,
+            "win": 11
+          },
+          "vs-local-871": {
+            "benefit": -7.447999999999999,
+            "loss": 27,
+            "win": 10
+          },
+          "vs-lookahead": {
+            "benefit": -1.862,
+            "loss": 21,
+            "win": 15
+          },
+          "vs-mask": {
+            "benefit": -1.064,
+            "loss": 37,
+            "win": 27
+          },
+          "vs-pair-508": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-pair-71": {
+            "benefit": -3.724,
+            "loss": 12,
+            "win": 5
+          },
+          "vs-pair-871": {
+            "benefit": -2.128,
+            "loss": 9,
+            "win": 7
+          },
+          "vs-shared-508": {
+            "benefit": -6.650000000000002,
+            "loss": 32,
+            "win": 17
+          },
+          "vs-shared-71": {
+            "benefit": -5.054000000000002,
+            "loss": 34,
+            "win": 21
+          },
+          "vs-shared-871": {
+            "benefit": -5.852000000000002,
+            "loss": 27,
+            "win": 16
+          }
+        },
+        "equal": 329,
+        "gain": 0.008601346297681056,
+        "kept": 4230.996000000003,
+        "larger": 50,
+        "late": 0,
+        "logic_cost": 2227,
+        "proposed": 4266.640000000003,
+        "raw_gain": 0.00024931438543973616,
+        "reference_cost": 0,
+        "slack_after": 753.167991999999,
+        "slack_before": 753.0144309999987,
+        "smaller": 61
+      },
+      "pair-71": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 40.431999999999974,
+            "loss": 0,
+            "win": 67
+          },
+          "vs-equal": {
+            "benefit": 0.532,
+            "loss": 15,
+            "win": 14
+          },
+          "vs-greedy": {
+            "benefit": 3.192,
+            "loss": 17,
+            "win": 21
+          },
+          "vs-initial": {
+            "benefit": 8.512000000000002,
+            "loss": 26,
+            "win": 42
+          },
+          "vs-int8": {
+            "benefit": -0.7980000000000018,
+            "loss": 28,
+            "win": 24
+          },
+          "vs-local-508": {
+            "benefit": -1.0639999999999983,
+            "loss": 16,
+            "win": 13
+          },
+          "vs-local-71": {
+            "benefit": 1.7763568394002505e-15,
+            "loss": 17,
+            "win": 16
+          },
+          "vs-local-871": {
+            "benefit": -3.7239999999999984,
+            "loss": 26,
+            "win": 15
+          },
+          "vs-lookahead": {
+            "benefit": 1.862,
+            "loss": 20,
+            "win": 22
+          },
+          "vs-mask": {
+            "benefit": 2.66,
+            "loss": 33,
+            "win": 31
+          },
+          "vs-pair-508": {
+            "benefit": 3.724,
+            "loss": 5,
+            "win": 12
+          },
+          "vs-pair-71": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-pair-871": {
+            "benefit": 1.596,
+            "loss": 5,
+            "win": 10
+          },
+          "vs-shared-508": {
+            "benefit": -2.926000000000002,
+            "loss": 28,
+            "win": 21
+          },
+          "vs-shared-71": {
+            "benefit": -1.3300000000000018,
+            "loss": 28,
+            "win": 24
+          },
+          "vs-shared-871": {
+            "benefit": -2.128000000000002,
+            "loss": 25,
+            "win": 21
+          }
+        },
+        "equal": 323,
+        "gain": 0.009473946646721298,
+        "kept": 4227.272000000003,
+        "larger": 50,
+        "late": 0,
+        "logic_cost": 2229,
+        "proposed": 4261.586000000004,
+        "raw_gain": 0.001433557716279732,
+        "reference_cost": 0,
+        "slack_after": 753.1103879999988,
+        "slack_before": 753.0144309999987,
+        "smaller": 67
+      },
+      "pair-871": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 38.835999999999984,
+            "loss": 0,
+            "win": 62
+          },
+          "vs-equal": {
+            "benefit": -1.064,
+            "loss": 18,
+            "win": 10
+          },
+          "vs-greedy": {
+            "benefit": 1.596,
+            "loss": 19,
+            "win": 16
+          },
+          "vs-initial": {
+            "benefit": 6.916000000000002,
+            "loss": 28,
+            "win": 36
+          },
+          "vs-int8": {
+            "benefit": -2.394000000000002,
+            "loss": 31,
+            "win": 23
+          },
+          "vs-local-508": {
+            "benefit": -2.6599999999999984,
+            "loss": 19,
+            "win": 10
+          },
+          "vs-local-71": {
+            "benefit": -1.5959999999999983,
+            "loss": 17,
+            "win": 11
+          },
+          "vs-local-871": {
+            "benefit": -5.3199999999999985,
+            "loss": 28,
+            "win": 12
+          },
+          "vs-lookahead": {
+            "benefit": 0.266,
+            "loss": 22,
+            "win": 17
+          },
+          "vs-mask": {
+            "benefit": 1.064,
+            "loss": 33,
+            "win": 27
+          },
+          "vs-pair-508": {
+            "benefit": 2.128,
+            "loss": 7,
+            "win": 9
+          },
+          "vs-pair-71": {
+            "benefit": -1.596,
+            "loss": 10,
+            "win": 5
+          },
+          "vs-pair-871": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-shared-508": {
+            "benefit": -4.522000000000002,
+            "loss": 30,
+            "win": 16
+          },
+          "vs-shared-71": {
+            "benefit": -2.926000000000002,
+            "loss": 31,
+            "win": 23
+          },
+          "vs-shared-871": {
+            "benefit": -3.724000000000002,
+            "loss": 26,
+            "win": 17
+          }
+        },
+        "equal": 323,
+        "gain": 0.009099975068561084,
+        "kept": 4228.868000000003,
+        "larger": 55,
+        "late": 0,
+        "logic_cost": 2233,
+        "proposed": 4268.768000000003,
+        "raw_gain": -0.0002493143854402913,
+        "reference_cost": 0,
+        "slack_after": 753.1130769999991,
+        "slack_before": 753.0144309999987,
+        "smaller": 62
+      },
+      "shared-508": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 43.357999999999976,
+            "loss": 0,
+            "win": 70
+          },
+          "vs-equal": {
+            "benefit": 3.458000000000002,
+            "loss": 22,
+            "win": 28
+          },
+          "vs-greedy": {
+            "benefit": 6.118000000000002,
+            "loss": 20,
+            "win": 32
+          },
+          "vs-initial": {
+            "benefit": 11.438000000000004,
+            "loss": 25,
+            "win": 42
+          },
+          "vs-int8": {
+            "benefit": 2.128,
+            "loss": 13,
+            "win": 16
+          },
+          "vs-local-508": {
+            "benefit": 1.8620000000000037,
+            "loss": 19,
+            "win": 23
+          },
+          "vs-local-71": {
+            "benefit": 2.9260000000000037,
+            "loss": 20,
+            "win": 27
+          },
+          "vs-local-871": {
+            "benefit": -0.7979999999999965,
+            "loss": 24,
+            "win": 22
+          },
+          "vs-lookahead": {
+            "benefit": 4.788000000000002,
+            "loss": 19,
+            "win": 28
+          },
+          "vs-mask": {
+            "benefit": 5.586000000000002,
+            "loss": 33,
+            "win": 37
+          },
+          "vs-pair-508": {
+            "benefit": 6.650000000000002,
+            "loss": 17,
+            "win": 32
+          },
+          "vs-pair-71": {
+            "benefit": 2.926000000000002,
+            "loss": 21,
+            "win": 28
+          },
+          "vs-pair-871": {
+            "benefit": 4.522000000000002,
+            "loss": 16,
+            "win": 30
+          },
+          "vs-shared-508": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-shared-71": {
+            "benefit": 1.596,
+            "loss": 14,
+            "win": 15
+          },
+          "vs-shared-871": {
+            "benefit": 0.798,
+            "loss": 10,
+            "win": 17
+          }
+        },
+        "equal": 329,
+        "gain": 0.010159561206681711,
+        "kept": 4224.346000000001,
+        "larger": 41,
+        "late": 0,
+        "logic_cost": 2272,
+        "proposed": 4251.212000000001,
+        "raw_gain": 0.003864372974320629,
+        "reference_cost": 0,
+        "slack_after": 752.7907239999988,
+        "slack_before": 753.0144309999987,
+        "smaller": 70
+      },
+      "shared-71": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 41.76199999999997,
+            "loss": 0,
+            "win": 71
+          },
+          "vs-equal": {
+            "benefit": 1.8620000000000019,
+            "loss": 26,
+            "win": 32
+          },
+          "vs-greedy": {
+            "benefit": 4.522000000000002,
+            "loss": 23,
+            "win": 35
+          },
+          "vs-initial": {
+            "benefit": 9.842000000000004,
+            "loss": 26,
+            "win": 44
+          },
+          "vs-int8": {
+            "benefit": 0.532,
+            "loss": 2,
+            "win": 4
+          },
+          "vs-local-508": {
+            "benefit": 0.26600000000000357,
+            "loss": 22,
+            "win": 23
+          },
+          "vs-local-71": {
+            "benefit": 1.3300000000000036,
+            "loss": 23,
+            "win": 26
+          },
+          "vs-local-871": {
+            "benefit": -2.3939999999999966,
+            "loss": 27,
+            "win": 22
+          },
+          "vs-lookahead": {
+            "benefit": 3.192000000000002,
+            "loss": 22,
+            "win": 31
+          },
+          "vs-mask": {
+            "benefit": 3.990000000000002,
+            "loss": 32,
+            "win": 35
+          },
+          "vs-pair-508": {
+            "benefit": 5.054000000000002,
+            "loss": 21,
+            "win": 34
+          },
+          "vs-pair-71": {
+            "benefit": 1.3300000000000018,
+            "loss": 24,
+            "win": 28
+          },
+          "vs-pair-871": {
+            "benefit": 2.926000000000002,
+            "loss": 23,
+            "win": 31
+          },
+          "vs-shared-508": {
+            "benefit": -1.596,
+            "loss": 15,
+            "win": 14
+          },
+          "vs-shared-71": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-shared-871": {
+            "benefit": -0.798,
+            "loss": 13,
+            "win": 18
+          }
+        },
+        "equal": 322,
+        "gain": 0.009785589628521718,
+        "kept": 4225.942000000001,
+        "larger": 47,
+        "late": 0,
+        "logic_cost": 2275,
+        "proposed": 4254.404000000001,
+        "raw_gain": 0.0031164298180005323,
+        "reference_cost": 0,
+        "slack_after": 752.6818379999988,
+        "slack_before": 753.0144309999987,
+        "smaller": 71
+      },
+      "shared-871": {
+        "before": 4267.7040000000015,
+        "cases": 440,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 42.55999999999999,
+            "loss": 0,
+            "win": 65
+          },
+          "vs-equal": {
+            "benefit": 2.660000000000002,
+            "loss": 25,
+            "win": 27
+          },
+          "vs-greedy": {
+            "benefit": 5.320000000000002,
+            "loss": 23,
+            "win": 30
+          },
+          "vs-initial": {
+            "benefit": 10.640000000000004,
+            "loss": 27,
+            "win": 41
+          },
+          "vs-int8": {
+            "benefit": 1.33,
+            "loss": 15,
+            "win": 13
+          },
+          "vs-local-508": {
+            "benefit": 1.0640000000000036,
+            "loss": 19,
+            "win": 19
+          },
+          "vs-local-71": {
+            "benefit": 2.1280000000000037,
+            "loss": 21,
+            "win": 24
+          },
+          "vs-local-871": {
+            "benefit": -1.5959999999999965,
+            "loss": 26,
+            "win": 19
+          },
+          "vs-lookahead": {
+            "benefit": 3.990000000000002,
+            "loss": 22,
+            "win": 26
+          },
+          "vs-mask": {
+            "benefit": 4.788000000000002,
+            "loss": 31,
+            "win": 35
+          },
+          "vs-pair-508": {
+            "benefit": 5.852000000000002,
+            "loss": 16,
+            "win": 27
+          },
+          "vs-pair-71": {
+            "benefit": 2.128000000000002,
+            "loss": 21,
+            "win": 25
+          },
+          "vs-pair-871": {
+            "benefit": 3.724000000000002,
+            "loss": 17,
+            "win": 26
+          },
+          "vs-shared-508": {
+            "benefit": -0.798,
+            "loss": 17,
+            "win": 10
+          },
+          "vs-shared-71": {
+            "benefit": 0.798,
+            "loss": 18,
+            "win": 13
+          },
+          "vs-shared-871": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          }
+        },
+        "equal": 333,
+        "gain": 0.009972575417601659,
+        "kept": 4225.144000000001,
+        "larger": 42,
+        "late": 0,
+        "logic_cost": 2274,
+        "proposed": 4252.010000000003,
+        "raw_gain": 0.003677387185240244,
+        "reference_cost": 0,
+        "slack_after": 752.7846539999988,
+        "slack_before": 753.0144309999987,
+        "smaller": 65
+      }
+    },
+    "interval": {
+      "balanced": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-equal": {
+            "benefit": -48.411999999999956,
+            "loss": 86,
+            "win": 0
+          },
+          "vs-greedy": {
+            "benefit": -47.87999999999997,
+            "loss": 86,
+            "win": 0
+          },
+          "vs-initial": {
+            "benefit": -37.23999999999998,
+            "loss": 62,
+            "win": 0
+          },
+          "vs-int8": {
+            "benefit": -50.00799999999999,
+            "loss": 84,
+            "win": 0
+          },
+          "vs-local-508": {
+            "benefit": -48.678,
+            "loss": 82,
+            "win": 0
+          },
+          "vs-local-71": {
+            "benefit": -47.879999999999974,
+            "loss": 79,
+            "win": 0
+          },
+          "vs-local-871": {
+            "benefit": -48.67799999999996,
+            "loss": 81,
+            "win": 0
+          },
+          "vs-lookahead": {
+            "benefit": -49.209999999999965,
+            "loss": 89,
+            "win": 0
+          },
+          "vs-mask": {
+            "benefit": -36.17599999999998,
+            "loss": 64,
+            "win": 0
+          },
+          "vs-pair-508": {
+            "benefit": -47.34799999999996,
+            "loss": 83,
+            "win": 0
+          },
+          "vs-pair-71": {
+            "benefit": -48.41199999999996,
+            "loss": 85,
+            "win": 0
+          },
+          "vs-pair-871": {
+            "benefit": -52.401999999999965,
+            "loss": 86,
+            "win": 0
+          },
+          "vs-shared-508": {
+            "benefit": -48.412000000000006,
+            "loss": 77,
+            "win": 0
+          },
+          "vs-shared-71": {
+            "benefit": -51.07199999999998,
+            "loss": 84,
+            "win": 0
+          },
+          "vs-shared-871": {
+            "benefit": -52.667999999999964,
+            "loss": 81,
+            "win": 0
+          }
+        },
+        "equal": 316,
+        "gain": 0.0,
+        "kept": 2705.2200000000025,
+        "larger": 0,
+        "late": 0,
+        "logic_cost": 0,
+        "proposed": 2705.2200000000025,
+        "raw_gain": 0.0,
+        "reference_cost": 0,
+        "slack_after": 530.278372,
+        "slack_before": 530.278372,
+        "smaller": 0
+      },
+      "equal": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 48.411999999999956,
+            "loss": 0,
+            "win": 86
+          },
+          "vs-equal": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-greedy": {
+            "benefit": 0.532,
+            "loss": 8,
+            "win": 8
+          },
+          "vs-initial": {
+            "benefit": 11.172,
+            "loss": 27,
+            "win": 56
+          },
+          "vs-int8": {
+            "benefit": -1.596,
+            "loss": 25,
+            "win": 27
+          },
+          "vs-local-508": {
+            "benefit": -0.266,
+            "loss": 23,
+            "win": 27
+          },
+          "vs-local-71": {
+            "benefit": 0.532,
+            "loss": 19,
+            "win": 27
+          },
+          "vs-local-871": {
+            "benefit": -0.266,
+            "loss": 23,
+            "win": 25
+          },
+          "vs-lookahead": {
+            "benefit": -0.798,
+            "loss": 11,
+            "win": 8
+          },
+          "vs-mask": {
+            "benefit": 12.236,
+            "loss": 31,
+            "win": 55
+          },
+          "vs-pair-508": {
+            "benefit": 1.064,
+            "loss": 17,
+            "win": 22
+          },
+          "vs-pair-71": {
+            "benefit": 0.0,
+            "loss": 16,
+            "win": 22
+          },
+          "vs-pair-871": {
+            "benefit": -3.99,
+            "loss": 20,
+            "win": 18
+          },
+          "vs-shared-508": {
+            "benefit": 0.0,
+            "loss": 23,
+            "win": 30
+          },
+          "vs-shared-71": {
+            "benefit": -2.66,
+            "loss": 26,
+            "win": 28
+          },
+          "vs-shared-871": {
+            "benefit": -4.256,
+            "loss": 26,
+            "win": 29
+          }
+        },
+        "equal": 143,
+        "gain": 0.017895771878072675,
+        "kept": 2656.8080000000027,
+        "larger": 87,
+        "late": 0,
+        "logic_cost": 2706,
+        "proposed": 2717.4560000000033,
+        "raw_gain": -0.004523107177974772,
+        "reference_cost": 0,
+        "slack_after": 530.4575579999998,
+        "slack_before": 530.278372,
+        "smaller": 86
+      },
+      "greedy": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 47.87999999999997,
+            "loss": 0,
+            "win": 86
+          },
+          "vs-equal": {
+            "benefit": -0.532,
+            "loss": 8,
+            "win": 8
+          },
+          "vs-greedy": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-initial": {
+            "benefit": 10.64,
+            "loss": 31,
+            "win": 57
+          },
+          "vs-int8": {
+            "benefit": -2.128,
+            "loss": 27,
+            "win": 27
+          },
+          "vs-local-508": {
+            "benefit": -0.798,
+            "loss": 28,
+            "win": 31
+          },
+          "vs-local-71": {
+            "benefit": 0.0,
+            "loss": 25,
+            "win": 31
+          },
+          "vs-local-871": {
+            "benefit": -0.798,
+            "loss": 27,
+            "win": 30
+          },
+          "vs-lookahead": {
+            "benefit": -1.33,
+            "loss": 4,
+            "win": 1
+          },
+          "vs-mask": {
+            "benefit": 11.704,
+            "loss": 32,
+            "win": 54
+          },
+          "vs-pair-508": {
+            "benefit": 0.532,
+            "loss": 20,
+            "win": 25
+          },
+          "vs-pair-71": {
+            "benefit": -0.532,
+            "loss": 17,
+            "win": 23
+          },
+          "vs-pair-871": {
+            "benefit": -4.522,
+            "loss": 23,
+            "win": 21
+          },
+          "vs-shared-508": {
+            "benefit": -0.532,
+            "loss": 25,
+            "win": 32
+          },
+          "vs-shared-71": {
+            "benefit": -3.192,
+            "loss": 27,
+            "win": 27
+          },
+          "vs-shared-871": {
+            "benefit": -4.788,
+            "loss": 25,
+            "win": 27
+          }
+        },
+        "equal": 139,
+        "gain": 0.017699115044247815,
+        "kept": 2657.3400000000024,
+        "larger": 91,
+        "late": 0,
+        "logic_cost": 2699,
+        "proposed": 2724.904000000003,
+        "raw_gain": -0.007276302851524363,
+        "reference_cost": 0,
+        "slack_after": 530.567217,
+        "slack_before": 530.278372,
+        "smaller": 86
+      },
+      "initial": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 37.23999999999998,
+            "loss": 0,
+            "win": 62
+          },
+          "vs-equal": {
+            "benefit": -11.172,
+            "loss": 56,
+            "win": 27
+          },
+          "vs-greedy": {
+            "benefit": -10.64,
+            "loss": 57,
+            "win": 31
+          },
+          "vs-initial": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-int8": {
+            "benefit": -12.768,
+            "loss": 56,
+            "win": 30
+          },
+          "vs-local-508": {
+            "benefit": -11.438,
+            "loss": 46,
+            "win": 26
+          },
+          "vs-local-71": {
+            "benefit": -10.64,
+            "loss": 47,
+            "win": 30
+          },
+          "vs-local-871": {
+            "benefit": -11.438,
+            "loss": 51,
+            "win": 29
+          },
+          "vs-lookahead": {
+            "benefit": -11.97,
+            "loss": 58,
+            "win": 30
+          },
+          "vs-mask": {
+            "benefit": 1.064,
+            "loss": 41,
+            "win": 42
+          },
+          "vs-pair-508": {
+            "benefit": -10.108,
+            "loss": 55,
+            "win": 34
+          },
+          "vs-pair-71": {
+            "benefit": -11.172,
+            "loss": 54,
+            "win": 30
+          },
+          "vs-pair-871": {
+            "benefit": -15.162,
+            "loss": 56,
+            "win": 31
+          },
+          "vs-shared-508": {
+            "benefit": -11.172,
+            "loss": 48,
+            "win": 32
+          },
+          "vs-shared-71": {
+            "benefit": -13.832,
+            "loss": 55,
+            "win": 29
+          },
+          "vs-shared-871": {
+            "benefit": -15.428,
+            "loss": 51,
+            "win": 29
+          }
+        },
+        "equal": 141,
+        "gain": 0.013765978367747844,
+        "kept": 2667.9800000000037,
+        "larger": 113,
+        "late": 0,
+        "logic_cost": 2027,
+        "proposed": 2759.750000000004,
+        "raw_gain": -0.020157325467060616,
+        "reference_cost": 0,
+        "slack_after": 531.285378,
+        "slack_before": 530.278372,
+        "smaller": 62
+      },
+      "int8": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 50.00799999999999,
+            "loss": 0,
+            "win": 84
+          },
+          "vs-equal": {
+            "benefit": 1.596,
+            "loss": 27,
+            "win": 25
+          },
+          "vs-greedy": {
+            "benefit": 2.128,
+            "loss": 27,
+            "win": 27
+          },
+          "vs-initial": {
+            "benefit": 12.768,
+            "loss": 30,
+            "win": 56
+          },
+          "vs-int8": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-local-508": {
+            "benefit": 1.33,
+            "loss": 19,
+            "win": 24
+          },
+          "vs-local-71": {
+            "benefit": 2.128,
+            "loss": 19,
+            "win": 25
+          },
+          "vs-local-871": {
+            "benefit": 1.33,
+            "loss": 18,
+            "win": 22
+          },
+          "vs-lookahead": {
+            "benefit": 0.798,
+            "loss": 26,
+            "win": 24
+          },
+          "vs-mask": {
+            "benefit": 13.831999999999997,
+            "loss": 24,
+            "win": 53
+          },
+          "vs-pair-508": {
+            "benefit": 2.66,
+            "loss": 22,
+            "win": 26
+          },
+          "vs-pair-71": {
+            "benefit": 1.596,
+            "loss": 24,
+            "win": 28
+          },
+          "vs-pair-871": {
+            "benefit": -2.394,
+            "loss": 26,
+            "win": 25
+          },
+          "vs-shared-508": {
+            "benefit": 1.596,
+            "loss": 12,
+            "win": 18
+          },
+          "vs-shared-71": {
+            "benefit": -1.064,
+            "loss": 3,
+            "win": 2
+          },
+          "vs-shared-871": {
+            "benefit": -2.66,
+            "loss": 9,
+            "win": 12
+          }
+        },
+        "equal": 159,
+        "gain": 0.018485742379547587,
+        "kept": 2655.2120000000027,
+        "larger": 73,
+        "late": 0,
+        "logic_cost": 2730,
+        "proposed": 2704.422000000004,
+        "raw_gain": 0.00029498525073690107,
+        "reference_cost": 0,
+        "slack_after": 530.1769860000002,
+        "slack_before": 530.278372,
+        "smaller": 84
+      },
+      "local-508": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 48.678,
+            "loss": 0,
+            "win": 82
+          },
+          "vs-equal": {
+            "benefit": 0.266,
+            "loss": 27,
+            "win": 23
+          },
+          "vs-greedy": {
+            "benefit": 0.798,
+            "loss": 31,
+            "win": 28
+          },
+          "vs-initial": {
+            "benefit": 11.438,
+            "loss": 26,
+            "win": 46
+          },
+          "vs-int8": {
+            "benefit": -1.33,
+            "loss": 24,
+            "win": 19
+          },
+          "vs-local-508": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-local-71": {
+            "benefit": 0.798,
+            "loss": 9,
+            "win": 12
+          },
+          "vs-local-871": {
+            "benefit": 0.0,
+            "loss": 11,
+            "win": 11
+          },
+          "vs-lookahead": {
+            "benefit": -0.532,
+            "loss": 31,
+            "win": 25
+          },
+          "vs-mask": {
+            "benefit": 12.502,
+            "loss": 24,
+            "win": 47
+          },
+          "vs-pair-508": {
+            "benefit": 1.33,
+            "loss": 22,
+            "win": 24
+          },
+          "vs-pair-71": {
+            "benefit": 0.266,
+            "loss": 22,
+            "win": 25
+          },
+          "vs-pair-871": {
+            "benefit": -3.724,
+            "loss": 25,
+            "win": 19
+          },
+          "vs-shared-508": {
+            "benefit": 0.266,
+            "loss": 15,
+            "win": 18
+          },
+          "vs-shared-71": {
+            "benefit": -2.394,
+            "loss": 25,
+            "win": 19
+          },
+          "vs-shared-871": {
+            "benefit": -3.99,
+            "loss": 24,
+            "win": 23
+          }
+        },
+        "equal": 152,
+        "gain": 0.01799410029498505,
+        "kept": 2656.542000000003,
+        "larger": 82,
+        "late": 0,
+        "logic_cost": 2728,
+        "proposed": 2712.9340000000025,
+        "raw_gain": -0.0028515240904620764,
+        "reference_cost": 0,
+        "slack_after": 530.5532300000001,
+        "slack_before": 530.278372,
+        "smaller": 82
+      },
+      "local-71": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 47.879999999999974,
+            "loss": 0,
+            "win": 79
+          },
+          "vs-equal": {
+            "benefit": -0.532,
+            "loss": 27,
+            "win": 19
+          },
+          "vs-greedy": {
+            "benefit": 0.0,
+            "loss": 31,
+            "win": 25
+          },
+          "vs-initial": {
+            "benefit": 10.64,
+            "loss": 30,
+            "win": 47
+          },
+          "vs-int8": {
+            "benefit": -2.128,
+            "loss": 25,
+            "win": 19
+          },
+          "vs-local-508": {
+            "benefit": -0.798,
+            "loss": 12,
+            "win": 9
+          },
+          "vs-local-71": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-local-871": {
+            "benefit": -0.798,
+            "loss": 11,
+            "win": 8
+          },
+          "vs-lookahead": {
+            "benefit": -1.33,
+            "loss": 31,
+            "win": 22
+          },
+          "vs-mask": {
+            "benefit": 11.704,
+            "loss": 26,
+            "win": 47
+          },
+          "vs-pair-508": {
+            "benefit": 0.532,
+            "loss": 19,
+            "win": 20
+          },
+          "vs-pair-71": {
+            "benefit": -0.532,
+            "loss": 21,
+            "win": 22
+          },
+          "vs-pair-871": {
+            "benefit": -4.522,
+            "loss": 24,
+            "win": 17
+          },
+          "vs-shared-508": {
+            "benefit": -0.532,
+            "loss": 15,
+            "win": 13
+          },
+          "vs-shared-71": {
+            "benefit": -3.192,
+            "loss": 26,
+            "win": 19
+          },
+          "vs-shared-871": {
+            "benefit": -4.788,
+            "loss": 27,
+            "win": 21
+          }
+        },
+        "equal": 160,
+        "gain": 0.017699115044247593,
+        "kept": 2657.340000000003,
+        "larger": 77,
+        "late": 0,
+        "logic_cost": 2730,
+        "proposed": 2710.2740000000035,
+        "raw_gain": -0.0018682399213376666,
+        "reference_cost": 0,
+        "slack_after": 530.4732730000001,
+        "slack_before": 530.278372,
+        "smaller": 79
+      },
+      "local-871": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 48.67799999999996,
+            "loss": 0,
+            "win": 81
+          },
+          "vs-equal": {
+            "benefit": 0.266,
+            "loss": 25,
+            "win": 23
+          },
+          "vs-greedy": {
+            "benefit": 0.798,
+            "loss": 30,
+            "win": 27
+          },
+          "vs-initial": {
+            "benefit": 11.438,
+            "loss": 29,
+            "win": 51
+          },
+          "vs-int8": {
+            "benefit": -1.33,
+            "loss": 22,
+            "win": 18
+          },
+          "vs-local-508": {
+            "benefit": 0.0,
+            "loss": 11,
+            "win": 11
+          },
+          "vs-local-71": {
+            "benefit": 0.798,
+            "loss": 8,
+            "win": 11
+          },
+          "vs-local-871": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-lookahead": {
+            "benefit": -0.532,
+            "loss": 31,
+            "win": 24
+          },
+          "vs-mask": {
+            "benefit": 12.502,
+            "loss": 27,
+            "win": 47
+          },
+          "vs-pair-508": {
+            "benefit": 1.33,
+            "loss": 18,
+            "win": 22
+          },
+          "vs-pair-71": {
+            "benefit": 0.266,
+            "loss": 21,
+            "win": 24
+          },
+          "vs-pair-871": {
+            "benefit": -3.724,
+            "loss": 24,
+            "win": 19
+          },
+          "vs-shared-508": {
+            "benefit": 0.266,
+            "loss": 15,
+            "win": 16
+          },
+          "vs-shared-71": {
+            "benefit": -2.394,
+            "loss": 24,
+            "win": 18
+          },
+          "vs-shared-871": {
+            "benefit": -3.99,
+            "loss": 24,
+            "win": 21
+          }
+        },
+        "equal": 152,
+        "gain": 0.017994100294984827,
+        "kept": 2656.5420000000036,
+        "larger": 83,
+        "late": 0,
+        "logic_cost": 2733,
+        "proposed": 2712.402000000004,
+        "raw_gain": -0.002654867256637772,
+        "reference_cost": 0,
+        "slack_after": 530.5953750000001,
+        "slack_before": 530.278372,
+        "smaller": 81
+      },
+      "lookahead": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 49.209999999999965,
+            "loss": 0,
+            "win": 89
+          },
+          "vs-equal": {
+            "benefit": 0.798,
+            "loss": 8,
+            "win": 11
+          },
+          "vs-greedy": {
+            "benefit": 1.33,
+            "loss": 1,
+            "win": 4
+          },
+          "vs-initial": {
+            "benefit": 11.97,
+            "loss": 30,
+            "win": 58
+          },
+          "vs-int8": {
+            "benefit": -0.798,
+            "loss": 24,
+            "win": 26
+          },
+          "vs-local-508": {
+            "benefit": 0.532,
+            "loss": 25,
+            "win": 31
+          },
+          "vs-local-71": {
+            "benefit": 1.33,
+            "loss": 22,
+            "win": 31
+          },
+          "vs-local-871": {
+            "benefit": 0.532,
+            "loss": 24,
+            "win": 31
+          },
+          "vs-lookahead": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-mask": {
+            "benefit": 13.034,
+            "loss": 30,
+            "win": 55
+          },
+          "vs-pair-508": {
+            "benefit": 1.862,
+            "loss": 20,
+            "win": 27
+          },
+          "vs-pair-71": {
+            "benefit": 0.798,
+            "loss": 17,
+            "win": 25
+          },
+          "vs-pair-871": {
+            "benefit": -3.192,
+            "loss": 22,
+            "win": 23
+          },
+          "vs-shared-508": {
+            "benefit": 0.798,
+            "loss": 23,
+            "win": 32
+          },
+          "vs-shared-71": {
+            "benefit": -1.862,
+            "loss": 24,
+            "win": 26
+          },
+          "vs-shared-871": {
+            "benefit": -3.458,
+            "loss": 22,
+            "win": 27
+          }
+        },
+        "equal": 139,
+        "gain": 0.018190757128810242,
+        "kept": 2656.0100000000025,
+        "larger": 88,
+        "late": 0,
+        "logic_cost": 2705,
+        "proposed": 2720.116000000003,
+        "raw_gain": -0.005506391347099626,
+        "reference_cost": 0,
+        "slack_after": 530.479166,
+        "slack_before": 530.278372,
+        "smaller": 89
+      },
+      "mask": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 36.17599999999998,
+            "loss": 0,
+            "win": 64
+          },
+          "vs-equal": {
+            "benefit": -12.236,
+            "loss": 55,
+            "win": 31
+          },
+          "vs-greedy": {
+            "benefit": -11.704,
+            "loss": 54,
+            "win": 32
+          },
+          "vs-initial": {
+            "benefit": -1.064,
+            "loss": 42,
+            "win": 41
+          },
+          "vs-int8": {
+            "benefit": -13.831999999999997,
+            "loss": 53,
+            "win": 24
+          },
+          "vs-local-508": {
+            "benefit": -12.502,
+            "loss": 47,
+            "win": 24
+          },
+          "vs-local-71": {
+            "benefit": -11.704,
+            "loss": 47,
+            "win": 26
+          },
+          "vs-local-871": {
+            "benefit": -12.502,
+            "loss": 47,
+            "win": 27
+          },
+          "vs-lookahead": {
+            "benefit": -13.034,
+            "loss": 55,
+            "win": 30
+          },
+          "vs-mask": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-pair-508": {
+            "benefit": -11.172,
+            "loss": 53,
+            "win": 29
+          },
+          "vs-pair-71": {
+            "benefit": -12.236,
+            "loss": 51,
+            "win": 27
+          },
+          "vs-pair-871": {
+            "benefit": -16.226,
+            "loss": 56,
+            "win": 26
+          },
+          "vs-shared-508": {
+            "benefit": -12.236,
+            "loss": 45,
+            "win": 26
+          },
+          "vs-shared-71": {
+            "benefit": -14.896000000000003,
+            "loss": 53,
+            "win": 24
+          },
+          "vs-shared-871": {
+            "benefit": -16.491999999999997,
+            "loss": 47,
+            "win": 24
+          }
+        },
+        "equal": 148,
+        "gain": 0.013372664700098125,
+        "kept": 2669.044000000003,
+        "larger": 104,
+        "late": 0,
+        "logic_cost": 2485,
+        "proposed": 2764.272000000003,
+        "raw_gain": -0.021828908554572424,
+        "reference_cost": 0,
+        "slack_after": 530.9320009999999,
+        "slack_before": 530.278372,
+        "smaller": 64
+      },
+      "pair-508": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 47.34799999999996,
+            "loss": 0,
+            "win": 83
+          },
+          "vs-equal": {
+            "benefit": -1.064,
+            "loss": 22,
+            "win": 17
+          },
+          "vs-greedy": {
+            "benefit": -0.532,
+            "loss": 25,
+            "win": 20
+          },
+          "vs-initial": {
+            "benefit": 10.108,
+            "loss": 34,
+            "win": 55
+          },
+          "vs-int8": {
+            "benefit": -2.66,
+            "loss": 26,
+            "win": 22
+          },
+          "vs-local-508": {
+            "benefit": -1.33,
+            "loss": 24,
+            "win": 22
+          },
+          "vs-local-71": {
+            "benefit": -0.532,
+            "loss": 20,
+            "win": 19
+          },
+          "vs-local-871": {
+            "benefit": -1.33,
+            "loss": 22,
+            "win": 18
+          },
+          "vs-lookahead": {
+            "benefit": -1.862,
+            "loss": 27,
+            "win": 20
+          },
+          "vs-mask": {
+            "benefit": 11.172,
+            "loss": 29,
+            "win": 53
+          },
+          "vs-pair-508": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-pair-71": {
+            "benefit": -1.064,
+            "loss": 9,
+            "win": 8
+          },
+          "vs-pair-871": {
+            "benefit": -5.054,
+            "loss": 13,
+            "win": 7
+          },
+          "vs-shared-508": {
+            "benefit": -1.064,
+            "loss": 26,
+            "win": 27
+          },
+          "vs-shared-71": {
+            "benefit": -3.724,
+            "loss": 28,
+            "win": 23
+          },
+          "vs-shared-871": {
+            "benefit": -5.32,
+            "loss": 30,
+            "win": 26
+          }
+        },
+        "equal": 151,
+        "gain": 0.0175024582104224,
+        "kept": 2657.8720000000035,
+        "larger": 82,
+        "late": 0,
+        "logic_cost": 2719,
+        "proposed": 2714.5300000000034,
+        "raw_gain": -0.003441494591937433,
+        "reference_cost": 0,
+        "slack_after": 530.5932360000003,
+        "slack_before": 530.278372,
+        "smaller": 83
+      },
+      "pair-71": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 48.41199999999996,
+            "loss": 0,
+            "win": 85
+          },
+          "vs-equal": {
+            "benefit": 0.0,
+            "loss": 22,
+            "win": 16
+          },
+          "vs-greedy": {
+            "benefit": 0.532,
+            "loss": 23,
+            "win": 17
+          },
+          "vs-initial": {
+            "benefit": 11.172,
+            "loss": 30,
+            "win": 54
+          },
+          "vs-int8": {
+            "benefit": -1.596,
+            "loss": 28,
+            "win": 24
+          },
+          "vs-local-508": {
+            "benefit": -0.266,
+            "loss": 25,
+            "win": 22
+          },
+          "vs-local-71": {
+            "benefit": 0.532,
+            "loss": 22,
+            "win": 21
+          },
+          "vs-local-871": {
+            "benefit": -0.266,
+            "loss": 24,
+            "win": 21
+          },
+          "vs-lookahead": {
+            "benefit": -0.798,
+            "loss": 25,
+            "win": 17
+          },
+          "vs-mask": {
+            "benefit": 12.236,
+            "loss": 27,
+            "win": 51
+          },
+          "vs-pair-508": {
+            "benefit": 1.064,
+            "loss": 8,
+            "win": 9
+          },
+          "vs-pair-71": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-pair-871": {
+            "benefit": -3.99,
+            "loss": 12,
+            "win": 6
+          },
+          "vs-shared-508": {
+            "benefit": 0.0,
+            "loss": 28,
+            "win": 27
+          },
+          "vs-shared-71": {
+            "benefit": -2.66,
+            "loss": 27,
+            "win": 22
+          },
+          "vs-shared-871": {
+            "benefit": -4.256,
+            "loss": 27,
+            "win": 24
+          }
+        },
+        "equal": 154,
+        "gain": 0.017895771878072453,
+        "kept": 2656.808000000003,
+        "larger": 77,
+        "late": 0,
+        "logic_cost": 2714,
+        "proposed": 2712.402000000004,
+        "raw_gain": -0.002654867256637772,
+        "reference_cost": 0,
+        "slack_after": 530.3371450000001,
+        "slack_before": 530.278372,
+        "smaller": 85
+      },
+      "pair-871": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 52.401999999999965,
+            "loss": 0,
+            "win": 86
+          },
+          "vs-equal": {
+            "benefit": 3.99,
+            "loss": 18,
+            "win": 20
+          },
+          "vs-greedy": {
+            "benefit": 4.522,
+            "loss": 21,
+            "win": 23
+          },
+          "vs-initial": {
+            "benefit": 15.162,
+            "loss": 31,
+            "win": 56
+          },
+          "vs-int8": {
+            "benefit": 2.394,
+            "loss": 25,
+            "win": 26
+          },
+          "vs-local-508": {
+            "benefit": 3.724,
+            "loss": 19,
+            "win": 25
+          },
+          "vs-local-71": {
+            "benefit": 4.522,
+            "loss": 17,
+            "win": 24
+          },
+          "vs-local-871": {
+            "benefit": 3.724,
+            "loss": 19,
+            "win": 24
+          },
+          "vs-lookahead": {
+            "benefit": 3.192,
+            "loss": 23,
+            "win": 22
+          },
+          "vs-mask": {
+            "benefit": 16.226,
+            "loss": 26,
+            "win": 56
+          },
+          "vs-pair-508": {
+            "benefit": 5.054,
+            "loss": 7,
+            "win": 13
+          },
+          "vs-pair-71": {
+            "benefit": 3.99,
+            "loss": 6,
+            "win": 12
+          },
+          "vs-pair-871": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-shared-508": {
+            "benefit": 3.99,
+            "loss": 24,
+            "win": 31
+          },
+          "vs-shared-71": {
+            "benefit": 1.33,
+            "loss": 25,
+            "win": 26
+          },
+          "vs-shared-871": {
+            "benefit": -0.266,
+            "loss": 26,
+            "win": 29
+          }
+        },
+        "equal": 149,
+        "gain": 0.019370698131759734,
+        "kept": 2652.8180000000034,
+        "larger": 81,
+        "late": 0,
+        "logic_cost": 2722,
+        "proposed": 2712.4020000000046,
+        "raw_gain": -0.002654867256637994,
+        "reference_cost": 0,
+        "slack_after": 530.3987000000001,
+        "slack_before": 530.278372,
+        "smaller": 86
+      },
+      "shared-508": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 48.412000000000006,
+            "loss": 0,
+            "win": 77
+          },
+          "vs-equal": {
+            "benefit": 0.0,
+            "loss": 30,
+            "win": 23
+          },
+          "vs-greedy": {
+            "benefit": 0.532,
+            "loss": 32,
+            "win": 25
+          },
+          "vs-initial": {
+            "benefit": 11.172,
+            "loss": 32,
+            "win": 48
+          },
+          "vs-int8": {
+            "benefit": -1.596,
+            "loss": 18,
+            "win": 12
+          },
+          "vs-local-508": {
+            "benefit": -0.266,
+            "loss": 18,
+            "win": 15
+          },
+          "vs-local-71": {
+            "benefit": 0.532,
+            "loss": 13,
+            "win": 15
+          },
+          "vs-local-871": {
+            "benefit": -0.266,
+            "loss": 16,
+            "win": 15
+          },
+          "vs-lookahead": {
+            "benefit": -0.798,
+            "loss": 32,
+            "win": 23
+          },
+          "vs-mask": {
+            "benefit": 12.236,
+            "loss": 26,
+            "win": 45
+          },
+          "vs-pair-508": {
+            "benefit": 1.064,
+            "loss": 27,
+            "win": 26
+          },
+          "vs-pair-71": {
+            "benefit": 0.0,
+            "loss": 27,
+            "win": 28
+          },
+          "vs-pair-871": {
+            "benefit": -3.99,
+            "loss": 31,
+            "win": 24
+          },
+          "vs-shared-508": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-shared-71": {
+            "benefit": -2.66,
+            "loss": 18,
+            "win": 12
+          },
+          "vs-shared-871": {
+            "benefit": -4.256,
+            "loss": 17,
+            "win": 12
+          }
+        },
+        "equal": 165,
+        "gain": 0.017895771878072453,
+        "kept": 2656.808000000003,
+        "larger": 74,
+        "late": 0,
+        "logic_cost": 2730,
+        "proposed": 2704.9540000000034,
+        "raw_gain": 9.832841691215233e-05,
+        "reference_cost": 0,
+        "slack_after": 530.336914,
+        "slack_before": 530.278372,
+        "smaller": 77
+      },
+      "shared-71": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 51.07199999999998,
+            "loss": 0,
+            "win": 84
+          },
+          "vs-equal": {
+            "benefit": 2.66,
+            "loss": 28,
+            "win": 26
+          },
+          "vs-greedy": {
+            "benefit": 3.192,
+            "loss": 27,
+            "win": 27
+          },
+          "vs-initial": {
+            "benefit": 13.832,
+            "loss": 29,
+            "win": 55
+          },
+          "vs-int8": {
+            "benefit": 1.064,
+            "loss": 2,
+            "win": 3
+          },
+          "vs-local-508": {
+            "benefit": 2.394,
+            "loss": 19,
+            "win": 25
+          },
+          "vs-local-71": {
+            "benefit": 3.192,
+            "loss": 19,
+            "win": 26
+          },
+          "vs-local-871": {
+            "benefit": 2.394,
+            "loss": 18,
+            "win": 24
+          },
+          "vs-lookahead": {
+            "benefit": 1.862,
+            "loss": 26,
+            "win": 24
+          },
+          "vs-mask": {
+            "benefit": 14.896000000000003,
+            "loss": 24,
+            "win": 53
+          },
+          "vs-pair-508": {
+            "benefit": 3.724,
+            "loss": 23,
+            "win": 28
+          },
+          "vs-pair-71": {
+            "benefit": 2.66,
+            "loss": 22,
+            "win": 27
+          },
+          "vs-pair-871": {
+            "benefit": -1.33,
+            "loss": 26,
+            "win": 25
+          },
+          "vs-shared-508": {
+            "benefit": 2.66,
+            "loss": 12,
+            "win": 18
+          },
+          "vs-shared-71": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-shared-871": {
+            "benefit": -1.596,
+            "loss": 9,
+            "win": 12
+          }
+        },
+        "equal": 161,
+        "gain": 0.01887905604719753,
+        "kept": 2654.148000000003,
+        "larger": 71,
+        "late": 0,
+        "logic_cost": 2730,
+        "proposed": 2701.230000000004,
+        "raw_gain": 0.0014749262536867258,
+        "reference_cost": 0,
+        "slack_after": 530.0807680000003,
+        "slack_before": 530.278372,
+        "smaller": 84
+      },
+      "shared-871": {
+        "before": 2705.2200000000025,
+        "cases": 316,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 52.667999999999964,
+            "loss": 0,
+            "win": 81
+          },
+          "vs-equal": {
+            "benefit": 4.256,
+            "loss": 29,
+            "win": 26
+          },
+          "vs-greedy": {
+            "benefit": 4.788,
+            "loss": 27,
+            "win": 25
+          },
+          "vs-initial": {
+            "benefit": 15.428,
+            "loss": 29,
+            "win": 51
+          },
+          "vs-int8": {
+            "benefit": 2.66,
+            "loss": 12,
+            "win": 9
+          },
+          "vs-local-508": {
+            "benefit": 3.99,
+            "loss": 23,
+            "win": 24
+          },
+          "vs-local-71": {
+            "benefit": 4.788,
+            "loss": 21,
+            "win": 27
+          },
+          "vs-local-871": {
+            "benefit": 3.99,
+            "loss": 21,
+            "win": 24
+          },
+          "vs-lookahead": {
+            "benefit": 3.458,
+            "loss": 27,
+            "win": 22
+          },
+          "vs-mask": {
+            "benefit": 16.491999999999997,
+            "loss": 24,
+            "win": 47
+          },
+          "vs-pair-508": {
+            "benefit": 5.32,
+            "loss": 26,
+            "win": 30
+          },
+          "vs-pair-71": {
+            "benefit": 4.256,
+            "loss": 24,
+            "win": 27
+          },
+          "vs-pair-871": {
+            "benefit": 0.266,
+            "loss": 29,
+            "win": 26
+          },
+          "vs-shared-508": {
+            "benefit": 4.256,
+            "loss": 12,
+            "win": 17
+          },
+          "vs-shared-71": {
+            "benefit": 1.596,
+            "loss": 12,
+            "win": 9
+          },
+          "vs-shared-871": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          }
+        },
+        "equal": 163,
+        "gain": 0.019469026548672552,
+        "kept": 2652.5520000000024,
+        "larger": 72,
+        "late": 0,
+        "logic_cost": 2732,
+        "proposed": 2703.092000000004,
+        "raw_gain": 0.000786627335299328,
+        "reference_cost": 0,
+        "slack_after": 530.318561,
+        "slack_before": 530.278372,
+        "smaller": 81
+      }
+    },
+    "stride": {
+      "balanced": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-equal": {
+            "benefit": -36.17599999999999,
+            "loss": 46,
+            "win": 0
+          },
+          "vs-greedy": {
+            "benefit": -38.03799999999998,
+            "loss": 48,
+            "win": 0
+          },
+          "vs-initial": {
+            "benefit": -33.516000000000005,
+            "loss": 41,
+            "win": 0
+          },
+          "vs-int8": {
+            "benefit": -41.76199999999999,
+            "loss": 54,
+            "win": 0
+          },
+          "vs-local-508": {
+            "benefit": -43.623999999999974,
+            "loss": 55,
+            "win": 0
+          },
+          "vs-local-71": {
+            "benefit": -40.431999999999995,
+            "loss": 52,
+            "win": 0
+          },
+          "vs-local-871": {
+            "benefit": -41.22999999999998,
+            "loss": 50,
+            "win": 0
+          },
+          "vs-lookahead": {
+            "benefit": -38.03799999999998,
+            "loss": 48,
+            "win": 0
+          },
+          "vs-mask": {
+            "benefit": -36.44199999999999,
+            "loss": 60,
+            "win": 0
+          },
+          "vs-pair-508": {
+            "benefit": -34.57999999999999,
+            "loss": 50,
+            "win": 0
+          },
+          "vs-pair-71": {
+            "benefit": -34.047999999999995,
+            "loss": 49,
+            "win": 0
+          },
+          "vs-pair-871": {
+            "benefit": -35.643999999999984,
+            "loss": 47,
+            "win": 0
+          },
+          "vs-shared-508": {
+            "benefit": -42.55999999999998,
+            "loss": 60,
+            "win": 0
+          },
+          "vs-shared-71": {
+            "benefit": -42.55999999999998,
+            "loss": 56,
+            "win": 0
+          },
+          "vs-shared-871": {
+            "benefit": -39.89999999999999,
+            "loss": 54,
+            "win": 0
+          }
+        },
+        "equal": 268,
+        "gain": 0.0,
+        "kept": 2880.248000000001,
+        "larger": 0,
+        "late": 0,
+        "logic_cost": 0,
+        "proposed": 2880.248000000001,
+        "raw_gain": 0.0,
+        "reference_cost": 0,
+        "slack_after": 457.5567220000005,
+        "slack_before": 457.5567220000005,
+        "smaller": 0
+      },
+      "equal": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 36.17599999999999,
+            "loss": 0,
+            "win": 46
+          },
+          "vs-equal": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-greedy": {
+            "benefit": -1.862,
+            "loss": 6,
+            "win": 4
+          },
+          "vs-initial": {
+            "benefit": 2.6599999999999966,
+            "loss": 19,
+            "win": 28
+          },
+          "vs-int8": {
+            "benefit": -5.586000000000002,
+            "loss": 22,
+            "win": 13
+          },
+          "vs-local-508": {
+            "benefit": -7.448000000000004,
+            "loss": 19,
+            "win": 9
+          },
+          "vs-local-71": {
+            "benefit": -4.256000000000002,
+            "loss": 16,
+            "win": 10
+          },
+          "vs-local-871": {
+            "benefit": -5.054,
+            "loss": 16,
+            "win": 7
+          },
+          "vs-lookahead": {
+            "benefit": -1.862,
+            "loss": 6,
+            "win": 4
+          },
+          "vs-mask": {
+            "benefit": -0.266,
+            "loss": 28,
+            "win": 18
+          },
+          "vs-pair-508": {
+            "benefit": 1.5959999999999983,
+            "loss": 8,
+            "win": 11
+          },
+          "vs-pair-71": {
+            "benefit": 2.128,
+            "loss": 10,
+            "win": 12
+          },
+          "vs-pair-871": {
+            "benefit": 0.5319999999999983,
+            "loss": 13,
+            "win": 13
+          },
+          "vs-shared-508": {
+            "benefit": -6.384000000000002,
+            "loss": 23,
+            "win": 10
+          },
+          "vs-shared-71": {
+            "benefit": -6.384,
+            "loss": 23,
+            "win": 12
+          },
+          "vs-shared-871": {
+            "benefit": -3.7240000000000038,
+            "loss": 20,
+            "win": 12
+          }
+        },
+        "equal": 194,
+        "gain": 0.012560029553010832,
+        "kept": 2844.0720000000006,
+        "larger": 28,
+        "late": 0,
+        "logic_cost": 1499,
+        "proposed": 2864.2880000000014,
+        "raw_gain": 0.005541189508681099,
+        "reference_cost": 0,
+        "slack_after": 457.4185610000005,
+        "slack_before": 457.5567220000005,
+        "smaller": 46
+      },
+      "greedy": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 38.03799999999998,
+            "loss": 0,
+            "win": 48
+          },
+          "vs-equal": {
+            "benefit": 1.862,
+            "loss": 4,
+            "win": 6
+          },
+          "vs-greedy": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-initial": {
+            "benefit": 4.521999999999997,
+            "loss": 17,
+            "win": 28
+          },
+          "vs-int8": {
+            "benefit": -3.724000000000002,
+            "loss": 21,
+            "win": 15
+          },
+          "vs-local-508": {
+            "benefit": -5.586000000000004,
+            "loss": 20,
+            "win": 10
+          },
+          "vs-local-71": {
+            "benefit": -2.394000000000002,
+            "loss": 17,
+            "win": 12
+          },
+          "vs-local-871": {
+            "benefit": -3.192,
+            "loss": 17,
+            "win": 11
+          },
+          "vs-lookahead": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-mask": {
+            "benefit": 1.596,
+            "loss": 26,
+            "win": 18
+          },
+          "vs-pair-508": {
+            "benefit": 3.4579999999999984,
+            "loss": 8,
+            "win": 15
+          },
+          "vs-pair-71": {
+            "benefit": 3.99,
+            "loss": 11,
+            "win": 17
+          },
+          "vs-pair-871": {
+            "benefit": 2.3939999999999984,
+            "loss": 14,
+            "win": 16
+          },
+          "vs-shared-508": {
+            "benefit": -4.522000000000002,
+            "loss": 21,
+            "win": 11
+          },
+          "vs-shared-71": {
+            "benefit": -4.522,
+            "loss": 21,
+            "win": 13
+          },
+          "vs-shared-871": {
+            "benefit": -1.8620000000000037,
+            "loss": 18,
+            "win": 13
+          }
+        },
+        "equal": 189,
+        "gain": 0.01320650166235704,
+        "kept": 2842.2100000000005,
+        "larger": 31,
+        "late": 0,
+        "logic_cost": 1488,
+        "proposed": 2866.6820000000007,
+        "raw_gain": 0.0047100110823791175,
+        "reference_cost": 0,
+        "slack_after": 457.33333600000054,
+        "slack_before": 457.5567220000005,
+        "smaller": 48
+      },
+      "initial": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 33.516000000000005,
+            "loss": 0,
+            "win": 41
+          },
+          "vs-equal": {
+            "benefit": -2.6599999999999966,
+            "loss": 28,
+            "win": 19
+          },
+          "vs-greedy": {
+            "benefit": -4.521999999999997,
+            "loss": 28,
+            "win": 17
+          },
+          "vs-initial": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-int8": {
+            "benefit": -8.245999999999999,
+            "loss": 35,
+            "win": 21
+          },
+          "vs-local-508": {
+            "benefit": -10.108,
+            "loss": 33,
+            "win": 13
+          },
+          "vs-local-71": {
+            "benefit": -6.915999999999999,
+            "loss": 30,
+            "win": 14
+          },
+          "vs-local-871": {
+            "benefit": -7.713999999999997,
+            "loss": 32,
+            "win": 15
+          },
+          "vs-lookahead": {
+            "benefit": -4.521999999999997,
+            "loss": 28,
+            "win": 17
+          },
+          "vs-mask": {
+            "benefit": -2.9259999999999966,
+            "loss": 33,
+            "win": 20
+          },
+          "vs-pair-508": {
+            "benefit": -1.0639999999999983,
+            "loss": 27,
+            "win": 21
+          },
+          "vs-pair-71": {
+            "benefit": -0.5319999999999965,
+            "loss": 26,
+            "win": 21
+          },
+          "vs-pair-871": {
+            "benefit": -2.1279999999999983,
+            "loss": 27,
+            "win": 18
+          },
+          "vs-shared-508": {
+            "benefit": -9.043999999999999,
+            "loss": 38,
+            "win": 17
+          },
+          "vs-shared-71": {
+            "benefit": -9.043999999999997,
+            "loss": 37,
+            "win": 20
+          },
+          "vs-shared-871": {
+            "benefit": -6.384,
+            "loss": 35,
+            "win": 21
+          }
+        },
+        "equal": 181,
+        "gain": 0.011636497968230741,
+        "kept": 2846.7320000000004,
+        "larger": 46,
+        "late": 0,
+        "logic_cost": 1278,
+        "proposed": 2879.7160000000017,
+        "raw_gain": 0.00018470631695577389,
+        "reference_cost": 0,
+        "slack_after": 457.26332100000053,
+        "slack_before": 457.5567220000005,
+        "smaller": 41
+      },
+      "int8": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 41.76199999999999,
+            "loss": 0,
+            "win": 54
+          },
+          "vs-equal": {
+            "benefit": 5.586000000000002,
+            "loss": 13,
+            "win": 22
+          },
+          "vs-greedy": {
+            "benefit": 3.724000000000002,
+            "loss": 15,
+            "win": 21
+          },
+          "vs-initial": {
+            "benefit": 8.245999999999999,
+            "loss": 21,
+            "win": 35
+          },
+          "vs-int8": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-local-508": {
+            "benefit": -1.8620000000000019,
+            "loss": 17,
+            "win": 13
+          },
+          "vs-local-71": {
+            "benefit": 1.33,
+            "loss": 15,
+            "win": 16
+          },
+          "vs-local-871": {
+            "benefit": 0.5320000000000018,
+            "loss": 13,
+            "win": 11
+          },
+          "vs-lookahead": {
+            "benefit": 3.724000000000002,
+            "loss": 15,
+            "win": 21
+          },
+          "vs-mask": {
+            "benefit": 5.320000000000002,
+            "loss": 20,
+            "win": 23
+          },
+          "vs-pair-508": {
+            "benefit": 7.182,
+            "loss": 15,
+            "win": 23
+          },
+          "vs-pair-71": {
+            "benefit": 7.714000000000002,
+            "loss": 15,
+            "win": 23
+          },
+          "vs-pair-871": {
+            "benefit": 6.118,
+            "loss": 13,
+            "win": 19
+          },
+          "vs-shared-508": {
+            "benefit": -0.798,
+            "loss": 16,
+            "win": 12
+          },
+          "vs-shared-71": {
+            "benefit": -0.7979999999999983,
+            "loss": 4,
+            "win": 2
+          },
+          "vs-shared-871": {
+            "benefit": 1.8619999999999983,
+            "loss": 8,
+            "win": 8
+          }
+        },
+        "equal": 191,
+        "gain": 0.014499445881049233,
+        "kept": 2838.486000000001,
+        "larger": 23,
+        "late": 0,
+        "logic_cost": 1522,
+        "proposed": 2850.988000000002,
+        "raw_gain": 0.010158847432581775,
+        "reference_cost": 0,
+        "slack_after": 457.2324150000005,
+        "slack_before": 457.5567220000005,
+        "smaller": 54
+      },
+      "local-508": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 43.623999999999974,
+            "loss": 0,
+            "win": 55
+          },
+          "vs-equal": {
+            "benefit": 7.448000000000004,
+            "loss": 9,
+            "win": 19
+          },
+          "vs-greedy": {
+            "benefit": 5.586000000000004,
+            "loss": 10,
+            "win": 20
+          },
+          "vs-initial": {
+            "benefit": 10.108,
+            "loss": 13,
+            "win": 33
+          },
+          "vs-int8": {
+            "benefit": 1.8620000000000019,
+            "loss": 13,
+            "win": 17
+          },
+          "vs-local-508": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-local-71": {
+            "benefit": 3.192000000000002,
+            "loss": 3,
+            "win": 7
+          },
+          "vs-local-871": {
+            "benefit": 2.3940000000000037,
+            "loss": 5,
+            "win": 12
+          },
+          "vs-lookahead": {
+            "benefit": 5.586000000000004,
+            "loss": 10,
+            "win": 20
+          },
+          "vs-mask": {
+            "benefit": 7.182000000000004,
+            "loss": 20,
+            "win": 22
+          },
+          "vs-pair-508": {
+            "benefit": 9.044000000000002,
+            "loss": 7,
+            "win": 19
+          },
+          "vs-pair-71": {
+            "benefit": 9.576000000000004,
+            "loss": 7,
+            "win": 21
+          },
+          "vs-pair-871": {
+            "benefit": 7.980000000000002,
+            "loss": 8,
+            "win": 18
+          },
+          "vs-shared-508": {
+            "benefit": 1.0640000000000018,
+            "loss": 14,
+            "win": 12
+          },
+          "vs-shared-71": {
+            "benefit": 1.0640000000000036,
+            "loss": 13,
+            "win": 15
+          },
+          "vs-shared-871": {
+            "benefit": 3.724,
+            "loss": 10,
+            "win": 19
+          }
+        },
+        "equal": 182,
+        "gain": 0.015145917990395552,
+        "kept": 2836.6240000000003,
+        "larger": 31,
+        "late": 0,
+        "logic_cost": 1515,
+        "proposed": 2860.0320000000015,
+        "raw_gain": 0.007018840044329289,
+        "reference_cost": 0,
+        "slack_after": 457.40083400000026,
+        "slack_before": 457.5567220000005,
+        "smaller": 55
+      },
+      "local-71": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 40.431999999999995,
+            "loss": 0,
+            "win": 52
+          },
+          "vs-equal": {
+            "benefit": 4.256000000000002,
+            "loss": 10,
+            "win": 16
+          },
+          "vs-greedy": {
+            "benefit": 2.394000000000002,
+            "loss": 12,
+            "win": 17
+          },
+          "vs-initial": {
+            "benefit": 6.915999999999999,
+            "loss": 14,
+            "win": 30
+          },
+          "vs-int8": {
+            "benefit": -1.33,
+            "loss": 16,
+            "win": 15
+          },
+          "vs-local-508": {
+            "benefit": -3.192000000000002,
+            "loss": 7,
+            "win": 3
+          },
+          "vs-local-71": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-local-871": {
+            "benefit": -0.7979999999999983,
+            "loss": 9,
+            "win": 9
+          },
+          "vs-lookahead": {
+            "benefit": 2.394000000000002,
+            "loss": 12,
+            "win": 17
+          },
+          "vs-mask": {
+            "benefit": 3.990000000000002,
+            "loss": 23,
+            "win": 21
+          },
+          "vs-pair-508": {
+            "benefit": 5.852,
+            "loss": 9,
+            "win": 16
+          },
+          "vs-pair-71": {
+            "benefit": 6.384000000000002,
+            "loss": 7,
+            "win": 17
+          },
+          "vs-pair-871": {
+            "benefit": 4.788,
+            "loss": 10,
+            "win": 18
+          },
+          "vs-shared-508": {
+            "benefit": -2.128,
+            "loss": 18,
+            "win": 11
+          },
+          "vs-shared-71": {
+            "benefit": -2.1279999999999983,
+            "loss": 17,
+            "win": 14
+          },
+          "vs-shared-871": {
+            "benefit": 0.5319999999999983,
+            "loss": 13,
+            "win": 17
+          }
+        },
+        "equal": 187,
+        "gain": 0.014037680088659243,
+        "kept": 2839.8160000000003,
+        "larger": 29,
+        "late": 0,
+        "logic_cost": 1515,
+        "proposed": 2860.8300000000013,
+        "raw_gain": 0.006741780568895295,
+        "reference_cost": 0,
+        "slack_after": 457.4442430000002,
+        "slack_before": 457.5567220000005,
+        "smaller": 52
+      },
+      "local-871": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 41.22999999999998,
+            "loss": 0,
+            "win": 50
+          },
+          "vs-equal": {
+            "benefit": 5.054,
+            "loss": 7,
+            "win": 16
+          },
+          "vs-greedy": {
+            "benefit": 3.192,
+            "loss": 11,
+            "win": 17
+          },
+          "vs-initial": {
+            "benefit": 7.713999999999997,
+            "loss": 15,
+            "win": 32
+          },
+          "vs-int8": {
+            "benefit": -0.5320000000000018,
+            "loss": 11,
+            "win": 13
+          },
+          "vs-local-508": {
+            "benefit": -2.3940000000000037,
+            "loss": 12,
+            "win": 5
+          },
+          "vs-local-71": {
+            "benefit": 0.7979999999999983,
+            "loss": 9,
+            "win": 9
+          },
+          "vs-local-871": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-lookahead": {
+            "benefit": 3.192,
+            "loss": 11,
+            "win": 17
+          },
+          "vs-mask": {
+            "benefit": 4.788,
+            "loss": 22,
+            "win": 22
+          },
+          "vs-pair-508": {
+            "benefit": 6.649999999999999,
+            "loss": 10,
+            "win": 17
+          },
+          "vs-pair-71": {
+            "benefit": 7.182,
+            "loss": 9,
+            "win": 17
+          },
+          "vs-pair-871": {
+            "benefit": 5.5859999999999985,
+            "loss": 10,
+            "win": 17
+          },
+          "vs-shared-508": {
+            "benefit": -1.3300000000000018,
+            "loss": 18,
+            "win": 11
+          },
+          "vs-shared-71": {
+            "benefit": -1.33,
+            "loss": 13,
+            "win": 12
+          },
+          "vs-shared-871": {
+            "benefit": 1.3299999999999965,
+            "loss": 11,
+            "win": 13
+          }
+        },
+        "equal": 188,
+        "gain": 0.01431473956409346,
+        "kept": 2839.018,
+        "larger": 30,
+        "late": 0,
+        "logic_cost": 1521,
+        "proposed": 2859.766000000002,
+        "raw_gain": 0.007111193202807176,
+        "reference_cost": 0,
+        "slack_after": 457.2945650000002,
+        "slack_before": 457.5567220000005,
+        "smaller": 50
+      },
+      "lookahead": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 38.03799999999998,
+            "loss": 0,
+            "win": 48
+          },
+          "vs-equal": {
+            "benefit": 1.862,
+            "loss": 4,
+            "win": 6
+          },
+          "vs-greedy": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-initial": {
+            "benefit": 4.521999999999997,
+            "loss": 17,
+            "win": 28
+          },
+          "vs-int8": {
+            "benefit": -3.724000000000002,
+            "loss": 21,
+            "win": 15
+          },
+          "vs-local-508": {
+            "benefit": -5.586000000000004,
+            "loss": 20,
+            "win": 10
+          },
+          "vs-local-71": {
+            "benefit": -2.394000000000002,
+            "loss": 17,
+            "win": 12
+          },
+          "vs-local-871": {
+            "benefit": -3.192,
+            "loss": 17,
+            "win": 11
+          },
+          "vs-lookahead": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-mask": {
+            "benefit": 1.596,
+            "loss": 26,
+            "win": 18
+          },
+          "vs-pair-508": {
+            "benefit": 3.4579999999999984,
+            "loss": 8,
+            "win": 15
+          },
+          "vs-pair-71": {
+            "benefit": 3.99,
+            "loss": 11,
+            "win": 17
+          },
+          "vs-pair-871": {
+            "benefit": 2.3939999999999984,
+            "loss": 14,
+            "win": 16
+          },
+          "vs-shared-508": {
+            "benefit": -4.522000000000002,
+            "loss": 21,
+            "win": 11
+          },
+          "vs-shared-71": {
+            "benefit": -4.522,
+            "loss": 21,
+            "win": 13
+          },
+          "vs-shared-871": {
+            "benefit": -1.8620000000000037,
+            "loss": 18,
+            "win": 13
+          }
+        },
+        "equal": 189,
+        "gain": 0.01320650166235704,
+        "kept": 2842.2100000000005,
+        "larger": 31,
+        "late": 0,
+        "logic_cost": 1490,
+        "proposed": 2866.6820000000007,
+        "raw_gain": 0.0047100110823791175,
+        "reference_cost": 0,
+        "slack_after": 457.33333600000054,
+        "slack_before": 457.5567220000005,
+        "smaller": 48
+      },
+      "mask": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 36.44199999999999,
+            "loss": 0,
+            "win": 60
+          },
+          "vs-equal": {
+            "benefit": 0.266,
+            "loss": 18,
+            "win": 28
+          },
+          "vs-greedy": {
+            "benefit": -1.596,
+            "loss": 18,
+            "win": 26
+          },
+          "vs-initial": {
+            "benefit": 2.9259999999999966,
+            "loss": 20,
+            "win": 33
+          },
+          "vs-int8": {
+            "benefit": -5.320000000000002,
+            "loss": 23,
+            "win": 20
+          },
+          "vs-local-508": {
+            "benefit": -7.182000000000004,
+            "loss": 22,
+            "win": 20
+          },
+          "vs-local-71": {
+            "benefit": -3.990000000000002,
+            "loss": 21,
+            "win": 23
+          },
+          "vs-local-871": {
+            "benefit": -4.788,
+            "loss": 22,
+            "win": 22
+          },
+          "vs-lookahead": {
+            "benefit": -1.596,
+            "loss": 18,
+            "win": 26
+          },
+          "vs-mask": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-pair-508": {
+            "benefit": 1.8619999999999983,
+            "loss": 18,
+            "win": 30
+          },
+          "vs-pair-71": {
+            "benefit": 2.394,
+            "loss": 19,
+            "win": 32
+          },
+          "vs-pair-871": {
+            "benefit": 0.7979999999999983,
+            "loss": 18,
+            "win": 27
+          },
+          "vs-shared-508": {
+            "benefit": -6.118000000000002,
+            "loss": 24,
+            "win": 18
+          },
+          "vs-shared-71": {
+            "benefit": -6.118,
+            "loss": 24,
+            "win": 21
+          },
+          "vs-shared-871": {
+            "benefit": -3.4580000000000037,
+            "loss": 22,
+            "win": 24
+          }
+        },
+        "equal": 171,
+        "gain": 0.012652382711488608,
+        "kept": 2843.8060000000014,
+        "larger": 37,
+        "late": 0,
+        "logic_cost": 1397,
+        "proposed": 2874.9280000000026,
+        "raw_gain": 0.0018470631695598483,
+        "reference_cost": 0,
+        "slack_after": 457.1234470000004,
+        "slack_before": 457.5567220000005,
+        "smaller": 60
+      },
+      "pair-508": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 34.57999999999999,
+            "loss": 0,
+            "win": 50
+          },
+          "vs-equal": {
+            "benefit": -1.5959999999999983,
+            "loss": 11,
+            "win": 8
+          },
+          "vs-greedy": {
+            "benefit": -3.4579999999999984,
+            "loss": 15,
+            "win": 8
+          },
+          "vs-initial": {
+            "benefit": 1.0639999999999983,
+            "loss": 21,
+            "win": 27
+          },
+          "vs-int8": {
+            "benefit": -7.182,
+            "loss": 23,
+            "win": 15
+          },
+          "vs-local-508": {
+            "benefit": -9.044000000000002,
+            "loss": 19,
+            "win": 7
+          },
+          "vs-local-71": {
+            "benefit": -5.852,
+            "loss": 16,
+            "win": 9
+          },
+          "vs-local-871": {
+            "benefit": -6.649999999999999,
+            "loss": 17,
+            "win": 10
+          },
+          "vs-lookahead": {
+            "benefit": -3.4579999999999984,
+            "loss": 15,
+            "win": 8
+          },
+          "vs-mask": {
+            "benefit": -1.8619999999999983,
+            "loss": 30,
+            "win": 18
+          },
+          "vs-pair-508": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-pair-71": {
+            "benefit": 0.5320000000000018,
+            "loss": 7,
+            "win": 8
+          },
+          "vs-pair-871": {
+            "benefit": -1.064,
+            "loss": 10,
+            "win": 10
+          },
+          "vs-shared-508": {
+            "benefit": -7.98,
+            "loss": 25,
+            "win": 12
+          },
+          "vs-shared-71": {
+            "benefit": -7.979999999999999,
+            "loss": 22,
+            "win": 12
+          },
+          "vs-shared-871": {
+            "benefit": -5.320000000000002,
+            "loss": 19,
+            "win": 12
+          }
+        },
+        "equal": 189,
+        "gain": 0.012005910602142733,
+        "kept": 2845.6680000000006,
+        "larger": 29,
+        "late": 0,
+        "logic_cost": 1503,
+        "proposed": 2868.012000000001,
+        "raw_gain": 0.004248245289988906,
+        "reference_cost": 0,
+        "slack_after": 457.4268130000005,
+        "slack_before": 457.5567220000005,
+        "smaller": 50
+      },
+      "pair-71": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 34.047999999999995,
+            "loss": 0,
+            "win": 49
+          },
+          "vs-equal": {
+            "benefit": -2.128,
+            "loss": 12,
+            "win": 10
+          },
+          "vs-greedy": {
+            "benefit": -3.99,
+            "loss": 17,
+            "win": 11
+          },
+          "vs-initial": {
+            "benefit": 0.5319999999999965,
+            "loss": 21,
+            "win": 26
+          },
+          "vs-int8": {
+            "benefit": -7.714000000000002,
+            "loss": 23,
+            "win": 15
+          },
+          "vs-local-508": {
+            "benefit": -9.576000000000004,
+            "loss": 21,
+            "win": 7
+          },
+          "vs-local-71": {
+            "benefit": -6.384000000000002,
+            "loss": 17,
+            "win": 7
+          },
+          "vs-local-871": {
+            "benefit": -7.182,
+            "loss": 17,
+            "win": 9
+          },
+          "vs-lookahead": {
+            "benefit": -3.99,
+            "loss": 17,
+            "win": 11
+          },
+          "vs-mask": {
+            "benefit": -2.394,
+            "loss": 32,
+            "win": 19
+          },
+          "vs-pair-508": {
+            "benefit": -0.5320000000000018,
+            "loss": 8,
+            "win": 7
+          },
+          "vs-pair-71": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-pair-871": {
+            "benefit": -1.5960000000000019,
+            "loss": 10,
+            "win": 9
+          },
+          "vs-shared-508": {
+            "benefit": -8.512000000000002,
+            "loss": 25,
+            "win": 10
+          },
+          "vs-shared-71": {
+            "benefit": -8.512,
+            "loss": 24,
+            "win": 14
+          },
+          "vs-shared-871": {
+            "benefit": -5.852000000000004,
+            "loss": 20,
+            "win": 12
+          }
+        },
+        "equal": 186,
+        "gain": 0.011821204285186737,
+        "kept": 2846.2000000000003,
+        "larger": 33,
+        "late": 0,
+        "logic_cost": 1504,
+        "proposed": 2869.3420000000015,
+        "raw_gain": 0.0037864794975986937,
+        "reference_cost": 0,
+        "slack_after": 457.3122760000005,
+        "slack_before": 457.5567220000005,
+        "smaller": 49
+      },
+      "pair-871": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 35.643999999999984,
+            "loss": 0,
+            "win": 47
+          },
+          "vs-equal": {
+            "benefit": -0.5319999999999983,
+            "loss": 13,
+            "win": 13
+          },
+          "vs-greedy": {
+            "benefit": -2.3939999999999984,
+            "loss": 16,
+            "win": 14
+          },
+          "vs-initial": {
+            "benefit": 2.1279999999999983,
+            "loss": 18,
+            "win": 27
+          },
+          "vs-int8": {
+            "benefit": -6.118,
+            "loss": 19,
+            "win": 13
+          },
+          "vs-local-508": {
+            "benefit": -7.980000000000002,
+            "loss": 18,
+            "win": 8
+          },
+          "vs-local-71": {
+            "benefit": -4.788,
+            "loss": 18,
+            "win": 10
+          },
+          "vs-local-871": {
+            "benefit": -5.5859999999999985,
+            "loss": 17,
+            "win": 10
+          },
+          "vs-lookahead": {
+            "benefit": -2.3939999999999984,
+            "loss": 16,
+            "win": 14
+          },
+          "vs-mask": {
+            "benefit": -0.7979999999999983,
+            "loss": 27,
+            "win": 18
+          },
+          "vs-pair-508": {
+            "benefit": 1.064,
+            "loss": 10,
+            "win": 10
+          },
+          "vs-pair-71": {
+            "benefit": 1.5960000000000019,
+            "loss": 9,
+            "win": 10
+          },
+          "vs-pair-871": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-shared-508": {
+            "benefit": -6.916,
+            "loss": 25,
+            "win": 12
+          },
+          "vs-shared-71": {
+            "benefit": -6.915999999999999,
+            "loss": 19,
+            "win": 11
+          },
+          "vs-shared-871": {
+            "benefit": -4.256000000000002,
+            "loss": 19,
+            "win": 10
+          }
+        },
+        "equal": 184,
+        "gain": 0.012375323236054947,
+        "kept": 2844.6040000000003,
+        "larger": 37,
+        "late": 0,
+        "logic_cost": 1504,
+        "proposed": 2871.2040000000025,
+        "raw_gain": 0.003140007388252153,
+        "reference_cost": 0,
+        "slack_after": 457.4396840000004,
+        "slack_before": 457.5567220000005,
+        "smaller": 47
+      },
+      "shared-508": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 42.55999999999998,
+            "loss": 0,
+            "win": 60
+          },
+          "vs-equal": {
+            "benefit": 6.384000000000002,
+            "loss": 10,
+            "win": 23
+          },
+          "vs-greedy": {
+            "benefit": 4.522000000000002,
+            "loss": 11,
+            "win": 21
+          },
+          "vs-initial": {
+            "benefit": 9.043999999999999,
+            "loss": 17,
+            "win": 38
+          },
+          "vs-int8": {
+            "benefit": 0.798,
+            "loss": 12,
+            "win": 16
+          },
+          "vs-local-508": {
+            "benefit": -1.0640000000000018,
+            "loss": 12,
+            "win": 14
+          },
+          "vs-local-71": {
+            "benefit": 2.128,
+            "loss": 11,
+            "win": 18
+          },
+          "vs-local-871": {
+            "benefit": 1.3300000000000018,
+            "loss": 11,
+            "win": 18
+          },
+          "vs-lookahead": {
+            "benefit": 4.522000000000002,
+            "loss": 11,
+            "win": 21
+          },
+          "vs-mask": {
+            "benefit": 6.118000000000002,
+            "loss": 18,
+            "win": 24
+          },
+          "vs-pair-508": {
+            "benefit": 7.98,
+            "loss": 12,
+            "win": 25
+          },
+          "vs-pair-71": {
+            "benefit": 8.512000000000002,
+            "loss": 10,
+            "win": 25
+          },
+          "vs-pair-871": {
+            "benefit": 6.916,
+            "loss": 12,
+            "win": 25
+          },
+          "vs-shared-508": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-shared-71": {
+            "benefit": 1.7763568394002505e-15,
+            "loss": 14,
+            "win": 15
+          },
+          "vs-shared-871": {
+            "benefit": 2.6599999999999984,
+            "loss": 8,
+            "win": 15
+          }
+        },
+        "equal": 186,
+        "gain": 0.014776505356483005,
+        "kept": 2837.6880000000015,
+        "larger": 22,
+        "late": 0,
+        "logic_cost": 1522,
+        "proposed": 2849.658000000002,
+        "raw_gain": 0.010620613224971875,
+        "reference_cost": 0,
+        "slack_after": 457.2296410000005,
+        "slack_before": 457.5567220000005,
+        "smaller": 60
+      },
+      "shared-71": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 42.55999999999998,
+            "loss": 0,
+            "win": 56
+          },
+          "vs-equal": {
+            "benefit": 6.384,
+            "loss": 12,
+            "win": 23
+          },
+          "vs-greedy": {
+            "benefit": 4.522,
+            "loss": 13,
+            "win": 21
+          },
+          "vs-initial": {
+            "benefit": 9.043999999999997,
+            "loss": 20,
+            "win": 37
+          },
+          "vs-int8": {
+            "benefit": 0.7979999999999983,
+            "loss": 2,
+            "win": 4
+          },
+          "vs-local-508": {
+            "benefit": -1.0640000000000036,
+            "loss": 15,
+            "win": 13
+          },
+          "vs-local-71": {
+            "benefit": 2.1279999999999983,
+            "loss": 14,
+            "win": 17
+          },
+          "vs-local-871": {
+            "benefit": 1.33,
+            "loss": 12,
+            "win": 13
+          },
+          "vs-lookahead": {
+            "benefit": 4.522,
+            "loss": 13,
+            "win": 21
+          },
+          "vs-mask": {
+            "benefit": 6.118,
+            "loss": 21,
+            "win": 24
+          },
+          "vs-pair-508": {
+            "benefit": 7.979999999999999,
+            "loss": 12,
+            "win": 22
+          },
+          "vs-pair-71": {
+            "benefit": 8.512,
+            "loss": 14,
+            "win": 24
+          },
+          "vs-pair-871": {
+            "benefit": 6.915999999999999,
+            "loss": 11,
+            "win": 19
+          },
+          "vs-shared-508": {
+            "benefit": -1.7763568394002505e-15,
+            "loss": 15,
+            "win": 14
+          },
+          "vs-shared-71": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          },
+          "vs-shared-871": {
+            "benefit": 2.6599999999999966,
+            "loss": 7,
+            "win": 10
+          }
+        },
+        "equal": 191,
+        "gain": 0.014776505356483116,
+        "kept": 2837.688000000001,
+        "larger": 21,
+        "late": 0,
+        "logic_cost": 1521,
+        "proposed": 2849.126000000002,
+        "raw_gain": 0.010805319541927982,
+        "reference_cost": 0,
+        "slack_after": 457.2533720000005,
+        "slack_before": 457.5567220000005,
+        "smaller": 56
+      },
+      "shared-871": {
+        "before": 2880.248000000001,
+        "cases": 268,
+        "comparisons": {
+          "vs-balanced": {
+            "benefit": 39.89999999999999,
+            "loss": 0,
+            "win": 54
+          },
+          "vs-equal": {
+            "benefit": 3.7240000000000038,
+            "loss": 12,
+            "win": 20
+          },
+          "vs-greedy": {
+            "benefit": 1.8620000000000037,
+            "loss": 13,
+            "win": 18
+          },
+          "vs-initial": {
+            "benefit": 6.384,
+            "loss": 21,
+            "win": 35
+          },
+          "vs-int8": {
+            "benefit": -1.8619999999999983,
+            "loss": 8,
+            "win": 8
+          },
+          "vs-local-508": {
+            "benefit": -3.724,
+            "loss": 19,
+            "win": 10
+          },
+          "vs-local-71": {
+            "benefit": -0.5319999999999983,
+            "loss": 17,
+            "win": 13
+          },
+          "vs-local-871": {
+            "benefit": -1.3299999999999965,
+            "loss": 13,
+            "win": 11
+          },
+          "vs-lookahead": {
+            "benefit": 1.8620000000000037,
+            "loss": 13,
+            "win": 18
+          },
+          "vs-mask": {
+            "benefit": 3.4580000000000037,
+            "loss": 24,
+            "win": 22
+          },
+          "vs-pair-508": {
+            "benefit": 5.320000000000002,
+            "loss": 12,
+            "win": 19
+          },
+          "vs-pair-71": {
+            "benefit": 5.852000000000004,
+            "loss": 12,
+            "win": 20
+          },
+          "vs-pair-871": {
+            "benefit": 4.256000000000002,
+            "loss": 10,
+            "win": 19
+          },
+          "vs-shared-508": {
+            "benefit": -2.6599999999999984,
+            "loss": 15,
+            "win": 8
+          },
+          "vs-shared-71": {
+            "benefit": -2.6599999999999966,
+            "loss": 10,
+            "win": 7
+          },
+          "vs-shared-871": {
+            "benefit": 0.0,
+            "loss": 0,
+            "win": 0
+          }
+        },
+        "equal": 192,
+        "gain": 0.013852973771703025,
+        "kept": 2840.348000000001,
+        "larger": 22,
+        "late": 0,
+        "logic_cost": 1525,
+        "proposed": 2850.4560000000015,
+        "raw_gain": 0.010343553749537993,
+        "reference_cost": 0,
+        "slack_after": 457.3109160000006,
+        "slack_before": 457.5567220000005,
+        "smaller": 54
+      }
+    }
+  },
+  "config": {
+    "batch": 16,
+    "code": "93a42b1cab498fa54710ae188d5bf6cc126d7ce5beae23281806e87e08f5f589",
+    "count": 1024,
+    "data": "4025114d526084be3be16ea8b8abb682f065fb202f9933d47a730a180988004a",
+    "manifest": "b0ddb4b6074aa1e63ef4e06937d1f82839b7870ddc38e119860617719a27291c",
+    "mapper": "b5d1396e3a5d19bf47301f4dfc94dd82019d5b2fdd58c22607060fa6890e162e",
+    "methods": [
+      "balanced",
+      "equal",
+      "greedy",
+      "lookahead",
+      "shared-71",
+      "local-71",
+      "pair-71",
+      "shared-508",
+      "local-508",
+      "pair-508",
+      "shared-871",
+      "local-871",
+      "pair-871",
+      "mask",
+      "initial",
+      "int8"
+    ],
+    "policy": "dc047cf73eadb7e8f32e7ff296a55c97efe1be8f8325933c0649915f2cfa2a21",
+    "reference": "balanced",
+    "task": "factor",
+    "weights": {
+      "initial": {
+        "mode": "normal",
+        "sha": "d74f3173a9a704ab2649c2d8c77eda0915cd3445aba136a3c752ba214645cf91"
+      },
+      "int8": {
+        "mode": "int8",
+        "sha": "3bb97adcb5c9bc45ce13e6989ea70017fade1ccf6d28a99466f9ba1ca748a2f7"
+      },
+      "local-508": {
+        "mode": "normal",
+        "sha": "922ecf67c8a9f5a1fe04e2a1bd6f9982829a78faa22006e06de4424ccbf443f8"
+      },
+      "local-71": {
+        "mode": "normal",
+        "sha": "56c374665d588a05f7e8f9105bd7a74e633b6b3bdddcd3b1f7af30db7459ba50"
+      },
+      "local-871": {
+        "mode": "normal",
+        "sha": "2ee0db3292c8e6b3623190c4d6e7eb2ebbf5202bf69bb8ef70f4215bc911baf1"
+      },
+      "mask": {
+        "mode": "mask",
+        "sha": "3bb97adcb5c9bc45ce13e6989ea70017fade1ccf6d28a99466f9ba1ca748a2f7"
+      },
+      "pair-508": {
+        "mode": "normal",
+        "sha": "315d40117acaa4fd002750e1e1c7764df9f787649618ac5180f3195ebce21af9"
+      },
+      "pair-71": {
+        "mode": "normal",
+        "sha": "2164eab6d190c456d25c0adeadccc47303dd103764f43a7d63369bd23d4f93a4"
+      },
+      "pair-871": {
+        "mode": "normal",
+        "sha": "7a00f776ef6cb201058ea5db5d5aec2db6ce3c0106c00f0b409e08715a966f62"
+      },
+      "shared-508": {
+        "mode": "normal",
+        "sha": "38df1ec5500979c4c819436b84edf44eb187270863e3f3b6d571380fbfd72213"
+      },
+      "shared-71": {
+        "mode": "normal",
+        "sha": "3bb97adcb5c9bc45ce13e6989ea70017fade1ccf6d28a99466f9ba1ca748a2f7"
+      },
+      "shared-871": {
+        "mode": "normal",
+        "sha": "d85985913b220314063ed00f5b38d561a094d12670db4926eab84d8ede5da0b1"
+      }
+    }
+  },
+  "gpu_seconds": 0,
+  "rss_kib": 269636,
+  "summary": {
+    "balanced": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-equal": {
+          "benefit": -124.48800000000008,
+          "loss": 199,
+          "win": 0
+        },
+        "vs-greedy": {
+          "benefit": -123.15800000000009,
+          "loss": 198,
+          "win": 0
+        },
+        "vs-initial": {
+          "benefit": -102.67600000000003,
+          "loss": 159,
+          "win": 0
+        },
+        "vs-int8": {
+          "benefit": -133.00000000000014,
+          "loss": 208,
+          "win": 0
+        },
+        "vs-local-508": {
+          "benefit": -133.79800000000006,
+          "loss": 207,
+          "win": 0
+        },
+        "vs-local-71": {
+          "benefit": -128.7440000000001,
+          "loss": 199,
+          "win": 0
+        },
+        "vs-local-871": {
+          "benefit": -134.06400000000002,
+          "loss": 204,
+          "win": 0
+        },
+        "vs-lookahead": {
+          "benefit": -125.8180000000001,
+          "loss": 200,
+          "win": 0
+        },
+        "vs-mask": {
+          "benefit": -110.39000000000014,
+          "loss": 189,
+          "win": 0
+        },
+        "vs-pair-508": {
+          "benefit": -118.63600000000014,
+          "loss": 194,
+          "win": 0
+        },
+        "vs-pair-71": {
+          "benefit": -122.89200000000007,
+          "loss": 201,
+          "win": 0
+        },
+        "vs-pair-871": {
+          "benefit": -126.88200000000008,
+          "loss": 195,
+          "win": 0
+        },
+        "vs-shared-508": {
+          "benefit": -134.32999999999998,
+          "loss": 207,
+          "win": 0
+        },
+        "vs-shared-71": {
+          "benefit": -135.39400000000018,
+          "loss": 211,
+          "win": 0
+        },
+        "vs-shared-871": {
+          "benefit": -135.12800000000004,
+          "loss": 200,
+          "win": 0
+        }
+      },
+      "equal": 1024,
+      "gain": 0.0,
+      "kept": 9853.171999999993,
+      "larger": 0,
+      "late": 0,
+      "logic_cost": 0,
+      "proposed": 9853.171999999993,
+      "raw_gain": 0.0,
+      "reference_cost": 0,
+      "slack_after": 1740.849525000002,
+      "slack_before": 1740.849525000002,
+      "smaller": 0
+    },
+    "equal": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 124.48800000000008,
+          "loss": 0,
+          "win": 199
+        },
+        "vs-equal": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-greedy": {
+          "benefit": 1.33,
+          "loss": 23,
+          "win": 24
+        },
+        "vs-initial": {
+          "benefit": 21.811999999999983,
+          "loss": 72,
+          "win": 121
+        },
+        "vs-int8": {
+          "benefit": -8.512000000000004,
+          "loss": 78,
+          "win": 67
+        },
+        "vs-local-508": {
+          "benefit": -9.310000000000002,
+          "loss": 66,
+          "win": 54
+        },
+        "vs-local-71": {
+          "benefit": -4.256,
+          "loss": 58,
+          "win": 58
+        },
+        "vs-local-871": {
+          "benefit": -9.575999999999999,
+          "loss": 67,
+          "win": 48
+        },
+        "vs-lookahead": {
+          "benefit": -1.33,
+          "loss": 28,
+          "win": 25
+        },
+        "vs-mask": {
+          "benefit": 14.098,
+          "loss": 90,
+          "win": 107
+        },
+        "vs-pair-508": {
+          "benefit": 5.8519999999999985,
+          "loss": 35,
+          "win": 51
+        },
+        "vs-pair-71": {
+          "benefit": 1.596,
+          "loss": 40,
+          "win": 49
+        },
+        "vs-pair-871": {
+          "benefit": -2.394000000000002,
+          "loss": 43,
+          "win": 49
+        },
+        "vs-shared-508": {
+          "benefit": -9.842000000000004,
+          "loss": 74,
+          "win": 62
+        },
+        "vs-shared-71": {
+          "benefit": -10.905999999999997,
+          "loss": 81,
+          "win": 66
+        },
+        "vs-shared-871": {
+          "benefit": -10.640000000000006,
+          "loss": 73,
+          "win": 66
+        }
+      },
+      "equal": 664,
+      "gain": 0.012634307002861167,
+      "kept": 9728.683999999997,
+      "larger": 161,
+      "late": 0,
+      "logic_cost": 6423,
+      "proposed": 9840.403999999984,
+      "raw_gain": 0.0012958263592688368,
+      "reference_cost": 0,
+      "slack_after": 1740.8142979999989,
+      "slack_before": 1740.849525000002,
+      "smaller": 199
+    },
+    "greedy": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 123.15800000000009,
+          "loss": 0,
+          "win": 198
+        },
+        "vs-equal": {
+          "benefit": -1.33,
+          "loss": 24,
+          "win": 23
+        },
+        "vs-greedy": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-initial": {
+          "benefit": 20.481999999999985,
+          "loss": 73,
+          "win": 121
+        },
+        "vs-int8": {
+          "benefit": -9.842000000000004,
+          "loss": 80,
+          "win": 65
+        },
+        "vs-local-508": {
+          "benefit": -10.640000000000002,
+          "loss": 77,
+          "win": 57
+        },
+        "vs-local-71": {
+          "benefit": -5.586,
+          "loss": 68,
+          "win": 61
+        },
+        "vs-local-871": {
+          "benefit": -10.905999999999999,
+          "loss": 75,
+          "win": 56
+        },
+        "vs-lookahead": {
+          "benefit": -2.66,
+          "loss": 8,
+          "win": 4
+        },
+        "vs-mask": {
+          "benefit": 12.768,
+          "loss": 92,
+          "win": 104
+        },
+        "vs-pair-508": {
+          "benefit": 4.5219999999999985,
+          "loss": 43,
+          "win": 60
+        },
+        "vs-pair-71": {
+          "benefit": 0.266,
+          "loss": 49,
+          "win": 57
+        },
+        "vs-pair-871": {
+          "benefit": -3.724000000000002,
+          "loss": 53,
+          "win": 56
+        },
+        "vs-shared-508": {
+          "benefit": -11.172000000000004,
+          "loss": 78,
+          "win": 63
+        },
+        "vs-shared-71": {
+          "benefit": -12.235999999999999,
+          "loss": 83,
+          "win": 63
+        },
+        "vs-shared-871": {
+          "benefit": -11.970000000000006,
+          "loss": 73,
+          "win": 63
+        }
+      },
+      "equal": 656,
+      "gain": 0.012499325090437496,
+      "kept": 9730.013999999997,
+      "larger": 170,
+      "late": 0,
+      "logic_cost": 6394,
+      "proposed": 9853.703999999987,
+      "raw_gain": -5.399276496875771e-05,
+      "reference_cost": 0,
+      "slack_after": 1740.9003219999993,
+      "slack_before": 1740.849525000002,
+      "smaller": 198
+    },
+    "initial": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 102.67600000000003,
+          "loss": 0,
+          "win": 159
+        },
+        "vs-equal": {
+          "benefit": -21.811999999999983,
+          "loss": 121,
+          "win": 72
+        },
+        "vs-greedy": {
+          "benefit": -20.481999999999985,
+          "loss": 121,
+          "win": 73
+        },
+        "vs-initial": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-int8": {
+          "benefit": -30.32399999999999,
+          "loss": 136,
+          "win": 77
+        },
+        "vs-local-508": {
+          "benefit": -31.12199999999998,
+          "loss": 120,
+          "win": 69
+        },
+        "vs-local-71": {
+          "benefit": -26.06799999999999,
+          "loss": 117,
+          "win": 74
+        },
+        "vs-local-871": {
+          "benefit": -31.38799999999999,
+          "loss": 131,
+          "win": 73
+        },
+        "vs-lookahead": {
+          "benefit": -23.14199999999998,
+          "loss": 122,
+          "win": 71
+        },
+        "vs-mask": {
+          "benefit": -7.713999999999999,
+          "loss": 111,
+          "win": 89
+        },
+        "vs-pair-508": {
+          "benefit": -15.95999999999999,
+          "loss": 114,
+          "win": 84
+        },
+        "vs-pair-71": {
+          "benefit": -20.21599999999998,
+          "loss": 122,
+          "win": 77
+        },
+        "vs-pair-871": {
+          "benefit": -24.20599999999998,
+          "loss": 119,
+          "win": 77
+        },
+        "vs-shared-508": {
+          "benefit": -31.654000000000003,
+          "loss": 128,
+          "win": 74
+        },
+        "vs-shared-71": {
+          "benefit": -32.71799999999998,
+          "loss": 136,
+          "win": 75
+        },
+        "vs-shared-871": {
+          "benefit": -32.45199999999999,
+          "loss": 127,
+          "win": 77
+        }
+      },
+      "equal": 634,
+      "gain": 0.01042060363911268,
+      "kept": 9750.49599999999,
+      "larger": 231,
+      "late": 0,
+      "logic_cost": 5202,
+      "proposed": 9938.291999999983,
+      "raw_gain": -0.00863884239511803,
+      "reference_cost": 0,
+      "slack_after": 1742.0467420000011,
+      "slack_before": 1740.849525000002,
+      "smaller": 159
+    },
+    "int8": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 133.00000000000014,
+          "loss": 0,
+          "win": 208
+        },
+        "vs-equal": {
+          "benefit": 8.512000000000004,
+          "loss": 67,
+          "win": 78
+        },
+        "vs-greedy": {
+          "benefit": 9.842000000000004,
+          "loss": 65,
+          "win": 80
+        },
+        "vs-initial": {
+          "benefit": 30.32399999999999,
+          "loss": 77,
+          "win": 136
+        },
+        "vs-int8": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-local-508": {
+          "benefit": -0.7979999999999983,
+          "loss": 59,
+          "win": 59
+        },
+        "vs-local-71": {
+          "benefit": 4.256000000000004,
+          "loss": 59,
+          "win": 67
+        },
+        "vs-local-871": {
+          "benefit": -1.0639999999999947,
+          "loss": 60,
+          "win": 55
+        },
+        "vs-lookahead": {
+          "benefit": 7.182000000000004,
+          "loss": 63,
+          "win": 73
+        },
+        "vs-mask": {
+          "benefit": 22.61,
+          "loss": 78,
+          "win": 110
+        },
+        "vs-pair-508": {
+          "benefit": 14.364000000000003,
+          "loss": 59,
+          "win": 83
+        },
+        "vs-pair-71": {
+          "benefit": 10.108000000000004,
+          "loss": 63,
+          "win": 79
+        },
+        "vs-pair-871": {
+          "benefit": 6.118000000000002,
+          "loss": 62,
+          "win": 75
+        },
+        "vs-shared-508": {
+          "benefit": -1.33,
+          "loss": 44,
+          "win": 43
+        },
+        "vs-shared-71": {
+          "benefit": -2.3939999999999984,
+          "loss": 11,
+          "win": 6
+        },
+        "vs-shared-871": {
+          "benefit": -2.128000000000002,
+          "loss": 30,
+          "win": 35
+        }
+      },
+      "equal": 674,
+      "gain": 0.013498191242373503,
+      "kept": 9720.171999999993,
+      "larger": 142,
+      "late": 0,
+      "logic_cost": 6523,
+      "proposed": 9811.143999999984,
+      "raw_gain": 0.004265428432591034,
+      "reference_cost": 0,
+      "slack_after": 1740.1096199999986,
+      "slack_before": 1740.849525000002,
+      "smaller": 208
+    },
+    "local-508": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 133.79800000000006,
+          "loss": 0,
+          "win": 207
+        },
+        "vs-equal": {
+          "benefit": 9.310000000000002,
+          "loss": 54,
+          "win": 66
+        },
+        "vs-greedy": {
+          "benefit": 10.640000000000002,
+          "loss": 57,
+          "win": 77
+        },
+        "vs-initial": {
+          "benefit": 31.12199999999998,
+          "loss": 69,
+          "win": 120
+        },
+        "vs-int8": {
+          "benefit": 0.7979999999999983,
+          "loss": 59,
+          "win": 59
+        },
+        "vs-local-508": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-local-71": {
+          "benefit": 5.054000000000002,
+          "loss": 20,
+          "win": 29
+        },
+        "vs-local-871": {
+          "benefit": -0.26599999999999646,
+          "loss": 31,
+          "win": 32
+        },
+        "vs-lookahead": {
+          "benefit": 7.980000000000002,
+          "loss": 57,
+          "win": 71
+        },
+        "vs-mask": {
+          "benefit": 23.408000000000015,
+          "loss": 74,
+          "win": 103
+        },
+        "vs-pair-508": {
+          "benefit": 15.162,
+          "loss": 39,
+          "win": 62
+        },
+        "vs-pair-71": {
+          "benefit": 10.906000000000002,
+          "loss": 42,
+          "win": 62
+        },
+        "vs-pair-871": {
+          "benefit": 6.916,
+          "loss": 43,
+          "win": 56
+        },
+        "vs-shared-508": {
+          "benefit": -0.5320000000000018,
+          "loss": 52,
+          "win": 49
+        },
+        "vs-shared-71": {
+          "benefit": -1.596,
+          "loss": 61,
+          "win": 56
+        },
+        "vs-shared-871": {
+          "benefit": -1.3300000000000036,
+          "loss": 53,
+          "win": 61
+        }
+      },
+      "equal": 659,
+      "gain": 0.01357918038982786,
+      "kept": 9719.373999999993,
+      "larger": 158,
+      "late": 0,
+      "logic_cost": 6518,
+      "proposed": 9828.699999999983,
+      "raw_gain": 0.0024836671885978268,
+      "reference_cost": 0,
+      "slack_after": 1740.949291999999,
+      "slack_before": 1740.849525000002,
+      "smaller": 207
+    },
+    "local-71": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 128.7440000000001,
+          "loss": 0,
+          "win": 199
+        },
+        "vs-equal": {
+          "benefit": 4.256,
+          "loss": 58,
+          "win": 58
+        },
+        "vs-greedy": {
+          "benefit": 5.586,
+          "loss": 61,
+          "win": 68
+        },
+        "vs-initial": {
+          "benefit": 26.06799999999999,
+          "loss": 74,
+          "win": 117
+        },
+        "vs-int8": {
+          "benefit": -4.256000000000004,
+          "loss": 67,
+          "win": 59
+        },
+        "vs-local-508": {
+          "benefit": -5.054000000000002,
+          "loss": 29,
+          "win": 20
+        },
+        "vs-local-71": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-local-871": {
+          "benefit": -5.3199999999999985,
+          "loss": 31,
+          "win": 18
+        },
+        "vs-lookahead": {
+          "benefit": 2.926,
+          "loss": 61,
+          "win": 62
+        },
+        "vs-mask": {
+          "benefit": 18.354000000000006,
+          "loss": 80,
+          "win": 101
+        },
+        "vs-pair-508": {
+          "benefit": 10.107999999999999,
+          "loss": 39,
+          "win": 55
+        },
+        "vs-pair-71": {
+          "benefit": 5.852,
+          "loss": 44,
+          "win": 56
+        },
+        "vs-pair-871": {
+          "benefit": 1.8619999999999983,
+          "loss": 45,
+          "win": 52
+        },
+        "vs-shared-508": {
+          "benefit": -5.586000000000004,
+          "loss": 60,
+          "win": 44
+        },
+        "vs-shared-71": {
+          "benefit": -6.650000000000002,
+          "loss": 69,
+          "win": 56
+        },
+        "vs-shared-871": {
+          "benefit": -6.384000000000006,
+          "loss": 64,
+          "win": 59
+        }
+      },
+      "equal": 671,
+      "gain": 0.013066249122617668,
+      "kept": 9724.427999999993,
+      "larger": 154,
+      "late": 0,
+      "logic_cost": 6511,
+      "proposed": 9831.891999999983,
+      "raw_gain": 0.0021597105987807286,
+      "reference_cost": 0,
+      "slack_after": 1741.0336449999993,
+      "slack_before": 1740.849525000002,
+      "smaller": 199
+    },
+    "local-871": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 134.06400000000002,
+          "loss": 0,
+          "win": 204
+        },
+        "vs-equal": {
+          "benefit": 9.575999999999999,
+          "loss": 48,
+          "win": 67
+        },
+        "vs-greedy": {
+          "benefit": 10.905999999999999,
+          "loss": 56,
+          "win": 75
+        },
+        "vs-initial": {
+          "benefit": 31.38799999999999,
+          "loss": 73,
+          "win": 131
+        },
+        "vs-int8": {
+          "benefit": 1.0639999999999947,
+          "loss": 55,
+          "win": 60
+        },
+        "vs-local-508": {
+          "benefit": 0.26599999999999646,
+          "loss": 32,
+          "win": 31
+        },
+        "vs-local-71": {
+          "benefit": 5.3199999999999985,
+          "loss": 18,
+          "win": 31
+        },
+        "vs-local-871": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-lookahead": {
+          "benefit": 8.245999999999999,
+          "loss": 55,
+          "win": 68
+        },
+        "vs-mask": {
+          "benefit": 23.674000000000007,
+          "loss": 77,
+          "win": 107
+        },
+        "vs-pair-508": {
+          "benefit": 15.427999999999997,
+          "loss": 38,
+          "win": 66
+        },
+        "vs-pair-71": {
+          "benefit": 11.171999999999999,
+          "loss": 45,
+          "win": 67
+        },
+        "vs-pair-871": {
+          "benefit": 7.181999999999997,
+          "loss": 46,
+          "win": 64
+        },
+        "vs-shared-508": {
+          "benefit": -0.26600000000000534,
+          "loss": 55,
+          "win": 51
+        },
+        "vs-shared-71": {
+          "benefit": -1.3300000000000036,
+          "loss": 59,
+          "win": 57
+        },
+        "vs-shared-871": {
+          "benefit": -1.0640000000000072,
+          "loss": 54,
+          "win": 60
+        }
+      },
+      "equal": 666,
+      "gain": 0.01360617677231235,
+      "kept": 9719.107999999995,
+      "larger": 154,
+      "late": 0,
+      "logic_cost": 6525,
+      "proposed": 9825.773999999983,
+      "raw_gain": 0.002780627395929991,
+      "reference_cost": 0,
+      "slack_after": 1740.9066739999994,
+      "slack_before": 1740.849525000002,
+      "smaller": 204
+    },
+    "lookahead": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 125.8180000000001,
+          "loss": 0,
+          "win": 200
+        },
+        "vs-equal": {
+          "benefit": 1.33,
+          "loss": 25,
+          "win": 28
+        },
+        "vs-greedy": {
+          "benefit": 2.66,
+          "loss": 4,
+          "win": 8
+        },
+        "vs-initial": {
+          "benefit": 23.14199999999998,
+          "loss": 71,
+          "win": 122
+        },
+        "vs-int8": {
+          "benefit": -7.182000000000004,
+          "loss": 73,
+          "win": 63
+        },
+        "vs-local-508": {
+          "benefit": -7.980000000000002,
+          "loss": 71,
+          "win": 57
+        },
+        "vs-local-71": {
+          "benefit": -2.926,
+          "loss": 62,
+          "win": 61
+        },
+        "vs-local-871": {
+          "benefit": -8.245999999999999,
+          "loss": 68,
+          "win": 55
+        },
+        "vs-lookahead": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-mask": {
+          "benefit": 15.427999999999995,
+          "loss": 89,
+          "win": 103
+        },
+        "vs-pair-508": {
+          "benefit": 7.181999999999999,
+          "loss": 43,
+          "win": 63
+        },
+        "vs-pair-71": {
+          "benefit": 2.926,
+          "loss": 50,
+          "win": 62
+        },
+        "vs-pair-871": {
+          "benefit": -1.0640000000000018,
+          "loss": 53,
+          "win": 61
+        },
+        "vs-shared-508": {
+          "benefit": -8.512000000000004,
+          "loss": 72,
+          "win": 62
+        },
+        "vs-shared-71": {
+          "benefit": -9.576000000000002,
+          "loss": 76,
+          "win": 61
+        },
+        "vs-shared-871": {
+          "benefit": -9.310000000000006,
+          "loss": 66,
+          "win": 62
+        }
+      },
+      "equal": 658,
+      "gain": 0.01276928891528506,
+      "kept": 9727.353999999996,
+      "larger": 166,
+      "late": 0,
+      "logic_cost": 6415,
+      "proposed": 9847.053999999987,
+      "raw_gain": 0.0006209167971498175,
+      "reference_cost": 0,
+      "slack_after": 1740.8190209999993,
+      "slack_before": 1740.849525000002,
+      "smaller": 200
+    },
+    "mask": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 110.39000000000014,
+          "loss": 0,
+          "win": 189
+        },
+        "vs-equal": {
+          "benefit": -14.098,
+          "loss": 107,
+          "win": 90
+        },
+        "vs-greedy": {
+          "benefit": -12.768,
+          "loss": 104,
+          "win": 92
+        },
+        "vs-initial": {
+          "benefit": 7.713999999999999,
+          "loss": 89,
+          "win": 111
+        },
+        "vs-int8": {
+          "benefit": -22.61,
+          "loss": 110,
+          "win": 78
+        },
+        "vs-local-508": {
+          "benefit": -23.408000000000015,
+          "loss": 103,
+          "win": 74
+        },
+        "vs-local-71": {
+          "benefit": -18.354000000000006,
+          "loss": 101,
+          "win": 80
+        },
+        "vs-local-871": {
+          "benefit": -23.674000000000007,
+          "loss": 107,
+          "win": 77
+        },
+        "vs-lookahead": {
+          "benefit": -15.427999999999995,
+          "loss": 103,
+          "win": 89
+        },
+        "vs-mask": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-pair-508": {
+          "benefit": -8.246000000000002,
+          "loss": 98,
+          "win": 96
+        },
+        "vs-pair-71": {
+          "benefit": -12.502,
+          "loss": 101,
+          "win": 92
+        },
+        "vs-pair-871": {
+          "benefit": -16.49200000000001,
+          "loss": 101,
+          "win": 86
+        },
+        "vs-shared-508": {
+          "benefit": -23.94000000000002,
+          "loss": 106,
+          "win": 77
+        },
+        "vs-shared-71": {
+          "benefit": -25.003999999999998,
+          "loss": 112,
+          "win": 77
+        },
+        "vs-shared-871": {
+          "benefit": -24.738000000000035,
+          "loss": 104,
+          "win": 79
+        }
+      },
+      "equal": 630,
+      "gain": 0.011203498731170547,
+      "kept": 9742.781999999988,
+      "larger": 205,
+      "late": 0,
+      "logic_cost": 5968,
+      "proposed": 9918.07599999997,
+      "raw_gain": -0.006587117326275926,
+      "reference_cost": 0,
+      "slack_after": 1741.306852000001,
+      "slack_before": 1740.849525000002,
+      "smaller": 189
+    },
+    "pair-508": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 118.63600000000014,
+          "loss": 0,
+          "win": 194
+        },
+        "vs-equal": {
+          "benefit": -5.8519999999999985,
+          "loss": 51,
+          "win": 35
+        },
+        "vs-greedy": {
+          "benefit": -4.5219999999999985,
+          "loss": 60,
+          "win": 43
+        },
+        "vs-initial": {
+          "benefit": 15.95999999999999,
+          "loss": 84,
+          "win": 114
+        },
+        "vs-int8": {
+          "benefit": -14.364000000000003,
+          "loss": 83,
+          "win": 59
+        },
+        "vs-local-508": {
+          "benefit": -15.162,
+          "loss": 62,
+          "win": 39
+        },
+        "vs-local-71": {
+          "benefit": -10.107999999999999,
+          "loss": 55,
+          "win": 39
+        },
+        "vs-local-871": {
+          "benefit": -15.427999999999997,
+          "loss": 66,
+          "win": 38
+        },
+        "vs-lookahead": {
+          "benefit": -7.181999999999999,
+          "loss": 63,
+          "win": 43
+        },
+        "vs-mask": {
+          "benefit": 8.246000000000002,
+          "loss": 96,
+          "win": 98
+        },
+        "vs-pair-508": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-pair-71": {
+          "benefit": -4.2559999999999985,
+          "loss": 28,
+          "win": 21
+        },
+        "vs-pair-871": {
+          "benefit": -8.246,
+          "loss": 32,
+          "win": 24
+        },
+        "vs-shared-508": {
+          "benefit": -15.694000000000003,
+          "loss": 83,
+          "win": 56
+        },
+        "vs-shared-71": {
+          "benefit": -16.757999999999996,
+          "loss": 84,
+          "win": 56
+        },
+        "vs-shared-871": {
+          "benefit": -16.491999999999997,
+          "loss": 76,
+          "win": 54
+        }
+      },
+      "equal": 669,
+      "gain": 0.012040386588196506,
+      "kept": 9734.536,
+      "larger": 161,
+      "late": 0,
+      "logic_cost": 6449,
+      "proposed": 9849.18199999999,
+      "raw_gain": 0.000404945737271567,
+      "reference_cost": 0,
+      "slack_after": 1741.1880409999994,
+      "slack_before": 1740.849525000002,
+      "smaller": 194
+    },
+    "pair-71": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 122.89200000000007,
+          "loss": 0,
+          "win": 201
+        },
+        "vs-equal": {
+          "benefit": -1.596,
+          "loss": 49,
+          "win": 40
+        },
+        "vs-greedy": {
+          "benefit": -0.266,
+          "loss": 57,
+          "win": 49
+        },
+        "vs-initial": {
+          "benefit": 20.21599999999998,
+          "loss": 77,
+          "win": 122
+        },
+        "vs-int8": {
+          "benefit": -10.108000000000004,
+          "loss": 79,
+          "win": 63
+        },
+        "vs-local-508": {
+          "benefit": -10.906000000000002,
+          "loss": 62,
+          "win": 42
+        },
+        "vs-local-71": {
+          "benefit": -5.852,
+          "loss": 56,
+          "win": 44
+        },
+        "vs-local-871": {
+          "benefit": -11.171999999999999,
+          "loss": 67,
+          "win": 45
+        },
+        "vs-lookahead": {
+          "benefit": -2.926,
+          "loss": 62,
+          "win": 50
+        },
+        "vs-mask": {
+          "benefit": 12.502,
+          "loss": 92,
+          "win": 101
+        },
+        "vs-pair-508": {
+          "benefit": 4.2559999999999985,
+          "loss": 21,
+          "win": 28
+        },
+        "vs-pair-71": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-pair-871": {
+          "benefit": -3.990000000000002,
+          "loss": 27,
+          "win": 25
+        },
+        "vs-shared-508": {
+          "benefit": -11.438000000000004,
+          "loss": 81,
+          "win": 58
+        },
+        "vs-shared-71": {
+          "benefit": -12.502000000000002,
+          "loss": 79,
+          "win": 60
+        },
+        "vs-shared-871": {
+          "benefit": -12.236000000000006,
+          "loss": 72,
+          "win": 57
+        }
+      },
+      "equal": 663,
+      "gain": 0.012472328707952562,
+      "kept": 9730.279999999999,
+      "larger": 160,
+      "late": 0,
+      "logic_cost": 6447,
+      "proposed": 9843.329999999993,
+      "raw_gain": 0.0009988661519356734,
+      "reference_cost": 0,
+      "slack_after": 1740.7598089999992,
+      "slack_before": 1740.849525000002,
+      "smaller": 201
+    },
+    "pair-871": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 126.88200000000008,
+          "loss": 0,
+          "win": 195
+        },
+        "vs-equal": {
+          "benefit": 2.394000000000002,
+          "loss": 49,
+          "win": 43
+        },
+        "vs-greedy": {
+          "benefit": 3.724000000000002,
+          "loss": 56,
+          "win": 53
+        },
+        "vs-initial": {
+          "benefit": 24.20599999999998,
+          "loss": 77,
+          "win": 119
+        },
+        "vs-int8": {
+          "benefit": -6.118000000000002,
+          "loss": 75,
+          "win": 62
+        },
+        "vs-local-508": {
+          "benefit": -6.916,
+          "loss": 56,
+          "win": 43
+        },
+        "vs-local-71": {
+          "benefit": -1.8619999999999983,
+          "loss": 52,
+          "win": 45
+        },
+        "vs-local-871": {
+          "benefit": -7.181999999999997,
+          "loss": 64,
+          "win": 46
+        },
+        "vs-lookahead": {
+          "benefit": 1.0640000000000018,
+          "loss": 61,
+          "win": 53
+        },
+        "vs-mask": {
+          "benefit": 16.49200000000001,
+          "loss": 86,
+          "win": 101
+        },
+        "vs-pair-508": {
+          "benefit": 8.246,
+          "loss": 24,
+          "win": 32
+        },
+        "vs-pair-71": {
+          "benefit": 3.990000000000002,
+          "loss": 25,
+          "win": 27
+        },
+        "vs-pair-871": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-shared-508": {
+          "benefit": -7.448000000000002,
+          "loss": 79,
+          "win": 59
+        },
+        "vs-shared-71": {
+          "benefit": -8.512,
+          "loss": 75,
+          "win": 60
+        },
+        "vs-shared-871": {
+          "benefit": -8.246000000000004,
+          "loss": 71,
+          "win": 56
+        }
+      },
+      "equal": 656,
+      "gain": 0.012877274445224685,
+      "kept": 9726.28999999999,
+      "larger": 173,
+      "late": 0,
+      "logic_cost": 6459,
+      "proposed": 9852.37399999998,
+      "raw_gain": 8.098914745557906e-05,
+      "reference_cost": 0,
+      "slack_after": 1740.9514609999994,
+      "slack_before": 1740.849525000002,
+      "smaller": 195
+    },
+    "shared-508": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 134.32999999999998,
+          "loss": 0,
+          "win": 207
+        },
+        "vs-equal": {
+          "benefit": 9.842000000000004,
+          "loss": 62,
+          "win": 74
+        },
+        "vs-greedy": {
+          "benefit": 11.172000000000004,
+          "loss": 63,
+          "win": 78
+        },
+        "vs-initial": {
+          "benefit": 31.654000000000003,
+          "loss": 74,
+          "win": 128
+        },
+        "vs-int8": {
+          "benefit": 1.33,
+          "loss": 43,
+          "win": 44
+        },
+        "vs-local-508": {
+          "benefit": 0.5320000000000018,
+          "loss": 49,
+          "win": 52
+        },
+        "vs-local-71": {
+          "benefit": 5.586000000000004,
+          "loss": 44,
+          "win": 60
+        },
+        "vs-local-871": {
+          "benefit": 0.26600000000000534,
+          "loss": 51,
+          "win": 55
+        },
+        "vs-lookahead": {
+          "benefit": 8.512000000000004,
+          "loss": 62,
+          "win": 72
+        },
+        "vs-mask": {
+          "benefit": 23.94000000000002,
+          "loss": 77,
+          "win": 106
+        },
+        "vs-pair-508": {
+          "benefit": 15.694000000000003,
+          "loss": 56,
+          "win": 83
+        },
+        "vs-pair-71": {
+          "benefit": 11.438000000000004,
+          "loss": 58,
+          "win": 81
+        },
+        "vs-pair-871": {
+          "benefit": 7.448000000000002,
+          "loss": 59,
+          "win": 79
+        },
+        "vs-shared-508": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-shared-71": {
+          "benefit": -1.0639999999999983,
+          "loss": 46,
+          "win": 42
+        },
+        "vs-shared-871": {
+          "benefit": -0.7980000000000018,
+          "loss": 35,
+          "win": 44
+        }
+      },
+      "equal": 680,
+      "gain": 0.01363317315479684,
+      "kept": 9718.841999999997,
+      "larger": 137,
+      "late": 0,
+      "logic_cost": 6524,
+      "proposed": 9805.823999999988,
+      "raw_gain": 0.004805356082285495,
+      "reference_cost": 0,
+      "slack_after": 1740.357279,
+      "slack_before": 1740.849525000002,
+      "smaller": 207
+    },
+    "shared-71": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 135.39400000000018,
+          "loss": 0,
+          "win": 211
+        },
+        "vs-equal": {
+          "benefit": 10.905999999999997,
+          "loss": 66,
+          "win": 81
+        },
+        "vs-greedy": {
+          "benefit": 12.235999999999999,
+          "loss": 63,
+          "win": 83
+        },
+        "vs-initial": {
+          "benefit": 32.71799999999998,
+          "loss": 75,
+          "win": 136
+        },
+        "vs-int8": {
+          "benefit": 2.3939999999999984,
+          "loss": 6,
+          "win": 11
+        },
+        "vs-local-508": {
+          "benefit": 1.596,
+          "loss": 56,
+          "win": 61
+        },
+        "vs-local-71": {
+          "benefit": 6.650000000000002,
+          "loss": 56,
+          "win": 69
+        },
+        "vs-local-871": {
+          "benefit": 1.3300000000000036,
+          "loss": 57,
+          "win": 59
+        },
+        "vs-lookahead": {
+          "benefit": 9.576000000000002,
+          "loss": 61,
+          "win": 76
+        },
+        "vs-mask": {
+          "benefit": 25.003999999999998,
+          "loss": 77,
+          "win": 112
+        },
+        "vs-pair-508": {
+          "benefit": 16.757999999999996,
+          "loss": 56,
+          "win": 84
+        },
+        "vs-pair-71": {
+          "benefit": 12.502000000000002,
+          "loss": 60,
+          "win": 79
+        },
+        "vs-pair-871": {
+          "benefit": 8.512,
+          "loss": 60,
+          "win": 75
+        },
+        "vs-shared-508": {
+          "benefit": 1.0639999999999983,
+          "loss": 42,
+          "win": 46
+        },
+        "vs-shared-71": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        },
+        "vs-shared-871": {
+          "benefit": 0.26599999999999646,
+          "loss": 29,
+          "win": 40
+        }
+      },
+      "equal": 674,
+      "gain": 0.013741158684736243,
+      "kept": 9717.777999999993,
+      "larger": 139,
+      "late": 0,
+      "logic_cost": 6526,
+      "proposed": 9804.75999999999,
+      "raw_gain": 0.004913341612224342,
+      "reference_cost": 0,
+      "slack_after": 1740.0159779999992,
+      "slack_before": 1740.849525000002,
+      "smaller": 211
+    },
+    "shared-871": {
+      "before": 9853.171999999993,
+      "cases": 1024,
+      "comparisons": {
+        "vs-balanced": {
+          "benefit": 135.12800000000004,
+          "loss": 0,
+          "win": 200
+        },
+        "vs-equal": {
+          "benefit": 10.640000000000006,
+          "loss": 66,
+          "win": 73
+        },
+        "vs-greedy": {
+          "benefit": 11.970000000000006,
+          "loss": 63,
+          "win": 73
+        },
+        "vs-initial": {
+          "benefit": 32.45199999999999,
+          "loss": 77,
+          "win": 127
+        },
+        "vs-int8": {
+          "benefit": 2.128000000000002,
+          "loss": 35,
+          "win": 30
+        },
+        "vs-local-508": {
+          "benefit": 1.3300000000000036,
+          "loss": 61,
+          "win": 53
+        },
+        "vs-local-71": {
+          "benefit": 6.384000000000006,
+          "loss": 59,
+          "win": 64
+        },
+        "vs-local-871": {
+          "benefit": 1.0640000000000072,
+          "loss": 60,
+          "win": 54
+        },
+        "vs-lookahead": {
+          "benefit": 9.310000000000006,
+          "loss": 62,
+          "win": 66
+        },
+        "vs-mask": {
+          "benefit": 24.738000000000035,
+          "loss": 79,
+          "win": 104
+        },
+        "vs-pair-508": {
+          "benefit": 16.491999999999997,
+          "loss": 54,
+          "win": 76
+        },
+        "vs-pair-71": {
+          "benefit": 12.236000000000006,
+          "loss": 57,
+          "win": 72
+        },
+        "vs-pair-871": {
+          "benefit": 8.246000000000004,
+          "loss": 56,
+          "win": 71
+        },
+        "vs-shared-508": {
+          "benefit": 0.7980000000000018,
+          "loss": 44,
+          "win": 35
+        },
+        "vs-shared-71": {
+          "benefit": -0.26599999999999646,
+          "loss": 40,
+          "win": 29
+        },
+        "vs-shared-871": {
+          "benefit": 0.0,
+          "loss": 0,
+          "win": 0
+        }
+      },
+      "equal": 688,
+      "gain": 0.01371416230225142,
+      "kept": 9718.043999999994,
+      "larger": 136,
+      "late": 0,
+      "logic_cost": 6531,
+      "proposed": 9805.557999999983,
+      "raw_gain": 0.004832352464770762,
+      "reference_cost": 0,
+      "slack_after": 1740.4141309999989,
+      "slack_before": 1740.849525000002,
+      "smaller": 200
+    }
+  },
+  "time": {
+    "balanced": 0.3045535510016082,
+    "cpu": 642.4211961809999,
+    "equal": 0.31027313500057385,
+    "greedy": 0.2601196020004819,
+    "initial": 9.182948415999682,
+    "int8": 14.469660636000294,
+    "local-508": 6.008048233000996,
+    "local-71": 6.027968287000219,
+    "local-871": 6.183772337000034,
+    "lookahead": 0.6917527259990655,
+    "mapping": 542.0261118040003,
+    "mask": 7.528968724000687,
+    "pair-508": 7.371274355999592,
+    "pair-71": 7.3561568909993404,
+    "pair-871": 7.404563000999568,
+    "shared-508": 8.707954662999523,
+    "shared-71": 9.304662058001991,
+    "shared-871": 8.733426286999562,
+    "unique": 8608,
+    "wall": 4083.951042071858
+  }
+}

@@ -1,0 +1,31 @@
+inputs {'count': 1536, 'manifest': 'b6c46e10922f1507719279b8f2cebaa9e6cc430973be0c7a9df40744b1182753', 'start': 600, 'stop': 1190, 'split': 'mixed', 'contexts': 452, 'profile': 'cb514bbcd7bc5a7b4f7667267fc7bfa778354eafe55035d4a85b7fa8e1788898', 'decoder': 'a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc', 'quantized': False, 'sources': {'blend': 397, 'mix': 1139}, 'arms': {}}
+marginal {'coupled': 829, 'solved': 1184, 'cheaper': 386, 'equal': 792, 'worse': 6, 'joint_solved': 605, 'mutual': 291, 'mutual_cheaper': 171, 'expanded': 21820, 'n': 1536, 'cost': 92015, 'retained': 86925, 'model': '7b97116b758fdd621bad66c0a078192f21b699ab5374e2b61f66c79e32c9bbe0', 'beam': 4, 'extra': 0, 'contraction': 'c1', 'relation': 'joint', 'limit': 7, 'nominal': 0.0553171, 'cpu': 49.434, 'wall': 339.4092, 'mode': 'operand', 'prepare_cpu': 0.0388}
+marginal-final {'coupled': 829, 'solved': 1149, 'cheaper': 393, 'equal': 749, 'worse': 7, 'joint_solved': 579, 'mutual': 291, 'mutual_cheaper': 184, 'expanded': 21856, 'n': 1536, 'cost': 92015, 'retained': 86879, 'model': '694f54e18dbf080cdd03e2be104555f7b333de0d81c2be2811b3fc0aea6c7e31', 'beam': 4, 'extra': 0, 'contraction': 'c1', 'relation': 'joint', 'limit': 7, 'nominal': 0.055817, 'cpu': 47.7657, 'wall': 286.9243, 'mode': 'operand', 'prepare_cpu': 0.0243}
+coverage {'coupled': 829, 'solved': 1282, 'cheaper': 451, 'equal': 831, 'worse': 0, 'joint_solved': 702, 'mutual': 352, 'mutual_cheaper': 230, 'expanded': 21584, 'n': 1536, 'cost': 92015, 'retained': 85940, 'model': '5c91926482b1022d6d1180e4a5d11095194cdf8130ff95e3b46dc77d45b3701a', 'beam': 4, 'extra': 0, 'contraction': 'c1', 'relation': 'joint', 'limit': 7, 'nominal': 0.0660218, 'cpu': 48.3202, 'wall': 316.1263, 'mode': 'operand', 'prepare_cpu': 0.0363}
+coverage-final {'coupled': 829, 'solved': 1258, 'cheaper': 435, 'equal': 822, 'worse': 1, 'joint_solved': 687, 'mutual': 356, 'mutual_cheaper': 217, 'expanded': 21652, 'n': 1536, 'cost': 92015, 'retained': 86149, 'model': 'f46c9b6642abc3f83751b0deffe6ae0966136b5f3099b183a1204fdd4dd753e2', 'beam': 4, 'extra': 0, 'contraction': 'c1', 'relation': 'joint', 'limit': 7, 'nominal': 0.0637505, 'cpu': 44.9975, 'wall': 436.6994, 'mode': 'operand', 'prepare_cpu': 0.026}
+tasks 1536 circuits 8418 cpu 75.793 {'code': 'c163ba48d031a2b63162d07d48626460634ffb913d936d16514c4f8ebf62ea6c', 'identity': '9fd200a30ab08a453dd9bdb64cac87d7efa4b756ffbfc63e00997216bbc67fdf', 'batch': 96, 'timed': True}
+0 96 cpu 77.429 wall 638.459
+960 96 cpu 93.288 wall 749.382
+1920 96 cpu 108.733 wall 860.463
+2880 96 cpu 124.546 wall 978.027
+3840 96 cpu 140.889 wall 1090.178
+4800 96 cpu 156.75 wall 1199.359
+5760 96 cpu 171.96 wall 1301.236
+6720 96 cpu 186.998 wall 1410.438
+7680 96 cpu 202.979 wall 1516.747
+scratch {'cost': 10332.504, 'request': 10275.846, 'keep': 10234.882, 'win': 113, 'loss': 78, 'untimed': 0, 'miss': 0, 'gain': 0.009448, 'raw': 0.0054835}
+edge {'cost': 10332.504, 'request': 10279.304, 'keep': 10260.152, 'win': 76, 'loss': 41, 'untimed': 0, 'miss': 0, 'gain': 0.0070024, 'raw': 0.0051488}
+prior {'cost': 10332.504, 'request': 10281.698, 'keep': 10233.02, 'win': 114, 'loss': 79, 'untimed': 0, 'miss': 0, 'gain': 0.0096283, 'raw': 0.0049171}
+early {'cost': 10332.504, 'request': 10285.156, 'keep': 10230.626, 'win': 118, 'loss': 90, 'untimed': 0, 'miss': 0, 'gain': 0.00986, 'raw': 0.0045824}
+mask {'cost': 10332.504, 'request': 10305.106, 'keep': 10292.072, 'win': 45, 'loss': 26, 'untimed': 0, 'miss': 0, 'gain': 0.0039131, 'raw': 0.0026516}
+int8 {'cost': 10332.504, 'request': 10284.092, 'keep': 10229.562, 'win': 119, 'loss': 91, 'untimed': 0, 'miss': 0, 'gain': 0.0099629, 'raw': 0.0046854}
+large {'cost': 10332.504, 'request': 10279.836, 'keep': 10241.0, 'win': 115, 'loss': 71, 'untimed': 0, 'miss': 0, 'gain': 0.0088559, 'raw': 0.0050973}
+original {'cost': 10332.504, 'request': 10280.102, 'keep': 10237.542, 'win': 105, 'loss': 60, 'untimed': 0, 'miss': 0, 'gain': 0.0091906, 'raw': 0.0050716}
+triple {'cost': 10332.504, 'request': 10271.058, 'keep': 10219.72, 'win': 127, 'loss': 75, 'untimed': 0, 'miss': 0, 'gain': 0.0109155, 'raw': 0.0059469}
+contract {'cost': 10332.504, 'request': 10339.42, 'keep': 10299.254, 'win': 40, 'loss': 44, 'untimed': 0, 'miss': 0, 'gain': 0.003218, 'raw': -0.0006693}
+fold {'cost': 10332.504, 'request': 10302.712, 'keep': 10273.984, 'win': 70, 'loss': 42, 'untimed': 0, 'miss': 0, 'gain': 0.0056637, 'raw': 0.0028833}
+marginal {'cost': 10332.504, 'request': 10298.19, 'keep': 10241.0, 'win': 109, 'loss': 86, 'untimed': 0, 'miss': 0, 'gain': 0.0088559, 'raw': 0.003321}
+marginal-final {'cost': 10332.504, 'request': 10300.318, 'keep': 10242.862, 'win': 106, 'loss': 88, 'untimed': 0, 'miss': 0, 'gain': 0.0086757, 'raw': 0.003115}
+coverage {'cost': 10332.504, 'request': 10280.9, 'keep': 10225.04, 'win': 135, 'loss': 94, 'untimed': 0, 'miss': 0, 'gain': 0.0104006, 'raw': 0.0049943}
+coverage-final {'cost': 10332.504, 'request': 10293.934, 'keep': 10234.882, 'win': 115, 'loss': 94, 'untimed': 0, 'miss': 0, 'gain': 0.009448, 'raw': 0.0037329}
+COMPLETE

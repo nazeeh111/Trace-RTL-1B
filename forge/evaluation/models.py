@@ -65,6 +65,11 @@ def bind(path,role,quantized=False,base=None):
     if role=='predictor':
         from posterior import Score as Predictor
         return Predictor(path,quantized)
+    if role=='relative' or (role=='price' and kind=='aligned-demand-v1'):
+        from cohort import Score as Cohort
+        result=Cohort(path,quantized)
+        result.compare_all=True
+        return result
     if role=='price':
         factory={'circuit-credit-v1':GraphScore,'signed-cut-charge-v1':CellScore}[kind]
         return factory(path,quantized)
@@ -143,11 +148,36 @@ class Models:
         return self.cache[tag]
     def prepare(self,cfg):
         if cfg['method'] in opponent.MODELS:return {'bot':self.net(cfg['method'],'agent')}
-        return {k:self.net(cfg[k],k,cfg.get('int8',False),cfg.get('ablation','') if k=='pair' else '')
-                for k in ('guard','word','price','pair','judge','predictor','value','factor','order') if k in cfg}
+        nets={k:self.net(cfg[k],k,cfg.get('int8',False),cfg.get('ablation','') if k=='pair' else '')
+              for k in ('guard','word','price','pair','judge','predictor','value','factor','order','relative') if k in cfg}
+        if cfg.get('correction'):
+            from triangle import Policy as Adjustment
+            name=cfg['correction']
+            if not name.replace('-','').isalnum():raise ValueError('correction')
+            path=ROOT/'weights'/(name+'.safetensors')
+            if self.extra and not path.is_file():path=Path(self.extra)/path.name
+            self.meta[name]=sha(path)
+            tag=('correction',name,id(nets['pair']),bool(cfg.get('int8')),bool(cfg.get('mask')))
+            if tag not in self.cache:
+                self.cache[tag]=Adjustment(path,nets['pair'],int8=bool(cfg.get('int8')),mask=bool(cfg.get('mask')))
+            nets['pair']=self.cache[tag]
+        return nets
     def propose(self,cfg,module,top,history):
-        kind=cfg['method']
         nets=self.prepare(cfg)
+        pair=nets.get('pair')
+        # Report actual sparse activity rather than crediting the model
+        # for proposals where no applicable subproblem was found.
+        tracked=getattr(pair,'model',pair)
+        before=tracked.visits.copy() if hasattr(tracked,'visits') else None
+        answer,trace=self.run(cfg,module,top,history,nets)
+        if before is not None:
+            routed=tracked.visits-before
+            total=sum(routed.values())
+            effective=math.exp(-sum(c/total*math.log(c/total) for c in routed.values())) if total else 0.
+            trace['routing_stats']=dict(states=total,distinct=len(routed),effective=effective)
+        return answer,trace
+    def run(self,cfg,module,top,history,nets):
+        kind=cfg['method']
         if kind=='compiler':return compiler(module,top,cfg['variant'])
         if kind in opponent.MODELS:
             trial=nets['bot'].request(module,history)
@@ -165,6 +195,10 @@ class Models:
         guard=nets.get('guard')
         word=nets.get('word')
         price=nets.get('price')
+        if 'relative' in nets:
+            from assemble import Together
+            if kind!='assemble':raise ValueError('cohort requires assembly')
+            price=Together(price,nets['relative'],cfg.get('share',.45))
         pair=('contract',cfg.get('contraction',2),nets['pair']) if 'pair' in nets else None
         beam=cfg.get('beam',12)
         limit=cfg.get('limit',18)
@@ -176,14 +210,45 @@ class Models:
             return weave(module,top,guard,word,price,nets['judge'],beam=beam,limit=limit,
                          strength=cfg.get('strength',1.35),blend=cfg.get('blend',.6),penalty=cfg.get('penalty',.1),
                          cycles=cfg.get('cycles',2),abc_id=cfg.get('abc',1))
+        encoding=None
+        if kind=='encoding' or cfg.get('encode'):
+            mode=cfg.get('encode','policy')
+            if mode not in ('policy','diagram'):raise ValueError('encoder')
+            encoder='diagram' if mode=='diagram' else nets['pair']
+            options=dict(capacity=cfg.get('variables',8),stages=cfg.get('stages',0),
+                         sites=cfg.get('code_limit',80),alternatives=cfg.get('alphabets',8),
+                         beam=cfg.get('code_beam',4),limit=cfg.get('code_depth',7),growth=cfg.get('growth',1.2))
+            encoding=encoder,options
+        if kind=='encoding':
+            from encoding import design
+            start=abc(Compiler(module,1).run(),cfg.get('input_abc',0))
+            new,record=design(start,encoder,**options)
+            z=abc(new,cfg.get('abc',1))
+            return z.verilog(top,module['ports']).encode(),dict(encoding_stats=record,graph=z.score())
         if kind=='assemble':
-            return construct(module,top,guard,word,price,beam=beam,limit=limit,
+            if cfg.get('coding'):
+                from scalar_bridge import Guard
+                guard=Guard(nets['pair'],guard,coding=cfg['coding'],limit=cfg.get('guard_limit',48))
+            cross=None
+            if cfg.get('cross'):
+                opts=dict(sites=cfg.get('cross_sites',80),beam=cfg.get('cross_beam',4),
+                          borrow=cfg.get('borrow',3),limit=cfg.get('cross_limit',7),
+                          single=cfg.get('single',False))
+                cross=pair,opts,cfg['cross']
+            if not cfg.get('windows',True):pair=None
+            relaxation=None
+            if cfg.get('relax'):
+                relaxation=dict(steps=cfg.get('steps',36),bias=cfg.get('bias',1.6),anchor=cfg.get('anchor',True))
+            proposal,trace=construct(module,top,guard,word,price,beam=beam,limit=limit,encoding=encoding,cross=cross,
+                    relax=relaxation,
                     cycles=cfg.get('cycles',2),rank=cfg.get('rank',0),refresh=cfg.get('refresh',True),
                     specialized=pair,sites=cfg.get('sites',96),divisor=nets.get('factor'),
                     cover=cfg.get('cover',1),learned_cost=nets.get('value'),ordering=nets.get('order'),
                     order_width=cfg.get('variables',9),
                     intervention=cfg.get('intervention','reference'),iterations=cfg.get('iterations',3),
                     exclude={item['graph_id'] for item in history if item.get('graph_id')} if cfg.get('unique') else ())
+            if cfg.get('coding'):trace['guard_stats']=guard.stats()
+            return proposal,trace
         if kind=='order':
             from reorder import bind as ordered
             from quotient import Synthesis

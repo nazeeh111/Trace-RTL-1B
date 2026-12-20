@@ -1,0 +1,43 @@
+{
+  "greedy": {
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "order": "lookahead",
+    "price": "phase9",
+    "word": "word3000"
+  },
+  "influence": {
+    "method": "order",
+    "order": "influence",
+    "variables": 10
+  },
+  "lookahead": {
+    "method": "order",
+    "order": "lookahead",
+    "variables": 10
+  },
+  "natural": {
+    "method": "order",
+    "order": "natural",
+    "variables": 10
+  },
+  "selector": {
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "order": "swap",
+    "price": "phase9",
+    "word": "word3000"
+  },
+  "size": {
+    "method": "order",
+    "order": "size",
+    "variables": 10
+  },
+  "swap": {
+    "method": "order",
+    "order": "swap",
+    "variables": 10
+  }
+}

@@ -1,5 +1,7 @@
 # Verified synthesis of shared Boolean programs
 
+[Trace-RTL-1B](SPARSE.md) is the optional 1,216-path circuit Transformer. Use its [installation instructions](SPARSE.md#local-inference) after completing the setup below. The core tools and compact models work without the expert download.
+
 The standalone CPU release includes a small network trained from random initialization to emit Boolean instructions, a second learned model that guides the synthesis of shared words, and a separate experimental [TinyLlama](https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0) adaptation. The adaptation underperformed compact models. The default uses the compact inverse policy. No dense 1B model has been trained from scratch.
 
 See [learning to share logic](EXTENSION.md) for the extended experiments, model sizes, conditional pilot, exact targets and the repeated physical comparison.

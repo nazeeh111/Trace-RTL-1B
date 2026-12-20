@@ -23,6 +23,20 @@ We assigned generator families before sampling. A permutation-invariant incidenc
 
 [Trajectory measurements](results/stage4/transfer/factor.json) include other seeds and controls. The equal-column rule saved 47,091 gates. The network with seed 71 saved 47,866, a further 775 gates across all tasks. It cost 8.01 CPU seconds against 0.49. A large increase in exact solutions can correspond to a modest decrease in gate count. Neither the teacher nor this score accounts for Liberty cells, buffers or timing.
 
+For the [first 1,024 problems in identifier order](results/stage4/transfer/factor-mapping.json), we evaluated each proposed graph exhaustively, mapped it in a separate ABC network, checked equivalence and independently totaled library areas in Yosys. OpenSTA checked every endpoint. All met the setup constraint. Caching reduced the panel to 8,608 mapping requests across batches. This took 642.42 CPU seconds including 542.03 for mapping and checks.
+
+| Plan | Smaller / larger before fallback | Saving after fallback | Without fallback |
+|---|---:|---:|---:|
+| Greedy | 198 / 170 | 1.250% | −0.005% |
+| Equal columns | 199 / 161 | 1.263% | 0.130% |
+| One-step lookahead | 200 / 166 | 1.277% | 0.062% |
+| Random initialization | 159 / 231 | 1.042% | −0.864% |
+| Shared network, seed 71 | 211 / 139 | 1.374% | 0.491% |
+| Shared network, seed 508 | 207 / 137 | 1.363% | 0.481% |
+| Shared network, seed 871 | 200 / 136 | 1.371% | 0.483% |
+
+The denominator is the 9,853.172 µm² sum for balanced products. Seed 71 saved 9.576 µm² beyond one-step lookahead, with 76 wins, 61 losses and 887 ties after fallback. The improvement is much smaller than the advantage in exact trajectories. The synthetic problems share construction patterns. This measurement gives no estimate for unseen processor blocks.
+
 ## How counterexamples change program recovery
 
 For the [joint operand Transformer](JOINT.md), a terminal program must satisfy the exhaustive two-output relation. The [transfer panel](relation/panel.py) starts with a 35% sample and permits up to three rounds with up to six additional observations per refinement. One policy receives a failed input assignment, another receives a random hidden row with the same per-step count rule. Histories and actual numbers of queries diverge after the first different decision. These are counterexamples from exact enumeration. The whole-design optimizer uses an independent SAT query.
@@ -34,7 +48,7 @@ For the [joint operand Transformer](JOINT.md), a terminal program must satisfy t
 | Operand Transformer, epoch 2 | 406 | 270 | 166 |
 | Operand Transformer, epoch 12 | 384 | 228 | 148 |
 
-[Common controls](results/stage4/transfer/refinements.json) and [longer training](results/stage4/transfer/scale.json) use beam four and a seven-gate cap. Program recovery alone allows equal-cost or larger solutions. For example, with all rows given and regressions reverted, epoch 12 saved 0.652% of total local mapped area, compared with 0.534% at epoch two. Without reverting regressions, epoch two **increased** area by 0.173%. These [remaps](results/stage4/transfer/remap-refutation.json) measure isolated problems. They cannot certify RTL changes.
+[Common controls](results/stage4/transfer/refinements.json) and [longer training](results/stage4/transfer/scale.json) use beam four and a seven-gate cap. Program recovery alone allows equal-cost or larger solutions. Our first [batched remaps](results/stage4/transfer/remap-refutation.json) appeared to favor epoch 12 by 0.652% to 0.534% with regressions reverted. **Mapping every circuit separately reversed that ordering.** The isolated replay below supersedes that area comparison.
 
 A second test varies what the policy sees **during training**. We collected [8,192 training problems](results/stage4/transfer/witnesses.json) and continued the identical early checkpoint with the same three seeds in each condition. [Results](results/stage4/transfer/refutation.json) for seeds 101, 404 and 607 follow.
 
@@ -47,6 +61,21 @@ A second test varies what the policy sees **during training**. We collected [8,1
 Failed rows help a frozen search. Training on them lost to random refinement on both measures. For the [implementation experiment](results/stage4/transfer/training-cost.json) we mapped 32,931 distinct circuits. Of 7,258 usable training problems, only 1,174 had competing alternatives and 785 admitted an improvement. Full-table transfer recovery was 406, 406, 404 with imitation, 418, 418, 420 with nominal gate supervision and 411, 413, 418 with measured supervision. [All conditions](results/stage4/transfer/cost.json) use the same beam. The dispersion and sparse signal do not justify a reinforcement-learning stage.
 
 The [first mapping measurements](results/stage4/transfer/remap-cost.json) combined disjoint observations into one ABC network to amortize startup. Although a connectivity check excludes shared cells and inputs, ABC decisions depend on the batch. The source total changed from 3,388.574 to 3,383.786 µm² between the two panels on exactly the same inputs. Comparisons are paired within each panel. The [isolated replay](relation/isolated.py) instead reads each graph into a fresh network and checks its equivalence before combining the mapped modules for Yosys area accounting and endpoint timing. It resamples parent seeds together across methods to estimate uncertainty.
+
+### Independent mapping replay
+
+[The isolated comparison](results/stage4/transfer/isolated-panel.json) processed 3,242 distinct circuits in 103.32 CPU seconds, of which 76.78 went to mapping and checking. All 512 tasks remain in each denominator. The 38 parent seeds are the units of resampling. Differences are expressed in percentage points of the same 3,510.402 µm² reference sum. A positive difference favors the first policy in the comparison.
+
+| Policy | Area saved after fallback | Raw saving without fallback |
+|---|---:|---:|
+| Epoch two | 0.758% | 0.152% |
+| Epoch twelve | 0.538% | 0.091% |
+| Original decoder | 0.727% | 0.083% |
+| Original decoder with triple beam | 0.712% | 0.068% |
+| Epoch two with failed-row refinement | 0.455% | 0.008% |
+| Epoch two with random refinement | 0.303% | −0.023% |
+
+Epoch two beat triple beam by 0.045 points. Its paired 95% bootstrap interval of [−0.280, +0.306] includes zero. Extending training to epoch twelve cost 0.220 points [0.081, 0.356]. Receiving failed rows in place of random rows added 0.152 points [0.015, 0.348]. This last improvement came from only four parent seeds. These intervals describe a repeatedly used synthetic panel with no correction for testing multiple hypotheses. They estimate local subcircuit costs and do not certify whole-design improvements. Measured continuation lost to plain imitation on all three seeds with wide, overlapping intervals.
 
 ## Scale and controls
 
@@ -61,6 +90,8 @@ The [expanded data](results/stage4/data/relation1200.json) comprise 61,976 fit p
 Elapsed throughput includes contention on a shared CPU host. No GPU was used. Signs of live circuit signals form the literal tokens. The [router](relation/switch_router.py) learns a partition from fit-set representations and prediction residuals. The [conditional model](relation/switch_model.py) shares attention and the action head, then selects the feed-forward layers for one route through all four blocks. Those layers start from the project's own randomly pretrained four-layer checkpoint. Each specialization is trained separately. Matrix differences are compressed with signed int8 values and scales after optimization. Optional int8 inference also quantizes linear operations. This is a circuit program generator. It cannot complete text.
 
 The **pilot** has 13,623,121 parameters and activates 1,287,121 per state. We stopped it after update nine, resumed and compared the index and both shards with [uninterrupted training](results/stage4/training/switch-replay.json). All bytes matched. It recovered the recorded next action on [430 of 508 states](results/stage4/transfer/smoke-accuracy.json) against 438 for bypass and 436 for shuffled routing. Each condition solved [18 of 24 programs](results/stage4/transfer/smoke-program.json). That is negative evidence for the benefit of specialization. The [int8 decoder replay](results/stage4/development/cli-switchdry.json) used eight routes and reduced area from 94.164 to 88.046 µm² with +1.492688 ns setup slack. Verification and independent replay took 8.334 and 6.062 CPU seconds. The full invocation took 21.006 CPU seconds. This is a known development circuit.
+
+The [1,216-expert model](SPARSE.md) completed all 13,347 optimizer steps. Its active size is unchanged from the pilot. It has 1,000,503,121 neural parameters across all paths. [Resource measurements](../CAPACITY.md) include contention during fitting. Expert count and fitting set accuracy alone cannot establish that this specialization is useful.
 
 ## Layout changes the result
 
@@ -87,6 +118,7 @@ bash forge/extension.sh "$d" feedback
 bash forge/extension.sh "$d" labels
 bash forge/extension.sh "$d" cost
 bash forge/extension.sh "$d" value
+bash forge/extension.sh "$d" isolated
 bash forge/extension.sh "$d" factor
 bash forge/extension.sh "$d" map-factor
 bash forge/extension.sh "$d" order

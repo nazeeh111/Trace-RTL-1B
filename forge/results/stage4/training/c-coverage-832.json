@@ -1,0 +1,266 @@
+{
+  "run": {
+    "dataset": {
+      "decoder": "a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc",
+      "dev": 122,
+      "dev_states": 7851,
+      "dev_tasks": 3952,
+      "fit": 702,
+      "fit_states": 42487,
+      "fit_tasks": 21400,
+      "manifest": "7a7b6a4c353b4dfd2235b55949a05b73ed07bb1d9b63faf3c83dfef849ac0d79",
+      "mixed": 238,
+      "mixed_states": 11602,
+      "mixed_tasks": 5811,
+      "samples": 72
+    },
+    "history": [
+      {
+        "dev": {
+          "actions": 646395,
+          "loss": 0.615708,
+          "states": 7851,
+          "tokens": 94042,
+          "top1": 0.811998,
+          "top5": 0.981913
+        },
+        "epoch": 1,
+        "mean_frontier_kl": 0.5226269469254688,
+        "search": {
+          "beam": 4,
+          "cheaper": 64,
+          "contraction": null,
+          "cost": 13528,
+          "coupled": 55,
+          "cpu": 6.8849,
+          "equal": 161,
+          "expanded": 2996,
+          "extra": 0,
+          "joint_solved": 46,
+          "limit": 7,
+          "model": "10e471b6e6c1fa382e857ec17262481345465023281f43f519b58656831e0e8e",
+          "mutual": 19,
+          "mutual_cheaper": 8,
+          "n": 256,
+          "nominal": 0.0784299,
+          "relation": "joint",
+          "retained": 12467,
+          "solved": 225,
+          "wall": 36.5222,
+          "worse": 0
+        },
+        "times": [
+          90.88758303200001,
+          576.612556077016
+        ],
+        "updates": 335
+      },
+      {
+        "dev": {
+          "actions": 646395,
+          "loss": 0.590838,
+          "states": 7851,
+          "tokens": 94042,
+          "top1": 0.818622,
+          "top5": 0.983569
+        },
+        "epoch": 2,
+        "mean_frontier_kl": 0.43211294463253785,
+        "search": {
+          "beam": 4,
+          "cheaper": 63,
+          "contraction": null,
+          "cost": 13528,
+          "coupled": 55,
+          "cpu": 7.632,
+          "equal": 161,
+          "expanded": 2996,
+          "extra": 0,
+          "joint_solved": 47,
+          "limit": 7,
+          "model": "8c457af5facf76e0ac5a77484eb7273dbc31d0d7183d0e4306a9d2f538d2a55b",
+          "mutual": 19,
+          "mutual_cheaper": 6,
+          "n": 256,
+          "nominal": 0.0796866,
+          "relation": "joint",
+          "retained": 12450,
+          "solved": 224,
+          "wall": 42.4067,
+          "worse": 0
+        },
+        "times": [
+          179.94641801999998,
+          1063.4064885610132
+        ],
+        "updates": 670
+      },
+      {
+        "dev": {
+          "actions": 646395,
+          "loss": 0.550702,
+          "states": 7851,
+          "tokens": 94042,
+          "top1": 0.825627,
+          "top5": 0.984843
+        },
+        "epoch": 3,
+        "mean_frontier_kl": 0.41654218255082576,
+        "search": {
+          "beam": 4,
+          "cheaper": 62,
+          "contraction": null,
+          "cost": 13528,
+          "coupled": 55,
+          "cpu": 7.043,
+          "equal": 166,
+          "expanded": 3008,
+          "extra": 0,
+          "joint_solved": 49,
+          "limit": 7,
+          "model": "c40623a8e96009978086480036dd38391fdfab832c8cf0fd1a76373f34a2375f",
+          "mutual": 16,
+          "mutual_cheaper": 4,
+          "n": 256,
+          "nominal": 0.0782082,
+          "relation": "joint",
+          "retained": 12470,
+          "solved": 228,
+          "wall": 29.9112,
+          "worse": 0
+        },
+        "times": [
+          269.210507453,
+          1512.577779377054
+        ],
+        "updates": 1005
+      },
+      {
+        "dev": {
+          "actions": 646395,
+          "loss": 0.553155,
+          "states": 7851,
+          "tokens": 94042,
+          "top1": 0.828812,
+          "top5": 0.984206
+        },
+        "epoch": 4,
+        "mean_frontier_kl": 0.40530593500516643,
+        "search": {
+          "beam": 4,
+          "cheaper": 58,
+          "contraction": null,
+          "cost": 13528,
+          "coupled": 55,
+          "cpu": 6.7862,
+          "equal": 162,
+          "expanded": 3024,
+          "extra": 0,
+          "joint_solved": 46,
+          "limit": 7,
+          "model": "41e8f46314d4efddf3fa2485dd170ac98cbf6b6937177a634bc103047ad90147",
+          "mutual": 16,
+          "mutual_cheaper": 6,
+          "n": 256,
+          "nominal": 0.0730337,
+          "relation": "joint",
+          "retained": 12540,
+          "solved": 220,
+          "wall": 43.8306,
+          "worse": 0
+        },
+        "times": [
+          355.702375704,
+          1975.8816258820007
+        ],
+        "updates": 1340
+      },
+      {
+        "dev": {
+          "actions": 646395,
+          "loss": 0.546043,
+          "states": 7851,
+          "tokens": 94042,
+          "top1": 0.829703,
+          "top5": 0.984206
+        },
+        "epoch": 5,
+        "mean_frontier_kl": 0.3997339949528768,
+        "search": {
+          "beam": 4,
+          "cheaper": 57,
+          "contraction": null,
+          "cost": 13528,
+          "coupled": 55,
+          "cpu": 7.5707,
+          "equal": 160,
+          "expanded": 3028,
+          "extra": 0,
+          "joint_solved": 45,
+          "limit": 7,
+          "model": "ad69ff0fd84e681ec5d135053c7c753ca963c697b230b13a67d58d719b36e31f",
+          "mutual": 16,
+          "mutual_cheaper": 5,
+          "n": 256,
+          "nominal": 0.0730337,
+          "relation": "joint",
+          "retained": 12540,
+          "solved": 217,
+          "wall": 26.2852,
+          "worse": 0
+        },
+        "times": [
+          447.084059082,
+          2451.8134648550185
+        ],
+        "updates": 1675
+      }
+    ],
+    "load": [
+      6.182164984000001,
+      51.082632508012466
+    ],
+    "meta": {
+      "batch": 128,
+      "code": "d7a8d5012a22a4d9545d2868f27c2453969391760d2388695a5ca4c3dc9f9d2a",
+      "config": {
+        "depth": 3,
+        "edge": 32,
+        "heads": 4,
+        "mode": "scratch",
+        "width": 96
+      },
+      "decoder": null,
+      "epoch": 2,
+      "epochs": 5,
+      "kind": "operand-attention-v1",
+      "lr": 0.00045,
+      "manifest": "7a7b6a4c353b4dfd2235b55949a05b73ed07bb1d9b63faf3c83dfef849ac0d79",
+      "parameters": 356577,
+      "seed": 832,
+      "selection": "a33f748d8cec8ecc3928f21562d1b46c668369c1af040de9f7933d68106152d4",
+      "source": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "strength": 0.5,
+      "training": "ee6ba4bdc487e6354b2fbcb1ca9ed58a65253f841173a13db24015f7cac4a2c3"
+    },
+    "mixed": {
+      "actions": 978935,
+      "loss": 0.636018,
+      "states": 11602,
+      "tokens": 140572,
+      "top1": 0.80081,
+      "top5": 0.977418
+    },
+    "parameters": 356577,
+    "peak_kib": 1353456,
+    "times": [
+      454.61783412700004,
+      2496.5073168460513
+    ],
+    "tokens": 2530320
+  },
+  "weights": {
+    "c-coverage-832": "8c457af5facf76e0ac5a77484eb7273dbc31d0d7183d0e4306a9d2f538d2a55b",
+    "c-coverage-832-final": "ad69ff0fd84e681ec5d135053c7c753ca963c697b230b13a67d58d719b36e31f"
+  }
+}

@@ -21,3 +21,8 @@ and s-off- are experimental adaptation heads, initial states or low-rank
 updates for the same pinned TinyLlama release. We also distribute these
 under Apache-2.0. The embedding-only and disabled controls belong to
 that experiment. No file here contains the full 1.1B base.
+
+The wide-scratch-327 model, switch-1b index, router and corresponding
+expert shards are original circuit models trained on synthetic data.
+They are distributed under the repository MIT license. The separately
+identified TinyLlama adaptations are independent of these weights.

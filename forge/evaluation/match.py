@@ -47,7 +47,7 @@ def describe(trace):
     # Program hashes include full traces. The portable receipt excludes
     # module bodies, raw graph fragments and intermediate tool paths.
     take=['method','mode','approach','beam','limit','selection','graph','seed_graphs','count',
-          'queries','candidate','rank','program','prompt','moments','observer','observer_q8','observations','excluded','seed','prefill','generated','stats','selected','choices']
+          'queries','candidate','rank','program','prompt','moments','observer','observer_q8','observations','excluded','seed','prefill','generated','stats','guard_stats','encoding_stats','cross_stats','routing_stats','selected','choices']
     item={k:trace[k] for k in take if k in trace}
     if 'selection' in trace:
         entry=next(x for x in trace['programs'] if x['name']==trace['selection'])
