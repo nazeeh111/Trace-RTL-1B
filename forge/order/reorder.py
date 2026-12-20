@@ -75,10 +75,18 @@ def bind(src,policy,*,capacity=9,stages=0,limit=96,growth=1.2):
             value,gates=table(src,pins[k],leaves,k)
             rows.append(value)
             cost.update(gates)
-        order,price,measures=search(n,rows,policy)
+        changing=hasattr(policy,'synthesize')
+        if changing and n>9:
+            stats.update(too_many_inputs=1)
+            continue
         candidate=Graph(n)
         args=[2*(j+1) for j in range(n)]
-        result=construct(candidate,args,rows,order)
+        if changing:
+            result,order,price,measures=policy.synthesize(candidate,args,rows)
+            stats.update(changes=len(order[0]))
+        else:
+            order,price,measures=search(n,rows,policy)
+            result=construct(candidate,args,rows,order)
         candidate.out=result+args
         _,_,answer=candidate.tables(candidate.out)
         if answer[:len(keys)]!=rows:raise ArithmeticError('cofactor synthesis failed')
@@ -87,9 +95,15 @@ def bind(src,policy,*,capacity=9,stages=0,limit=96,growth=1.2):
         if changed>growth*len(cost):continue
         if any(k in active for k in keys):raise ArithmeticError('overlapping drivers')
         # A pin of a sibling can be later than this root. It must be
-        # absent from this root's function and its realized support.
+        # absent from the support of each implementation we retain.
         for k,lit in zip(keys,result,strict=True):
-            if not {leaves[i-1] for i in candidate.support(lit)}<=pins[k]:
+            deps={leaves[i-1] for i in candidate.support(lit)}
+            # A reversible change can introduce a redundant dependency
+            # that cancels logically. Never materialize a forward edge.
+            if changing and any(i>=k for i in deps):
+                stats.update(skipped_forward=1)
+                continue
+            if not changing and not deps<=pins[k]:
                 raise ArithmeticError('unexpected formal support')
             active[k]=(candidate,lit,leaves)
         proof.update(repr((keys,leaves,rows,order,changed)).encode())

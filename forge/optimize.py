@@ -86,7 +86,7 @@ class Proposer:
                 self.meta['pretrained_backbone']=meta['sha']
                 self.meta['backbone_precision']='dynamic-int8' if int8 else 'float32'
         elif meta['kind']=='conditional-ffn-operand-v1':
-            from switch_model import Policy
+            from cached_switch import Policy
             base=ROOT/'weights/wide-scratch-327.safetensors'
             self.model=Policy(path,base,int8=int8)
             self.meta.update(mode='scratch',scratch=sha(base),parameters=meta['parameters'],

@@ -127,3 +127,54 @@ bash forge/extension.sh "$d" sparse-pilot
 ```
 
 `factor` and `order` generate independent original synthetic datasets and need no RTL corpus. `order` learns a variable ordering for many outputs at once with an exact subset dynamic program as teacher. Its [spectral duplicate filter](order/problems.py) may exclude distinct tasks. The `phase` stage trains on signed gate prices. To run `placed` afterwards, prepare the pinned RC platform in `$d/routing` with `parity/fetch_rc.py`. The optional `context`, `adapt` and `set` stages compare learned conditioning. The latter two use the [separately obtained TinyLlama backbone](TRAINING.md) at `$d/tiny`. Place the [reconstructed decoder](../blocks/README.md) in `$d/dev/riscv_decoder.v` to repeat the pilot CLI measurement. With that input absent the recipe uses the bundled synthetic example. The larger conditional run has separate `sparse` and `sparse-test` stages. Check the capacity calculation and local resource limits first. Release checksums identify published snapshots. Timing, RSS, floating-point reductions and wall-dependent timeouts can change between hosts.
+
+## When many experts lose to one
+
+A [controlled scale test](results/stage4/transfer/sparse-transfer.json) holds the base checkpoint, examples, legal actions and active parameter count fixed. We vary how many sets of four feed-forward blocks are trained. The fitting data are divided among specialists. Consequently the number of updates **per expert** falls sharply at high capacity. The single-path model updates the same projection matrices on all examples. It is distinct from the unchanged base.
+
+| Model | Recorded next action recovered / 16,353 | [Programs recovered](results/stage4/transfer/sparse-program.json) / 1,536 |
+|---|---:|---:|
+| Unchanged wide base | 13,081 | [1,157](results/stage4/transfer/expanded.json) |
+| One expert | 13,275 | 1,180 |
+| 32 experts | 13,181 | 1,211 |
+| 1,216 experts | 13,089 | 1,138 |
+| 1,216 experts with shuffled routing | 13,064 | 1,143 |
+
+The next-action test evaluates logged states. The program test follows decisions in a width-four beam, for up to seven gates. It can find admissible solutions that differ from every recorded one. Neither metric measures final area. The billion-parameter model has a lower mean negative log likelihood than its frozen base (0.602 versus 0.676 nats). Specialization reduced program recovery, and the shuffled control raises doubts about the learned routing rule.
+
+Changing the loss on the **compact** model had a larger effect on program recovery. With [seed 222](results/stage4/transfer/coverage.json), [453](results/stage4/transfer/cov453.json) and [832](results/stage4/transfer/cov832.json), the coverage objective recovered 1,282, 1,297 and 1,292 programs. A loss on the marginal probability of any recorded move recovered 1,184, 1,240 and 1,210, respectively. These are the same 1,536 cases by manifest. The additional term discourages assigning virtually all the probability to a single interchangeable choice. This suggests a reason for the gap between imitation and search. The architecture and data differ from those of the expert study.
+
+The [cached runtime](relation/cached_switch.py) reuses the shared layers and a bounded number of expert projections. On [195 development states](results/stage4/development/cache-speed.json) covering 5,425 action scores the cached and direct implementations produced identical logits within each precision. Four passes measured speedups of 1.38× for reconstructed float and 2.30× for dynamic int8. See the [separate clean-checkout replay](results/stage4/development/clean-sparse.json) for the entire verification chain.
+
+## Teaching all shortest completions
+
+A recorded solution can omit useful moves. The [short-horizon teacher](relation/suffix.cpp) enumerates legal signed ANDs and XORs to finish a relation in two gates, or in three when there are at most six live operands. It retains every first instruction that can achieve the minimum length. The second target breaks ties by minimizing XOR count. Both targets are independent of implementation measurements. The [fit fold](results/stage4/data/suffix.json) contained 48,835 states from 24,576 tasks. Of 18,055 states with a two- or three-instruction completion, 8,913 had at least one equally good move omitted by the recorded trace. In 583 cases the two target sets were disjoint. A search that exceeds the bound yields an unknown label.
+
+The [correction network](relation/triangle.py) sends messages between candidate instructions that meet at a third operand. Messages distinguish the two signs of that operand. The wide Transformer remains frozen. Each condition uses the same input relations, beam width of four and limit of seven instructions. Rows below show the three seeds in fixed order (137, 542, 920).
+
+| Training target | [Programs recovered](results/stage4/transfer/triangle-trial.json) / 512 | [Mapped saving](results/stage4/transfer/triangle-mapped.json) with fallback |
+|---|---|---|
+| Wide base | 389 | 1.185% |
+| Recorded solution | 396, 389, 385 | 1.193%, 1.148%, 1.230% |
+| All shortest completions | 426, 420, 427 | 1.450%, 1.458%, 1.436% |
+| Shortest, then fewest XORs | 429, 423, 426 | 1.421%, 1.472%, 1.450% |
+| Same XOR target, local features only | 410, 407, 412 | 1.369%, 1.333%, 1.325% |
+
+The 512 synthetic inputs belong to 108 parent seeds. Total original area was 3,613.078 µm². We mapped 1,925 distinct designs, spending 48.01 CPU seconds on mapping and checks. All 512 cases stay in the denominator. Relative to the frozen base, the three paired 95% percentile bootstrap intervals for the XOR target are [0.037, 0.500], [0.067, 0.550] and [0.053, 0.534] percentage points. Each resample draws whole parents together. These are exploratory contrasts on reused families without a multiple-comparison adjustment. They give evidence for richer labels. They do not separate the two exact supervision targets or establish a processor-level advantage.
+
+## Reproducing the additional studies
+
+After the prerequisites above, the following targets in [extension.sh](extension.sh) use the named directory as their checkpoint root. For inference with the published experts, first follow [the shard installation instructions](SPARSE.md). The setup for `share` additionally requires `highspy==1.11.0`. The primary comparisons retain the same circuit families, seeds, reference library and timing limits throughout.
+
+| Study | Stages in order |
+|---|---|
+| Specialist counts and throughput | `sparse`, `sparse-test`, `switch-profile` |
+| Coverage and independent remapping | `coverage-repeats`, `isolated-scale` |
+| Alternative first moves | `exact-suffix` |
+| Bounded search on live beam states | `gather-live`, `repair`, `map-repair`, `endgame` |
+| Corrections across model sizes | `experts-cache`, `arbitrate`, `map-arbitrate` following `gather-live` |
+| Shared subgraph prices | `share-data`, `share` |
+| Carry generation and prediction | `carry-data`, `carry`, `map-carry` |
+| Reversible coordinates | `basis-data`, `basis`, `map-basis` following `order` |
+
+The stages can be long. A released checkpoint with `preview` in its name used a smaller training subset. The development diagnostics cannot authorize a rewrite. The exact certificates from the sharing study cover the specified acyclic price problem only. They give no lower bound on Liberty cell area.

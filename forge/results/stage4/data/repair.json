@@ -1,0 +1,49 @@
+{
+  "completed": [
+    [
+      "dev",
+      "79aa694bcc1c0abb5c469e54c5cdfffb3cda9eb6884b57679b0477107a10759b"
+    ],
+    [
+      "fit",
+      "d74e845c13563980fe9763ecefc87f521de543431f5258094062e896782c5925"
+    ],
+    [
+      "mixed",
+      "6a1bd7473531466d86de74dd0adeed241d8a7c46cf6f6fe506ed099597773327"
+    ]
+  ],
+  "setup": [
+    "d43d388b19300d517446adb9ae45eeaf22991055ef97b8e588ace9158d355dc3",
+    "{\"base\": \"41ffee3bdfaf4354c0bf61f739f5edea44ee63ccd3def631be6abc69b450a678\", \"stride\": 5, \"training\": {\"arity\": 12, \"batch\": 96, \"beam\": 4, \"branches\": 7, \"dev\": 768, \"fit\": 12288, \"limit\": 7, \"mixed\": 1536, \"proposer\": \"5c91926482b1022d6d1180e4a5d11095194cdf8130ff95e3b46dc77d45b3701a\", \"stop\": 1190, \"three\": 6}}"
+  ],
+  "statistics": {
+    "dev": {
+      "actions": 769450,
+      "cpu": 20.328598124999996,
+      "original": 5753,
+      "retained": 5753,
+      "tokens": 88580,
+      "unknown": 3994,
+      "wall": 108.55809458671138
+    },
+    "fit": {
+      "actions": 4762720,
+      "cpu": 124.48532590399998,
+      "original": 92590,
+      "retained": 41072,
+      "tokens": 588726,
+      "unknown": 13019,
+      "wall": 595.4092424496775
+    },
+    "mixed": {
+      "actions": 1610560,
+      "cpu": 38.348120968,
+      "original": 12013,
+      "retained": 12013,
+      "tokens": 185076,
+      "unknown": 8656,
+      "wall": 187.64744910947047
+    }
+  }
+}

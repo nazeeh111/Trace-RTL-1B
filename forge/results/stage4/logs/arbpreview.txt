@@ -1,0 +1,14 @@
+loaded 5571396d6b7487cb674d71e7c05fcbce12fce328d6c762c4444e727b7986b37e {'dev': Counter({'actions': 769450, 'tokens': 88580, 'states': 5753, 'known': 1759}), 'fit': Counter({'actions': 903530, 'tokens': 111686, 'states': 7788, 'known': 5252})} [2.4144292469999997, 15.790722906938754] 591276
+full 191 1 65 1660 0.27343 [5, 28]
+full 191 2 130 1667 0.23137 [9, 60]
+full 191 3 195 1675 0.2178 [15, 92]
+full 191 4 260 1674 0.20631 [19, 115]
+full 191 5 325 1673 0.19805 [24, 144]
+test dev full 191 {'full': 1673, 'base': 1548, 'compact': 1622, 'sparse': 1546, 'average': 1592, 'off': 1675, 'hide': 1642, 'only': 1676, 'head_int8': 1672}
+nosparse 191 1 65 1658 0.26669 [5, 25]
+nosparse 191 2 130 1666 0.2289 [10, 58]
+nosparse 191 3 195 1673 0.21549 [15, 82]
+nosparse 191 4 260 1672 0.20451 [19, 95]
+nosparse 191 5 325 1669 0.19531 [23, 115]
+test dev nosparse 191 {'full': 1669, 'base': 1548, 'compact': 1622, 'sparse': 1546, 'average': 1586, 'off': 1669, 'hide': 1638, 'only': 1677, 'head_int8': 1671}
+COMPLETE

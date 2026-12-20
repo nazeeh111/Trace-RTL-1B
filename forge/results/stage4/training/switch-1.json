@@ -1,0 +1,170 @@
+{
+  "capacity": {
+    "actions": 10243290,
+    "cpu_threads": 1,
+    "disk_available": 371756851200,
+    "disk_estimate": 265384640,
+    "gpu_seconds": 0,
+    "host_available": 21260255232,
+    "host_estimate": 3262555700
+  },
+  "config": {
+    "base": "41ffee3bdfaf4354c0bf61f739f5edea44ee63ccd3def631be6abc69b450a678",
+    "batch": 32,
+    "coverage": 0.22,
+    "epochs": 3,
+    "features": "3fe071758e0eac5638c322b648696098009510e8dc673176edbf3039684529c1",
+    "lr": 0.00045,
+    "permute": false,
+    "routing": "646d98d6a296539837f55c1035da3291ed3d7ae5cc07b77b322bc2704e1dc381",
+    "seed": 411,
+    "stripe": 32,
+    "training": "919ea0553e99a0971af626532d2da81b2050c088d2c284cebf9ea5b6793ab78c"
+  },
+  "experts": [
+    {
+      "changed": 812898,
+      "compression_rmse": 0.000281300884758016,
+      "delta_norm": 30.302444902636203,
+      "epochs": [
+        {
+          "actions": 10243290,
+          "hit": 105236,
+          "n": 123191,
+          "nll": 54851.897658325186,
+          "norm": 1045.8189575448632,
+          "objective": 79099.10057031627,
+          "steps": 3850,
+          "tokens": 1484650
+        },
+        {
+          "actions": 10243290,
+          "hit": 106268,
+          "n": 123191,
+          "nll": 52525.54071130839,
+          "norm": 1460.2444392815232,
+          "objective": 74573.94438456211,
+          "steps": 3850,
+          "tokens": 1484650
+        },
+        {
+          "actions": 10243290,
+          "hit": 106789,
+          "n": 123191,
+          "nll": 50796.019370460126,
+          "norm": 1899.224573776126,
+          "objective": 71996.78545406241,
+          "steps": 3850,
+          "tokens": 1484650
+        }
+      ],
+      "id": 0,
+      "samples": 123191,
+      "updates": 11550
+    }
+  ],
+  "index": "6ac44f07f52ecb062ea8c8581576b537bb9ec92b2d1c2d955dd4da6a65bb1c2c",
+  "parameters": {
+    "active": 1287121,
+    "experts": 1,
+    "per_expert": 822400,
+    "shared": 464721,
+    "total": 1287121,
+    "trainable": 822400
+  },
+  "parts": [
+    {
+      "bytes": 847392,
+      "cpu": 3454.740540941,
+      "hi": 1,
+      "lo": 0,
+      "sha": "5881e4afabe1828659ad4a17402573b3267658febb6bad50fffe765b38c987dc",
+      "wall": 15803.165431337955
+    }
+  ],
+  "preparation": [
+    19.521546712,
+    95.11949806899065
+  ],
+  "router": {
+    "base": "41ffee3bdfaf4354c0bf61f739f5edea44ee63ccd3def631be6abc69b450a678",
+    "build": [
+      0.45216971100001047,
+      0.8979639349854551
+    ],
+    "code": "9151db4827b294b28b9d7a9f2107b004b9f7e0cf384821f562ce28121f4dfa6a",
+    "count": 1,
+    "inputs": [
+      170.570499995,
+      571.2243118471233
+    ],
+    "kind": "switch-routing-v1",
+    "limit": 0,
+    "loads": {
+      "maximum": 123191,
+      "mean": 123191.0,
+      "minimum": 123191
+    },
+    "minimum": 12,
+    "mode": "supervised",
+    "rss_kib": 782836,
+    "source": "809f000461eb160e612878bcbd7315c8915eaed8cf05bc8c6077ba2a158c9dde",
+    "states": 123191
+  },
+  "summary": {
+    "changed": 812898,
+    "changed_fraction": 0.9884460116731517,
+    "compressed_bytes": 847392,
+    "cpu": 3454.740540941,
+    "current_process": [
+      3474.265003669,
+      15898.291819642996
+    ],
+    "epochs": [
+      {
+        "actions": 10243290,
+        "hit": 105236,
+        "hit_rate": 0.8542507163672671,
+        "mean_loss": 0.44525896906693824,
+        "n": 123191,
+        "nll": 54851.897658325186,
+        "norm": 1045.8189575448632,
+        "objective": 79099.10057031627,
+        "steps": 3850,
+        "tokens": 1484650
+      },
+      {
+        "actions": 10243290,
+        "hit": 106268,
+        "hit_rate": 0.862627951717252,
+        "mean_loss": 0.4263748221161318,
+        "n": 123191,
+        "nll": 52525.54071130839,
+        "norm": 1460.2444392815232,
+        "objective": 74573.94438456211,
+        "steps": 3850,
+        "tokens": 1484650
+      },
+      {
+        "actions": 10243290,
+        "hit": 106789,
+        "hit_rate": 0.8668571567728162,
+        "mean_loss": 0.412335473942578,
+        "n": 123191,
+        "nll": 50796.019370460126,
+        "norm": 1899.224573776126,
+        "objective": 71996.78545406241,
+        "steps": 3850,
+        "tokens": 1484650
+      }
+    ],
+    "max_rows": 123191,
+    "min_rows": 123191,
+    "rss_kib": 1435672,
+    "tokens_per_cpu_second": 1289.2285099901703,
+    "tokens_per_second": 281.8391049155088,
+    "trained": 1,
+    "wall": 15803.165431337955
+  },
+  "updates": 11550
+}

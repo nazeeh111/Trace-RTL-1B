@@ -1,0 +1,3742 @@
+{
+  "labels": {
+    "dev-0000": {
+      "cpu_wall": [
+        2.819105952000001,
+        13.030946039012633
+      ],
+      "manifest": "90d786ef8b795e09446f76ab2b84fd5bd760b31d6b886ff8f83f70d437c00393",
+      "max_area": 82.726,
+      "max_slack": 1.510771,
+      "min_area": 54.53,
+      "min_slack": 1.308617,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        11,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "dev-0001": {
+      "cpu_wall": [
+        2.478618599,
+        14.451297709019855
+      ],
+      "manifest": "21cf55b029a8dd98f82de11a54eb32466a6fdb7eb3c952ea4a887f208d24008a",
+      "max_area": 92.834,
+      "max_slack": 1.447957,
+      "min_area": 64.372,
+      "min_slack": 1.285932,
+      "peak_kib": 60328,
+      "planned": 28,
+      "task": [
+        11,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "dev-0002": {
+      "cpu_wall": [
+        2.867273092000005,
+        36.548568232916296
+      ],
+      "manifest": "7c0e837ab814260c429ebb0c888e48c740e6bb496e1d56617a8c83a54e79aa1e",
+      "max_area": 92.036,
+      "max_slack": 1.453507,
+      "min_area": 57.456,
+      "min_slack": 1.291816,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        11,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "dev-0003": {
+      "cpu_wall": [
+        2.650541660999977,
+        15.985372603987344
+      ],
+      "manifest": "a82c5092b11f6600f1e2b920d6e680f38baf5a860a30a30e0923d4eabecda056",
+      "max_area": 98.952,
+      "max_slack": 1.413349,
+      "min_area": 70.756,
+      "min_slack": 1.040068,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        11,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "dev-0004": {
+      "cpu_wall": [
+        2.8297481609999977,
+        25.659343074075878
+      ],
+      "manifest": "b8ecd3aad7df2c3bf56872c02d74c02966d7f92e54cf3e44e2b7fe8194bf05d6",
+      "max_area": 89.11,
+      "max_slack": 1.411346,
+      "min_area": 72.352,
+      "min_slack": 1.313057,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        11,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "dev-0005": {
+      "cpu_wall": [
+        2.8575271630000003,
+        16.937758799060248
+      ],
+      "manifest": "0e37271addfed59376efa7f4c2843a308c4324c281b8039148c89ceb993d9b62",
+      "max_area": 139.65,
+      "max_slack": 1.41908,
+      "min_area": 90.706,
+      "min_slack": 1.250188,
+      "peak_kib": 70016,
+      "planned": 28,
+      "task": [
+        11,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "dev-0006": {
+      "cpu_wall": [
+        3.5287885900000333,
+        26.65997207001783
+      ],
+      "manifest": "64c4f3c078da51d9305793b1b85bad0220d44e088dfce621f28a26dcbec7989c",
+      "max_area": 143.64,
+      "max_slack": 1.405956,
+      "min_area": 95.228,
+      "min_slack": 1.077407,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        18,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "dev-0007": {
+      "cpu_wall": [
+        3.2840284510000117,
+        15.664677310967818
+      ],
+      "manifest": "b680730ebadca1c132aaae326572d20685a733175ffcb520d090631ac9f8cb59",
+      "max_area": 186.998,
+      "max_slack": 1.378822,
+      "min_area": 109.326,
+      "min_slack": 1.05789,
+      "peak_kib": 108936,
+      "planned": 28,
+      "task": [
+        18,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "dev-0008": {
+      "cpu_wall": [
+        3.3408618660000116,
+        22.525390158989467
+      ],
+      "manifest": "6ea889d99407b567d7e3e9b6b89b01330f1aa44777ea011995591ff73d68cb96",
+      "max_area": 154.28,
+      "max_slack": 1.379537,
+      "min_area": 100.282,
+      "min_slack": 1.060853,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        18,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "dev-0009": {
+      "cpu_wall": [
+        4.466003269000055,
+        25.4346291749971
+      ],
+      "manifest": "f7f3d4d99b2f2f6015f47ed0d2627507eb09937273461bb69d890469f02ba756",
+      "max_area": 234.612,
+      "max_slack": 1.365,
+      "min_area": 117.306,
+      "min_slack": 0.600284,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        18,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "dev-0010": {
+      "cpu_wall": [
+        3.6547981179999987,
+        20.75709223607555
+      ],
+      "manifest": "7e6c6ee9de6db93074e88ebd69bbc061d0d3f2bd9e304da359d609ea7e4f88ff",
+      "max_area": 183.54,
+      "max_slack": 1.392737,
+      "min_area": 118.636,
+      "min_slack": 1.097846,
+      "peak_kib": 70016,
+      "planned": 28,
+      "task": [
+        18,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "dev-0011": {
+      "cpu_wall": [
+        4.953568578,
+        42.49046055704821
+      ],
+      "manifest": "b675efd113f4b97791fffe38e369211c97cd83d9a8d937e268984147cfcec2f9",
+      "max_area": 230.888,
+      "max_slack": 1.310218,
+      "min_area": 145.768,
+      "min_slack": 1.028448,
+      "peak_kib": 59952,
+      "planned": 28,
+      "task": [
+        18,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "dev-0012": {
+      "cpu_wall": [
+        4.048129562000014,
+        25.988715443992987
+      ],
+      "manifest": "0eca7658393e2cf985f0255c71a2cc725dded50001d3bdf18b14b1358538c09d",
+      "max_area": 258.552,
+      "max_slack": 1.281492,
+      "min_area": 127.148,
+      "min_slack": 0.809152,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        25,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "dev-0013": {
+      "cpu_wall": [
+        4.955741036000006,
+        20.210786369047128
+      ],
+      "manifest": "16be93b332d74ff43d93eefc6cc536eec94c97b24d493f85c7e05d2c1b935205",
+      "max_area": 262.01,
+      "max_slack": 1.353169,
+      "min_area": 155.61,
+      "min_slack": 0.742109,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        25,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "dev-0014": {
+      "cpu_wall": [
+        4.704457364000007,
+        28.90639930299949
+      ],
+      "manifest": "6d851a13dea734693d229603bc70033d6ce2d2f40c3b97be37d33ef9935a8ed3",
+      "max_area": 245.784,
+      "max_slack": 1.322376,
+      "min_area": 130.074,
+      "min_slack": 0.780787,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        25,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "dev-0015": {
+      "cpu_wall": [
+        5.96024464300001,
+        37.719181412947364
+      ],
+      "manifest": "55f777024fc55897ef1565d75f01b300d29a87b48a61289156574f25450fc4de",
+      "max_area": 345.8,
+      "max_slack": 1.312913,
+      "min_area": 163.856,
+      "min_slack": 0.1605,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        25,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "dev-0016": {
+      "cpu_wall": [
+        5.1418230819999735,
+        31.100033311988227
+      ],
+      "manifest": "0540e4b176cc49189a38fe202bac7b1988dcfb6549accea2b2e5a97d176fb1b2",
+      "max_area": 239.932,
+      "max_slack": 1.266149,
+      "min_area": 165.186,
+      "min_slack": 0.837794,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        25,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "dev-0017": {
+      "cpu_wall": [
+        7.260544544999999,
+        38.3555823629722
+      ],
+      "manifest": "b85f44163e1aa57daef1553d870de6b379b7ff7537a9b1027af2a004899b4c62",
+      "max_area": 333.032,
+      "max_slack": 1.25025,
+      "min_area": 217.588,
+      "min_slack": 0.699603,
+      "peak_kib": 70016,
+      "planned": 28,
+      "task": [
+        25,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "dev-0018": {
+      "cpu_wall": [
+        6.215243684,
+        36.15919351100456
+      ],
+      "manifest": "61090d705f3107e6f797c1fbab315d828ad9da5c9ec68cb39692b11f12dac229",
+      "max_area": 482.79,
+      "max_slack": 1.290026,
+      "min_area": 185.934,
+      "min_slack": 0.479673,
+      "peak_kib": 91140,
+      "planned": 28,
+      "task": [
+        34,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "dev-0019": {
+      "cpu_wall": [
+        6.323823671000014,
+        33.98975990107283
+      ],
+      "manifest": "19d2b7ee44f366a2bbfaa617ce0f47c688eb31c96b1d63db77e35a805947a212",
+      "max_area": 439.964,
+      "max_slack": 1.333922,
+      "min_area": 214.13,
+      "min_slack": 0.549431,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        34,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "dev-0020": {
+      "cpu_wall": [
+        6.059111967000035,
+        41.62726712296717
+      ],
+      "manifest": "9fe836c66498d9e51c539af643216a06a2f79207c8de85c1c20d94f84ccae788",
+      "max_area": 450.338,
+      "max_slack": 1.331346,
+      "min_area": 189.658,
+      "min_slack": 0.463118,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        34,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "dev-0021": {
+      "cpu_wall": [
+        8.543894568000042,
+        46.896175444009714
+      ],
+      "manifest": "8237be6c5aa1c1d15c6d2b730cc26d3dd5131699449cc7a3c4080fec90916e3c",
+      "max_area": 496.09,
+      "max_slack": 1.30833,
+      "min_area": 223.706,
+      "min_slack": -0.404937,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        34,
+        "addsub"
+      ],
+      "timing": 27
+    },
+    "dev-0022": {
+      "cpu_wall": [
+        7.286800651999954,
+        53.49824818701018
+      ],
+      "manifest": "419d34a99eaf6b126f2690b2c783103e5e22e19ed9651702691d91f8f766b5b5",
+      "max_area": 404.32,
+      "max_slack": 1.300112,
+      "min_area": 225.036,
+      "min_slack": 0.519031,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        34,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "dev-0023": {
+      "cpu_wall": [
+        11.070320399000003,
+        67.05320241698064
+      ],
+      "manifest": "1c31100a7e492eab012cd86567b9b054a40ce818177d40bb19aef84ccc26d1fd",
+      "max_area": 524.818,
+      "max_slack": 1.246475,
+      "min_area": 277.704,
+      "min_slack": 0.441271,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        34,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "dev-0024": {
+      "cpu_wall": [
+        6.901813524999966,
+        35.258289667079225
+      ],
+      "manifest": "dabaebdbe6e3dfbf188b73f586bc7080e20f02467b8f7dbef8360d7f689125dd",
+      "max_area": 537.586,
+      "max_slack": 1.269828,
+      "min_area": 199.766,
+      "min_slack": 0.295372,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        39,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "dev-0025": {
+      "cpu_wall": [
+        6.755287924000015,
+        37.112233167979866
+      ],
+      "manifest": "ba8809b00184c3c6bfa24ef96fcfa9b6e36bfb3191d847faa44c160e05ebad17",
+      "max_area": 456.19,
+      "max_slack": 1.255568,
+      "min_area": 245.252,
+      "min_slack": 0.303743,
+      "peak_kib": 101628,
+      "planned": 28,
+      "task": [
+        39,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "dev-0026": {
+      "cpu_wall": [
+        6.857535789999986,
+        32.32863095996436
+      ],
+      "manifest": "7d5659e4f6cb8256619b903517045b8f2ef6c1fd634b71512385ba75c628e937",
+      "max_area": 442.358,
+      "max_slack": 1.282714,
+      "min_area": 202.692,
+      "min_slack": 0.280942,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        39,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "dev-0027": {
+      "cpu_wall": [
+        10.557316350999997,
+        67.9433275309857
+      ],
+      "manifest": "c6f132edd1597c236f1a5da9729f6ba0eb368049ad6f504aa97646408c78f44f",
+      "max_area": 704.634,
+      "max_slack": 1.326133,
+      "min_area": 256.956,
+      "min_slack": -0.719069,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        39,
+        "addsub"
+      ],
+      "timing": 27
+    },
+    "dev-0028": {
+      "cpu_wall": [
+        9.201385624000068,
+        55.46674783795606
+      ],
+      "manifest": "dc50704ad355fe713076155c8ac3ca9387f464c4e86e262f9de37d6f8e73b522",
+      "max_area": 522.158,
+      "max_slack": 1.315038,
+      "min_area": 258.286,
+      "min_slack": 0.331331,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        39,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "dev-0029": {
+      "cpu_wall": [
+        12.826143760999969,
+        107.37860143790022
+      ],
+      "manifest": "87e565c8821b4364f57cef7550dca6992a262ad675332622502165830fcc3f9d",
+      "max_area": 580.678,
+      "max_slack": 1.215304,
+      "min_area": 348.726,
+      "min_slack": 0.362169,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        39,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0000": {
+      "cpu_wall": [
+        2.1259929459999967,
+        14.339521546033211
+      ],
+      "manifest": "0b68b0396b5b91e08234215d911aef4f78a827ef4175018395050c9f3091e49d",
+      "max_area": 55.594,
+      "max_slack": 1.529979,
+      "min_area": 38.836,
+      "min_slack": 1.450992,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        8,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0001": {
+      "cpu_wall": [
+        2.027685005999956,
+        13.709846577956341
+      ],
+      "manifest": "9878e38ea17794abe3fc683e8fa0d17f227ca4ef55328a46708dd2d40191c52a",
+      "max_area": 62.776,
+      "max_slack": 1.50903,
+      "min_area": 44.688,
+      "min_slack": 1.398998,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        8,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0002": {
+      "cpu_wall": [
+        1.9231074769999736,
+        8.155002481071278
+      ],
+      "manifest": "a76998df794ad1e76e21006d96eda1f452f558d0c61de2efbb9b23f9bd7f5236",
+      "max_area": 57.456,
+      "max_slack": 1.513655,
+      "min_area": 42.826,
+      "min_slack": 1.388924,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        8,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0003": {
+      "cpu_wall": [
+        2.0790812509999625,
+        14.313277081004344
+      ],
+      "manifest": "7caffc74985fcbdfd2233b26d2470fba30ee93ab411d2fca4db19497c47e676f",
+      "max_area": 79.8,
+      "max_slack": 1.481864,
+      "min_area": 50.806,
+      "min_slack": 1.228547,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        8,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0004": {
+      "cpu_wall": [
+        2.2763880259999993,
+        16.396594402962364
+      ],
+      "manifest": "656e7cba56555312bc8c3cf1e652039ccdb9f1ded85c7b7757010e1f3946f7c0",
+      "max_area": 62.776,
+      "max_slack": 1.508843,
+      "min_area": 52.136,
+      "min_slack": 1.407693,
+      "peak_kib": 108936,
+      "planned": 28,
+      "task": [
+        8,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0005": {
+      "cpu_wall": [
+        2.610974856999974,
+        10.955492187058553
+      ],
+      "manifest": "6193c18e5a908f2da8341f24f8399b729c3a8fdbfc6eeeadc94b6ab9e89e4115",
+      "max_area": 89.11,
+      "max_slack": 1.440743,
+      "min_area": 63.308,
+      "min_slack": 1.339573,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        8,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0006": {
+      "cpu_wall": [
+        2.2712321760000123,
+        13.013085868908092
+      ],
+      "manifest": "afbe1f0f04c2d97fc26883817466d37d0aaac9fc8b8a78940e2411fcbadd38c1",
+      "max_area": 75.278,
+      "max_slack": 1.474362,
+      "min_area": 51.87,
+      "min_slack": 1.352684,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        10,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0007": {
+      "cpu_wall": [
+        2.3564946740000323,
+        8.899078571004793
+      ],
+      "manifest": "09f638415f22147d6186ad02c2a260e49c09cfc84a532cb3c1dc995b2193fcdc",
+      "max_area": 85.12,
+      "max_slack": 1.49131,
+      "min_area": 55.594,
+      "min_slack": 1.33252,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        10,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0008": {
+      "cpu_wall": [
+        2.2462752960000003,
+        12.818694915971719
+      ],
+      "manifest": "552f86a873445b5c0e0af7955193f8ad9a1d35de307d46783e280ed7db98bc00",
+      "max_area": 76.342,
+      "max_slack": 1.504934,
+      "min_area": 51.87,
+      "min_slack": 1.346775,
+      "peak_kib": 91140,
+      "planned": 28,
+      "task": [
+        10,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0009": {
+      "cpu_wall": [
+        2.650223312999998,
+        17.966408070060425
+      ],
+      "manifest": "4bd2823431f8acfce2cd4f9e14d77f3ffd9ed009573a5a00a74a039eb4533656",
+      "max_area": 98.686,
+      "max_slack": 1.396808,
+      "min_area": 64.106,
+      "min_slack": 1.102894,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        10,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0010": {
+      "cpu_wall": [
+        2.5975298820000603,
+        15.934297329979017
+      ],
+      "manifest": "143c48116fe9125bba8bab678ed4f43577d5ca0246d54d0fac634f51104eaa40",
+      "max_area": 82.46,
+      "max_slack": 1.467414,
+      "min_area": 65.436,
+      "min_slack": 1.361997,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        10,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0011": {
+      "cpu_wall": [
+        2.840010936999988,
+        16.835091950022615
+      ],
+      "manifest": "f5ca5385e1087dd3e8ed9f23ba7e647bcfb149cb8cec0587ba4f4c30aaf8c273",
+      "max_area": 103.74,
+      "max_slack": 1.434449,
+      "min_area": 79.8,
+      "min_slack": 1.269698,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        10,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0012": {
+      "cpu_wall": [
+        2.55654308900003,
+        13.68102489807643
+      ],
+      "manifest": "62cd37662f31ec033f41389d63446d38a9319f73b54c17397ff19b5a9b91b6c0",
+      "max_area": 105.602,
+      "max_slack": 1.476046,
+      "min_area": 63.042,
+      "min_slack": 1.282261,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        12,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0013": {
+      "cpu_wall": [
+        2.542231424999983,
+        14.06164971506223
+      ],
+      "manifest": "4306b0debf90847840cbe640fa6f164d4834dde3b65a70104fe5eac201593e2f",
+      "max_area": 114.912,
+      "max_slack": 1.450309,
+      "min_area": 70.756,
+      "min_slack": 1.264447,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        12,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0014": {
+      "cpu_wall": [
+        2.7176016970000205,
+        19.91695033002179
+      ],
+      "manifest": "45ec54f9ab2bd801ccf0e55b831aa362d19d322080fdf0b60a8c0759ce82d31e",
+      "max_area": 112.252,
+      "max_slack": 1.433849,
+      "min_area": 66.766,
+      "min_slack": 1.253169,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        12,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0015": {
+      "cpu_wall": [
+        2.9271560170000157,
+        16.39724704506807
+      ],
+      "manifest": "86f8ed6b1518b4cc30832bbf7a172fbf3a461d68e3c62dbd7cd53a68ec5349f8",
+      "max_area": 132.202,
+      "max_slack": 1.403464,
+      "min_area": 77.406,
+      "min_slack": 0.977242,
+      "peak_kib": 101628,
+      "planned": 28,
+      "task": [
+        12,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0016": {
+      "cpu_wall": [
+        2.890767065999995,
+        18.806123738992028
+      ],
+      "manifest": "e14f17e025570cf8a359c5415279cd18f59082b81b01abbc0a981bcf33db9ae0",
+      "max_area": 106.4,
+      "max_slack": 1.470692,
+      "min_area": 79.002,
+      "min_slack": 1.24548,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        12,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0017": {
+      "cpu_wall": [
+        3.423937010000003,
+        21.34739648597315
+      ],
+      "manifest": "d1d6a8194a492fa32292ada48ca2cd49f80ed81ff12c5a14af3b71f3e24d5067",
+      "max_area": 154.812,
+      "max_slack": 1.413432,
+      "min_area": 96.292,
+      "min_slack": 1.236337,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        12,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0018": {
+      "cpu_wall": [
+        2.4462866449999865,
+        15.65415280405432
+      ],
+      "manifest": "7c87de348abe81bd217ddf56f8980bf60b0d98354fe99029eaa69fa1d1a6ade8",
+      "max_area": 110.656,
+      "max_slack": 1.41825,
+      "min_area": 64.904,
+      "min_slack": 1.249534,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        13,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0019": {
+      "cpu_wall": [
+        2.5809102079999775,
+        12.774113212013617
+      ],
+      "manifest": "78a22a56c7bad128b6f35437f0441c5a490b528e55ffd9f8f043ecab170f7aae",
+      "max_area": 97.888,
+      "max_slack": 1.419509,
+      "min_area": 77.406,
+      "min_slack": 1.221713,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        13,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0020": {
+      "cpu_wall": [
+        2.7541604670000055,
+        12.881938916048966
+      ],
+      "manifest": "715a3558cce1703190f78954a4a6e5b9e8ca17aa1ff5f8006b574fc6363eb45b",
+      "max_area": 121.562,
+      "max_slack": 1.436832,
+      "min_area": 67.83,
+      "min_slack": 1.231139,
+      "peak_kib": 108936,
+      "planned": 28,
+      "task": [
+        13,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0021": {
+      "cpu_wall": [
+        3.3504552209999474,
+        17.45295355701819
+      ],
+      "manifest": "9e27cf90f653d2a91471d188284852c6c7b08d161955d1f7146b612826ec177d",
+      "max_area": 155.344,
+      "max_slack": 1.397193,
+      "min_area": 84.056,
+      "min_slack": 0.914415,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        13,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0022": {
+      "cpu_wall": [
+        2.9614926149999405,
+        16.500340981059708
+      ],
+      "manifest": "34a6cbf04d3a631aa4c99d4a5e4d29ad6ecab2f3b6b6e68e354bf61f7ad8a3ef",
+      "max_area": 117.572,
+      "max_slack": 1.434942,
+      "min_area": 86.184,
+      "min_slack": 1.271906,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        13,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0023": {
+      "cpu_wall": [
+        3.9479999880000065,
+        21.032624877989292
+      ],
+      "manifest": "5066f0da6b4dde61a3e4e4e78e62333cdaa0b7e2e98c8c8be5b5b3d6c4971ccb",
+      "max_area": 141.778,
+      "max_slack": 1.369219,
+      "min_area": 105.868,
+      "min_slack": 1.196886,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        13,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0024": {
+      "cpu_wall": [
+        2.7047149269999977,
+        11.4842240200378
+      ],
+      "manifest": "709791f9a38d533569068a4ccbeb047873671edbe42e0da4b3e1589d2d3779c0",
+      "max_area": 122.094,
+      "max_slack": 1.406697,
+      "min_area": 75.278,
+      "min_slack": 1.176137,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        15,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0025": {
+      "cpu_wall": [
+        2.8051032859999907,
+        17.5412020299118
+      ],
+      "manifest": "d402f8888bcab558dcc1bd9d49f233037948b8af35eaecd6b0782812cc3d2719",
+      "max_area": 131.138,
+      "max_slack": 1.45512,
+      "min_area": 90.44,
+      "min_slack": 1.136101,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        15,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0026": {
+      "cpu_wall": [
+        3.6384616830000027,
+        16.092843248974532
+      ],
+      "manifest": "5f1815ea8b83518f788d1682d4fa2060560fef174b4f6caadde49718a1ddeaff",
+      "max_area": 123.158,
+      "max_slack": 1.456569,
+      "min_area": 78.204,
+      "min_slack": 1.154372,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        15,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0027": {
+      "cpu_wall": [
+        3.347178095000004,
+        20.416522330022417
+      ],
+      "manifest": "1a7278071af4377cad933ddbbbda1d553b385bb1f80ac530570f672384340d73",
+      "max_area": 168.91,
+      "max_slack": 1.39067,
+      "min_area": 97.356,
+      "min_slack": 0.788763,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        15,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0028": {
+      "cpu_wall": [
+        3.4696594020000475,
+        15.923297723988071
+      ],
+      "manifest": "7d17886da87d52c220793b00fa8ddb8cf6150b0878485bb572eea3b718bddce0",
+      "max_area": 145.768,
+      "max_slack": 1.423259,
+      "min_area": 98.686,
+      "min_slack": 1.199554,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        15,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0029": {
+      "cpu_wall": [
+        4.480702070000007,
+        21.275801773066632
+      ],
+      "manifest": "27796f65b08e15ae06f0472066f2fcdf2919e8cf8edf7c48ae78dd9c4f729beb",
+      "max_area": 165.186,
+      "max_slack": 1.314671,
+      "min_area": 123.424,
+      "min_slack": 1.134886,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        15,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0030": {
+      "cpu_wall": [
+        2.9071054930000013,
+        18.121921277954243
+      ],
+      "manifest": "860850c4bdea0bd57e0da5c2eee619ea05f9d7a21effe9836fdf77c480a73a38",
+      "max_area": 130.34,
+      "max_slack": 1.45036,
+      "min_area": 84.588,
+      "min_slack": 1.152124,
+      "peak_kib": 70016,
+      "planned": 28,
+      "task": [
+        16,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0031": {
+      "cpu_wall": [
+        2.9934538979999985,
+        15.46547673502937
+      ],
+      "manifest": "d0ce82cfd42b88071fcaebf2a824e6562280348654a0a73962192bdecde761a4",
+      "max_area": 131.404,
+      "max_slack": 1.442746,
+      "min_area": 94.962,
+      "min_slack": 1.111899,
+      "peak_kib": 91140,
+      "planned": 28,
+      "task": [
+        16,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0032": {
+      "cpu_wall": [
+        3.1872296359999837,
+        14.054408428026363
+      ],
+      "manifest": "95778a9db073aace6a46211ce24b89bcc7f4ac354c8fa8eb2086e35fbeccf469",
+      "max_area": 154.546,
+      "max_slack": 1.415425,
+      "min_area": 86.982,
+      "min_slack": 1.123482,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        16,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0033": {
+      "cpu_wall": [
+        3.7113804140000184,
+        20.757540188962594
+      ],
+      "manifest": "183c6d6a42b72f9f791b105d2d9bc363e82fdac03859d1881f3c137a2a9bb29f",
+      "max_area": 174.496,
+      "max_slack": 1.347704,
+      "min_area": 104.006,
+      "min_slack": 0.725937,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        16,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0034": {
+      "cpu_wall": [
+        3.4583299460000205,
+        22.08059760706965
+      ],
+      "manifest": "5c20dc07c79fb726741c5fbfd6906abcee3e4e22a92ed2db67109fb7f2f69e45",
+      "max_area": 169.974,
+      "max_slack": 1.434591,
+      "min_area": 105.336,
+      "min_slack": 1.170198,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        16,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0035": {
+      "cpu_wall": [
+        4.378311320999956,
+        37.805606262991205
+      ],
+      "manifest": "3b2050aaa635ffbc2be7620dfeb76f9a1db5431def811f87267ca972df1a8ae1",
+      "max_area": 236.208,
+      "max_slack": 1.343292,
+      "min_area": 129.276,
+      "min_slack": 1.101845,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        16,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0036": {
+      "cpu_wall": [
+        3.3776629179999986,
+        19.647288787993602
+      ],
+      "manifest": "d58549d0547bc41e1dad74aa5e506cd0589f2dcdbe4a07caf4a408efe9083b8b",
+      "max_area": 151.088,
+      "max_slack": 1.447029,
+      "min_area": 85.652,
+      "min_slack": 1.10274,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        17,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0037": {
+      "cpu_wall": [
+        3.6041607050000053,
+        19.59987611498218
+      ],
+      "manifest": "eb47f5bea299ddf92136c6c0da6cf210de8b325a971d6c454f18d6e79fee3722",
+      "max_area": 158.27,
+      "max_slack": 1.368648,
+      "min_area": 103.474,
+      "min_slack": 1.10871,
+      "peak_kib": 91140,
+      "planned": 28,
+      "task": [
+        17,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0038": {
+      "cpu_wall": [
+        3.7934678460000555,
+        25.294118299963884
+      ],
+      "manifest": "f3ad5dfe319b3ed29a8fbd64751174d801a225b002031272131fd36de27f3cbd",
+      "max_area": 192.052,
+      "max_slack": 1.402794,
+      "min_area": 88.578,
+      "min_slack": 1.081706,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        17,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0039": {
+      "cpu_wall": [
+        3.8872254190000035,
+        16.523484728997573
+      ],
+      "manifest": "bbb12864081d7f9a28a6c6351ce5c88f7c35fd27e6de18a6b3c4091c14b89b0b",
+      "max_area": 185.402,
+      "max_slack": 1.32992,
+      "min_area": 110.656,
+      "min_slack": 0.66311,
+      "peak_kib": 108936,
+      "planned": 28,
+      "task": [
+        17,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0040": {
+      "cpu_wall": [
+        3.7579677800000013,
+        27.964303755084984
+      ],
+      "manifest": "0af18003c3f97ac39510a2accf06a48bdc5ea0ed28677ac134b087e198ed55a0",
+      "max_area": 188.328,
+      "max_slack": 1.361843,
+      "min_area": 111.986,
+      "min_slack": 1.127202,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        17,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0041": {
+      "cpu_wall": [
+        4.203658549000011,
+        36.39475748396944
+      ],
+      "manifest": "6bab3b4ee01882b022ca4e699180185cf389cf0e7d72e09f97a25d3d5d6aa1ac",
+      "max_area": 213.066,
+      "max_slack": 1.341471,
+      "min_area": 149.226,
+      "min_slack": 1.034566,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        17,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0042": {
+      "cpu_wall": [
+        3.4267383819999964,
+        18.751930165919475
+      ],
+      "manifest": "fd98218b2022373036bfdc9a917d4eaeb1a643487af271bba6107e391d0e422b",
+      "max_area": 177.156,
+      "max_slack": 1.387021,
+      "min_area": 96.026,
+      "min_slack": 1.029343,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        19,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0043": {
+      "cpu_wall": [
+        3.7941385290000085,
+        24.25483217497822
+      ],
+      "manifest": "094601070138da9c570c21d161fa0c79137ede54a3f19e5c3673528c4388058d",
+      "max_area": 169.708,
+      "max_slack": 1.378402,
+      "min_area": 116.508,
+      "min_slack": 1.018593,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        19,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0044": {
+      "cpu_wall": [
+        3.6083939290000444,
+        18.006972767063417
+      ],
+      "manifest": "6f8ddb50d7371c7ce46741b1bc6ace31ff55f647dd474df6bf82645f15446d35",
+      "max_area": 155.876,
+      "max_slack": 1.338568,
+      "min_area": 98.952,
+      "min_slack": 1.006989,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        19,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0045": {
+      "cpu_wall": [
+        4.280923338000036,
+        27.680563158006407
+      ],
+      "manifest": "86594054f8948545ac615727074ca7a921e1954ca125152a916334475a64c22d",
+      "max_area": 215.46,
+      "max_slack": 1.326191,
+      "min_area": 123.956,
+      "min_slack": 0.537458,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        19,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0046": {
+      "cpu_wall": [
+        4.028986562,
+        27.621543250977993
+      ],
+      "manifest": "db2338abbdf858673cc0f1c263acac317d820ac21a2901a471be0da5255ae386",
+      "max_area": 183.274,
+      "max_slack": 1.354452,
+      "min_area": 125.286,
+      "min_slack": 1.05485,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        19,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0047": {
+      "cpu_wall": [
+        5.185143814,
+        38.81611872895155
+      ],
+      "manifest": "a86c0a2a358157f3dbe0d895269cb6e9da82eb755d91248eeb4bfc3e2f533d1b",
+      "max_area": 218.386,
+      "max_slack": 1.320548,
+      "min_area": 157.472,
+      "min_slack": 0.991034,
+      "peak_kib": 70016,
+      "planned": 28,
+      "task": [
+        19,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0048": {
+      "cpu_wall": [
+        3.603713592999952,
+        24.046765779028647
+      ],
+      "manifest": "7e7967469a2edcba120a55c0854a25850a3d309b01a6e59fcd85f8ce73a8bf3a",
+      "max_area": 193.382,
+      "max_slack": 1.404207,
+      "min_area": 107.73,
+      "min_slack": 1.002691,
+      "peak_kib": 110520,
+      "planned": 28,
+      "task": [
+        20,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0049": {
+      "cpu_wall": [
+        4.029987911000006,
+        33.15949390095193
+      ],
+      "manifest": "143fe66f3ca776c279be677e4693df205f748854b674ab53a455764f05e3ba4f",
+      "max_area": 207.214,
+      "max_slack": 1.420929,
+      "min_area": 121.03,
+      "min_slack": 0.99589,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        20,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0050": {
+      "cpu_wall": [
+        3.7260591000000023,
+        20.1472940830281
+      ],
+      "manifest": "797760c59dd7bad25c58408cc9442290ff558c25c53e7874cf4058145485ff08",
+      "max_area": 197.372,
+      "max_slack": 1.414867,
+      "min_area": 111.454,
+      "min_slack": 0.986136,
+      "peak_kib": 91140,
+      "planned": 28,
+      "task": [
+        20,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0051": {
+      "cpu_wall": [
+        4.640155544,
+        15.596924667013809
+      ],
+      "manifest": "4e05f71a00ec57c6712d3556c40cb288c2d0abe43fc6660adcb46ddb88edb544",
+      "max_area": 224.77,
+      "max_slack": 1.309227,
+      "min_area": 130.606,
+      "min_slack": 0.474631,
+      "peak_kib": 61104,
+      "planned": 28,
+      "task": [
+        20,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0052": {
+      "cpu_wall": [
+        4.505689486999998,
+        27.02567740296945
+      ],
+      "manifest": "ee09cdfdf6b53f8a9d6ea1f9ec9b4af5e13850c1b888f75722809c10ebe21c1b",
+      "max_area": 202.16,
+      "max_slack": 1.361652,
+      "min_area": 131.936,
+      "min_slack": 1.025494,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        20,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0053": {
+      "cpu_wall": [
+        5.179987657,
+        29.120568193029612
+      ],
+      "manifest": "59d1b177e6109522d207dee6adfe04d5855bff612af02b53ecd72e3a21c454b6",
+      "max_area": 263.34,
+      "max_slack": 1.298677,
+      "min_area": 162.26,
+      "min_slack": 0.955051,
+      "peak_kib": 60328,
+      "planned": 28,
+      "task": [
+        20,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0054": {
+      "cpu_wall": [
+        3.5060818090000225,
+        17.795790834003128
+      ],
+      "manifest": "818458ca98c28337e7b1cf881d958b43e00a6fe578ba87504c906759bd61a81f",
+      "max_area": 176.624,
+      "max_slack": 1.337702,
+      "min_area": 106.4,
+      "min_slack": 0.955946,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        21,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0055": {
+      "cpu_wall": [
+        4.07461976099998,
+        24.484798313002102
+      ],
+      "manifest": "47312f12016521552dc35850cb9977054dbbfe6d8e14e6056bcff4c85f34d01b",
+      "max_area": 228.494,
+      "max_slack": 1.364563,
+      "min_area": 129.542,
+      "min_slack": 0.89458,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        21,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0056": {
+      "cpu_wall": [
+        3.924914589000011,
+        33.2253860400524
+      ],
+      "manifest": "b9e04136112c9c547c20b172eeea1aed8d6595f5f3dcc1c9909a7ea02363d4d8",
+      "max_area": 197.372,
+      "max_slack": 1.313529,
+      "min_area": 109.326,
+      "min_slack": 0.930221,
+      "peak_kib": 110528,
+      "planned": 28,
+      "task": [
+        21,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0057": {
+      "cpu_wall": [
+        5.608324918999983,
+        35.71559721697122
+      ],
+      "manifest": "c8adf21e4230403b2101b783023fc133c66b479a9d541f7ed37413a7e4bb8d48",
+      "max_area": 257.754,
+      "max_slack": 1.317655,
+      "min_area": 137.256,
+      "min_slack": 0.411805,
+      "peak_kib": 110528,
+      "planned": 28,
+      "task": [
+        21,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0058": {
+      "cpu_wall": [
+        4.817080532999981,
+        21.773612196091563
+      ],
+      "manifest": "734c198e08b8a919283680bbdc43d3f9810e88485c6874d539a3cb5c1f8e9247",
+      "max_area": 206.682,
+      "max_slack": 1.307407,
+      "min_area": 138.586,
+      "min_slack": 0.982498,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        21,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0059": {
+      "cpu_wall": [
+        5.554628595999986,
+        37.63067189103458
+      ],
+      "manifest": "ec74f3b6ba3cac9a25b9f25485823b0ca17520692c67bab5f238e9243c45a847",
+      "max_area": 267.862,
+      "max_slack": 1.284041,
+      "min_area": 185.934,
+      "min_slack": 0.959731,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        21,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0060": {
+      "cpu_wall": [
+        4.679564792999997,
+        20.10094808205031
+      ],
+      "manifest": "639d82d9b017deca83f49e27a87b162551c2b122fcd52199e9259890a7acd6fa",
+      "max_area": 243.656,
+      "max_slack": 1.360103,
+      "min_area": 129.276,
+      "min_slack": 0.853257,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        24,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0061": {
+      "cpu_wall": [
+        4.2327146570000025,
+        27.756426732987165
+      ],
+      "manifest": "77c21b49edfc5420e7f103a6e7e475f00e278eda5867e6a4156822238695af7a",
+      "max_area": 254.296,
+      "max_slack": 1.360058,
+      "min_area": 146.566,
+      "min_slack": 0.856004,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        24,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0062": {
+      "cpu_wall": [
+        4.443143757000001,
+        20.031014382024296
+      ],
+      "manifest": "9757beda99ba062ce8007dfa52f644ae0a59c6ec3e86f260daa79af6d4c4afb1",
+      "max_area": 226.366,
+      "max_slack": 1.354763,
+      "min_area": 133.798,
+      "min_slack": 0.836702,
+      "peak_kib": 108936,
+      "planned": 28,
+      "task": [
+        24,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0063": {
+      "cpu_wall": [
+        5.660498229000012,
+        32.623594268923625
+      ],
+      "manifest": "42b9ebcd399c56fed1b14a4faa4316c76b7a75cdbbd0c8104b85f8244733055b",
+      "max_area": 334.628,
+      "max_slack": 1.303907,
+      "min_area": 157.206,
+      "min_slack": 0.223326,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        24,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0064": {
+      "cpu_wall": [
+        4.850207787999977,
+        20.988585688988678
+      ],
+      "manifest": "ffa66c6e4703ead0ad8a814d67ac4af271ba321b4ce35f859f92240dcf6974c0",
+      "max_area": 244.72,
+      "max_slack": 1.311647,
+      "min_area": 158.536,
+      "min_slack": 0.88079,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        24,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0065": {
+      "cpu_wall": [
+        7.277553464999997,
+        43.42946817888878
+      ],
+      "manifest": "ae29f6e2f68262a9d62b29f76b316010f17490fc1384373e58c57f85d4af719e",
+      "max_area": 341.278,
+      "max_slack": 1.295493,
+      "min_area": 195.244,
+      "min_slack": 0.808257,
+      "peak_kib": 70016,
+      "planned": 28,
+      "task": [
+        24,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0066": {
+      "cpu_wall": [
+        5.2892048639999985,
+        44.30895956000313
+      ],
+      "manifest": "7af144c8db88ca8996ef7b57725fbab8e017ebf44df4fa88daaf550607812f87",
+      "max_area": 270.522,
+      "max_slack": 1.296521,
+      "min_area": 141.246,
+      "min_slack": 0.77854,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        26,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0067": {
+      "cpu_wall": [
+        4.484608204000011,
+        27.202924447017722
+      ],
+      "manifest": "bac8259e03de47d1d9dd94fab7a29469ce108ce5057c49dc7fda728fb823759d",
+      "max_area": 267.33,
+      "max_slack": 1.291679,
+      "min_area": 161.196,
+      "min_slack": 0.761109,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        26,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0068": {
+      "cpu_wall": [
+        4.395417183000006,
+        23.814053144073114
+      ],
+      "manifest": "b40e19e45b01abd6947a9c4096860849fb58d46385b1d8562c7055016b6aed52",
+      "max_area": 269.724,
+      "max_slack": 1.34404,
+      "min_area": 144.172,
+      "min_slack": 0.761985,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        26,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0069": {
+      "cpu_wall": [
+        6.463310961000047,
+        16.57066464808304
+      ],
+      "manifest": "a819614a19242f28a36ea5330d52af984fc883b9f93c81ccd416fb5a9c5c0556",
+      "max_area": 325.85,
+      "max_slack": 1.322624,
+      "min_area": 170.506,
+      "min_slack": 0.097674,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        26,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0070": {
+      "cpu_wall": [
+        5.357442641000006,
+        36.241660725092515
+      ],
+      "manifest": "0fc3bf84bb304c100e9b32ff117b667af6aa9466d950adf9d7abecc27199ae7e",
+      "max_area": 276.64,
+      "max_slack": 1.298049,
+      "min_area": 171.836,
+      "min_slack": 0.806526,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        26,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0071": {
+      "cpu_wall": [
+        8.476712847999991,
+        48.122779290075414
+      ],
+      "manifest": "465831309a124ee6b6c242b7f403988e6c3ce3bdce0d32eca12ae399501f82f5",
+      "max_area": 395.808,
+      "max_slack": 1.266057,
+      "min_area": 211.736,
+      "min_slack": 0.734859,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        26,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0072": {
+      "cpu_wall": [
+        4.883226812999999,
+        22.428403858910315
+      ],
+      "manifest": "10e765b60cdbc3596b2c0bc4bff85730a5624a467f509b647422b5f956783e8f",
+      "max_area": 312.284,
+      "max_slack": 1.368773,
+      "min_area": 137.522,
+      "min_slack": 0.735755,
+      "peak_kib": 62720,
+      "planned": 28,
+      "task": [
+        27,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0073": {
+      "cpu_wall": [
+        4.840755144000013,
+        35.591980703989975
+      ],
+      "manifest": "4c9b33438ddab27c168d07369f486d9d2bed519e3ef924c54648f6ded7198e28",
+      "max_area": 289.94,
+      "max_slack": 1.34955,
+      "min_area": 168.112,
+      "min_slack": 0.752792,
+      "peak_kib": 101628,
+      "planned": 28,
+      "task": [
+        27,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0074": {
+      "cpu_wall": [
+        4.513975881999983,
+        34.004204396973364
+      ],
+      "manifest": "0d99497506e6ee10ba1aa55707a565e8fdf028c0216c81edc0622ba755795d4e",
+      "max_area": 286.216,
+      "max_slack": 1.311441,
+      "min_area": 140.448,
+      "min_slack": 0.708121,
+      "peak_kib": 101628,
+      "planned": 28,
+      "task": [
+        27,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0075": {
+      "cpu_wall": [
+        6.957195824999985,
+        40.37540707597509
+      ],
+      "manifest": "96b601dac057f33af518c3d9d0b426c2afc38c684e2466ac6e2896cbf2813e13",
+      "max_area": 409.906,
+      "max_slack": 1.293618,
+      "min_area": 177.156,
+      "min_slack": 0.034847,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        27,
+        "addsub"
+      ],
+      "timing": 28
+    },
+    "fit-0076": {
+      "cpu_wall": [
+        5.317002650999996,
+        23.699342711013742
+      ],
+      "manifest": "0ab612bf93e81efc2c15162cec2a4bd4ff473cc8a6fa8e4863cbf5948d5e4ab2",
+      "max_area": 378.252,
+      "max_slack": 1.342058,
+      "min_area": 178.486,
+      "min_slack": 0.765442,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        27,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0077": {
+      "cpu_wall": [
+        8.027147232000004,
+        53.88159533496946
+      ],
+      "manifest": "7489fb382655f084d12c4c6661d16459d3d07a00526eba09d260df3703309946",
+      "max_area": 403.522,
+      "max_slack": 1.258895,
+      "min_area": 240.198,
+      "min_slack": 0.763332,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        27,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0078": {
+      "cpu_wall": [
+        4.866491690000032,
+        30.577541380072944
+      ],
+      "manifest": "6a430fa4d99efb92176657ddf3d0fbb1fd2722fe0135feef47548954edc3945a",
+      "max_area": 240.73,
+      "max_slack": 1.269163,
+      "min_area": 150.822,
+      "min_slack": 0.703823,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        28,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0079": {
+      "cpu_wall": [
+        5.169316198000004,
+        29.66766169492621
+      ],
+      "manifest": "e3378be6f95f9110b630731d98f97f9c42f71ab18d65cddd0fbe6abec464aaa6",
+      "max_area": 287.28,
+      "max_slack": 1.242554,
+      "min_area": 173.432,
+      "min_slack": 0.723228,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        28,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0080": {
+      "cpu_wall": [
+        5.226895784000007,
+        21.258013393962756
+      ],
+      "manifest": "944fc3875e4e5b6e205c12df6299ec6a31e7e2e7da0e4ed52022cab422dea571",
+      "max_area": 321.86,
+      "max_slack": 1.346595,
+      "min_area": 156.142,
+      "min_slack": 0.687268,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        28,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0081": {
+      "cpu_wall": [
+        6.059260421000005,
+        33.14791759697255
+      ],
+      "manifest": "9daab75bd486227a29ece3a7b99c5a11b35f1b828d2d5d6c7c26dc8d9aa130fd",
+      "max_area": 316.274,
+      "max_slack": 1.228339,
+      "min_area": 183.806,
+      "min_slack": -0.027979,
+      "peak_kib": 91140,
+      "planned": 28,
+      "task": [
+        28,
+        "addsub"
+      ],
+      "timing": 27
+    },
+    "fit-0082": {
+      "cpu_wall": [
+        6.354534854000008,
+        39.50979219994042
+      ],
+      "manifest": "c6753d54ab93cfa59884d3f601bfc768be3d9baa2ae51ce39734233e30a9c7f1",
+      "max_area": 302.176,
+      "max_slack": 1.239751,
+      "min_area": 185.136,
+      "min_slack": 0.736087,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        28,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0083": {
+      "cpu_wall": [
+        9.16848988400001,
+        55.11498963495251
+      ],
+      "manifest": "bedb0320bd318264703071647777ad78e1b32e00457c45e2a92e1fe106112a26",
+      "max_area": 401.128,
+      "max_slack": 1.287529,
+      "min_area": 228.228,
+      "min_slack": 0.661462,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        28,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0084": {
+      "cpu_wall": [
+        5.1342293839999975,
+        33.18274291907437
+      ],
+      "manifest": "6c09f53bd9ca98b970f9ee50fab155f803e912421c389b4b081014bac472de49",
+      "max_area": 327.712,
+      "max_slack": 1.342465,
+      "min_area": 163.59,
+      "min_slack": 0.629106,
+      "peak_kib": 91140,
+      "planned": 28,
+      "task": [
+        30,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0085": {
+      "cpu_wall": [
+        5.146693862999996,
+        34.71440113103017
+      ],
+      "manifest": "df200cb135e184b8cdb3a5d283e34b0fc2e3d0ccad01922f7cc2a9903f654236",
+      "max_area": 314.412,
+      "max_slack": 1.29532,
+      "min_area": 186.2,
+      "min_slack": 0.638754,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        30,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0086": {
+      "cpu_wall": [
+        5.705730007,
+        32.10595904791262
+      ],
+      "manifest": "57c2d6da67b139f77b1cb0f1e26a22f797e19b3df1360599524fb3df0b323005",
+      "max_area": 344.47,
+      "max_slack": 1.30471,
+      "min_area": 166.516,
+      "min_slack": 0.612552,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        30,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0087": {
+      "cpu_wall": [
+        7.2960874989999525,
+        57.86990325408988
+      ],
+      "manifest": "34553c5cd90cd96ac22a12082ac4c20ac3900f09e144ffcfcd0beeb7dc2460fe",
+      "max_area": 400.862,
+      "max_slack": 1.280328,
+      "min_area": 197.106,
+      "min_slack": -0.153632,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        30,
+        "addsub"
+      ],
+      "timing": 27
+    },
+    "fit-0088": {
+      "cpu_wall": [
+        6.346396420999952,
+        46.16538436501287
+      ],
+      "manifest": "9c54475e09a05f1825377379786a90476fd2e3a132729559e04186dfc141c8f3",
+      "max_area": 331.702,
+      "max_slack": 1.318125,
+      "min_area": 198.702,
+      "min_slack": 0.66364,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        30,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0089": {
+      "cpu_wall": [
+        9.077366549999994,
+        53.501108926022425
+      ],
+      "manifest": "e6972c28d50a4c177d2ca3b8a726cbeca8a8ddb87a713f870f4e692e9702d5f9",
+      "max_area": 414.162,
+      "max_slack": 1.263432,
+      "min_area": 244.72,
+      "min_slack": 0.588065,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        30,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0090": {
+      "cpu_wall": [
+        6.03678159399999,
+        41.08613808499649
+      ],
+      "manifest": "cda53d0f39e77c4bde00b6ddb58cb187014c4ea90697f1a0de893b48fe8fba7f",
+      "max_area": 358.834,
+      "max_slack": 1.268203,
+      "min_area": 158.27,
+      "min_slack": 0.588961,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        31,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0091": {
+      "cpu_wall": [
+        5.879405864000034,
+        36.68620265601203
+      ],
+      "manifest": "a8cb50a72ee3e4479bb78254b67d5ae29491c6ae691b69207509c8b9ab2fcda5",
+      "max_area": 407.778,
+      "max_slack": 1.336581,
+      "min_area": 194.18,
+      "min_slack": 0.656438,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        31,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0092": {
+      "cpu_wall": [
+        5.001758979000002,
+        29.902686225017533
+      ],
+      "manifest": "49cfdd48c9797d981d5cf4aa455812ad837397be0d43940c95e7938212520f80",
+      "max_area": 338.618,
+      "max_slack": 1.295234,
+      "min_area": 161.196,
+      "min_slack": 0.558687,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        31,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0093": {
+      "cpu_wall": [
+        8.499136731,
+        54.10323759296443
+      ],
+      "manifest": "c331100b6efbc9cf1435796ddf07869b220752a964d0544b14c3cf699aeac1b8",
+      "max_area": 418.152,
+      "max_slack": 1.241286,
+      "min_area": 203.756,
+      "min_slack": -0.216458,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        31,
+        "addsub"
+      ],
+      "timing": 27
+    },
+    "fit-0094": {
+      "cpu_wall": [
+        6.74865096700006,
+        41.22400580800604
+      ],
+      "manifest": "f1b2e04a41b2643edb91907594ab0df3a43ff12a57aad46634acc22f65de5e80",
+      "max_area": 358.302,
+      "max_slack": 1.297545,
+      "min_area": 205.884,
+      "min_slack": 0.620739,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        31,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0095": {
+      "cpu_wall": [
+        9.90013313899999,
+        70.34922354004811
+      ],
+      "manifest": "a0fa704d4e9c66d7894595f0b4c721f3ffa8f08fc2fa6cafb8912ae9a504cbc3",
+      "max_area": 406.98,
+      "max_slack": 1.298717,
+      "min_area": 276.374,
+      "min_slack": 0.629611,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        31,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0096": {
+      "cpu_wall": [
+        6.313919284999997,
+        25.49514168105088
+      ],
+      "manifest": "56030ee317232fd4d1359e72adb96b3158f0b34fd3142c88ccff06828e5c0e74",
+      "max_area": 396.34,
+      "max_slack": 1.2571,
+      "min_area": 174.762,
+      "min_slack": 0.554389,
+      "peak_kib": 108936,
+      "planned": 28,
+      "task": [
+        32,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0097": {
+      "cpu_wall": [
+        5.293823900000035,
+        28.57722278498113
+      ],
+      "manifest": "410e25d6e13180771d39f24e989bc290b7a8e06aa94d5efe64e7700b36327052",
+      "max_area": 313.082,
+      "max_slack": 1.230222,
+      "min_area": 200.564,
+      "min_slack": 0.625537,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        32,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0098": {
+      "cpu_wall": [
+        6.195172296999942,
+        42.85620270308573
+      ],
+      "manifest": "3818bb15e9416681b1c3b8ceb71a1ed25216f5d3dce4c35cefc034da555e57f9",
+      "max_area": 342.342,
+      "max_slack": 1.272237,
+      "min_area": 178.486,
+      "min_slack": 0.537835,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        32,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0099": {
+      "cpu_wall": [
+        9.499963164999997,
+        82.62526355893351
+      ],
+      "manifest": "ab5b763678973d848f95bb21fed5d8f292268dc83d84e90f58eb4f1f2be79330",
+      "max_area": 437.304,
+      "max_slack": 1.24048,
+      "min_area": 210.406,
+      "min_slack": -0.279285,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        32,
+        "addsub"
+      ],
+      "timing": 27
+    },
+    "fit-0100": {
+      "cpu_wall": [
+        7.453333355999973,
+        50.02083875297103
+      ],
+      "manifest": "5f320d7a1f4575c6c2ac27d4a0aa3f6968c1cd94be1f37d30e144d34b3c721e5",
+      "max_area": 373.73,
+      "max_slack": 1.220693,
+      "min_area": 212.534,
+      "min_slack": 0.591383,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        32,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0101": {
+      "cpu_wall": [
+        9.395801930999994,
+        45.948524207109585
+      ],
+      "manifest": "cd883033d4a0390c99771e035324d9ff3b3d4737b5861d8dfe901bb75d915df9",
+      "max_area": 487.578,
+      "max_slack": 1.264775,
+      "min_area": 261.212,
+      "min_slack": 0.514668,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        32,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0102": {
+      "cpu_wall": [
+        6.417826954999981,
+        42.33408871199936
+      ],
+      "manifest": "8364d169f7d912d6f6aace651b55173accb79e531b248bcd2e06edd5b05744f5",
+      "max_area": 388.892,
+      "max_slack": 1.260011,
+      "min_area": 179.018,
+      "min_slack": 0.442166,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        35,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0103": {
+      "cpu_wall": [
+        6.669941597000019,
+        38.736519941012375
+      ],
+      "manifest": "8ec01e801a5b3c082e1b2e24ac026fc75202fb63da479b05b7ce863763650da6",
+      "max_area": 435.176,
+      "max_slack": 1.231665,
+      "min_area": 220.78,
+      "min_slack": 0.577317,
+      "peak_kib": 94212,
+      "planned": 28,
+      "task": [
+        35,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0104": {
+      "cpu_wall": [
+        6.216329782999992,
+        42.34628912201151
+      ],
+      "manifest": "b9214f1abc0e94a0e1c22a4affb8f33393f5db6ac47c58acb43fe6769d9f36a6",
+      "max_area": 414.162,
+      "max_slack": 1.21827,
+      "min_area": 181.944,
+      "min_slack": 0.409254,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        35,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0105": {
+      "cpu_wall": [
+        9.496491385000013,
+        73.20477780199144
+      ],
+      "manifest": "7aedbcc5537a8267a59f0cc45dfff31ad07f00cc5fdb2d071d8c26582e627845",
+      "max_area": 504.07,
+      "max_slack": 1.179722,
+      "min_area": 230.356,
+      "min_slack": -0.467764,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        35,
+        "addsub"
+      ],
+      "timing": 27
+    },
+    "fit-0106": {
+      "cpu_wall": [
+        7.6701886690000265,
+        45.90939249598887
+      ],
+      "manifest": "d73f5da4be90c72169145df4474afb6780ad495cc940b55248c472452dab4060",
+      "max_area": 411.768,
+      "max_slack": 1.317817,
+      "min_area": 231.686,
+      "min_slack": 0.476035,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        35,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0107": {
+      "cpu_wall": [
+        10.843075343000002,
+        65.01563076197635
+      ],
+      "manifest": "a9c1c62e7b5b48403e5677bb38c1bd04c94bfe03bce945291ad62b97490e2922",
+      "max_area": 475.874,
+      "max_slack": 1.117645,
+      "min_area": 312.55,
+      "min_slack": 0.49589,
+      "peak_kib": 108936,
+      "planned": 28,
+      "task": [
+        35,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0108": {
+      "cpu_wall": [
+        7.571374915999911,
+        35.896154923015274
+      ],
+      "manifest": "a392045b1adc49ac8aaa47823e980da02caaaa2bc735fb81353b999a77355aa7",
+      "max_area": 423.738,
+      "max_slack": 1.344315,
+      "min_area": 197.106,
+      "min_slack": 0.404956,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        36,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0109": {
+      "cpu_wall": [
+        7.065351476,
+        53.62031425291207
+      ],
+      "manifest": "2ff7a106ecf594e5ba60674fef5825a1ff200fe8588fd25ff7ed4138804f7c22",
+      "max_area": 433.048,
+      "max_slack": 1.343986,
+      "min_area": 227.164,
+      "min_slack": 0.492835,
+      "peak_kib": 91140,
+      "planned": 28,
+      "task": [
+        36,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0110": {
+      "cpu_wall": [
+        6.516535325999939,
+        39.292449105065316
+      ],
+      "manifest": "7fbdb245ffdbe62af10941e45aec4a8ae26e62107ee8e13ae26869281f141d98",
+      "max_area": 493.696,
+      "max_slack": 1.298244,
+      "min_area": 200.83,
+      "min_slack": 0.388401,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        36,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0111": {
+      "cpu_wall": [
+        10.028896876999994,
+        57.306446203030646
+      ],
+      "manifest": "f3767b054390fcf98626831e8fd31610d4b8f2e834bb8ac3762c2845d7058965",
+      "max_area": 508.06,
+      "max_slack": 1.24091,
+      "min_area": 237.006,
+      "min_slack": -0.53059,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        36,
+        "addsub"
+      ],
+      "timing": 27
+    },
+    "fit-0112": {
+      "cpu_wall": [
+        8.560365888999996,
+        45.799676984897815
+      ],
+      "manifest": "9cc0665f845981cb1edc6e4e283334de274e573d88f80b812aa6772374924082",
+      "max_area": 436.24,
+      "max_slack": 1.288101,
+      "min_area": 238.336,
+      "min_slack": 0.446679,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        36,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0113": {
+      "cpu_wall": [
+        10.678129030999997,
+        82.93180874094833
+      ],
+      "manifest": "305af58e63431f0d3290329d4b41c0f4b99ab1cb13506f929f04556cfc10b2ca",
+      "max_area": 537.054,
+      "max_slack": 1.138814,
+      "min_area": 294.196,
+      "min_slack": 0.367874,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        36,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0114": {
+      "cpu_wall": [
+        6.371666420999986,
+        38.74309112492483
+      ],
+      "manifest": "85d37132963277fc88034d17a787344cfaf96be5b26731f9713a6910102fcb3a",
+      "max_area": 522.158,
+      "max_slack": 1.291233,
+      "min_area": 207.48,
+      "min_slack": 0.330239,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        38,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0115": {
+      "cpu_wall": [
+        7.090727208000004,
+        41.16668920998927
+      ],
+      "manifest": "ec85bb9d90a6522c8394395d6daa4ed2761fcd1d621f6c640ea65c6d505d5bef",
+      "max_area": 499.016,
+      "max_slack": 1.287313,
+      "min_area": 240.198,
+      "min_slack": 0.375549,
+      "peak_kib": 101628,
+      "planned": 28,
+      "task": [
+        38,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0116": {
+      "cpu_wall": [
+        6.6320299489999925,
+        39.34690598491579
+      ],
+      "manifest": "a49ed2d6add2c7b5bc5ee037bdb7f08f32e1c0b836cbc758c210ad14390918fe",
+      "max_area": 410.704,
+      "max_slack": 1.198674,
+      "min_area": 211.204,
+      "min_slack": 0.313684,
+      "peak_kib": 91140,
+      "planned": 28,
+      "task": [
+        38,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0117": {
+      "cpu_wall": [
+        9.416654763999986,
+        75.75475240906235
+      ],
+      "manifest": "82d6f79b64f13b9e5551ab0000085c48cf18c9b3970869bec9484daa0d897c24",
+      "max_area": 444.486,
+      "max_slack": 1.205849,
+      "min_area": 250.306,
+      "min_slack": -0.656243,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        38,
+        "addsub"
+      ],
+      "timing": 27
+    },
+    "fit-0118": {
+      "cpu_wall": [
+        8.040730414000052,
+        43.19644073699601
+      ],
+      "manifest": "6fd5bb11291f4a30d230b054f8e7f0af7e83b47ccc79fc9d82d300195547a2c3",
+      "max_area": 451.136,
+      "max_slack": 1.27065,
+      "min_area": 251.636,
+      "min_slack": 0.374327,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        38,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0119": {
+      "cpu_wall": [
+        12.097603249999992,
+        56.304179758997634
+      ],
+      "manifest": "61786cbc4ba26d2155930aa3edb004e12b96b3c7abacfe72fa6c03942c4cf6f3",
+      "max_area": 521.094,
+      "max_slack": 1.129429,
+      "min_area": 310.688,
+      "min_slack": 0.294476,
+      "peak_kib": 101628,
+      "planned": 28,
+      "task": [
+        38,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0120": {
+      "cpu_wall": [
+        7.162213958999999,
+        43.463729053968564
+      ],
+      "manifest": "fdef43dd089e08d4353b40066d6d10f7d31ed139cf0258165f461d997a7ab0b6",
+      "max_area": 432.782,
+      "max_slack": 1.222618,
+      "min_area": 217.056,
+      "min_slack": 0.107736,
+      "peak_kib": 87656,
+      "planned": 28,
+      "task": [
+        40,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0121": {
+      "cpu_wall": [
+        7.547358620000011,
+        52.06118719500955
+      ],
+      "manifest": "a2b9a6695807411653c846e1ef298c1c4d125812c8e789507ee10d760a546358",
+      "max_area": 525.084,
+      "max_slack": 1.237423,
+      "min_area": 253.232,
+      "min_slack": 0.297171,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        40,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0122": {
+      "cpu_wall": [
+        7.192598401000055,
+        41.60389590496197
+      ],
+      "manifest": "ef04a7929303cb53dd50e84d46f8ee06e50ed1ff19142493f20c5e440918e04e",
+      "max_area": 546.896,
+      "max_slack": 1.311698,
+      "min_area": 222.376,
+      "min_slack": 0.070367,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        40,
+        "pluscin"
+      ],
+      "timing": 28
+    },
+    "fit-0123": {
+      "cpu_wall": [
+        11.935118674999984,
+        82.6739993399242
+      ],
+      "manifest": "c2ec124e4a7fe34bcc13ee6981486795dfbb2c97cbbc3f2aef443fe744b741ec",
+      "max_area": 566.846,
+      "max_slack": 1.249251,
+      "min_area": 263.606,
+      "min_slack": -0.781896,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        40,
+        "addsub"
+      ],
+      "timing": 26
+    },
+    "fit-0124": {
+      "cpu_wall": [
+        8.589156344000003,
+        68.89188966806978
+      ],
+      "manifest": "66f20f7b4f33e39aa3aaa7508c3f03da34bb6243b98873efaa4372dc8b451cd2",
+      "max_area": 566.048,
+      "max_slack": 1.271194,
+      "min_area": 264.936,
+      "min_slack": 0.301975,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        40,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0125": {
+      "cpu_wall": [
+        13.168177538999998,
+        72.89673364092596
+      ],
+      "manifest": "962ca6018f99115a273b6636d907d814e0ebbae614337e5cab5b9fa189219fca",
+      "max_area": 610.736,
+      "max_slack": 1.19016,
+      "min_area": 327.18,
+      "min_slack": 0.221079,
+      "peak_kib": 110520,
+      "planned": 28,
+      "task": [
+        40,
+        "inverted"
+      ],
+      "timing": 28
+    },
+    "fit-0126": {
+      "cpu_wall": [
+        7.478224935999947,
+        50.995408663060516
+      ],
+      "manifest": "a4a115116d811d682836971f3bcd17002964fc4b1a7653c69ffb0b04fa00918c",
+      "max_area": 494.76,
+      "max_slack": 1.281812,
+      "min_area": 229.824,
+      "min_slack": 0.000919,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        42,
+        "adder"
+      ],
+      "timing": 28
+    },
+    "fit-0127": {
+      "cpu_wall": [
+        9.958310457000003,
+        57.5167204849422
+      ],
+      "manifest": "d79a20fb06f0f6b427d19c8219fc0400daf9af1fd233fea416b6529e3444c2ec",
+      "max_area": 608.608,
+      "max_slack": 1.329706,
+      "min_area": 266.266,
+      "min_slack": 0.246544,
+      "peak_kib": 108936,
+      "planned": 28,
+      "task": [
+        42,
+        "decremented"
+      ],
+      "timing": 28
+    },
+    "fit-0128": {
+      "cpu_wall": [
+        8.002109906999976,
+        50.556257994961925
+      ],
+      "manifest": "1dd8a5bd676bd1ad60c2ec0f4fcf15106b8e76dec87ae1ac6f650bd99f43fc06",
+      "max_area": 512.848,
+      "max_slack": 1.245314,
+      "min_area": 234.346,
+      "min_slack": -0.057277,
+      "peak_kib": 109220,
+      "planned": 28,
+      "task": [
+        42,
+        "pluscin"
+      ],
+      "timing": 27
+    },
+    "fit-0129": {
+      "cpu_wall": [
+        10.422425543000031,
+        51.46023398800753
+      ],
+      "manifest": "736a1c16f1335052b3db0bb452d077ff53b1f49a687f15fb9f968945c4517d3e",
+      "max_area": 628.558,
+      "max_slack": 1.119262,
+      "min_area": 276.906,
+      "min_slack": -0.907549,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        42,
+        "addsub"
+      ],
+      "timing": 27
+    },
+    "fit-0130": {
+      "cpu_wall": [
+        9.329000096000001,
+        28.146033807075582
+      ],
+      "manifest": "49809b1c313c198e9215e3ec9a7e9fd20494833b2f5e93cbab9eeb3ffe0984f3",
+      "max_area": 557.004,
+      "max_slack": 1.207308,
+      "min_area": 278.236,
+      "min_slack": 0.229623,
+      "peak_kib": 110528,
+      "planned": 28,
+      "task": [
+        42,
+        "masked"
+      ],
+      "timing": 28
+    },
+    "fit-0131": {
+      "cpu_wall": [
+        15.22986290499999,
+        102.02223521098495
+      ],
+      "manifest": "799d9b2e9e0068b61a1d92d8b6a30397ac3fc118ae4cf541c2abe20917cb4879",
+      "max_area": 908.656,
+      "max_slack": 1.239455,
+      "min_area": 343.672,
+      "min_slack": 0.147682,
+      "peak_kib": 118092,
+      "planned": 28,
+      "task": [
+        42,
+        "inverted"
+      ],
+      "timing": 28
+    }
+  },
+  "plan": {
+    "count": 28,
+    "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "partitions": {
+      "dev": [
+        [
+          11,
+          "adder"
+        ],
+        [
+          11,
+          "decremented"
+        ],
+        [
+          11,
+          "pluscin"
+        ],
+        [
+          11,
+          "addsub"
+        ],
+        [
+          11,
+          "masked"
+        ],
+        [
+          11,
+          "inverted"
+        ],
+        [
+          18,
+          "adder"
+        ],
+        [
+          18,
+          "decremented"
+        ],
+        [
+          18,
+          "pluscin"
+        ],
+        [
+          18,
+          "addsub"
+        ],
+        [
+          18,
+          "masked"
+        ],
+        [
+          18,
+          "inverted"
+        ],
+        [
+          25,
+          "adder"
+        ],
+        [
+          25,
+          "decremented"
+        ],
+        [
+          25,
+          "pluscin"
+        ],
+        [
+          25,
+          "addsub"
+        ],
+        [
+          25,
+          "masked"
+        ],
+        [
+          25,
+          "inverted"
+        ],
+        [
+          34,
+          "adder"
+        ],
+        [
+          34,
+          "decremented"
+        ],
+        [
+          34,
+          "pluscin"
+        ],
+        [
+          34,
+          "addsub"
+        ],
+        [
+          34,
+          "masked"
+        ],
+        [
+          34,
+          "inverted"
+        ],
+        [
+          39,
+          "adder"
+        ],
+        [
+          39,
+          "decremented"
+        ],
+        [
+          39,
+          "pluscin"
+        ],
+        [
+          39,
+          "addsub"
+        ],
+        [
+          39,
+          "masked"
+        ],
+        [
+          39,
+          "inverted"
+        ]
+      ],
+      "fit": [
+        [
+          8,
+          "adder"
+        ],
+        [
+          8,
+          "decremented"
+        ],
+        [
+          8,
+          "pluscin"
+        ],
+        [
+          8,
+          "addsub"
+        ],
+        [
+          8,
+          "masked"
+        ],
+        [
+          8,
+          "inverted"
+        ],
+        [
+          10,
+          "adder"
+        ],
+        [
+          10,
+          "decremented"
+        ],
+        [
+          10,
+          "pluscin"
+        ],
+        [
+          10,
+          "addsub"
+        ],
+        [
+          10,
+          "masked"
+        ],
+        [
+          10,
+          "inverted"
+        ],
+        [
+          12,
+          "adder"
+        ],
+        [
+          12,
+          "decremented"
+        ],
+        [
+          12,
+          "pluscin"
+        ],
+        [
+          12,
+          "addsub"
+        ],
+        [
+          12,
+          "masked"
+        ],
+        [
+          12,
+          "inverted"
+        ],
+        [
+          13,
+          "adder"
+        ],
+        [
+          13,
+          "decremented"
+        ],
+        [
+          13,
+          "pluscin"
+        ],
+        [
+          13,
+          "addsub"
+        ],
+        [
+          13,
+          "masked"
+        ],
+        [
+          13,
+          "inverted"
+        ],
+        [
+          15,
+          "adder"
+        ],
+        [
+          15,
+          "decremented"
+        ],
+        [
+          15,
+          "pluscin"
+        ],
+        [
+          15,
+          "addsub"
+        ],
+        [
+          15,
+          "masked"
+        ],
+        [
+          15,
+          "inverted"
+        ],
+        [
+          16,
+          "adder"
+        ],
+        [
+          16,
+          "decremented"
+        ],
+        [
+          16,
+          "pluscin"
+        ],
+        [
+          16,
+          "addsub"
+        ],
+        [
+          16,
+          "masked"
+        ],
+        [
+          16,
+          "inverted"
+        ],
+        [
+          17,
+          "adder"
+        ],
+        [
+          17,
+          "decremented"
+        ],
+        [
+          17,
+          "pluscin"
+        ],
+        [
+          17,
+          "addsub"
+        ],
+        [
+          17,
+          "masked"
+        ],
+        [
+          17,
+          "inverted"
+        ],
+        [
+          19,
+          "adder"
+        ],
+        [
+          19,
+          "decremented"
+        ],
+        [
+          19,
+          "pluscin"
+        ],
+        [
+          19,
+          "addsub"
+        ],
+        [
+          19,
+          "masked"
+        ],
+        [
+          19,
+          "inverted"
+        ],
+        [
+          20,
+          "adder"
+        ],
+        [
+          20,
+          "decremented"
+        ],
+        [
+          20,
+          "pluscin"
+        ],
+        [
+          20,
+          "addsub"
+        ],
+        [
+          20,
+          "masked"
+        ],
+        [
+          20,
+          "inverted"
+        ],
+        [
+          21,
+          "adder"
+        ],
+        [
+          21,
+          "decremented"
+        ],
+        [
+          21,
+          "pluscin"
+        ],
+        [
+          21,
+          "addsub"
+        ],
+        [
+          21,
+          "masked"
+        ],
+        [
+          21,
+          "inverted"
+        ],
+        [
+          24,
+          "adder"
+        ],
+        [
+          24,
+          "decremented"
+        ],
+        [
+          24,
+          "pluscin"
+        ],
+        [
+          24,
+          "addsub"
+        ],
+        [
+          24,
+          "masked"
+        ],
+        [
+          24,
+          "inverted"
+        ],
+        [
+          26,
+          "adder"
+        ],
+        [
+          26,
+          "decremented"
+        ],
+        [
+          26,
+          "pluscin"
+        ],
+        [
+          26,
+          "addsub"
+        ],
+        [
+          26,
+          "masked"
+        ],
+        [
+          26,
+          "inverted"
+        ],
+        [
+          27,
+          "adder"
+        ],
+        [
+          27,
+          "decremented"
+        ],
+        [
+          27,
+          "pluscin"
+        ],
+        [
+          27,
+          "addsub"
+        ],
+        [
+          27,
+          "masked"
+        ],
+        [
+          27,
+          "inverted"
+        ],
+        [
+          28,
+          "adder"
+        ],
+        [
+          28,
+          "decremented"
+        ],
+        [
+          28,
+          "pluscin"
+        ],
+        [
+          28,
+          "addsub"
+        ],
+        [
+          28,
+          "masked"
+        ],
+        [
+          28,
+          "inverted"
+        ],
+        [
+          30,
+          "adder"
+        ],
+        [
+          30,
+          "decremented"
+        ],
+        [
+          30,
+          "pluscin"
+        ],
+        [
+          30,
+          "addsub"
+        ],
+        [
+          30,
+          "masked"
+        ],
+        [
+          30,
+          "inverted"
+        ],
+        [
+          31,
+          "adder"
+        ],
+        [
+          31,
+          "decremented"
+        ],
+        [
+          31,
+          "pluscin"
+        ],
+        [
+          31,
+          "addsub"
+        ],
+        [
+          31,
+          "masked"
+        ],
+        [
+          31,
+          "inverted"
+        ],
+        [
+          32,
+          "adder"
+        ],
+        [
+          32,
+          "decremented"
+        ],
+        [
+          32,
+          "pluscin"
+        ],
+        [
+          32,
+          "addsub"
+        ],
+        [
+          32,
+          "masked"
+        ],
+        [
+          32,
+          "inverted"
+        ],
+        [
+          35,
+          "adder"
+        ],
+        [
+          35,
+          "decremented"
+        ],
+        [
+          35,
+          "pluscin"
+        ],
+        [
+          35,
+          "addsub"
+        ],
+        [
+          35,
+          "masked"
+        ],
+        [
+          35,
+          "inverted"
+        ],
+        [
+          36,
+          "adder"
+        ],
+        [
+          36,
+          "decremented"
+        ],
+        [
+          36,
+          "pluscin"
+        ],
+        [
+          36,
+          "addsub"
+        ],
+        [
+          36,
+          "masked"
+        ],
+        [
+          36,
+          "inverted"
+        ],
+        [
+          38,
+          "adder"
+        ],
+        [
+          38,
+          "decremented"
+        ],
+        [
+          38,
+          "pluscin"
+        ],
+        [
+          38,
+          "addsub"
+        ],
+        [
+          38,
+          "masked"
+        ],
+        [
+          38,
+          "inverted"
+        ],
+        [
+          40,
+          "adder"
+        ],
+        [
+          40,
+          "decremented"
+        ],
+        [
+          40,
+          "pluscin"
+        ],
+        [
+          40,
+          "addsub"
+        ],
+        [
+          40,
+          "masked"
+        ],
+        [
+          40,
+          "inverted"
+        ],
+        [
+          42,
+          "adder"
+        ],
+        [
+          42,
+          "decremented"
+        ],
+        [
+          42,
+          "pluscin"
+        ],
+        [
+          42,
+          "addsub"
+        ],
+        [
+          42,
+          "masked"
+        ],
+        [
+          42,
+          "inverted"
+        ]
+      ],
+      "unseen": [
+        [
+          23,
+          "absolute"
+        ],
+        [
+          23,
+          "saturate"
+        ],
+        [
+          23,
+          "enable"
+        ],
+        [
+          23,
+          "average"
+        ],
+        [
+          23,
+          "condition"
+        ],
+        [
+          29,
+          "absolute"
+        ],
+        [
+          29,
+          "saturate"
+        ],
+        [
+          29,
+          "enable"
+        ],
+        [
+          29,
+          "average"
+        ],
+        [
+          29,
+          "condition"
+        ],
+        [
+          33,
+          "absolute"
+        ],
+        [
+          33,
+          "saturate"
+        ],
+        [
+          33,
+          "enable"
+        ],
+        [
+          33,
+          "average"
+        ],
+        [
+          33,
+          "condition"
+        ],
+        [
+          37,
+          "absolute"
+        ],
+        [
+          37,
+          "saturate"
+        ],
+        [
+          37,
+          "enable"
+        ],
+        [
+          37,
+          "average"
+        ],
+        [
+          37,
+          "condition"
+        ],
+        [
+          44,
+          "absolute"
+        ],
+        [
+          44,
+          "saturate"
+        ],
+        [
+          44,
+          "enable"
+        ],
+        [
+          44,
+          "average"
+        ],
+        [
+          44,
+          "condition"
+        ],
+        [
+          48,
+          "absolute"
+        ],
+        [
+          48,
+          "saturate"
+        ],
+        [
+          48,
+          "enable"
+        ],
+        [
+          48,
+          "average"
+        ],
+        [
+          48,
+          "condition"
+        ],
+        [
+          56,
+          "absolute"
+        ],
+        [
+          56,
+          "saturate"
+        ],
+        [
+          56,
+          "enable"
+        ],
+        [
+          56,
+          "average"
+        ],
+        [
+          56,
+          "condition"
+        ],
+        [
+          64,
+          "absolute"
+        ],
+        [
+          64,
+          "saturate"
+        ],
+        [
+          64,
+          "enable"
+        ],
+        [
+          64,
+          "average"
+        ],
+        [
+          64,
+          "condition"
+        ]
+      ]
+    },
+    "recipe": "97cf9582bf2cbe95a382fb75859845e853c5ed4e1b834240058faca09e2c0a1a",
+    "seed": 734
+  }
+}

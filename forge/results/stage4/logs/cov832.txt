@@ -1,0 +1,37 @@
+prepare {'dev': 122, 'dev_tasks': 3952, 'dev_states': 7851, 'mixed': 238, 'mixed_tasks': 5811, 'mixed_states': 11602, 'fit': 702, 'fit_tasks': 21400, 'fit_states': 42487, 'manifest': '7a7b6a4c353b4dfd2235b55949a05b73ed07bb1d9b63faf3c83dfef849ac0d79', 'decoder': 'a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc', 'samples': 72} [6.182164984000001, 51.082632508012466] 1326900
+coverage 0 steps 160 elapsed [36, 247]
+coverage 0 steps 320 elapsed [75, 483]
+coverage epoch 1 dev@1 0.811998 search 225 0.0784299
+coverage 1 steps 480 elapsed [122, 707]
+coverage 1 steps 640 elapsed [160, 946]
+coverage epoch 2 dev@1 0.818622 search 224 0.0796866
+coverage 2 steps 800 elapsed [210, 1221]
+coverage 2 steps 960 elapsed [247, 1423]
+coverage epoch 3 dev@1 0.825627 search 228 0.0782082
+coverage 3 steps 1120 elapsed [295, 1617]
+coverage 3 steps 1280 elapsed [331, 1838]
+coverage epoch 4 dev@1 0.828812 search 220 0.0730337
+coverage 4 steps 1440 elapsed [379, 2103]
+coverage 4 steps 1600 elapsed [417, 2332]
+coverage epoch 5 dev@1 0.829703 search 217 0.0730337
+coverage mixed {'states': 11602, 'tokens': 140572, 'actions': 978935, 'loss': 0.636018, 'top1': 0.80081, 'top5': 0.977418} best 2 cpu,wall [454.61978259, 2496.515274011006]
+marginal 0 steps 160 elapsed [36, 232]
+marginal 0 steps 320 elapsed [74, 482]
+marginal epoch 1 dev@1 0.820915 search 220 0.0717771
+marginal 1 steps 480 elapsed [122, 761]
+marginal 1 steps 640 elapsed [159, 947]
+marginal epoch 2 dev@1 0.824354 search 215 0.0754731
+marginal 2 steps 800 elapsed [208, 1190]
+marginal 2 steps 960 elapsed [243, 1366]
+marginal epoch 3 dev@1 0.832251 search 218 0.0725163
+marginal 3 steps 1120 elapsed [294, 1652]
+marginal 3 steps 1280 elapsed [333, 1886]
+marginal epoch 4 dev@1 0.834925 search 217 0.0732555
+marginal 4 steps 1440 elapsed [382, 2175]
+marginal 4 steps 1600 elapsed [421, 2362]
+marginal epoch 5 dev@1 0.835053 search 214 0.0725163
+marginal mixed {'states': 11602, 'tokens': 140572, 'actions': 978935, 'loss': 0.581489, 'top1': 0.803568, 'top5': 0.97578} best 2 cpu,wall [460.909785859, 2551.357656408043]
+inputs {'count': 1536, 'manifest': 'b6c46e10922f1507719279b8f2cebaa9e6cc430973be0c7a9df40744b1182753', 'start': 600, 'stop': 1190, 'split': 'mixed', 'contexts': 452, 'profile': 'cb514bbcd7bc5a7b4f7667267fc7bfa778354eafe55035d4a85b7fa8e1788898', 'decoder': 'a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc', 'quantized': False, 'sources': {'blend': 397, 'mix': 1139}, 'arms': {}}
+coverage-832 {'coupled': 829, 'solved': 1292, 'cheaper': 456, 'equal': 832, 'worse': 4, 'joint_solved': 702, 'mutual': 353, 'mutual_cheaper': 226, 'expanded': 21556, 'n': 1536, 'cost': 92015, 'retained': 85917, 'model': '8c457af5facf76e0ac5a77484eb7273dbc31d0d7183d0e4306a9d2f538d2a55b', 'beam': 4, 'extra': 0, 'contraction': 'c1', 'relation': 'joint', 'limit': 7, 'nominal': 0.0662718, 'cpu': 44.9482, 'wall': 225.8292, 'mode': 'operand', 'prepare_cpu': 0.0229}
+marginal-832 {'coupled': 829, 'solved': 1210, 'cheaper': 398, 'equal': 805, 'worse': 7, 'joint_solved': 633, 'mutual': 313, 'mutual_cheaper': 190, 'expanded': 21772, 'n': 1536, 'cost': 92015, 'retained': 86738, 'model': 'a8eed3d9366eec313ac945174b7276149436a3781dbc64beaf3b218c74cd41f7', 'beam': 4, 'extra': 0, 'contraction': 'c1', 'relation': 'joint', 'limit': 7, 'nominal': 0.0573493, 'cpu': 46.8223, 'wall': 349.3508, 'mode': 'operand', 'prepare_cpu': 0.0385}
+COMPLETE

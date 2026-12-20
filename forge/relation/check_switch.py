@@ -67,10 +67,21 @@ def check():
         torch.testing.assert_close(Policy(dst,path,scale=0).logits(x,4),pred,atol=2.e-5,rtol=1.e-5)
         assert not torch.equal(Policy(dst,path,ablation='shuffle').logits(x,4),predictions)
         torch.testing.assert_close(net(x,4),policy.net(x,4))
+        from cached_switch import Policy as Serving
+        for flag in (False,True):
+            for mode in ('','shuffle','off'):
+                a=Policy(dst,path,capacity=1,ablation=mode,int8=flag)
+                b=Serving(dst,path,capacity=1,ablation=mode,int8=flag)
+                for xx in (x,x.flip(0)):
+                    torch.testing.assert_close(a.logits(xx,4),b.logits(xx,4),atol=0,rtol=0)
+                    assert a.visits==b.visits and len(b.cache)<=1
+        q=Serving(dst,path,capacity=n)
+        q.logits(x,4)
         reject(lambda:Policy(dst,dst))
         (dst.with_suffix('')/part_name(0)).write_bytes(b'bad shard')
         reject(lambda:Policy(dst,path))
         reject(lambda:policy.logits(x,4))
+        reject(lambda:q.logits(x,4))
     print('Gradient, order invariance, two independent routers, float and int8 replay, damaged export checks passed.')
 
 if __name__=='__main__':check()

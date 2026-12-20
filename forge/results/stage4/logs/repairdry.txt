@@ -1,0 +1,13 @@
+loaded d1fa74ba483db1c7ca64cbb223817f7dd931a06a14bb7490a869e3f954596c91 {'fit': Counter({'actions': 75700, 'tokens': 9274, 'states': 642, 'two': 349, 'three': 80, 'roots': 47}), 'dev': Counter({'actions': 92810, 'tokens': 10710, 'states': 697, 'two': 175, 'roots': 96, 'three': 32})} [0.22697725800000024, 1.2948433780111372] 258176
+loaded d1fa74ba483db1c7ca64cbb223817f7dd931a06a14bb7490a869e3f954596c91 {'fit': Counter({'actions': 75700, 'tokens': 9274, 'states': 642, 'two': 349, 'three': 80, 'roots': 47}), 'dev': Counter({'actions': 92810, 'tokens': 10710, 'states': 697, 'two': 175, 'roots': 96, 'three': 32})} [0.1736824269999997, 0.8613536120392382] 258292
+resumed reach 337 2
+reach 337 1 11 181 0.46212 [1, 6]
+reach 337 2 22 181 0.45505 [2, 11]
+reach 337 3 33 181 0.45298 [3, 14]
+test dev reach 337 {'normal': 181, 'hide': 181, 'int8': 181, 'base': 181, 'rule': 139, 'both': 191}
+loaded d1fa74ba483db1c7ca64cbb223817f7dd931a06a14bb7490a869e3f954596c91 {'fit': Counter({'actions': 75700, 'tokens': 9274, 'states': 642, 'two': 349, 'three': 80, 'roots': 47}), 'dev': Counter({'actions': 92810, 'tokens': 10710, 'states': 697, 'two': 175, 'roots': 96, 'three': 32})} [0.1759252090000003, 1.1634154570056126] 258436
+reach 337 1 11 181 0.46212 [1, 5]
+reach 337 2 22 181 0.45505 [2, 8]
+reach 337 3 33 181 0.45298 [2, 11]
+test dev reach 337 {'normal': 181, 'hide': 181, 'int8': 181, 'base': 181, 'rule': 139, 'both': 191}
+COMPLETE

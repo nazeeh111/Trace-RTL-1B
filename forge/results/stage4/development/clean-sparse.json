@@ -1,0 +1,93 @@
+{
+  "cases": {
+    "cli-switch1b": {
+      "cpu": 36.2362,
+      "identical": true,
+      "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+      "model": {
+        "decisions": 296,
+        "decoder": "9fc7ce99680171a8fc0cd400b1faed7964e29a6a6236393ea7f33ccfa44e8595",
+        "decoder_precision": "dynamic-int8",
+        "distinct_routes": 32,
+        "mode": "scratch",
+        "parameters": {
+          "active": 1287121,
+          "experts": 1216,
+          "per_expert": 822400,
+          "shared": 464721,
+          "total": 1000503121,
+          "trainable": 1000038400
+        },
+        "quantize": true,
+        "residual_precision": "int8-row",
+        "scratch": "41ffee3bdfaf4354c0bf61f739f5edea44ee63ccd3def631be6abc69b450a678",
+        "shards": 38,
+        "type": "conditional-ffn-operand-v1"
+      },
+      "original_impl": {
+        "area": 94.164,
+        "cec": true,
+        "met": true,
+        "sha": "5d7f467ad45edf67a6cc13bef65cbb267f2660bcf204e7e32b9c956743601554",
+        "slack": 1.373967
+      },
+      "result": "9fa5b39c38c1401f3729cf04eb24d5fbc4978d4c8ad26d96081496260906f4cb",
+      "result_impl": {
+        "area": 88.046,
+        "cec": true,
+        "met": true,
+        "sha": "7c7e9a2ad9959cb27b2beb1ced37eadad2accfe305cb8fe26ce2728259173921",
+        "slack": 1.492688
+      },
+      "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+      "top": "riscv_decoder",
+      "wall": 234.3077
+    },
+    "cli-switch1b-fp": {
+      "cpu": 25.9988,
+      "identical": true,
+      "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+      "model": {
+        "decisions": 283,
+        "decoder": "9fc7ce99680171a8fc0cd400b1faed7964e29a6a6236393ea7f33ccfa44e8595",
+        "decoder_precision": "float32",
+        "distinct_routes": 28,
+        "mode": "scratch",
+        "parameters": {
+          "active": 1287121,
+          "experts": 1216,
+          "per_expert": 822400,
+          "shared": 464721,
+          "total": 1000503121,
+          "trainable": 1000038400
+        },
+        "quantize": false,
+        "residual_precision": "int8-row",
+        "scratch": "41ffee3bdfaf4354c0bf61f739f5edea44ee63ccd3def631be6abc69b450a678",
+        "shards": 38,
+        "type": "conditional-ffn-operand-v1"
+      },
+      "original_impl": {
+        "area": 94.164,
+        "cec": true,
+        "met": true,
+        "sha": "5d7f467ad45edf67a6cc13bef65cbb267f2660bcf204e7e32b9c956743601554",
+        "slack": 1.373967
+      },
+      "result": "5a938175c6c47266be5b122abcf30d781a91a19f1e0f667675abaa4c864205aa",
+      "result_impl": {
+        "area": 93.632,
+        "cec": true,
+        "met": true,
+        "sha": "4123f96812e9fc7f887562eb011b0f7d99cc1825b2c6653014660444bae8b9d8",
+        "slack": 1.403838
+      },
+      "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+      "top": "riscv_decoder",
+      "wall": 154.4641
+    }
+  },
+  "commit": "20b727fbd486f38e4f83fda099e807757b1dd951",
+  "shards": 38,
+  "source": "github release trace-sparse-v1"
+}

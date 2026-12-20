@@ -1,0 +1,57 @@
+{
+  "compound": {
+    "code_limit": 72,
+    "growth": 1.6,
+    "method": "encoding",
+    "pair": "c-coverage-222",
+    "stages": 4
+  },
+  "contract": {
+    "code_limit": 72,
+    "method": "encoding",
+    "pair": "contract"
+  },
+  "conventional": {
+    "beam": 8,
+    "encode": "diagram",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "phase9",
+    "word": "word3000"
+  },
+  "cover": {
+    "code_limit": 72,
+    "method": "encoding",
+    "pair": "c-coverage-222"
+  },
+  "diagram": {
+    "code_limit": 72,
+    "encode": "diagram",
+    "method": "encoding"
+  },
+  "early": {
+    "code_limit": 72,
+    "method": "encoding",
+    "pair": "operand-early"
+  },
+  "encoded": {
+    "beam": 8,
+    "encode": "policy",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "ordinary": {
+    "beam": 8,
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "phase9",
+    "word": "word3000"
+  }
+}

@@ -75,6 +75,26 @@ class Gate(unittest.TestCase):
         out,trace=model.propose(cfg,module,top,[])
         self.assertTrue(out.startswith(b'module demo('))
         self.assertTrue(trace['stats'])
+    def test_verified_duplicates(self):
+        from unittest.mock import patch
+        import match
+        with tempfile.TemporaryDirectory() as d:
+            memo={}
+            def call(src=b'a',candidate=b'b',top='test',cache=memo):
+                return match.bench_trial(d,'run',src,candidate,top,True,{'request':'ref'},cache,['one',2])
+            valid=dict(verified=True,eligible=True,accepted=True)
+            with patch.object(match,'trial',return_value=valid) as audit:
+                self.assertEqual(call(),(valid,None))
+                self.assertEqual(call(),(valid,['one',2]))
+                self.assertEqual(call(src=b'c'),(valid,None))
+                self.assertEqual(call(top='another'),(valid,None))
+                self.assertEqual(call(cache=None),(valid,None))
+                self.assertEqual(audit.call_count,4)
+            for missing in [dict(verified=False),dict(valid,accepted=False)]:
+                with patch.object(match,'trial',return_value=missing) as audit:
+                    for i in range(2):self.assertEqual(call(candidate=b'd'),(missing,None))
+                    self.assertEqual(audit.call_count,2)
+
     def test_selection(self):
         src=b'a'
         first=dict(index=1,accepted=False,verification=dict(area=5,slack=-.1))

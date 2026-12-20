@@ -1,0 +1,84 @@
+{
+  "completed": [
+    [
+      "dev",
+      "3556dd276d4ea80af2bbb000300d742f4c77dedcc5cfe9733dde4ac853e85a80",
+      768
+    ],
+    [
+      "fit",
+      "a574ed191b3a9902273204ccc17217af7116865fb554049e46ee88d170e3c2b5",
+      12288
+    ],
+    [
+      "mixed",
+      "de77467622712482633397abc8a7f8254ac7e984567630902c7f958ac4670ade",
+      1536
+    ]
+  ],
+  "setup": [
+    "8a144ed2ed4b7d5aab02adcd76ff6831ae32b8cb07aaeb78e82e4b8935b80cc5",
+    "{\"arity\": 12, \"batch\": 96, \"beam\": 4, \"branches\": 7, \"dev\": 768, \"fit\": 12288, \"limit\": 7, \"mixed\": 1536, \"proposer\": \"5c91926482b1022d6d1180e4a5d11095194cdf8130ff95e3b46dc77d45b3701a\", \"stop\": 1190, \"three\": 6}"
+  ],
+  "statistics": {
+    "dev": {
+      "actions": 769450,
+      "branch-2": 1439,
+      "branch-3": 274,
+      "branch-unknown2": 3142,
+      "branch-unknown3": 134,
+      "cpu": 39.108398221,
+      "parents": 768,
+      "proposer_solved": 668,
+      "root-2": 17,
+      "root-3": 29,
+      "root-unknown2": 638,
+      "root-unknown3": 80,
+      "roots": 764,
+      "states": 5753,
+      "tokens": 88580,
+      "visited": 9368,
+      "wall": 202.16611362877302
+    },
+    "fit": {
+      "actions": 12464705,
+      "branch-2": 22663,
+      "branch-3": 4677,
+      "branch-unknown2": 50604,
+      "branch-unknown3": 2453,
+      "cpu": 659.1226279440003,
+      "large": 126,
+      "parents": 12288,
+      "proposer_solved": 10576,
+      "root-2": 284,
+      "root-3": 429,
+      "root-unknown2": 10139,
+      "root-unknown3": 1341,
+      "roots": 12193,
+      "states": 92590,
+      "tokens": 1429130,
+      "visited": 154093,
+      "wall": 3294.788113438408
+    },
+    "mixed": {
+      "actions": 1610560,
+      "branch-2": 2625,
+      "branch-3": 695,
+      "branch-unknown2": 6853,
+      "branch-unknown3": 305,
+      "cpu": 96.1923691049999,
+      "large": 34,
+      "parents": 1536,
+      "proposer_solved": 1302,
+      "root-2": 7,
+      "root-3": 30,
+      "root-unknown2": 1396,
+      "root-unknown3": 102,
+      "roots": 1535,
+      "states": 12013,
+      "tokens": 185076,
+      "visited": 21319,
+      "wall": 545.044788972009
+    }
+  }
+}

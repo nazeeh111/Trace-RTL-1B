@@ -1,0 +1,32 @@
+corpus 28be74f0cfa2c6c68e0a2fbc08b7ef44750656520394fa5043502a9f8b36f9ce {'dev': Counter({'links': 14026, 'definitions': 9106, 'nodes': 8608, 'shared': 2233, 'groups': 16, 'usable': 16}), 'mixed': Counter({'links': 39324, 'definitions': 26958, 'nodes': 26046, 'shared': 8242, 'groups': 16, 'usable': 16}), 'fit': Counter({'links': 40307, 'definitions': 25565, 'nodes': 24195, 'shared': 6656, 'groups': 48, 'usable': 44})} [0.9238363800000005, 5.548807634040713]
+corpus 28be74f0cfa2c6c68e0a2fbc08b7ef44750656520394fa5043502a9f8b36f9ce {'dev': Counter({'links': 14026, 'definitions': 9106, 'nodes': 8608, 'shared': 2233, 'groups': 16, 'usable': 16}), 'mixed': Counter({'links': 39324, 'definitions': 26958, 'nodes': 26046, 'shared': 8242, 'groups': 16, 'usable': 16}), 'fit': Counter({'links': 40307, 'definitions': 25565, 'nodes': 24195, 'shared': 6656, 'groups': 48, 'usable': 44})} [0.9219409490000001, 6.80028947093524]
+recovered message 47 1
+message 47 1 4 0.623188 1 [0, 1]
+message 47 2 8 0.632337 0 [1, 2]
+message 47 4 16 0.645774 0 [1, 3]
+Traceback (most recent call last):
+  File "./forge/choice/train_allocation.py", line 187, in <module>
+    run(p.parse_args())
+  File "./forge/choice/train_allocation.py", line 178, in run
+    if not fit(args,data,meta,load,seed,mode,folder):return
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./forge/choice/train_allocation.py", line 151, in fit
+    total=elapsed()
+          ^^^^^^^^^
+  File "./forge/choice/train_allocation.py", line 115, in elapsed
+    def elapsed():return [prior[0]+time.process_time()-t,prior[1]+time.monotonic()-w]
+                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~^~
+TypeError: unsupported operand type(s) for -: 'float' and 'dict'
+corpus 28be74f0cfa2c6c68e0a2fbc08b7ef44750656520394fa5043502a9f8b36f9ce {'dev': Counter({'links': 14026, 'definitions': 9106, 'nodes': 8608, 'shared': 2233, 'groups': 16, 'usable': 16}), 'mixed': Counter({'links': 39324, 'definitions': 26958, 'nodes': 26046, 'shared': 8242, 'groups': 16, 'usable': 16}), 'fit': Counter({'links': 40307, 'definitions': 25565, 'nodes': 24195, 'shared': 6656, 'groups': 48, 'usable': 44})} [0.9109357420000004, 6.204013277078047]
+corpus 28be74f0cfa2c6c68e0a2fbc08b7ef44750656520394fa5043502a9f8b36f9ce {'dev': Counter({'links': 14026, 'definitions': 9106, 'nodes': 8608, 'shared': 2233, 'groups': 16, 'usable': 16}), 'mixed': Counter({'links': 39324, 'definitions': 26958, 'nodes': 26046, 'shared': 8242, 'groups': 16, 'usable': 16}), 'fit': Counter({'links': 40307, 'definitions': 25565, 'nodes': 24195, 'shared': 6656, 'groups': 48, 'usable': 44})} [0.9996542480000001, 4.037172677926719]
+recovered message 47 1
+message 47 1 4 0.623188 1 [1, 3]
+message 47 2 8 0.632337 0 [1, 7]
+message 47 4 16 0.645774 0 [2, 13]
+test dev message 47 {'n': 16, 'reference': 2053.968364139047, 'bound': 1347.430203741355, 'relative': 10.332384856642022, 'induced': 2076.510392834338, 'retained': 2053.968364139047, 'wins': 0, 'ratio': 0.6457740535401264, 'total_ratio': 0.6560131242849747}
+corpus 28be74f0cfa2c6c68e0a2fbc08b7ef44750656520394fa5043502a9f8b36f9ce {'dev': Counter({'links': 14026, 'definitions': 9106, 'nodes': 8608, 'shared': 2233, 'groups': 16, 'usable': 16}), 'mixed': Counter({'links': 39324, 'definitions': 26958, 'nodes': 26046, 'shared': 8242, 'groups': 16, 'usable': 16}), 'fit': Counter({'links': 40307, 'definitions': 25565, 'nodes': 24195, 'shared': 6656, 'groups': 48, 'usable': 44})} [1.1344324129999999, 6.763191889040172]
+message 47 1 4 0.623188 1 [0, 3]
+message 47 2 8 0.632337 0 [1, 5]
+message 47 4 16 0.645774 0 [1, 10]
+test dev message 47 {'n': 16, 'reference': 2053.968364139047, 'bound': 1347.430203741355, 'relative': 10.332384856642022, 'induced': 2076.510392834338, 'retained': 2053.968364139047, 'wins': 0, 'ratio': 0.6457740535401264, 'total_ratio': 0.6560131242849747}
+COMPLETE

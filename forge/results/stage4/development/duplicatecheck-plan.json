@@ -1,0 +1,67 @@
+{
+  "adjust": {
+    "beam": 8,
+    "coding": "copy",
+    "correction": "repair-preview",
+    "guard": "paired-f17",
+    "method": "assemble",
+    "pair": "switch-1b",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "compact": {
+    "beam": 8,
+    "coding": "copy",
+    "guard": "paired-f17",
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "main": {
+    "beam": 8,
+    "coding": "copy",
+    "guard": "paired-f17",
+    "method": "assemble",
+    "pair": "switch-1b",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "normal": {
+    "beam": 8,
+    "coding": "copy",
+    "correction": "repair-preview",
+    "guard": "paired-f17",
+    "method": "assemble",
+    "pair": "operand-early",
+    "price": "phase9",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "off": {
+    "ablation": "off",
+    "beam": 8,
+    "coding": "copy",
+    "guard": "paired-f17",
+    "method": "assemble",
+    "pair": "switch-1b",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "shuffle": {
+    "ablation": "shuffle",
+    "beam": 8,
+    "coding": "copy",
+    "guard": "paired-f17",
+    "method": "assemble",
+    "pair": "switch-1b",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  }
+}

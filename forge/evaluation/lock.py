@@ -32,9 +32,9 @@ def manifest():
     for name,entries in recipe['plans'].items():
         if not name.replace('-','').isalnum() or not 1<=len(entries)<=ATTEMPTS:raise ValueError('invalid plan')
         for cfg in entries:
-            for role in ('guard','pair','price','word','judge','predictor','value','factor','order','relative','correction'):
+            for role in ('guard','pair','price','word','judge','predictor','value','factor','order','relative','correction','allocation','prefix'):
                 key=cfg.get(role,'none').split(':')[-1]
-                if key in ('none','fold','entropy','random','analytic','uniform','virtual','unit','typed','contract','nodes','blend','greedy','equal','lookahead','swap','size','support','natural','influence'):continue
+                if key in ('none','fold','entropy','random','analytic','uniform','virtual','unit','typed','contract','nodes','blend','greedy','equal','lookahead','swap','size','support','natural','influence','identity','first','reuse','depend','variation','density','active','derivative','flow','error','cover'):continue
                 if 'forge/weights/'+key+'.safetensors' not in inventory:raise ValueError('missing weights '+key)
     return dict(identity=digest(encode(recipe)),recipe=recipe)
 

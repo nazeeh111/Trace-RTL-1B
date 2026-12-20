@@ -30,7 +30,9 @@ tags:
         spec=importlib.util.spec_from_file_location('verified_shards',root/'forge/weights/fetch.py')
         module=importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
-        module.install(dst,local=experts,link=True)
+        # Never alter inode metadata on shards that may be in use by
+        # an integrity-checking inference process.
+        module.install(dst,local=experts)
     elif experts is not None:raise ValueError('missing committed model index')
     files=sorted(p for p in out.rglob('*') if p.is_file())
     (out/'SHA256SUMS').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+str(p.relative_to(out))+'\n' for p in files))

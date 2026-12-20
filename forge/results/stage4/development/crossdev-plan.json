@@ -1,0 +1,95 @@
+{
+  "compact": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "operand-early",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "compiler": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "compiler",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "contract": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "contract",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "cover": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "disabled": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "fold",
+    "int8": true,
+    "method": "assemble",
+    "pair": "contract",
+    "price": "typed",
+    "windows": false,
+    "word": "analytic"
+  },
+  "joint": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "windows": true,
+    "word": "word3000"
+  },
+  "native": {
+    "beam": 8,
+    "borrow": 0,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "original": {
+    "beam": 8,
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "phase9",
+    "word": "word3000"
+  }
+}

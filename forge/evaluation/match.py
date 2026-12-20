@@ -47,8 +47,10 @@ def describe(trace):
     # Program hashes include full traces. The portable receipt excludes
     # module bodies, raw graph fragments and intermediate tool paths.
     take=['method','mode','approach','beam','limit','selection','graph','seed_graphs','count',
-          'queries','candidate','rank','program','prompt','moments','observer','observer_q8','observations','excluded','seed','prefill','generated','stats','guard_stats','encoding_stats','cross_stats','routing_stats','selected','choices']
+          'queries','candidate','rank','program','prompt','moments','observer','observer_q8','observations','excluded','seed','prefill','generated','stats','guard_stats','encoding_stats','cross_stats','routing_stats','guidance_stats','selected','choices']
     item={k:trace[k] for k in take if k in trace}
+    if 'prefix_stats' in trace:
+        item['prefix_stats']={k:v for k,v in trace['prefix_stats'].items() if k!='searches'}
     if 'selection' in trace:
         entry=next(x for x in trace['programs'] if x['name']==trace['selection'])
         item['selected_graph']=entry['sha']
@@ -69,7 +71,24 @@ def verify_ref(out,stamp,src,info,canonical,maps):
         print(info['id'],style,rec['valid'],rec.get('area'),rec.get('slack'),rec.get('reason'),flush=True)
     return items
 
-def invoke(out,stamp,src,info,mod,canonical,runner,arm,plan,base,store):
+def bench_trial(out,stamp,src,data,top,canonical,base,memo,attempt):
+    """Share completed proof work only for exactly identical requests.
+
+    The memo is private to a single design in one benchmark invocation.
+    Persisted receipts and failed checks can never populate this cache.
+    The installable optimizer always requests fresh proofs.
+    """
+    key=(stamp,src,data,top,canonical,base['request'])
+    if memo is not None and key in memo:
+        value,provenance=memo[key]
+        return value,provenance
+    with tempfile.TemporaryDirectory(dir=out) as td:
+        value=trial(Path(td),src,data,top,canonical,base)
+    if memo is not None and value.get('verified') and (value['accepted'] or not value['eligible']):
+        memo[key]=value,attempt
+    return value,None
+
+def invoke(out,stamp,src,info,mod,canonical,runner,arm,plan,base,store,memo=None):
     history=[];results=[];spent=0.
     for i,cfg in enumerate(plan):
         tag=digest(encode([stamp,arm,i,cfg,history,base['request']]))
@@ -93,9 +112,9 @@ def invoke(out,stamp,src,info,mod,canonical,runner,arm,plan,base,store):
                     result.update(reason=info0.get('error','no proposal'),status='unchanged')
                     return result
                 result['candidate']=digest(data)
-                with tempfile.TemporaryDirectory(dir=out) as td:
-                    evidence=trial(Path(td),src,data,info['top'],canonical,base)
+                evidence,reused=bench_trial(out,stamp,src,data,info['top'],canonical,base,memo,[arm,i+1])
                 result.update(verification=evidence,accepted=evidence['accepted'],status='checked')
+                if reused is not None:result['shared_verification']=reused
                 if evidence['accepted']:
                     if store:
                         (out/f'candidate-{i+1}.v').write_bytes(data)
@@ -191,17 +210,20 @@ def evaluate(args):
         else:
             values=verify_ref(d/'references',key,src,data,canonical,MAPS)
             base=values['abc']
+        memo={}
         for arm in arms:
             dest=d/arm
             if not base['valid']:
                 original(dest,digest(encode([key,arm,base['request']])),src,arm,
                          'reference failed equivalence or timing',args.store_rtl)
                 continue
-            result=invoke(dest,key,src,data,mod,canonical,runner,arm,plans[arm],base,args.store_rtl)
+            result=invoke(dest,key,src,data,mod,canonical,runner,arm,plans[arm],base,args.store_rtl,memo)
             pick=rank(result,src,base)
             body=dict(method=arm,first=rank(result[:1],src,base),best=pick,
                       proposal_cpu=round(sum(r['proposal_cpu'] for r in result),6),
-                      verification_cpu=round(sum(r.get('verification',{}).get('cpu',0.) for r in result),6))
+                      verification_cpu=round(sum(r.get('verification',{}).get('cpu',0.) for r in result),6),
+                      actual_verification_cpu=round(sum(r.get('verification',{}).get('cpu',0.)
+                           for r in result if 'shared_verification' not in r),6))
             record(dest/'result.json',digest(encode([key,arm,[x['request'] for x in result]])),lambda:body)
             if args.store_rtl:
                 code=(dest/('candidate-%d.v'%pick['selected'])).read_bytes() if pick['accepted'] else src

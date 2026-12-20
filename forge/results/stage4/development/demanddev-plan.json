@@ -1,0 +1,108 @@
+{
+  "contract": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "contract",
+    "price": "phase9",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "cover": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "loose": {
+    "anchor": false,
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "neutral": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "fold",
+    "int8": true,
+    "method": "assemble",
+    "pair": "contract",
+    "price": "typed",
+    "relax": true,
+    "windows": false,
+    "word": "analytic"
+  },
+  "ordinary": {
+    "beam": 8,
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "phase9",
+    "relax": true,
+    "word": "word3000"
+  },
+  "original": {
+    "beam": 8,
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "phase9",
+    "word": "word3000"
+  },
+  "price": {
+    "beam": 8,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "typed",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  },
+  "typed": {
+    "beam": 8,
+    "guard": "fold",
+    "int8": true,
+    "method": "assemble",
+    "price": "typed",
+    "relax": true,
+    "word": "analytic"
+  },
+  "uniform": {
+    "beam": 8,
+    "bias": 0.0,
+    "contraction": 1,
+    "cross": "preferred",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "c-coverage-222",
+    "price": "phase9",
+    "relax": true,
+    "windows": false,
+    "word": "word3000"
+  }
+}

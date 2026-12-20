@@ -4,7 +4,7 @@ import importlib.util,sys,hashlib,math
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from optimize import Proposer,generate
-for name in ('opponent','backbone','factor','order'):
+for name in ('opponent','backbone','factor','order','prefix'):
     sys.path.append(str(ROOT/name))
 from study import abc
 from compiler import Compiler
@@ -53,6 +53,15 @@ def compiler(module,top,mode):
 def bind(path,role,quantized=False,base=None):
     meta,weights=read(path)
     kind=meta['kind']
+    if role=='prefix':
+        from scan_model import Policy as Prefix
+        return Prefix(path,q8=quantized)
+    if role=='allocation':
+        from allocation import Policy as Split
+        return Split(path,q8=quantized)
+    if role=='order' and kind=='coordinate-delta-v1':
+        from change_axes import Change,Policy as Pivot
+        return Change(Pivot(path,q8=quantized))
     if role=='order':
         from axis_model import Policy as Axis
         return Axis(path,int8=quantized)
@@ -107,6 +116,11 @@ class Models:
                 return opponent.Agent(self.compact,key)
             if role=='guard' and key in ('fold','random','entropy','error'):return load_model(key)
             if role=='word' and key in ('uniform','random','analytic'):return None if key=='analytic' else key
+            if role=='prefix' and key in ('size','cover'):return key
+            if role=='allocation' and key in ('equal','active','derivative','flow'):return key
+            if role=='order' and key in ('identity','first','reuse','depend','variation','density'):
+                from change_axes import Change
+                return Change(key)
             if role=='order' and key in ('natural','size','swap','lookahead','influence','support'):return key
             if role=='factor' and key in ('greedy','equal','lookahead'):return key
             if role=='value' and key in ('nodes','typed','virtual','blend'):return key
@@ -123,7 +137,7 @@ class Models:
             self.meta[key]=sha(path)
             if role=='judge':return Duel(path,q8)
             if role=='pair' and read(path)[0]['kind']=='conditional-ffn-operand-v1':
-                from switch_model import Policy as ConditionalFFN
+                from cached_switch import Policy as ConditionalFFN
                 trunk=ROOT/'weights/wide-scratch-327.safetensors'
                 self.meta[trunk.stem]=sha(trunk)
                 return ConditionalFFN(path,trunk,int8=q8,ablation=ablation)
@@ -149,18 +163,35 @@ class Models:
     def prepare(self,cfg):
         if cfg['method'] in opponent.MODELS:return {'bot':self.net(cfg['method'],'agent')}
         nets={k:self.net(cfg[k],k,cfg.get('int8',False),cfg.get('ablation','') if k=='pair' else '')
-              for k in ('guard','word','price','pair','judge','predictor','value','factor','order','relative') if k in cfg}
+              for k in ('guard','word','price','pair','judge','predictor','value','factor','order','relative','allocation','prefix') if k in cfg}
         if cfg.get('correction'):
-            from triangle import Policy as Adjustment
             name=cfg['correction']
             if not name.replace('-','').isalnum():raise ValueError('correction')
             path=ROOT/'weights'/(name+'.safetensors')
             if self.extra and not path.is_file():path=Path(self.extra)/path.name
             self.meta[name]=sha(path)
-            tag=('correction',name,id(nets['pair']),bool(cfg.get('int8')),bool(cfg.get('mask')))
+            tag=('correction',name,id(nets['pair']),bool(cfg.get('int8')),bool(cfg.get('mask')),cfg.get('bypass',''))
             if tag not in self.cache:
-                self.cache[tag]=Adjustment(path,nets['pair'],int8=bool(cfg.get('int8')),mask=bool(cfg.get('mask')))
+                meta,_=read(path)
+                if meta['kind']=='cross-scale-correction-v1':
+                    from arbitrate import Policy as Adjustment,STEMS
+                    companion=ROOT/'weights'/(STEMS[1]+'.safetensors')
+                    self.meta[STEMS[1]]=sha(companion)
+                    if (cfg.get('pair')!=STEMS[2] or
+                        any(self.meta[k]!=meta['sources'][k] for k in STEMS)):
+                        raise ValueError('expected complete policy set')
+                    option=dict(compact=companion,ablation=cfg.get('bypass',''))
+                elif meta['kind']=='bounded-error-mixture-v1':
+                    from repair import Policy as Adjustment
+                    option=dict(hide=bool(cfg.get('mask')))
+                else:
+                    from triangle import Policy as Adjustment
+                    option=dict(mask=bool(cfg.get('mask')))
+                self.cache[tag]=Adjustment(path,nets['pair'],int8=bool(cfg.get('int8')),**option)
             nets['pair']=self.cache[tag]
+        if cfg.get('lookahead'):
+            from endgame import Guide
+            nets['pair']=Guide(nets['pair'],cfg['lookahead'])
         return nets
     def propose(self,cfg,module,top,history):
         nets=self.prepare(cfg)
@@ -169,7 +200,10 @@ class Models:
         # for proposals where no applicable subproblem was found.
         tracked=getattr(pair,'model',pair)
         before=tracked.visits.copy() if hasattr(tracked,'visits') else None
+        stats_before=getattr(pair,'statistics',{}).copy()
         answer,trace=self.run(cfg,module,top,history,nets)
+        if getattr(pair,'statistics',None):
+            trace['guidance_stats']={k:v-stats_before.get(k,0) for k,v in pair.statistics.items()}
         if before is not None:
             routed=tracked.visits-before
             total=sum(routed.values())
@@ -202,6 +236,24 @@ class Models:
         pair=('contract',cfg.get('contraction',2),nets['pair']) if 'pair' in nets else None
         beam=cfg.get('beam',12)
         limit=cfg.get('limit',18)
+        planner=None
+        if 'prefix' in nets:
+            from evolve_scan import Planner
+            planner=Planner(nets['prefix'],amount=cfg.get('population',32),rounds=cfg.get('generations',3),
+                limit=cfg.get('target_ns',1.66),guide=cfg.get('guide',True),sites=cfg.get('prefix_sites',8))
+        if kind=='scan':
+            from evolve_scan import compiler as with_scan
+            from quotient import Synthesis
+            from study import Plan
+            if planner is None:raise ValueError('no prefix policy')
+            if guard is not None:
+                obj=with_scan(Synthesis,planner)(module,Plan(),guard,beam=beam,scorer=word,limit=limit)
+                obj.plus=True
+            else:obj=with_scan(Compiler,planner)(module,1)
+            y=obj.run()
+            if not planner.calls:return None,dict(error='no arithmetic site')
+            z=abc(y,cfg.get('abc',1))
+            return z.verilog(top,module['ports']).encode(),dict(prefix_stats=planner.stats(),graph=z.score())
         if kind=='calibrated':
             from calibrate import guided
             return guided(module,top,cfg,nets,history)
@@ -239,8 +291,12 @@ class Models:
             relaxation=None
             if cfg.get('relax'):
                 relaxation=dict(steps=cfg.get('steps',36),bias=cfg.get('bias',1.6),anchor=cfg.get('anchor',True))
+            allocation=None
+            if 'allocation' in nets:
+                if relaxation:raise ValueError('choose one sharing solver')
+                allocation=dict(policy=nets['allocation'],steps=cfg.get('steps',10))
             proposal,trace=construct(module,top,guard,word,price,beam=beam,limit=limit,encoding=encoding,cross=cross,
-                    relax=relaxation,
+                    relax=relaxation,allocation=allocation,planner=planner,
                     cycles=cfg.get('cycles',2),rank=cfg.get('rank',0),refresh=cfg.get('refresh',True),
                     specialized=pair,sites=cfg.get('sites',96),divisor=nets.get('factor'),
                     cover=cfg.get('cover',1),learned_cost=nets.get('value'),ordering=nets.get('order'),

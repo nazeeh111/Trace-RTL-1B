@@ -357,5 +357,89 @@ d="$p/ckpt/orders/paired-17"
 arms+=(--arm mask "$d/best.safetensors" mask --arm initial "$d/initial.safetensors" normal --arm int8 "$d/best.safetensors" int8)
 python3 -u forge/order/map_comparison.py order "$p/train/orders.sqlite" "$p/maporder" --count 512 "${arms[@]}"
   ;;
-  *) echo "Choose generate, standalone, scale, context, feedback, labels, cost, value, phase, placed, adapt, set, factor, sparse-pilot, sparse, sparse-test, order, map-factor, map-order, contrast, suffix-pilot, exact-suffix, coverage-repeats, isolated, isolated-adapt or isolated-scale" >&2; exit 2;;
+  switch-profile)
+python3 -u forge/relation/profile_switch.py --capacity 1
+python3 -u forge/relation/profile_switch.py --index forge/weights/switch-1b.safetensors --source "$p/train/switch.sqlite" --out "$p/profile5.json" --count 192 --repeats 4
+  ;;
+  gather-live)
+a=(python3 -u forge/relation/visit.py "$p/train/relation1200.sqlite" forge/weights/c-coverage-222.safetensors "$p/train/visit.sqlite")
+"${a[@]}" --until 1
+"${a[@]}"
+a=(python3 -u forge/relation/visit_cache.py "$p/train/visit.sqlite" forge/weights/wide-scratch-327.safetensors "$p/train/repair.sqlite")
+"${a[@]}"
+  ;;
+  repair)
+python3 -u forge/relation/train_repair.py "$p/train/repair.sqlite" "$p/ckpt/repair"
+  ;;
+  map-repair)
+wgt=wide-scratch-327
+c=c-coverage-222
+s=switch-1b
+arms=(--arm base "$wgt" unchanged standard --arm compact "$c" unchanged standard --arm heuristic none rule1 standard --arm weak "$wgt" rule0.4 standard --arm add "$wgt" rule1 standard
+ --arm sparse "$s" unchanged standard --arm sparse-half "$s" unchanged half --arm sparse-reach "$s" reach-337 standard
+ --arm sparse-swap "$s" reach-337 shuffle --arm sparse-lite "$s" reach-337 half --arm compact-reach "$c" reach-337 standard
+ --arm reach-int8 "$wgt" reach-337 int8 --arm reach-hide "$wgt" reach-337 hide)
+for seed in 337 531 760;do
+ for k in reach direct prior alone origin;do
+    arms+=(--arm "$k-$seed" "$wgt" "$k-$seed" standard)
+ done
+done
+python3 -u forge/relation/repair_play.py "$p/train/relation1200.sqlite" "$p/ckpt/repair" "$p/repair-play" "${arms[@]}"
+python3 -u forge/relation/isolated.py "$p/train/relation1200.sqlite" "$p/train/charge1200.sqlite" "$p/repair-mapped" "$p/repair-play" --compare base compact sparse reach-337
+  ;;
+  endgame)
+s=switch-1b
+b=wide-scratch-327
+k=c-coverage-222
+python3 -u forge/relation/endgame_play.py "$p/train/relation1200.sqlite" "$p/ckpt/repair" "$p/endgame-play" \
+ --arm pure contract unchanged standard 10 --arm exact-two contract unchanged standard 12 --arm exact-three contract unchanged standard 13 \
+ --arm compact "$k" unchanged standard 10 --arm compact-two "$k" unchanged standard 12 --arm compact-three "$k" unchanged standard 13 \
+ --arm base "$b" unchanged standard 10 --arm base-two "$b" unchanged standard 12 \
+ --arm large "$s" unchanged standard 10 --arm large-two "$s" unchanged standard 12 --arm large-three "$s" unchanged standard 13
+python3 -u forge/relation/isolated.py "$p/train/relation1200.sqlite" "$p/train/charge1200.sqlite" "$p/endgame-mapped" "$p/endgame-play" --compare pure exact-three compact compact-two large
+  ;;
+  experts-cache)
+python3 -u forge/relation/ensemble_cache.py "$p/train/repair.sqlite" "$p/train/ensemble.sqlite"
+  ;;
+  arbitrate)
+python3 -u forge/relation/train_arbiter.py "$p/train/repair.sqlite" "$p/train/ensemble.sqlite" "$p/ckpt/arbiter"
+  ;;
+  map-arbitrate)
+python3 -u forge/relation/arbiter_play.py "$p/train/relation1200.sqlite" "$p/ckpt/arbiter" "$p/arbiter-play"
+python3 -u forge/relation/isolated.py "$p/train/relation1200.sqlite" "$p/train/charge1200.sqlite" "$p/arbiter-mapped" "$p/arbiter-play" --compare base compact sparse full-191 nosparse-191
+  ;;
+  share-data)
+c=(python3 -u forge/choice/contexts.py "$p/train/charge1200.sqlite" forge/weights/phase9.safetensors "$p/train/classes.sqlite")
+"${c[@]}" --until 12
+"${c[@]}"
+  ;;
+  share)
+python3 -u forge/choice/train_allocation.py "$p/train/classes.sqlite" "$p/ckpt/allocation"
+python3 -u forge/choice/play_allocation.py "$p/train/classes.sqlite" "$p/ckpt/allocation" "$p/alloc-mixed"
+  ;;
+  carry-data)
+run=(python3 -u forge/prefix/tasks.py "$p/train/scans" --stripes 2 --stripe 0)
+"${run[@]}" --until 2
+"${run[@]}"
+run=(python3 -u forge/prefix/tasks.py "$p/train/scans" --stripes 2 --stripe 1)
+"${run[@]}" --until 2
+"${run[@]}"
+  ;;
+  carry)
+python3 -u forge/prefix/train_scan.py "$p/train/scans" "$p/ckpt/scan"
+  ;;
+  map-carry)
+python3 -u forge/prefix/scan_trial.py "$p/ckpt/scan" "$p/scan-unseen"
+  ;;
+  basis-data)
+python3 -u forge/order/teach_coordinates.py "$p/train/orders.sqlite" "$p/train/coordinates.sqlite" --folds dev fit
+python3 -u forge/order/teach_coordinates.py "$p/train/orders.sqlite" "$p/train/coordinates.sqlite" --folds unseen
+  ;;
+  basis)
+python3 -u forge/order/train_pivot.py "$p/train/coordinates.sqlite" "$p/ckpt/pivot"
+  ;;
+  map-basis)
+python3 -u forge/order/play_pivot.py "$p/train/orders.sqlite" "$p/train/coordinates.sqlite" "$p/ckpt/pivot" "$p/pivot-play"
+  ;;
+  *) echo "Choose generate, standalone, scale, context, feedback, labels, cost, value, phase, placed, adapt, set, factor, sparse-pilot, sparse, sparse-test, order, map-factor, map-order, contrast, suffix-pilot, exact-suffix, coverage-repeats, isolated, isolated-adapt, isolated-scale, switch-profile, gather-live, repair, map-repair, endgame, experts-cache, arbitrate, map-arbitrate, share-data, share, carry-data, carry, map-carry, basis-data, basis, map-basis" >&2; exit 2;;
 esac

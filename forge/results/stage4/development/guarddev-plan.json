@@ -1,0 +1,65 @@
+{
+  "contract": {
+    "beam": 8,
+    "coding": "copy",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "contract",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "duplicate": {
+    "beam": 8,
+    "coding": "copy",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "operand-early",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "free": {
+    "beam": 8,
+    "coding": "free",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "operand-early",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "larger": {
+    "beam": 8,
+    "coding": "copy",
+    "guard": "paired-f17",
+    "int8": false,
+    "method": "assemble",
+    "pair": "wide-scratch-327",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  },
+  "ordinary": {
+    "beam": 8,
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "price": "phase9",
+    "word": "word3000"
+  },
+  "zero": {
+    "beam": 8,
+    "coding": "zero",
+    "guard": "paired-f17",
+    "int8": true,
+    "method": "assemble",
+    "pair": "operand-early",
+    "price": "phase9",
+    "windows": false,
+    "word": "word3000"
+  }
+}

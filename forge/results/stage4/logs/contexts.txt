@@ -1,0 +1,59 @@
+0 0 dev 1 1 0.24
+0 0 dev 1 1 0.24
+40 40 fit 22 487 3.24
+80 80 fit 45 1161 7.56
+120 120 fit 73 2073 12.25
+160 160 fit 97 2521 15.07
+200 201 fit 127 3312 20.72
+240 241 fit 151 3807 23.56
+280 282 dev 34 1160 7.44
+320 323 fit 205 5260 30.8
+360 363 fit 229 5943 33.74
+Traceback (most recent call last):
+  File "./forge/choice/contexts.py", line 128, in <module>
+    run(p.parse_args())
+  File "./forge/choice/contexts.py", line 114, in run
+    with db:db.execute('insert into items values(?,?,?,?,?,?,?,?,?)',
+sqlite3.OperationalError: database is locked
+0 0 dev 1 1 0.24
+40 40 fit 22 487 3.24
+80 80 fit 45 1161 7.56
+120 120 fit 73 2073 12.25
+160 160 fit 97 2521 15.07
+200 201 fit 127 3312 20.72
+240 241 fit 151 3807 23.56
+280 282 dev 34 1160 7.44
+320 323 fit 205 5260 30.8
+360 363 fit 229 5943 33.74
+0 0 dev 1 1 0.24
+40 40 fit 22 487 3.24
+80 80 fit 45 1161 7.56
+120 120 fit 73 2073 12.25
+160 160 fit 97 2521 15.07
+200 201 fit 127 3312 20.72
+240 241 fit 151 3807 23.56
+280 282 dev 34 1160 7.44
+320 323 fit 205 5260 30.8
+360 363 fit 229 5943 33.74
+400 404 fit 257 6746 39.33
+440 444 fit 281 7424 43.19
+480 486 fit 313 8399 49.06
+520 526 fit 334 9029 52.74
+560 566 dev 69 1743 11.72
+600 607 fit 388 10775 63.76
+640 647 fit 412 11388 67.03
+680 687 fit 442 11913 71.11
+720 729 mixed 146 6617 60.25
+760 770 dev 85 1998 13.42
+800 810 fit 518 14391 85.23
+840 852 fit 539 14823 88.0
+880 892 fit 570 15475 90.93
+920 934 fit 593 15889 93.67
+960 976 fit 624 16654 97.79
+1000 1016 fit 646 17399 101.21
+1040 1058 mixed 211 9534 85.59
+1080 1099 mixed 220 9952 89.78
+1120 1140 fit 723 19790 116.47
+1160 1182 fit 754 20597 120.76
+complete {'dev': Counter({'alternatives': 89702, 'nodes': 84984, 'sat': 37387, 'decisions': 36015, 'flexible': 3463, 'outputs': 2301, 'height': 1939, 'graphs': 669, 'roots': 141, 'usable': 136, 'wall': 105.67253469093703, 'cpu': 22.0383430950001, 'excluded': 0}), 'mixed': Counter({'alternatives': 310231, 'nodes': 296485, 'sat': 151800, 'decisions': 147723, 'flexible': 10887, 'height': 5641, 'outputs': 3941, 'graphs': 1430, 'wall': 470.08188495750073, 'roots': 240, 'usable': 240, 'cpu': 96.782978513, 'excluded': 0}), 'fit': Counter({'alternatives': 493138, 'nodes': 466267, 'sat': 194317, 'decisions': 188427, 'flexible': 20844, 'outputs': 11994, 'height': 9915, 'graphs': 3818, 'roots': 797, 'usable': 758, 'wall': 589.7619180652546, 'cpu': 121.6254306599997, 'excluded': 0})} 315144
+COMPLETE

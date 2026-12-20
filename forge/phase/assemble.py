@@ -56,12 +56,17 @@ def risk(g,a,d):
         value*=1.+.78*max(0.,float(d)-1.72)
     return value*(1.+max(0,level-38)*.003)
 
-def mosaic(pool,price,penalty,new=None,relax=None):
+def mosaic(pool,price,penalty,new=None,relax=None,allocation=None):
     assignments=flow(pool,price,rounds=4,penalty=penalty)
     demand_stats={}
     if relax is not None:
         from demand import optimize
         assignments,demand_stats=optimize(pool,assignments,price,penalty,**relax)
+    divided={}
+    if allocation is not None:
+        if relax:raise ValueError('choose one solver')
+        from allocation import optimize
+        assignments,divided=optimize(pool,assignments,price,penalty,**allocation)
     g,bad=realize(pool,assignments)
     if bad:raise ArithmeticError('invalid extraction')
     hist=Counter()
@@ -72,12 +77,13 @@ def mosaic(pool,price,penalty,new=None,relax=None):
     return g,dict(flexible=count,assigned=len(assignments),demand=demand_stats,
             created=sum((j,k) in new for j,k in assignments.items()) if new else 0,
             outside_largest=len(assignments)-max(hist.values(),default=0),
+            **(dict(allocation=divided) if allocation is not None else {}),
             overlap=dict(sorted(hist.items())),price=price,depth_penalty=penalty)
 
 def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
               specialized=None,sites=96,refresh=True,exclude=(),observer=None,
               intervention='reference',iterations=3,divisor=None,cover=1,learned_cost=None,
-              ordering=None,order_width=9,encoding=None,cross=None,relax=None):
+              ordering=None,order_width=9,encoding=None,cross=None,relax=None,allocation=None,planner=None):
     if not 1<=cycles<=4 or rank<0:raise ValueError('assembly bounds')
     pool,items,obs=build(mod,guard,word,scorer,beam=beam,limit=limit)
     try:
@@ -118,6 +124,20 @@ def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
             label,src=items[index]
             cross_stats,created=expand(pool,src,pool.models[index],pair,**opts)
             cross_stats['source']=label
+        if planner is not None:
+            from evolve_scan import compiler as with_scan
+            from quotient import Synthesis
+            from study import Plan
+            from radix import lower
+            obj=with_scan(Synthesis,planner)(mod,Plan(),guard,beam=beam,scorer=word,limit=limit)
+            obj.plus=True
+            h=obj.run()
+            if planner.calls:
+                submit('scan',h,dict(stage=0))
+                h,count=lower(h,1)
+                if count:submit('scan-planes',h,dict(stage=0))
+                submit('scan-abc',abc(h,1),dict(stage=0))
+                price_all(True)
         if encoding is not None:
             from encoding import design
             source=items[0][1]
@@ -169,7 +189,7 @@ def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
             grid=[(.7,.14),(1.,.01),(.35,.28)] if turn%2==0 else [(.9,.15),(.56,.03),(.78,.44)]
             proposals=[]
             for i,(mix,depth) in enumerate(grid):
-                h,details=mosaic(pool,mix,depth,created,relax)
+                h,details=mosaic(pool,mix,depth,created,relax,allocation)
                 label=f'compose-{turn}-{i}'
                 submit(label,h,dict(stage=turn+1,extraction=details))
                 proposals.append((label,h,details))
@@ -195,6 +215,7 @@ def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
         trace=dict(approach='assemble',beam=beam,limit=limit,cycles=cycles,refresh=refresh,
                   seed_graphs=seeds,count=len(lines),queries=queries+len(obs),programs=lines,
                   selection=winner['name'],rank=rank,graph=winner['size'],merged=pool.report(),candidate=sha(output))
+        if planner is not None:trace['prefix_stats']=planner.stats()
         if encoding is not None:trace['encoding_stats']=report
         if cross is not None:
             cross_stats['used']=max((t.get('extraction',{}).get('created',0) for t in lines),default=0)
