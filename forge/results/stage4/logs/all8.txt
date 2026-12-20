@@ -1,0 +1,94 @@
+make: Entering directory './forge'
+python3 recover/tutor.py
+0 [ 4.48730469  0.64404297 32.        ] [  0   0 329 353 349 351 340 326]
+1 [ 3.9921875   0.82080078 32.        ] [  0   0 539 416 325 288 250 230]
+2 [ 4.01269531  0.77783203 32.        ] [  0   0 542 402 319 293 257 235]
+python3 relation/check.py
+980 terminal problems, 8 code symmetries, input permutations, 769 graph witnesses verified
+python3 relation/check_observe.py
+exhaustive intervention checks 272 selected 75 refuted patterns 228 refinements 262
+python3 relation/check_ripple.py
+verified node interventions 283 edits 51 priced 28 batch isolation and training loss
+python3 relation/check_set.py
+set attention agrees with dense reference, permuting operands preserves logits
+python3 relation/check_switch.py
+Gradient, order invariance, two independent routers, float and int8 replay, damaged export checks passed.
+python3 relation/check_mismatch.py
+Exhaustive agreement for 1680 gate decisions and all 28 distances
+python3 relation/check_repair.py
+Censoring values and gradients, target sets, five policy variants and quantized outputs passed
+python3 relation/check_forecast.py
+Five neutral priorities replayed ordinary beams and expansion counts at widths 1 and 4
+python3 relation/check_arbiter.py
+Six ablations passed functional removal, ordering, probability, gradient and int8 tests
+python3 relation/check_relay.py
+Signed operand permutation, dynamic int8, displacement intervention, cache and censoring passed
+python3 relation/check_exact.py
+bounded relation synthesis agrees with independent enumeration on 1173 questions
+python3 relation/check_suffix.py
+74 native minimum-length and first-action tests passed
+python3 relation/check_triangle.py
+48 signed action permutations, scalar contractions, masked decoder and int8 inference passed
+python3 relation/check_bridge.py
+150 projected relations and three scalar encoding replays passed
+python3 relation/check_sheets.py
+256 exhaustive rectangle problems, 64 random graphs, 3 banks and three SAT faults
+python3 relation/check_rect.py
+256 matrices in FP32 and INT8, permutation, masking and corruption checks passed
+python3 relation/check_encoding.py
+checked 52 cofactor matrices 207 realizations 33 non-Cartesian cases 6 complete subgraph changes
+python3 relation/check_crosscut.py
+{'considered': 433, 'removed': 304, 'outside': 212, 'extended': 380, 'tasks': 295, 'expanded': 2404, 'solved': 118, 'vertices': 210, 'extracted': 38, 'selected': 6, 'tried': 200, 'aligned': 200, 'added': 207, 'new_choices': 73, 'reuse': 89, 'cross': 76}
+python3 choice/check_bundles.py
+504 cell/pin matches, 70 multi-output graphs, 440 cross-source patterns, feedback fault rejected
+python3 choice/check_demand.py
+demand 1058 extractions {'tested': 96, 'improved': 62, 'changed': 1054}
+python3 choice/check_dividend.py
+Checked 6132 complete extractions and 1158 finite differences
+python3 prefix/check_scan.py
+Arithmetic case checks at widths 1–5 exhaustive, wider sampled [818400, 819200]
+python3 factor/check_factor.py
+matched exact 309 resource bounds 91 symmetries 143 covers 1044 rewrites 2367 circuits 315
+python3 order/check_order.py
+Cofactor, multi-output reconstruction and 912 exhaustive ordering checks passed.
+python3 order/check_coordinates.py
+Reconstructed 1024 reversible presentations over 361120 output bits with 840 exhaustive order checks
+python3 phase/virtual.py
+signed virtual mappings 8659 CPU 0.7521
+python3 phase/check_fields.py
+amortized area conserved across 48 graphs with repeated pins
+antisymmetric comparison verified in float and dynamic int8
+tested permutation and zero dependence on auxiliary predictions for 20 scratch states
+python3 phase/check_posterior.py
+sequential and direct prediction agree, positive costs sum to area, cache resets
+python3 phase/check_cohort.py
+Five equivalent implementations, signed choices, charges and batch permutations passed
+python3 evaluation/check_gate.py
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 26.330s
+
+OK
+python3 evaluation/check_defaults.py
+Default parameters independently replayed, original protected, seven unsafe variants rejected
+python3 opponent/check_editor.py
+four expressions on all inputs, a tool call and eight rejected responses
+python3 check_procedural.py
+process proof and exhaustive replay passed, differing circuit rejected
+wide control and arithmetic proof, simulation and driver fault check passed
+python3 check_dialect.py
+signed, ascending and shifted ports verified on 512 vectors, five changes rejected
+python3 checks.py
+........
+----------------------------------------------------------------------
+Ran 8 tests in 1.366s
+
+OK
+python3 check_diagram.py
+cross-checked Python and C++ on 64 graphs, 128 corruptions, 64 truth tables and malformed artifacts
+make: Leaving directory './forge'
+make: Entering directory './forge'
+python3 choice/check_lp.py
+Checked 45 graphs against 5110 extractions, permutations and disjoint batches
+make: Leaving directory './forge'
+COMPLETE

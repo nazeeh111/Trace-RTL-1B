@@ -1,0 +1,944 @@
+{
+  "attempt-1": {
+    "accepted": false,
+    "candidate": "13f5a7052625607e018daae4ad9ca48697d2234a5b42fefb51746d94b5a8e5e6",
+    "cpu_before": 0.0,
+    "index": 1,
+    "method": "structural",
+    "parameters": {
+      "method": "structural",
+      "style": "lut4"
+    },
+    "proposal_cpu": 1.114917,
+    "proposal_wall": 5.804635,
+    "reason": "ValueError eqy failed",
+    "request": "9637d94639ad05f2cc7c3f35d407598c2f80a6272aeea98d847d14870f6cb98a",
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "status": "checked",
+    "trace": {
+      "candidate": "13f5a7052625607e018daae4ad9ca48697d2234a5b42fefb51746d94b5a8e5e6",
+      "method": "structural",
+      "mode": "lut4",
+      "trace_sha": "4fafcc2f5217161a1b916a1f817e75905a3abe9552d1dec104be2c44143cbfec"
+    },
+    "verification": {
+      "accepted": false,
+      "area": 83.524,
+      "candidate": "13f5a7052625607e018daae4ad9ca48697d2234a5b42fefb51746d94b5a8e5e6",
+      "cpu": 18.3801,
+      "eligible": true,
+      "evidence": {
+        "accepted": false,
+        "check": {
+          "all_outputs_defined": true,
+          "candidate": "13f5a7052625607e018daae4ad9ca48697d2234a5b42fefb51746d94b5a8e5e6",
+          "canonical": true,
+          "cpu": 7.999,
+          "eligible": true,
+          "front_cpu": 1.1181,
+          "interface": [
+            [
+              "valid_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "fetch_fault_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "enable_muldiv_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "opcode_i",
+              "input",
+              32,
+              0,
+              0,
+              0
+            ],
+            [
+              "invalid_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "exec_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "lsu_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "branch_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "mul_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "div_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "csr_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "rd_valid_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mapping": "abc",
+          "original_impl": {
+            "area": 94.164,
+            "cec": true,
+            "cec_cpu": 0.5778,
+            "constants": {},
+            "met": true,
+            "sha": "5d7f467ad45edf67a6cc13bef65cbb267f2660bcf204e7e32b9c956743601554",
+            "slack": 1.373967,
+            "sta_cpu": 0.6067,
+            "synth_cpu": 1.4665
+          },
+          "proof": "direct",
+          "result_impl": {
+            "area": 83.524,
+            "cec": true,
+            "cec_cpu": 0.5302,
+            "constants": {},
+            "met": true,
+            "sha": "e9c2d77aea1060a9490e7524e12d0a47465018e9accf070ef371ba6ffea16771",
+            "slack": 1.45899,
+            "sta_cpu": 0.5805,
+            "synth_cpu": 2.5727
+          },
+          "sat": true,
+          "sat_cpu": 0.5458,
+          "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+          "spec": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+          "timing_rescue": false,
+          "top": "riscv_decoder",
+          "verified": true,
+          "wall": 42.707
+        },
+        "independent": {
+          "all_outputs_defined": true,
+          "candidate": "13f5a7052625607e018daae4ad9ca48697d2234a5b42fefb51746d94b5a8e5e6",
+          "canonical": true,
+          "cpu": 10.379,
+          "error": "ValueError eqy failed",
+          "front_cpu": 1.4439,
+          "interface": [
+            [
+              "valid_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "fetch_fault_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "enable_muldiv_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "opcode_i",
+              "input",
+              32,
+              0,
+              0,
+              0
+            ],
+            [
+              "invalid_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "exec_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "lsu_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "branch_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "mul_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "div_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "csr_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "rd_valid_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mapping": "abc",
+          "original_impl": {
+            "area": 94.164,
+            "cec": true,
+            "cec_cpu": 0.5372,
+            "constants": {},
+            "met": true,
+            "sha": "5d7f467ad45edf67a6cc13bef65cbb267f2660bcf204e7e32b9c956743601554",
+            "slack": 1.373967,
+            "sta_cpu": 0.6267,
+            "synth_cpu": 1.6823
+          },
+          "proof": "direct",
+          "result_impl": {
+            "area": 83.524,
+            "cec": true,
+            "cec_cpu": 0.6184,
+            "constants": {},
+            "met": true,
+            "sha": "e9c2d77aea1060a9490e7524e12d0a47465018e9accf070ef371ba6ffea16771",
+            "slack": 1.45899,
+            "sta_cpu": 0.6782,
+            "synth_cpu": 2.6881
+          },
+          "sat": true,
+          "sat_cpu": 0.5925,
+          "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+          "spec": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+          "top": "riscv_decoder",
+          "verified": false,
+          "wall": 47.021
+        },
+        "reason": "ValueError eqy failed"
+      },
+      "reason": "ValueError eqy failed",
+      "slack": 1.45899,
+      "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+      "verified": true,
+      "wall": 89.7302
+    }
+  },
+  "attempt-2": {
+    "accepted": false,
+    "candidate": "cc27fa5614ceef3ff23954f3269e1268f1e998a15f7dcf3d0593cbabbfef4cb3",
+    "cpu_before": 1.114917,
+    "index": 2,
+    "method": "structural",
+    "parameters": {
+      "method": "structural",
+      "style": "aig"
+    },
+    "proposal_cpu": 0.974899,
+    "proposal_wall": 4.535624,
+    "reason": "ValueError eqy failed",
+    "request": "4a40e7a71da4f0f2320dc4f25ee86c504722fab7cc47481ec5db3b2f31d00152",
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "status": "checked",
+    "trace": {
+      "candidate": "cc27fa5614ceef3ff23954f3269e1268f1e998a15f7dcf3d0593cbabbfef4cb3",
+      "method": "structural",
+      "mode": "aig",
+      "trace_sha": "1743b334aa5309359f92554a788afc3920889519e3e4dfa086aa98e6086b5746"
+    },
+    "verification": {
+      "accepted": false,
+      "area": 90.174,
+      "candidate": "cc27fa5614ceef3ff23954f3269e1268f1e998a15f7dcf3d0593cbabbfef4cb3",
+      "cpu": 14.1639,
+      "eligible": true,
+      "evidence": {
+        "accepted": false,
+        "check": {
+          "all_outputs_defined": true,
+          "candidate": "cc27fa5614ceef3ff23954f3269e1268f1e998a15f7dcf3d0593cbabbfef4cb3",
+          "canonical": true,
+          "cpu": 6.238,
+          "eligible": true,
+          "front_cpu": 1.0912,
+          "interface": [
+            [
+              "valid_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "fetch_fault_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "enable_muldiv_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "opcode_i",
+              "input",
+              32,
+              0,
+              0,
+              0
+            ],
+            [
+              "invalid_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "exec_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "lsu_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "branch_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "mul_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "div_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "csr_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "rd_valid_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mapping": "abc",
+          "original_impl": {
+            "area": 94.164,
+            "cec": true,
+            "cec_cpu": 0.53,
+            "constants": {},
+            "met": true,
+            "sha": "5d7f467ad45edf67a6cc13bef65cbb267f2660bcf204e7e32b9c956743601554",
+            "slack": 1.373967,
+            "sta_cpu": 0.5518,
+            "synth_cpu": 1.5625
+          },
+          "proof": "direct",
+          "result_impl": {
+            "area": 90.174,
+            "cec": true,
+            "cec_cpu": 0.4664,
+            "constants": {},
+            "met": true,
+            "sha": "f3c0a56cfb6b182f5e8ef66f20e592255b58848be096e9522746315c6713bdab",
+            "slack": 1.440909,
+            "sta_cpu": 0.5613,
+            "synth_cpu": 1.0171
+          },
+          "sat": true,
+          "sat_cpu": 0.4578,
+          "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+          "spec": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+          "timing_rescue": false,
+          "top": "riscv_decoder",
+          "verified": true,
+          "wall": 31.835
+        },
+        "independent": {
+          "all_outputs_defined": true,
+          "candidate": "cc27fa5614ceef3ff23954f3269e1268f1e998a15f7dcf3d0593cbabbfef4cb3",
+          "canonical": true,
+          "cpu": 7.924,
+          "error": "ValueError eqy failed",
+          "front_cpu": 0.99,
+          "interface": [
+            [
+              "valid_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "fetch_fault_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "enable_muldiv_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "opcode_i",
+              "input",
+              32,
+              0,
+              0,
+              0
+            ],
+            [
+              "invalid_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "exec_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "lsu_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "branch_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "mul_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "div_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "csr_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "rd_valid_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mapping": "abc",
+          "original_impl": {
+            "area": 94.164,
+            "cec": true,
+            "cec_cpu": 0.4978,
+            "constants": {},
+            "met": true,
+            "sha": "5d7f467ad45edf67a6cc13bef65cbb267f2660bcf204e7e32b9c956743601554",
+            "slack": 1.373967,
+            "sta_cpu": 0.5912,
+            "synth_cpu": 1.4561
+          },
+          "proof": "direct",
+          "result_impl": {
+            "area": 90.174,
+            "cec": true,
+            "cec_cpu": 0.5247,
+            "constants": {},
+            "met": true,
+            "sha": "f3c0a56cfb6b182f5e8ef66f20e592255b58848be096e9522746315c6713bdab",
+            "slack": 1.440909,
+            "sta_cpu": 0.5875,
+            "synth_cpu": 1.0513
+          },
+          "sat": true,
+          "sat_cpu": 0.5154,
+          "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+          "spec": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+          "top": "riscv_decoder",
+          "verified": false,
+          "wall": 35.599
+        },
+        "reason": "ValueError eqy failed"
+      },
+      "reason": "ValueError eqy failed",
+      "slack": 1.440909,
+      "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+      "verified": true,
+      "wall": 67.436
+    }
+  },
+  "attempt-3": {
+    "accepted": false,
+    "candidate": "c04c89ce9db88375d39d662ac843f2e2199c4727d84d96b2275768f4f5210e03",
+    "cpu_before": 2.089816,
+    "index": 3,
+    "method": "structural",
+    "parameters": {
+      "method": "structural",
+      "style": "simple"
+    },
+    "proposal_cpu": 1.12462,
+    "proposal_wall": 5.436983,
+    "reason": "ValueError eqy failed",
+    "request": "5a1fede79af573497be16cfdbf483c771cbb928db8b8eba940cb33c64d6596bf",
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "status": "checked",
+    "trace": {
+      "candidate": "c04c89ce9db88375d39d662ac843f2e2199c4727d84d96b2275768f4f5210e03",
+      "method": "structural",
+      "mode": "simple",
+      "trace_sha": "ee18bb3a41b07ccb0f533dc1319d01ab5128ac25a076083638d3c8c8d9d68fbb"
+    },
+    "verification": {
+      "accepted": false,
+      "area": 88.578,
+      "candidate": "c04c89ce9db88375d39d662ac843f2e2199c4727d84d96b2275768f4f5210e03",
+      "cpu": 14.7319,
+      "eligible": true,
+      "evidence": {
+        "accepted": false,
+        "check": {
+          "all_outputs_defined": true,
+          "candidate": "c04c89ce9db88375d39d662ac843f2e2199c4727d84d96b2275768f4f5210e03",
+          "canonical": true,
+          "cpu": 6.672,
+          "eligible": true,
+          "front_cpu": 1.1972,
+          "interface": [
+            [
+              "valid_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "fetch_fault_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "enable_muldiv_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "opcode_i",
+              "input",
+              32,
+              0,
+              0,
+              0
+            ],
+            [
+              "invalid_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "exec_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "lsu_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "branch_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "mul_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "div_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "csr_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "rd_valid_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mapping": "abc",
+          "original_impl": {
+            "area": 94.164,
+            "cec": true,
+            "cec_cpu": 0.5822,
+            "constants": {},
+            "met": true,
+            "sha": "5d7f467ad45edf67a6cc13bef65cbb267f2660bcf204e7e32b9c956743601554",
+            "slack": 1.373967,
+            "sta_cpu": 0.6261,
+            "synth_cpu": 1.6894
+          },
+          "proof": "direct",
+          "result_impl": {
+            "area": 88.578,
+            "cec": true,
+            "cec_cpu": 0.5456,
+            "constants": {},
+            "met": true,
+            "sha": "10cfceaa7fdc5b25346f350f0a4eef3fcd7e8cdd585cfc1aba3fc0e657249918",
+            "slack": 1.483269,
+            "sta_cpu": 0.5987,
+            "synth_cpu": 1.0073
+          },
+          "sat": true,
+          "sat_cpu": 0.4251,
+          "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+          "spec": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+          "timing_rescue": false,
+          "top": "riscv_decoder",
+          "verified": true,
+          "wall": 31.478
+        },
+        "independent": {
+          "all_outputs_defined": true,
+          "candidate": "c04c89ce9db88375d39d662ac843f2e2199c4727d84d96b2275768f4f5210e03",
+          "canonical": true,
+          "cpu": 8.058,
+          "error": "ValueError eqy failed",
+          "front_cpu": 1.0181,
+          "interface": [
+            [
+              "valid_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "fetch_fault_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "enable_muldiv_i",
+              "input",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "opcode_i",
+              "input",
+              32,
+              0,
+              0,
+              0
+            ],
+            [
+              "invalid_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "exec_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "lsu_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "branch_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "mul_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "div_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "csr_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              "rd_valid_o",
+              "output",
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mapping": "abc",
+          "original_impl": {
+            "area": 94.164,
+            "cec": true,
+            "cec_cpu": 0.5046,
+            "constants": {},
+            "met": true,
+            "sha": "5d7f467ad45edf67a6cc13bef65cbb267f2660bcf204e7e32b9c956743601554",
+            "slack": 1.373967,
+            "sta_cpu": 0.577,
+            "synth_cpu": 1.5246
+          },
+          "proof": "direct",
+          "result_impl": {
+            "area": 88.578,
+            "cec": true,
+            "cec_cpu": 0.5111,
+            "constants": {},
+            "met": true,
+            "sha": "10cfceaa7fdc5b25346f350f0a4eef3fcd7e8cdd585cfc1aba3fc0e657249918",
+            "slack": 1.483269,
+            "sta_cpu": 0.6151,
+            "synth_cpu": 0.9514
+          },
+          "sat": true,
+          "sat_cpu": 0.5942,
+          "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+          "spec": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+          "top": "riscv_decoder",
+          "verified": false,
+          "wall": 32.921
+        },
+        "reason": "ValueError eqy failed"
+      },
+      "reason": "ValueError eqy failed",
+      "slack": 1.483269,
+      "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+      "verified": true,
+      "wall": 64.4005
+    }
+  }
+}

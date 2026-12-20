@@ -1,0 +1,14 @@
+loaded d61237deec5f29fbcbf2cc702d28932e9b389825e733b7bfa8c6f8eaeed154dc {'fit': {'states': 7788, 'actions': 903530, 'tokens': 111686, 'known': 5252}, 'dev': {'states': 5753, 'actions': 769450, 'tokens': 88580, 'known': 1759}} [3.0961562730000005, 14.124073991086334] 540116
+delta 317 1 65 1658 0.27978 [12, 66]
+delta 317 2 130 1688 0.20222 [24, 114]
+delta 317 3 195 1696 0.17677 [36, 167]
+delta 317 4 260 1704 0.16689 [48, 232]
+delta 317 5 325 1702 0.16397 [60, 279]
+test dev delta 317 {'full': 1702, 'base': 1548, 'compact': 1622, 'sparse': 1546, 'erase': 1699, 'off': 1700, 'hide': 1678, 'head_int8': 1701}
+shared 317 1 65 1663 0.26643 [11, 36]
+shared 317 2 130 1684 0.20679 [25, 81]
+shared 317 3 195 1691 0.18179 [37, 146]
+shared 317 4 260 1697 0.16683 [49, 204]
+shared 317 5 325 1699 0.15613 [59, 263]
+test dev shared 317 {'full': 1699, 'base': 1548, 'compact': 1622, 'sparse': 1546, 'erase': 1699, 'off': 1699, 'hide': 1676, 'head_int8': 1696}
+COMPLETE

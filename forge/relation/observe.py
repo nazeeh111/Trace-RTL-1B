@@ -9,7 +9,8 @@ from dataclasses import replace
 from collections import Counter,defaultdict
 import random
 from windows import Enumerate
-from search import solve,restricted
+from search import restricted
+from forecast import dispatch as solve
 from specification import Problem,axes,corr
 from predicate import Predicates
 from replace import benefit,combine,pack
@@ -105,7 +106,7 @@ def all_outputs(g,src,changes):
     return (False if diff==0 else g.witness(diff)),out
 
 def work(src,view,g,model,patches,*,relation,beam,limit,allow_height,
-         extra,amount,rounds,samples,seed,feedback):
+         extra,amount,rounds,samples,seed,feedback,novelty='plain'):
     rng=random.Random(seed)
     tracker=Watch(view)
     reference={(q.roots,q.divisors):q.problem for q in patches}
@@ -130,6 +131,11 @@ def work(src,view,g,model,patches,*,relation,beam,limit,allow_height,
         for i in sorted(waiting):
             q=patches[i]
             task=restricted(table[i],q.goal,relation)
+            if novelty!='plain':
+                from support_drop import intervene
+                allowed,flags=intervene(len(task.inputs),task.allowed,q.goal,mode=novelty)
+                task=Problem(task.inputs,allowed,task.mask)
+                stats.update({'novelty_'+k:int(v) for k,v in flags.items()})
             jobs[task].append(i)
         batch=sorted(jobs,key=lambda p:-sum(patches[i].cost for i in jobs[p])/(len(jobs[p])**.6))[:amount]
         if not batch:break
@@ -202,7 +208,7 @@ def work(src,view,g,model,patches,*,relation,beam,limit,allow_height,
     return result,dict(stats,refinement=by_round),detail
 
 def apply(original,model,*,amount=120,beam=4,relation='joint',cap=8,depth=3,limit=7,
-          extra=0,allow_height=2,iterations=3,samples=512,seed=823,feedback='counterexample'):
+          extra=0,allow_height=2,iterations=3,samples=512,seed=823,feedback='counterexample',novelty='plain'):
     if feedback not in ('local','counterexample','random'):raise ValueError('mode')
     if not 2<=cap<=8 or not 1<=amount<=2048 or not 1<=iterations<=8 or not 8<=samples<=4096:
         raise ValueError('observation budget')
@@ -217,5 +223,5 @@ def apply(original,model,*,amount=120,beam=4,relation='joint',cap=8,depth=3,limi
             g.hash[tuple(sorted((a,b)))]=v
         return work(src,view,g,model,patches,relation=relation,beam=beam,limit=limit,
                     allow_height=allow_height,extra=extra,amount=amount,rounds=iterations,
-                    samples=samples,seed=seed,feedback=feedback)
+                    samples=samples,seed=seed,feedback=feedback,novelty=novelty)
     finally:g.close()

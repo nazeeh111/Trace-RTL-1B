@@ -47,14 +47,14 @@ def describe(trace):
     # Program hashes include full traces. The portable receipt excludes
     # module bodies, raw graph fragments and intermediate tool paths.
     take=['method','mode','approach','beam','limit','selection','graph','seed_graphs','count',
-          'queries','candidate','rank','program','prompt','moments','observer','observer_q8','observations','excluded','seed','prefill','generated','completion_sha','stats','guard_stats','sheet_stats','encoding_stats','cross_stats','routing_stats','guidance_stats','selected','choices']
+          'queries','candidate','rank','program','prompt','moments','observer','observer_q8','observations','excluded','seed','prefill','generated','completion_sha','stats','guard_stats','sheet_stats','bundle_stats','encoding_stats','cross_stats','routing_stats','guidance_stats','selected','choices']
     item={k:trace[k] for k in take if k in trace}
     if 'prefix_stats' in trace:
         item['prefix_stats']={k:v for k,v in trace['prefix_stats'].items() if k!='searches'}
     if 'selection' in trace:
         entry=next(x for x in trace['programs'] if x['name']==trace['selection'])
         item['selected_graph']=entry['sha']
-        for key in ('extraction','stage','predicted_area','predicted_delay'):
+        for key in ('extraction','bundle','stage','predicted_area','predicted_delay'):
             if key in entry:item[key]=entry[key]
     item['trace_sha']=digest(encode(trace))
     return item
@@ -101,7 +101,11 @@ def invoke(out,stamp,src,info,mod,canonical,runner,arm,plan,base,store,memo=None
                 return result
             tic=time.monotonic();t=cpu()
             try:
-                data,info0=runner.propose(cfg,mod,info['top'],history)
+                if cfg['method']=='structural':
+                    from resynthesis import propose
+                    data,info0=propose(src,info['top'],cfg['style'])
+                else:
+                    data,info0=runner.propose(cfg,mod,info['top'],history)
                 from dialect import inherit
                 data=inherit(src,data,canonical)
                 result['proposal_cpu']=round(cpu()-t,6)

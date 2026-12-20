@@ -441,5 +441,45 @@ python3 -u forge/order/train_pivot.py "$p/train/coordinates.sqlite" "$p/ckpt/piv
   map-basis)
 python3 -u forge/order/play_pivot.py "$p/train/orders.sqlite" "$p/train/coordinates.sqlite" "$p/ckpt/pivot" "$p/pivot-play"
   ;;
-  *) echo "Choose generate, standalone, scale, context, feedback, labels, cost, value, phase, placed, adapt, set, factor, sparse-pilot, sparse, sparse-test, order, map-factor, map-order, contrast, suffix-pilot, exact-suffix, coverage-repeats, isolated, isolated-adapt, isolated-scale, switch-profile, gather-live, repair, map-repair, endgame, experts-cache, arbitrate, map-arbitrate, share-data, share, carry-data, carry, map-carry, basis-data, basis, map-basis" >&2; exit 2;;
+  exclusion-index)
+python3 -u forge/evaluation/fold_guard.py "$p/train/relation.sqlite" "$p/train/relation1200.sqlite"
+    ;;
+  forecast-dev)
+key=c-coverage-222
+head=reach-337
+python3 -u forge/relation/forecast_play.py "$p/train/relation1200.sqlite" "$p/ckpt/repair" "$p/forecast-dev" --fold dev --start 0 --skip 768 --count 384 \
+ --arm neutral "$key" "$head" learned 0 --arm learned "$key" "$head" learned 1.2 --arm budget "$key" "$head" budget 1.2 --arm reverse "$key" "$head" reverse 1.2 --arm confidence "$key" "$head" confidence 1.2 --arm arity "$key" "$head" arity 1.2
+    ;;
+  map-forecast)
+key=c-coverage-222
+head=reach-337
+python3 -u forge/relation/forecast_play.py "$p/train/relation1200.sqlite" "$p/ckpt/repair" "$p/forecast-mixed" \
+ --arm neutral "$key" "$head" learned 0 --arm learned "$key" "$head" learned 1.2 --arm budget "$key" "$head" budget 1.2 --arm reverse "$key" "$head" reverse 1.2 --arm confidence "$key" "$head" confidence 1.2 --arm arity "$key" "$head" arity 1.2 \
+ --arm neutral531 "$key" reach-531 learned 0 --arm learned531 "$key" reach-531 learned 1.2 --arm budget531 "$key" reach-531 budget 1.2 \
+ --arm neutral760 "$key" reach-760 learned 0 --arm learned760 "$key" reach-760 learned 1.2 --arm budget760 "$key" reach-760 budget 1.2
+python3 -u forge/relation/isolated.py "$p/train/relation1200.sqlite" "$p/train/charge1200.sqlite" "$p/forecast-mapped" "$p/forecast-mixed" --compare neutral learned budget neutral531 learned531 budget531 neutral760 learned760 budget760
+    ;;
+  movement-cache)
+python3 -u forge/relation/latent_cache.py "$p/train/repair.sqlite" "$p/train/latent.sqlite"
+    ;;
+  movement)
+python3 -u forge/relation/train_relay.py "$p/train/repair.sqlite" "$p/train/ensemble.sqlite" "$p/train/latent.sqlite" "$p/ckpt/relay"
+    ;;
+  map-movement)
+python3 -u forge/relation/relay_play.py "$p/train/relation1200.sqlite" "$p/ckpt/relay" "$p/relay-play"
+python3 -u forge/relation/isolated.py "$p/train/relation1200.sqlite" "$p/train/charge1200.sqlite" "$p/relay-mapped" "$p/relay-play" --compare base compact sparse delta-317 shared-317 delta-317-off
+    ;;
+  broadcast-data)
+python3 -u forge/relation/rect_data.py "$p/train/rectangles.json"
+python3 -u forge/relation/rect_teacher.py "$p/train/rectangles.json" "$p/train/rectangle-maps" --jobs 2 --id 0
+python3 -u forge/relation/rect_teacher.py "$p/train/rectangles.json" "$p/train/rectangle-maps" --jobs 2 --id 1
+    ;;
+  broadcast)
+python3 -u forge/relation/train_rect.py "$p/train/rectangles.json" "$p/train/rectangle-maps" "$p/ckpt/rect"
+    ;;
+  map-broadcast)
+python3 -u forge/relation/play_rect.py "$p/train/rectangles.json" "$p/ckpt/rect" "$p/rect-wide" --fold wide
+python3 -u forge/relation/play_rect.py "$p/train/rectangles.json" "$p/ckpt/rect" "$p/rect-payload" --fold payload
+    ;;
+  *) echo "Choose generate, standalone, scale, context, feedback, labels, cost, value, phase, placed, adapt, set, factor, sparse-pilot, sparse, sparse-test, order, map-factor, map-order, contrast, suffix-pilot, exact-suffix, coverage-repeats, isolated, isolated-adapt, isolated-scale, switch-profile, gather-live, repair, map-repair, endgame, experts-cache, arbitrate, map-arbitrate, share-data, share, carry-data, carry, map-carry, basis-data, basis, map-basis, exclusion-index, forecast-dev, map-forecast, movement-cache, movement, map-movement, broadcast-data, broadcast, map-broadcast" >&2; exit 2;;
 esac

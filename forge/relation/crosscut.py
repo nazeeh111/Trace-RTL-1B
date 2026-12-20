@@ -14,7 +14,7 @@ checks the emitted RTL from scratch.
 """
 from specification import Graph,Problem,parts,ROOT,signed
 from windows import Enumerate
-from search import solve
+from forecast import dispatch as solve
 from collections import defaultdict,Counter
 from dataclasses import dataclass
 import hashlib,sys

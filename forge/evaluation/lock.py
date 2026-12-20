@@ -17,7 +17,8 @@ def h(path):
     with Path(path).open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 def encode(obj):return json.dumps(obj,sort_keys=True,separators=(',',':'),allow_nan=False).encode()
 def manifest():
-    files=[REPO/'flow.py',REPO/'parity/route.tcl',F/'agent/results.jsonl',F/'Makefile',SCHEDULE]
+    files=[REPO/'flow.py',REPO/'parity/route.tcl',F/'agent/results.jsonl',F/'Makefile',SCHEDULE,
+           HERE/'PROTOCOL.md',REPO/'results/external.json',HERE/'excluded.txt.gz']
     # The conditional transformer verifies every shard against the sealed
     # safetensors index before inference. A source checkout may have only
     # the index and can still run the other programs.

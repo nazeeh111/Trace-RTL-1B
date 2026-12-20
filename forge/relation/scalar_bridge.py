@@ -7,7 +7,7 @@ sampled separator specifications against unrestricted primary inputs.
 from collections import Counter
 from specification import Problem,Solution,axes
 from build import decode as standard,verify,complete,State
-from shrink import solve
+from forecast import contracted as solve
 import hashlib
 
 def supported(columns,care,positive):

@@ -1,0 +1,1315 @@
+{
+  "arbiter": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "arbiter-full-191",
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "correction": "arbiter-full-191",
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "arbiter-full-191",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "cells": [
+    {
+      "beam": 8,
+      "bundles": true,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "neural_cells": true,
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "bundles": true,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "neural_cells": true,
+      "pair": "switch-1b",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "bundles": true,
+      "contraction": 1,
+      "correction": "triangle-exact-137",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "neural_cells": true,
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "cells-fixed": [
+    {
+      "beam": 8,
+      "bundles": true,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "fold",
+      "method": "assemble",
+      "neural_cells": false,
+      "pair": "contract",
+      "price": "typed",
+      "relax": true,
+      "windows": false,
+      "word": "analytic"
+    },
+    {
+      "beam": 8,
+      "bundles": true,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "fold",
+      "method": "assemble",
+      "neural_cells": false,
+      "pair": "contract",
+      "price": "typed",
+      "unique": true,
+      "windows": false,
+      "word": "analytic"
+    },
+    {
+      "beam": 8,
+      "bundles": true,
+      "contraction": 1,
+      "factor": "equal",
+      "guard": "fold",
+      "intervention": "preferred",
+      "method": "assemble",
+      "neural_cells": false,
+      "pair": "contract",
+      "prefix": "cover",
+      "price": "typed",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "analytic"
+    }
+  ],
+  "compact": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "c-coverage-222",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "c-coverage-222",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "c-coverage-222",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "compiler": [
+    {
+      "method": "compiler",
+      "variant": 1
+    },
+    {
+      "method": "compiler",
+      "variant": 2
+    },
+    {
+      "method": "compiler",
+      "variant": 3
+    }
+  ],
+  "compose": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000",
+      "writer": "rect-physical-139"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "order": "pivot-delta-68",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "sites": 64,
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "triangle-exact-137",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "order": "pivot-delta-68",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000",
+      "writer": "rect-physical-139"
+    }
+  ],
+  "editor": [
+    {
+      "method": "editor"
+    },
+    {
+      "method": "editor"
+    },
+    {
+      "method": "editor"
+    }
+  ],
+  "fixed": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "fold",
+      "method": "assemble",
+      "pair": "contract",
+      "price": "typed",
+      "relax": true,
+      "windows": false,
+      "word": "analytic"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "fold",
+      "method": "assemble",
+      "pair": "contract",
+      "price": "typed",
+      "unique": true,
+      "windows": false,
+      "word": "analytic"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "factor": "equal",
+      "guard": "fold",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "contract",
+      "prefix": "cover",
+      "price": "typed",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "analytic"
+    }
+  ],
+  "forecast": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "repair-reach-337",
+      "cross": "preferred",
+      "cross_sites": 80,
+      "forecast": 1.2,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "c-coverage-222",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "correction": "repair-reach-337",
+      "forecast": 1.2,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "c-coverage-222",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "repair-reach-337",
+      "factor": "factor-shared-71",
+      "forecast": 1.2,
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "c-coverage-222",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "greedy": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000",
+      "writer": "greedy"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "order": "identity",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "sites": 64,
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "triangle-exact-137",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "order": "identity",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000",
+      "writer": "greedy"
+    }
+  ],
+  "ignore": [
+    {
+      "guard": "paired-f17",
+      "int8": true,
+      "method": "calibrated",
+      "predictor": "conditional-211",
+      "price": "phase9",
+      "use_observations": false,
+      "word": "word3000"
+    },
+    {
+      "guard": "paired-f17",
+      "int8": true,
+      "method": "calibrated",
+      "predictor": "conditional-211",
+      "price": "phase9",
+      "use_observations": false,
+      "word": "word3000"
+    },
+    {
+      "guard": "paired-f17",
+      "int8": true,
+      "method": "calibrated",
+      "predictor": "conditional-211",
+      "price": "phase9",
+      "use_observations": false,
+      "word": "word3000"
+    }
+  ],
+  "int8": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "int8": true,
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "int8": true,
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "triangle-exact-137",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "int8": true,
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "lookahead": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "lookahead": 2,
+      "method": "assemble",
+      "pair": "c-coverage-222",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "lookahead": 2,
+      "method": "assemble",
+      "pair": "c-coverage-222",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "lookahead": 2,
+      "method": "assemble",
+      "pair": "c-coverage-222",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "masked": [
+    {
+      "ablation": "off",
+      "beam": 8,
+      "bypass": "off",
+      "contraction": 1,
+      "correction": "arbiter-full-191",
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "ablation": "off",
+      "beam": 8,
+      "bypass": "off",
+      "coding": "copy",
+      "contraction": 1,
+      "correction": "arbiter-full-191",
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "ablation": "off",
+      "beam": 8,
+      "bypass": "off",
+      "contraction": 1,
+      "correction": "arbiter-full-191",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "movement": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "relay-delta-317",
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "correction": "relay-delta-317",
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "relay-delta-317",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "movement-off": [
+    {
+      "ablation": "off",
+      "beam": 8,
+      "bypass": "off",
+      "contraction": 1,
+      "correction": "relay-delta-317",
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "ablation": "off",
+      "beam": 8,
+      "bypass": "off",
+      "coding": "copy",
+      "contraction": 1,
+      "correction": "relay-delta-317",
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "ablation": "off",
+      "beam": 8,
+      "bypass": "off",
+      "contraction": 1,
+      "correction": "relay-delta-317",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "off": [
+    {
+      "ablation": "off",
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "ablation": "off",
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "ablation": "off",
+      "beam": 8,
+      "contraction": 1,
+      "correction": "triangle-exact-137",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "one": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "triangle-exact-137",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-1",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "online": [
+    {
+      "guard": "paired-f17",
+      "int8": true,
+      "method": "calibrated",
+      "predictor": "conditional-211",
+      "price": "phase9",
+      "use_observations": true,
+      "word": "word3000"
+    },
+    {
+      "guard": "paired-f17",
+      "int8": true,
+      "method": "calibrated",
+      "predictor": "conditional-211",
+      "price": "phase9",
+      "use_observations": true,
+      "word": "word3000"
+    },
+    {
+      "guard": "paired-f17",
+      "int8": true,
+      "method": "calibrated",
+      "predictor": "conditional-211",
+      "price": "phase9",
+      "use_observations": true,
+      "word": "word3000"
+    }
+  ],
+  "operand": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "operand-early",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "operand-early",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "operand-early",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "proof-change": [
+    {
+      "abc": 1,
+      "beam": 4,
+      "contraction": 1,
+      "feedback": "counterexample",
+      "iterations": 3,
+      "limit": 7,
+      "method": "relation",
+      "novelty": "square",
+      "pair": "switch-1b",
+      "sites": 64
+    },
+    {
+      "abc": 2,
+      "beam": 4,
+      "contraction": 1,
+      "feedback": "counterexample",
+      "iterations": 3,
+      "limit": 7,
+      "method": "relation",
+      "novelty": "square",
+      "pair": "switch-1b",
+      "sites": 64
+    },
+    {
+      "abc": 0,
+      "beam": 4,
+      "contraction": 1,
+      "feedback": "counterexample",
+      "iterations": 3,
+      "limit": 7,
+      "method": "relation",
+      "novelty": "square",
+      "pair": "switch-1b",
+      "sites": 64
+    }
+  ],
+  "proof-counterexample": [
+    {
+      "abc": 1,
+      "beam": 4,
+      "contraction": 1,
+      "feedback": "counterexample",
+      "iterations": 3,
+      "limit": 7,
+      "method": "relation",
+      "pair": "switch-1b",
+      "sites": 64
+    },
+    {
+      "abc": 2,
+      "beam": 4,
+      "contraction": 1,
+      "feedback": "counterexample",
+      "iterations": 3,
+      "limit": 7,
+      "method": "relation",
+      "pair": "switch-1b",
+      "sites": 64
+    },
+    {
+      "abc": 0,
+      "beam": 4,
+      "contraction": 1,
+      "feedback": "counterexample",
+      "iterations": 3,
+      "limit": 7,
+      "method": "relation",
+      "pair": "switch-1b",
+      "sites": 64
+    }
+  ],
+  "proof-local": [
+    {
+      "abc": 1,
+      "beam": 4,
+      "contraction": 1,
+      "feedback": "local",
+      "iterations": 3,
+      "limit": 7,
+      "method": "relation",
+      "pair": "switch-1b",
+      "sites": 64
+    },
+    {
+      "abc": 2,
+      "beam": 4,
+      "contraction": 1,
+      "feedback": "local",
+      "iterations": 3,
+      "limit": 7,
+      "method": "relation",
+      "pair": "switch-1b",
+      "sites": 64
+    },
+    {
+      "abc": 0,
+      "beam": 4,
+      "contraction": 1,
+      "feedback": "local",
+      "iterations": 3,
+      "limit": 7,
+      "method": "relation",
+      "pair": "switch-1b",
+      "sites": 64
+    }
+  ],
+  "proof-random": [
+    {
+      "abc": 1,
+      "beam": 4,
+      "contraction": 1,
+      "feedback": "random",
+      "iterations": 3,
+      "limit": 7,
+      "method": "relation",
+      "pair": "switch-1b",
+      "sites": 64
+    },
+    {
+      "abc": 2,
+      "beam": 4,
+      "contraction": 1,
+      "feedback": "random",
+      "iterations": 3,
+      "limit": 7,
+      "method": "relation",
+      "pair": "switch-1b",
+      "sites": 64
+    },
+    {
+      "abc": 0,
+      "beam": 4,
+      "contraction": 1,
+      "feedback": "random",
+      "iterations": 3,
+      "limit": 7,
+      "method": "relation",
+      "pair": "switch-1b",
+      "sites": 64
+    }
+  ],
+  "q25": [
+    {
+      "method": "q25"
+    },
+    {
+      "method": "q25"
+    },
+    {
+      "method": "q25"
+    }
+  ],
+  "q35": [
+    {
+      "method": "q35"
+    },
+    {
+      "method": "q35"
+    },
+    {
+      "method": "q35"
+    }
+  ],
+  "repair": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "repair-reach-337",
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "c-coverage-222",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "correction": "repair-reach-337",
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "c-coverage-222",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "repair-reach-337",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "c-coverage-222",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "retrained": [
+    {
+      "ablation": "off",
+      "beam": 8,
+      "contraction": 1,
+      "correction": "arbiter-nosparse-191",
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "ablation": "off",
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "correction": "arbiter-nosparse-191",
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "ablation": "off",
+      "beam": 8,
+      "contraction": 1,
+      "correction": "arbiter-nosparse-191",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "shuffle": [
+    {
+      "ablation": "shuffle",
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "ablation": "shuffle",
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "ablation": "shuffle",
+      "beam": 8,
+      "contraction": 1,
+      "correction": "triangle-exact-137",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "sparse": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "structural": [
+    {
+      "method": "structural",
+      "style": "lut4"
+    },
+    {
+      "method": "structural",
+      "style": "aig"
+    },
+    {
+      "method": "structural",
+      "style": "simple"
+    }
+  ],
+  "thirtytwo": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-32",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-32",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "triangle-exact-137",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-32",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "trace": [
+    {
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "beam": 8,
+      "contraction": 1,
+      "correction": "triangle-exact-137",
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ],
+  "unchanged": [
+    {
+      "ablation": "off",
+      "beam": 8,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_sites": 80,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "relax": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "ablation": "off",
+      "beam": 8,
+      "coding": "copy",
+      "contraction": 1,
+      "guard": "paired-f17",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "price": "phase9",
+      "unique": true,
+      "windows": false,
+      "word": "word3000"
+    },
+    {
+      "ablation": "off",
+      "beam": 8,
+      "contraction": 1,
+      "factor": "factor-shared-71",
+      "guard": "paired-f17",
+      "intervention": "preferred",
+      "method": "assemble",
+      "pair": "switch-1b",
+      "prefix": "scan-joint-127",
+      "price": "phase9",
+      "sites": 56,
+      "target_ns": 1.45,
+      "unique": true,
+      "word": "word3000"
+    }
+  ]
+}

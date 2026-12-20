@@ -221,3 +221,57 @@ python3 "$r/isolated.py" "$d/relation1200.sqlite" "$d/charge1200.sqlite" "$d/mea
 ```
 
 The commands include extra interventions on the same examples. The early report includes the first five completed policies from the combination study and six lookahead controls. Identical graphs are mapped once. Additional policies can change batch boundaries and total elapsed time.
+
+## Does a search benefit from predicting the distance to a solution?
+
+When many instructions can complete a circuit, two labels give different information. One indicates which instruction to choose. The other estimates the length of a solution from the present state. The [repair head](relation/repair.py) trains with partially observed lengths. If we exhaust a two-instruction search, the remaining solution could need three instructions or more. The likelihood then includes all unexcluded lengths. It never converts a censored observation into an exact target.
+
+The [beam experiment](relation/forecast.py) uses the same predictions to compare incomplete programs. A state with estimated length distribution $p$ receives a score bonus of $1.2\log\sum_{j=0}^2 p_j\exp(-j)$ at the next beam selection. The three bins represent two, three and more instructions. The decoder carries forward the path log probability alone, so it never counts the same predicted future twice. Setting the multiplier to zero reproduced the original search, including each expansion count. Every method has the same beam width of four and the same ceiling of seven instructions.
+
+| Training seed | Ordinary search | With length forecast | With budget penalty |
+|---|---:|---:|---:|
+| 337 | 435 / 146 | 442 / 150 | 445 / 151 |
+| 531 | 429 / 150 | 435 / 151 | 436 / 151 |
+| 760 | 416 / 143 | 426 / 151 | 425 / 149 |
+
+Each entry is the count recovered and the count with a cheaper instruction sequence among the **same 512** [mixed-family tasks](results/stage4/transfer/forecast-mixed.json). Solving more tasks need not save more area. In seed 531, nominal cost savings actually fell from 6.081% to 6.068%. The [development controls](results/stage4/development/forecast-dev.json) include reversed priorities, action confidence and arity. We did not promote any of these variants to the primary program on the basis of these trials.
+
+## Learning a change of coordinates
+
+The [coordinate model](order/pivot.py) represents invertible changes to the input variables of a decision diagram. The [512-case transfer](results/stage4/transfer/pivot-play.json) evaluates the resulting circuit after restoring the original inputs. With the multi-step search, the learned models saved 2.054%, 2.146% and 2.125% of the total area relative to the ordered representation, compared with 2.014% for the strongest fixed strategy by this measure. Without fallback they saved 0.551%, 0.621% and 0.716%, behind the same fixed strategy at 0.961%. A different fixed strategy reached 1.122% without fallback. These small differences do not establish superiority. The experiment took 612.04 CPU seconds, including 213.16 seconds for measuring 2,239 distinct circuits.
+
+## Rechecking a routed decoder
+
+On a RISC-V **development** decoder, the [INT8 program](results/stage4/development/qdev7.json) emitted a 65.436 µm² mapped design with +1.477033 ns slack. Default ABC used 94.164 µm². The best of eight synthesis recipes by mapped area used 84.056 µm². A fixed program that replaces the learned decisions achieved 65.968 µm². The main floating-point program used 68.894 µm². This is a system result on one heavily studied example.
+
+We sized one die from default synthesis and replayed placement, detailed routing, parasitic extraction, equivalence and timing. The new implementation used 99.750 µm² of routed cells at +1.386990 ns, saving 22.36% versus the [default](results/stage4/physical/decoder-int8-routed.json) at 128.478 µm² and 15.73% versus the [alternative reference](results/stage4/physical/decoder-int8-stronger.json) at 118.370 µm². All had zero reported routing violations. These estimates use the same 64 µm square die. No die shrink or silicon measurement is implied.
+
+## Additional training stages
+
+Use the same scratch directory as the original [extension recipe](extension.sh). The synthetic first-stage databases, published component weights and optional expert shards must be available. Run each stage separately to resume from a completed dependency. The `share` control with linear programming also needs the version of HiGHS listed in the choice experiments.
+
+```sh
+for stage in gather-live repair map-repair forecast-dev map-forecast \
+  experts-cache arbitrate map-arbitrate movement-cache movement map-movement
+do
+  bash forge/extension.sh "$d" "$stage" || exit 1
+done
+for stage in basis-data basis map-basis broadcast-data broadcast map-broadcast \
+  carry-data carry map-carry
+do
+  bash forge/extension.sh "$d" "$stage" || exit 1
+done
+bash forge/extension.sh "$d" exclusion-index
+```
+
+The [hidden-state experiment](relation/relay.py) records the change in each signed signal's representation when the conditional feed-forward path is enabled. The [cache](relation/latent_cache.py) stores the reference and its change with separate INT8 scales. An additional network propagates action evidence between both polarities and their neighbors. With the [same teacher](relation/train_relay.py), we compare a run retrained on shared features, removal of the compact predictions, removal of hidden changes and removal of the mismatch descriptors. Each remains subject to the final proof and implementation gate.
+
+## Does recovering the relation improve the implementation?
+
+We mapped 3,317 distinct graphs for the [repair comparison](results/stage4/transfer/repair-mapped.json) on 512 tasks with 108 parents. With fallback, the compact policy saved 1.200% of total reference area. With the completion head and compact policy it saved 1.487%. The paired 95% interval on the difference spans −0.023 to +0.622 percentage points. The three runs with expert features and the completion head saved 1.281%, 1.318% and 1.119%. Adding scale did not reliably help. The evaluation used 130.03 CPU seconds, including 82.19 for mapping.
+
+The [length forecast](results/stage4/transfer/forecast-mapped.json) study took 85.62 CPU seconds including 38.68 for measuring 1,537 distinct graphs. Its three gains over ordinary search were +0.007, +0.007 and +0.103 percentage points of reference area. All three paired intervals include zero. These trials reuse the same tasks. The many secondary comparisons are exploratory.
+
+We then extracted [128 joint relations](results/stage4/development/fragmentdev.json) from two development designs. Of 422 inspected, the synthetic signature filter excluded 251 and five more were duplicates. The sampler retained 64 per design. At width four the forecast model found a program in 123 cases versus 25 for the fixed decoder. Only two of the forecast model's solutions actually reduced mapped area. Pooling across the tested programs, 109 windows had alternative implementations with identical mapped gate records throughout. Even choosing the cheapest verified result separately in each window saved just 3.724 of 804.916 µm². Windows may overlap.
+
+[Requiring functional changes](results/stage4/development/forceddev.json) in flexible windows covered 116 of 128 cases. With a joint dependency test and width four, the forecast model recovered 24 solutions including twelve on the constrained subset. Two saved area for a combined 0.099% reduction, compared with 0.198% for ordinary decoding. A practical bottleneck is finding a *different* network that survives remapping within the instruction budget. More successful program recovery alone gives weak evidence of progress on that problem.

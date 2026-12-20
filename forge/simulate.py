@@ -38,6 +38,11 @@ def vectors(interface,seed,random_count):
     return list(corpus)
 
 def differential(d,top,interface,seed=67421,samples=4096):
+    from procedural import translation
+    drivers=translation((d/'spec.v').read_bytes())
+    return _compare(d,top,interface,drivers==b'',seed,samples)
+
+def _compare(d,top,interface,small_process,seed,samples):
     for base in ['spec','candidate']:
         raw=(d/(base+'.v')).read_bytes()
         # Locate the declaration outside comments and preserve directive text.
@@ -48,10 +53,8 @@ def differential(d,top,interface,seed=67421,samples=4096):
         i,j=matches[0].span(1)
         (d/(base+'sim.v')).write_bytes(raw[:i]+b'sim_'+base.encode()+raw[j:])
     ni,no=[sum(x[2] for x in interface if x[1]==direction) for direction in ('input','output')]
-    from procedural import translation
-    drivers=translation((d/'spec.v').read_bytes())
-    exhaustive=drivers==b'' or ni<=12
-    if drivers==b'' and ni>16:raise ValueError('exhaustive simulation bound')
+    exhaustive=small_process or ni<=12
+    if small_process and ni>16:raise ValueError('exhaustive simulation bound')
     cases=range(1<<ni) if exhaustive else vectors(interface,seed,samples)
     num=len(cases)
     text=''.join(f'{v:0{(ni+3)//4}x}\n' for v in cases)

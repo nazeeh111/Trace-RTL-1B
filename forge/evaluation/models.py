@@ -204,6 +204,11 @@ class Models:
                     option=dict(mask=bool(cfg.get('mask')))
                 self.cache[tag]=Adjustment(path,nets['pair'],int8=bool(cfg.get('int8')),**option)
             nets['pair']=self.cache[tag]
+        if 'forecast' in cfg:
+            if not cfg.get('correction') or cfg.get('contraction')!=1 or cfg.get('lookahead'):
+                raise ValueError('forecast needs a distance head and single contraction')
+            from forecast import Forecast
+            nets['pair']=Forecast(nets['pair'],weight=cfg['forecast'],mode=cfg.get('priority','learned'))
         if cfg.get('lookahead'):
             from endgame import Guide
             nets['pair']=Guide(nets['pair'],cfg['lookahead'])
@@ -332,7 +337,10 @@ class Models:
             if 'allocation' in nets:
                 if relaxation:raise ValueError('choose one sharing solver')
                 allocation=dict(policy=nets['allocation'],steps=cfg.get('steps',10))
-            proposal,trace=construct(module,top,guard,word,price,beam=beam,limit=limit,encoding=encoding,cross=cross,bank=bank,
+            bundles=None
+            if cfg.get('bundles'):
+                bundles=dict(cap=cfg.get('cuts_per_root',36),neural=cfg.get('neural_cells',True))
+            proposal,trace=construct(module,top,guard,word,price,beam=beam,limit=limit,encoding=encoding,cross=cross,bank=bank,bundles=bundles,
                     relax=relaxation,allocation=allocation,planner=planner,
                     cycles=cfg.get('cycles',2),rank=cfg.get('rank',0),refresh=cfg.get('refresh',True),
                     specialized=pair,sites=cfg.get('sites',96),divisor=nets.get('factor'),
@@ -395,7 +403,8 @@ class Models:
             start=abc(Compiler(module,1).run(),1)
             out,stats,edits=apply(start,pair,amount=cfg.get('sites',96),samples=cfg.get('samples',192),
                     iterations=cfg.get('iterations',3),beam=cfg.get('beam',4),limit=cfg.get('limit',7),
-                    relation=cfg.get('relation','joint'),feedback=cfg.get('feedback','counterexample'))
+                    relation=cfg.get('relation','joint'),feedback=cfg.get('feedback','counterexample'),
+                    novelty=cfg.get('novelty','plain'))
             z=abc(out,cfg.get('abc',1))
             return z.verilog(top,module['ports']).encode(),dict(stats=stats,edits=edits,graph=z.score())
         return generate(module,top,guard,approach=kind,scorer=word,prices=price,

@@ -1,0 +1,54 @@
+{
+  "arms": {
+    "compact": {
+      "ablation": "",
+      "beam": 4,
+      "cheaper": 145,
+      "contraction": "c1",
+      "cost": 30703,
+      "coupled": 258,
+      "cpu": 16.5238,
+      "digest": "2426bb9716de5bfa50e379cb1687f74b933f2b23799393a86ef35cb4ba0c2e54",
+      "equal": 277,
+      "expanded": 7260,
+      "extra": 0,
+      "gpu_seconds": 0,
+      "head": null,
+      "joint_solved": 216,
+      "limit": 7,
+      "model": "5c91926482b1022d6d1180e4a5d11095194cdf8130ff95e3b46dc77d45b3701a",
+      "mutual": 112,
+      "mutual_cheaper": 67,
+      "n": 512,
+      "nominal": 0.0605804,
+      "peak_kib": 308148,
+      "prepare_cpu": 0.024335018000000375,
+      "relation": "joint",
+      "retained": 28843,
+      "solved": 422,
+      "statistics": {},
+      "wall": 133.9305,
+      "wall_with_setup": 134.19273720495403,
+      "worse": 0
+    }
+  },
+  "beam": 4,
+  "code": "6dfe814f4dfd1f72d489eaf7d5cb33178e18ef5b7ca6e911ddb2b942173a25f7",
+  "count": 512,
+  "features": "26e7a21c1d8e208167389dec77716194932e0a18bcb414f00f993248f2760694",
+  "limit": 7,
+  "manifest": "0393c57f5b1d4de2fb6704c7cc62bbb289aee84a4d5b3810c0fbc538c71a66f2",
+  "models": {
+    "c-coverage-222": "5c91926482b1022d6d1180e4a5d11095194cdf8130ff95e3b46dc77d45b3701a",
+    "switch-1b": "9fc7ce99680171a8fc0cd400b1faed7964e29a6a6236393ea7f33ccfa44e8595",
+    "wide-scratch-327": "41ffee3bdfaf4354c0bf61f739f5edea44ee63ccd3def631be6abc69b450a678"
+  },
+  "skip": 0,
+  "sources": {
+    "blend": 134,
+    "mix": 378
+  },
+  "split": "mixed",
+  "start": 600,
+  "stop": 1190
+}

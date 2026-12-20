@@ -19,11 +19,11 @@ def select(source,start,stop,fold,count):
     if len(data)<count:raise ValueError('insufficient examples')
     return data
 
-def check(data,path,arm,beam,variant,extra,limit,net=None):
+def check(data,path,arm,beam,variant,extra,limit,net=None,*,resolver=solve):
     if net is None:net=configure(path)
     requests=[(restricted(p,a.run(p),variant),min(limit,len(a.gates))) for _,_,_,p,a in data]
     c=time.process_time();w=time.monotonic()
-    programs,states=solve(requests,net,beam=beam,limit=limit,extra=extra)
+    programs,states=resolver(requests,net,beam=beam,limit=limit,extra=extra)
     summary=Counter()
     rows=[]
     original=achieved=0

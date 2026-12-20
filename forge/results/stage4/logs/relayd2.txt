@@ -1,0 +1,11 @@
+loaded 1d41e869e8b94c7b612100e31440e55c576259c51cb06cc6a10f8b64e36fbbaa {'fit': {'states': 642, 'actions': 75700, 'tokens': 9274, 'known': 429}, 'dev': {'states': 5753, 'actions': 769450, 'tokens': 88580, 'known': 1759}} [1.5931707420000003, 7.879330883035436] 390760
+loaded 1d41e869e8b94c7b612100e31440e55c576259c51cb06cc6a10f8b64e36fbbaa {'fit': {'states': 642, 'actions': 75700, 'tokens': 9274, 'known': 429}, 'dev': {'states': 5753, 'actions': 769450, 'tokens': 88580, 'known': 1759}} [1.414178008, 4.951563432929106] 389252
+resumed delta 317 0 1 1
+delta 317 1 11 1598 0.46262 [5, 26]
+delta 317 2 22 1600 0.46055 [9, 46]
+test dev delta 317 {'full': 1600, 'base': 1548, 'compact': 1622, 'sparse': 1546, 'erase': 1602, 'off': 1593, 'hide': 1600, 'head_int8': 1600}
+loaded 1d41e869e8b94c7b612100e31440e55c576259c51cb06cc6a10f8b64e36fbbaa {'fit': {'states': 642, 'actions': 75700, 'tokens': 9274, 'known': 429}, 'dev': {'states': 5753, 'actions': 769450, 'tokens': 88580, 'known': 1759}} [1.581267101, 9.097670804010704] 389580
+delta 317 1 11 1598 0.46262 [5, 24]
+delta 317 2 22 1600 0.46055 [10, 51]
+test dev delta 317 {'full': 1600, 'base': 1548, 'compact': 1622, 'sparse': 1546, 'erase': 1602, 'off': 1593, 'hide': 1600, 'head_int8': 1600}
+COMPLETE

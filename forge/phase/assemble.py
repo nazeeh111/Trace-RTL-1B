@@ -83,7 +83,7 @@ def mosaic(pool,price,penalty,new=None,relax=None,allocation=None):
 def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
               specialized=None,sites=96,refresh=True,exclude=(),observer=None,
               intervention='reference',iterations=3,divisor=None,cover=1,learned_cost=None,
-              ordering=None,order_width=9,encoding=None,cross=None,relax=None,allocation=None,planner=None,bank=None):
+              ordering=None,order_width=9,encoding=None,cross=None,relax=None,allocation=None,planner=None,bank=None,bundles=None):
     if not 1<=cycles<=4 or rank<0:raise ValueError('assembly bounds')
     pool,items,obs=build(mod,guard,word,scorer,beam=beam,limit=limit)
     try:
@@ -189,6 +189,16 @@ def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
                 new,stats,edits=change(base,specialized,learned_cost,amount=sites)
             submit('neural-window',new,dict(stage=0,statistics=stats,patches=edits))
             price_all(True)
+        if bundles is not None:
+            from bundles import expand as group
+            circuits,bundle_stats=group(pool,created,**bundles)
+            bundle_stats['choices']=[]
+            for index,(h,details) in enumerate(circuits):
+                label='cells-'+str(index)
+                submit(label,h,dict(stage=0,bundle=details))
+                submit(label+'-abc',abc(h,1),dict(stage=0,bundle=details))
+                bundle_stats['choices'].append(details)
+            price_all(True)
         seeds=len(retained)
         # Alternate shallow and area-oriented extractions. Realized graphs
         # must still be acyclic and disjoint from unproved boundaries.
@@ -223,6 +233,7 @@ def construct(mod,top,guard,word,scorer,*,beam=12,limit=18,cycles=2,rank=0,
                   seed_graphs=seeds,count=len(lines),queries=queries+len(obs),programs=lines,
                   selection=winner['name'],rank=rank,graph=winner['size'],merged=pool.report(),candidate=sha(output))
         if planner is not None:trace['prefix_stats']=planner.stats()
+        if bundles is not None:trace['bundle_stats']=bundle_stats
         if bank is not None:trace['sheet_stats']=sheet_stats
         if encoding is not None:trace['encoding_stats']=report
         if cross is not None:
