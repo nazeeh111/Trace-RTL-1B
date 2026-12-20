@@ -1,0 +1,21 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_BigEndianM
+Import def constraint for this timestep: \in_FpLoadStoreM
+Import def constraint for this timestep: \in_Funct3M
+Import def constraint for this timestep: \in_PAdrM
+Import def constraint for this timestep: \in_ReadDataWordMuxM
+Imported 28 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_BigEndianM
+Import show expression: \in_FpLoadStoreM
+Import show expression: \in_Funct3M
+Import show expression: \in_PAdrM
+Import show expression: \in_ReadDataWordMuxM
+Import show expression: \trigger
+
+Solving problem with 10426 variables and 28914 clauses..
+SAT proof finished - no model found: SUCCESS!

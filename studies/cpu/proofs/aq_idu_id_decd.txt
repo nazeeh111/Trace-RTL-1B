@@ -1,0 +1,37 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_cp0_idu_ucme
+Import def constraint for this timestep: \in_cp0_idu_cskyee
+Import def constraint for this timestep: \in_cp0_idu_vl_zero
+Import def constraint for this timestep: \in_cp0_idu_vill
+Import def constraint for this timestep: \in_rtu_yy_xx_dbgon
+Import def constraint for this timestep: \in_cp0_idu_fs
+Import def constraint for this timestep: \in_cp0_yy_priv_mode
+Import def constraint for this timestep: \in_cp0_idu_vs
+Import def constraint for this timestep: \in_dp_decd_vsew
+Import def constraint for this timestep: \in_dp_decd_vlmul
+Import def constraint for this timestep: \in_cp0_idu_frm
+Import def constraint for this timestep: \in_cp0_idu_vstart
+Import def constraint for this timestep: \in_dp_decd_inst
+Imported 5612 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_cp0_idu_cskyee
+Import show expression: \in_cp0_idu_frm
+Import show expression: \in_cp0_idu_fs
+Import show expression: \in_cp0_idu_ucme
+Import show expression: \in_cp0_idu_vill
+Import show expression: \in_cp0_idu_vl_zero
+Import show expression: \in_cp0_idu_vs
+Import show expression: \in_cp0_idu_vstart
+Import show expression: \in_cp0_yy_priv_mode
+Import show expression: \in_dp_decd_inst
+Import show expression: \in_dp_decd_vlmul
+Import show expression: \in_dp_decd_vsew
+Import show expression: \in_rtu_yy_xx_dbgon
+Import show expression: \trigger
+
+Solving problem with 211339 variables and 601177 clauses..
+SAT proof finished - no model found: SUCCESS!

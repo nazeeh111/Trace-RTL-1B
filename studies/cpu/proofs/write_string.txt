@@ -1,0 +1,41 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_wr_is_8bit
+Import def constraint for this timestep: \in_wr_operand_16bit
+Import def constraint for this timestep: \in_wr_string_gp_fault_check
+Import def constraint for this timestep: \in_wr_address_16bit
+Import def constraint for this timestep: \in_wr_address_32bit
+Import def constraint for this timestep: \in_dflag
+Import def constraint for this timestep: \in_wr_zflag_result
+Import def constraint for this timestep: \in_es_cache_valid
+Import def constraint for this timestep: \in_wr_prefix_group_1_rep
+Import def constraint for this timestep: \in_es_limit
+Import def constraint for this timestep: \in_ecx
+Import def constraint for this timestep: \in_esi
+Import def constraint for this timestep: \in_es_base
+Import def constraint for this timestep: \in_edi
+Import def constraint for this timestep: \in_es_cache
+Imported 139 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_dflag
+Import show expression: \in_ecx
+Import show expression: \in_edi
+Import show expression: \in_es_base
+Import show expression: \in_es_cache
+Import show expression: \in_es_cache_valid
+Import show expression: \in_es_limit
+Import show expression: \in_esi
+Import show expression: \in_wr_address_16bit
+Import show expression: \in_wr_address_32bit
+Import show expression: \in_wr_is_8bit
+Import show expression: \in_wr_operand_16bit
+Import show expression: \in_wr_prefix_group_1_rep
+Import show expression: \in_wr_string_gp_fault_check
+Import show expression: \in_wr_zflag_result
+Import show expression: \trigger
+
+Solving problem with 28179 variables and 76978 clauses..
+SAT proof finished - no model found: SUCCESS!

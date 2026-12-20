@@ -1,0 +1,25 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_ZZero
+Import def constraint for this timestep: \in_XZero
+Import def constraint for this timestep: \in_YZero
+Import def constraint for this timestep: \in_Ze
+Import def constraint for this timestep: \in_Xe
+Import def constraint for this timestep: \in_Ye
+Import def constraint for this timestep: \in_Zm
+Imported 42 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_XZero
+Import show expression: \in_Xe
+Import show expression: \in_YZero
+Import show expression: \in_Ye
+Import show expression: \in_ZZero
+Import show expression: \in_Ze
+Import show expression: \in_Zm
+Import show expression: \trigger
+
+Solving problem with 53747 variables and 151088 clauses..
+SAT proof finished - no model found: SUCCESS!

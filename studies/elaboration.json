@@ -1,0 +1,1458 @@
+{
+  "frozen": "b9b0dbe07ad45f52e44e7f645b7282865f6135150057b9f9bf3770cdce5c809f",
+  "records": [
+    {
+      "eligible": false,
+      "id": "rtlopt-001",
+      "reason": "already on primary panel",
+      "sha": "3e24786b2d37cbd97e8c69805d4686f50eb1c188bc68bb0acc5e555600041b96",
+      "top": "add_sub"
+    },
+    {
+      "cpu": 0.0026373650000000026,
+      "eligible": false,
+      "id": "rtlopt-002",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "e2ba0e7c653d5c90bb859b035a2ebe2912eb269e055b68a6021cd8138940cd44",
+      "top": "adder",
+      "wall": 0.0056520350044593215
+    },
+    {
+      "cpu": 0.0006502790000000314,
+      "eligible": false,
+      "id": "rtlopt-003",
+      "reason": "ValueError one unambiguous module",
+      "sha": "6962f7266a7d53d8e5b91a64ba101d228fe1182abb05aea583575f12614bb63a",
+      "top": "unresolved_top",
+      "wall": 0.00063689099624753
+    },
+    {
+      "cpu": 0.000628788999999963,
+      "eligible": false,
+      "id": "rtlopt-004",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "d23a66177b24fa62ad29a0a120c5cae83ff97bec61fb3ab73f17ada8883e54e0",
+      "top": "adder_select",
+      "wall": 0.0006301579996943474
+    },
+    {
+      "cpu": 2.9650224630000004,
+      "eligible": true,
+      "first": {
+        "defaults": {
+          "base": "10000000"
+        },
+        "defined": true,
+        "eqy": true,
+        "net": "e8bd2685201e56812d672e1ff36139f166c89e5c52bdc3432d5b073b0346823d",
+        "ports": [
+          [
+            "address",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "ptr1",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "ptr2",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "b",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "control",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "count",
+            "output",
+            16,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 4096,
+          "digest": "c391421289c26ebf43157beddd39399bfebbd55a742a8a19844ee9583c9c776d",
+          "exhaustive": false,
+          "seed": 52427
+        },
+        "source": "dbef1644da5cebbf6eada8f03b9dbb937b8e990bff72a2e81fb68fb80d8ab247",
+        "top": "addr_calcu"
+      },
+      "id": "rtlopt-005",
+      "replay": {
+        "defaults": {
+          "base": "10000000"
+        },
+        "defined": true,
+        "eqy": true,
+        "net": "e8bd2685201e56812d672e1ff36139f166c89e5c52bdc3432d5b073b0346823d",
+        "ports": [
+          [
+            "address",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "ptr1",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "ptr2",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "b",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "control",
+            "input",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "count",
+            "output",
+            16,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 4096,
+          "digest": "c391421289c26ebf43157beddd39399bfebbd55a742a8a19844ee9583c9c776d",
+          "exhaustive": false,
+          "seed": 52427
+        },
+        "source": "dbef1644da5cebbf6eada8f03b9dbb937b8e990bff72a2e81fb68fb80d8ab247",
+        "top": "addr_calcu"
+      },
+      "sha": "dbef1644da5cebbf6eada8f03b9dbb937b8e990bff72a2e81fb68fb80d8ab247",
+      "top": "addr_calcu",
+      "wall": 9.965348373982124
+    },
+    {
+      "cpu": 0.07950295900000004,
+      "eligible": false,
+      "id": "rtlopt-006",
+      "reason": "ValueError unsupported syntax or assumption",
+      "sha": "ebeb308e82a39e2c12b45a87466638240f0a079f1d0e3ee2bf38c55e687a09f6",
+      "top": "alu_64bit",
+      "wall": 0.2977277700556442
+    },
+    {
+      "cpu": 0.0007373719999996808,
+      "eligible": false,
+      "id": "rtlopt-007",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "907fa9b86a6a68dce1017825592bfdb93e9725a5a766d011b9c85276484f631d",
+      "top": "alu_8bit",
+      "wall": 0.000734704895876348
+    },
+    {
+      "cpu": 0.04898673599999981,
+      "eligible": false,
+      "id": "rtlopt-008",
+      "reason": "ValueError unapproved cell before optimization",
+      "sha": "8daa914e16be185dfc30471fe032218fda4349db1a89cba98b4d9e2caa1ea5e9",
+      "top": "calculation",
+      "wall": 0.16172347404062748
+    },
+    {
+      "cpu": 0.04401095699999935,
+      "eligible": false,
+      "id": "rtlopt-009",
+      "reason": "ValueError unsupported syntax or assumption",
+      "sha": "f17e486f9af6526abe22b0ae2ff2a8873febc28883e945db680bfabc22208526",
+      "top": "comparator",
+      "wall": 0.15917141898535192
+    },
+    {
+      "eligible": false,
+      "id": "rtlopt-010",
+      "reason": "already on primary panel",
+      "sha": "40ab895c1078844acc0948b374cfc7fb5cea2fdda26aa9c7f142e099e140540a",
+      "top": "comparator_16bit"
+    },
+    {
+      "eligible": false,
+      "id": "rtlopt-011",
+      "reason": "already on primary panel",
+      "sha": "588648f1553b2fe0f6efa3b7e1d91092ff6b29309ba52b4b0d65f0b27aab359f",
+      "top": "comparator_2bit"
+    },
+    {
+      "eligible": false,
+      "id": "rtlopt-012",
+      "reason": "already on primary panel",
+      "sha": "722ba41893dd940dcb7d7c5bd5450c5ad9f44a95dfb42a3810fb50cb67c6d522",
+      "top": "comparator_4bit"
+    },
+    {
+      "eligible": false,
+      "id": "rtlopt-013",
+      "reason": "already on primary panel",
+      "sha": "2d49d4ad1e86e4e9a1294655d41ab7f5a0127cfeab540fc4cf67d21ba6545596",
+      "top": "comparator_8bit"
+    },
+    {
+      "cpu": 2.075269952,
+      "eligible": true,
+      "first": {
+        "defaults": {
+          "N": "00000000000000000000000000000110"
+        },
+        "defined": true,
+        "eqy": true,
+        "net": "124923bcfc331ad6e6a622df7b6e57aba43e0bbd4ac7ee2887bd5910de610d68",
+        "ports": [
+          [
+            "in",
+            "input",
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            "out",
+            "output",
+            64,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 64,
+          "digest": "af878f35e5f90609424d3d1a00c61ab3261b83bb8bca201091886d11dbc7a7ed",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "a0b33f6433bcd973b7114629f907ddf465cabc2be7704ff55f543c23b60030f1",
+        "top": "decoder_6bit"
+      },
+      "id": "rtlopt-014",
+      "replay": {
+        "defaults": {
+          "N": "00000000000000000000000000000110"
+        },
+        "defined": true,
+        "eqy": true,
+        "net": "124923bcfc331ad6e6a622df7b6e57aba43e0bbd4ac7ee2887bd5910de610d68",
+        "ports": [
+          [
+            "in",
+            "input",
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            "out",
+            "output",
+            64,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 64,
+          "digest": "af878f35e5f90609424d3d1a00c61ab3261b83bb8bca201091886d11dbc7a7ed",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "a0b33f6433bcd973b7114629f907ddf465cabc2be7704ff55f543c23b60030f1",
+        "top": "decoder_6bit"
+      },
+      "sha": "a0b33f6433bcd973b7114629f907ddf465cabc2be7704ff55f543c23b60030f1",
+      "top": "decoder_6bit",
+      "wall": 7.905890695983544
+    },
+    {
+      "cpu": 4.989265121000001,
+      "eligible": true,
+      "first": {
+        "defaults": {
+          "N": "00000000000000000000000000001000"
+        },
+        "defined": true,
+        "eqy": true,
+        "net": "ff451432e041b8275c4c838b45741a95255f006fbebc91939958633798278764",
+        "ports": [
+          [
+            "in",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "out",
+            "output",
+            256,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 256,
+          "digest": "3baa06fe60aeafa4921e08efa3f1d21b49cf899209ee2810a766a80a1fface9a",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "f8b37022691624de48b1bd016b00284955f121596335884e4565b8ac525bb557",
+        "top": "decoder_8bit"
+      },
+      "id": "rtlopt-015",
+      "replay": {
+        "defaults": {
+          "N": "00000000000000000000000000001000"
+        },
+        "defined": true,
+        "eqy": true,
+        "net": "ff451432e041b8275c4c838b45741a95255f006fbebc91939958633798278764",
+        "ports": [
+          [
+            "in",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "out",
+            "output",
+            256,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 256,
+          "digest": "3baa06fe60aeafa4921e08efa3f1d21b49cf899209ee2810a766a80a1fface9a",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "f8b37022691624de48b1bd016b00284955f121596335884e4565b8ac525bb557",
+        "top": "decoder_8bit"
+      },
+      "sha": "f8b37022691624de48b1bd016b00284955f121596335884e4565b8ac525bb557",
+      "top": "decoder_8bit",
+      "wall": 19.063178940094076
+    },
+    {
+      "cpu": 1.524461122,
+      "eligible": false,
+      "id": "rtlopt-016",
+      "reason": "timeout",
+      "sha": "0518e4488fd2b846991150b3b73a32d8377773f43ad146e4de61a109c44d1842",
+      "top": "divider_16bit",
+      "wall": 242.88770158810075
+    },
+    {
+      "cpu": 4.445071079999998,
+      "eligible": false,
+      "id": "rtlopt-017",
+      "reason": "timeout",
+      "sha": "d5a3bc387ebfa437a08f74850641edb9be8b85f6789de76dc01ba11c8543bc84",
+      "top": "divider_32bit",
+      "wall": 251.49554287805222
+    },
+    {
+      "cpu": 2.2448296810000024,
+      "eligible": true,
+      "first": {
+        "defaults": {},
+        "defined": true,
+        "eqy": true,
+        "net": "1ec813ff3a3884d5da14f61de38a816a377ca250dcc2a7897f8933bc4507f022",
+        "ports": [
+          [
+            "A",
+            "input",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "B",
+            "input",
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            "result",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "odd",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 64,
+          "digest": "af878f35e5f90609424d3d1a00c61ab3261b83bb8bca201091886d11dbc7a7ed",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "eaa18a54ed185ba45101040c2e4f0d63cf1b5dd78cadc78e826dd4899cf33cee",
+        "top": "divider_4bit"
+      },
+      "id": "rtlopt-018",
+      "replay": {
+        "defaults": {},
+        "defined": true,
+        "eqy": true,
+        "net": "1ec813ff3a3884d5da14f61de38a816a377ca250dcc2a7897f8933bc4507f022",
+        "ports": [
+          [
+            "A",
+            "input",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "B",
+            "input",
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            "result",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "odd",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 64,
+          "digest": "af878f35e5f90609424d3d1a00c61ab3261b83bb8bca201091886d11dbc7a7ed",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "eaa18a54ed185ba45101040c2e4f0d63cf1b5dd78cadc78e826dd4899cf33cee",
+        "top": "divider_4bit"
+      },
+      "sha": "eaa18a54ed185ba45101040c2e4f0d63cf1b5dd78cadc78e826dd4899cf33cee",
+      "top": "divider_4bit",
+      "wall": 9.122695473022759
+    },
+    {
+      "cpu": 5.676318939999998,
+      "eligible": true,
+      "first": {
+        "defaults": {},
+        "defined": true,
+        "eqy": true,
+        "net": "6a08c9f5bc3bfd792f7ef827ccd2d4df025b267db6476d71462dd13409be269a",
+        "ports": [
+          [
+            "A",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "B",
+            "input",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "result",
+            "output",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "odd",
+            "output",
+            8,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 4096,
+          "digest": "49a227de9ae051d6a20e02d2f471625be5507fb5fea53126b91670f750475ca6",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "60511d24cfacb63ecc64be73d89edd4c07f41b863465b59d759f28c5e8958cbe",
+        "top": "divider_8bit"
+      },
+      "id": "rtlopt-019",
+      "replay": {
+        "defaults": {},
+        "defined": true,
+        "eqy": true,
+        "net": "6a08c9f5bc3bfd792f7ef827ccd2d4df025b267db6476d71462dd13409be269a",
+        "ports": [
+          [
+            "A",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "B",
+            "input",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "result",
+            "output",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "odd",
+            "output",
+            8,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 4096,
+          "digest": "49a227de9ae051d6a20e02d2f471625be5507fb5fea53126b91670f750475ca6",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "60511d24cfacb63ecc64be73d89edd4c07f41b863465b59d759f28c5e8958cbe",
+        "top": "divider_8bit"
+      },
+      "sha": "60511d24cfacb63ecc64be73d89edd4c07f41b863465b59d759f28c5e8958cbe",
+      "top": "divider_8bit",
+      "wall": 27.272694934974425
+    },
+    {
+      "cpu": 0.0016242549999994083,
+      "eligible": false,
+      "id": "rtlopt-020",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "285c544c48a267772bff7dfd1fdf845ad914eafa56b96be9bf00d712bb3a584e",
+      "top": "fsm",
+      "wall": 0.0016202409751713276
+    },
+    {
+      "cpu": 0.001320295999999388,
+      "eligible": false,
+      "id": "rtlopt-021",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "0e69d9660f00828d82790c6d5ef49fe373800319a0c7c1eb6d524bd9684b5b09",
+      "top": "fsm_encode",
+      "wall": 0.0013097310438752174
+    },
+    {
+      "cpu": 0.0012126539999997021,
+      "eligible": false,
+      "id": "rtlopt-022",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "b1eb7afeff0f6f73d17bbaf83c0b1af98ffa99a2eb09aa672b28dd9aec994fc3",
+      "top": "gray",
+      "wall": 0.0012016479158774018
+    },
+    {
+      "cpu": 0.001167620000000369,
+      "eligible": false,
+      "id": "rtlopt-023",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "ceb3269d9a39da722bc97d46c2d5c2cdcc3f2ac3f17cba6e9e96605bebf75c6e",
+      "top": "mac",
+      "wall": 0.0011577859986573458
+    },
+    {
+      "cpu": 0.000987911999999369,
+      "eligible": false,
+      "id": "rtlopt-024",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "81cb8f11fe1457c1e44216eba357d5a80678178029e03556727cd744935937a9",
+      "top": "mul",
+      "wall": 0.0009760360699146986
+    },
+    {
+      "cpu": 0.000856326000000962,
+      "eligible": false,
+      "id": "rtlopt-025",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "3b83d8a61d49d4b63ff08684964a58f50ba4e4d9cca0c3a08c5b375cdae21a26",
+      "top": "mul_const",
+      "wall": 0.0008453510235995054
+    },
+    {
+      "cpu": 73.57892302900001,
+      "eligible": true,
+      "first": {
+        "defaults": {},
+        "defined": true,
+        "eqy": true,
+        "net": "c6b03625872af05aeb93bac692c7040747cc92dbd8ce1fa1cb852832d6dfaeec",
+        "ports": [
+          [
+            "multiplicand",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "multiplier",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "product",
+            "output",
+            16,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 65536,
+          "digest": "96a14b508683114bf2b4d0be4b421196193c73d3abafc24d680d02adc59a92da",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "b63cc897d91792c44f2052f44d87f11221ac142b3035bbad0b5cf3f65410ff43",
+        "top": "mul_subexpression"
+      },
+      "id": "rtlopt-026",
+      "replay": {
+        "defaults": {},
+        "defined": true,
+        "eqy": true,
+        "net": "c6b03625872af05aeb93bac692c7040747cc92dbd8ce1fa1cb852832d6dfaeec",
+        "ports": [
+          [
+            "multiplicand",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "multiplier",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "product",
+            "output",
+            16,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 65536,
+          "digest": "96a14b508683114bf2b4d0be4b421196193c73d3abafc24d680d02adc59a92da",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "b63cc897d91792c44f2052f44d87f11221ac142b3035bbad0b5cf3f65410ff43",
+        "top": "mul_subexpression"
+      },
+      "sha": "b63cc897d91792c44f2052f44d87f11221ac142b3035bbad0b5cf3f65410ff43",
+      "top": "mul_subexpression",
+      "wall": 324.7174335329328
+    },
+    {
+      "cpu": 0.0019058339999986629,
+      "eligible": false,
+      "id": "rtlopt-027",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "6e6908191f555810160f25e21c4c3f6662b044b7252cf103cfb34cb81b31c2a7",
+      "top": "mult_if",
+      "wall": 0.0018992930417880416
+    },
+    {
+      "cpu": 2.8640182519999797,
+      "eligible": true,
+      "first": {
+        "defaults": {
+          "SEL_WIDTH": "00000000000000000000000000000010",
+          "WIDTH": "00000000000000000000000000010000"
+        },
+        "defined": true,
+        "eqy": true,
+        "net": "672c5bcfc3ee30640c68d92c9d015bea0bca370b28d0a391d1073a7c5ae8813d",
+        "ports": [
+          [
+            "data0",
+            "input",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "data1",
+            "input",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "data2",
+            "input",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "data3",
+            "input",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "sel",
+            "input",
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            "out",
+            "output",
+            16,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 4312,
+          "digest": "a17a052b55bd1c69cb953197b1ac7a9a36a1cbba53610593cb8699aa34c5c127",
+          "exhaustive": false,
+          "seed": 52427
+        },
+        "source": "8736bd39cb5f2b3803e18e2d84e74c2b09dcbd08093e58f0718785971df1d7bb",
+        "top": "mux_4to1_16bit"
+      },
+      "id": "rtlopt-028",
+      "replay": {
+        "defaults": {
+          "SEL_WIDTH": "00000000000000000000000000000010",
+          "WIDTH": "00000000000000000000000000010000"
+        },
+        "defined": true,
+        "eqy": true,
+        "net": "672c5bcfc3ee30640c68d92c9d015bea0bca370b28d0a391d1073a7c5ae8813d",
+        "ports": [
+          [
+            "data0",
+            "input",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "data1",
+            "input",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "data2",
+            "input",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "data3",
+            "input",
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            "sel",
+            "input",
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            "out",
+            "output",
+            16,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 4312,
+          "digest": "a17a052b55bd1c69cb953197b1ac7a9a36a1cbba53610593cb8699aa34c5c127",
+          "exhaustive": false,
+          "seed": 52427
+        },
+        "source": "8736bd39cb5f2b3803e18e2d84e74c2b09dcbd08093e58f0718785971df1d7bb",
+        "top": "mux_4to1_16bit"
+      },
+      "sha": "8736bd39cb5f2b3803e18e2d84e74c2b09dcbd08093e58f0718785971df1d7bb",
+      "top": "mux_4to1_16bit",
+      "wall": 14.023683259962127
+    },
+    {
+      "cpu": 8.42843749299999,
+      "eligible": true,
+      "first": {
+        "defaults": {
+          "SEL_WIDTH": "00000000000000000000000000000010",
+          "WIDTH": "00000000000000000000000001000000"
+        },
+        "defined": true,
+        "eqy": true,
+        "net": "0dba063006d9977e3ebd4193911d5c9629ae8b9ee661d76315113cdb0bb17263",
+        "ports": [
+          [
+            "data0",
+            "input",
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            "data1",
+            "input",
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            "data2",
+            "input",
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            "data3",
+            "input",
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            "sel",
+            "input",
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            "out",
+            "output",
+            64,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 5078,
+          "digest": "25fa8114cb4b4cc9260ea2c9b384746979a939c8353caf20db45dfef22ee5802",
+          "exhaustive": false,
+          "seed": 52427
+        },
+        "source": "48c44a6506cb2b165a84ca2fb1251ccb9f39bd72635000416db908fa679817e8",
+        "top": "mux_4to1_64bit"
+      },
+      "id": "rtlopt-029",
+      "replay": {
+        "defaults": {
+          "SEL_WIDTH": "00000000000000000000000000000010",
+          "WIDTH": "00000000000000000000000001000000"
+        },
+        "defined": true,
+        "eqy": true,
+        "net": "0dba063006d9977e3ebd4193911d5c9629ae8b9ee661d76315113cdb0bb17263",
+        "ports": [
+          [
+            "data0",
+            "input",
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            "data1",
+            "input",
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            "data2",
+            "input",
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            "data3",
+            "input",
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            "sel",
+            "input",
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            "out",
+            "output",
+            64,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 5078,
+          "digest": "25fa8114cb4b4cc9260ea2c9b384746979a939c8353caf20db45dfef22ee5802",
+          "exhaustive": false,
+          "seed": 52427
+        },
+        "source": "48c44a6506cb2b165a84ca2fb1251ccb9f39bd72635000416db908fa679817e8",
+        "top": "mux_4to1_64bit"
+      },
+      "sha": "48c44a6506cb2b165a84ca2fb1251ccb9f39bd72635000416db908fa679817e8",
+      "top": "mux_4to1_64bit",
+      "wall": 45.48158230597619
+    },
+    {
+      "cpu": 0.00116119800000547,
+      "eligible": false,
+      "id": "rtlopt-030",
+      "reason": "ValueError one unambiguous module",
+      "sha": "32349edfb39ee3fbd672aeb1506b31fa728d7df9e7bb1363e395e456604b0d9f",
+      "top": "unresolved_top",
+      "wall": 0.001155300997197628
+    },
+    {
+      "cpu": 0.013556939000011425,
+      "eligible": false,
+      "id": "rtlopt-031",
+      "reason": "ValueError elaboration failed",
+      "sha": "745c9d4d0f1a92ffcfc932e4d5e46a3bc6fd6bbb78cffe03126bb00d73238b03",
+      "top": "mux_encode",
+      "wall": 0.06552280904725194
+    },
+    {
+      "eligible": false,
+      "id": "rtlopt-032",
+      "reason": "already on primary panel",
+      "sha": "4559cc484e66258f2a4d477231e3159ef80117eb2acff1bb1855074f38835611",
+      "top": "mux_large"
+    },
+    {
+      "cpu": 0.0014160659999902236,
+      "eligible": false,
+      "id": "rtlopt-033",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "346024f16951831951c29b9070636de8e3ee3991a68eeceee9bcf04217d2358e",
+      "top": "register",
+      "wall": 0.0014135249657556415
+    },
+    {
+      "cpu": 0.0010375650000042924,
+      "eligible": false,
+      "id": "rtlopt-034",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "9c5d801432c138af2daee3bb2299a68ccf2e4cab0f4621186692a75df35e5a90",
+      "top": "saturating_add",
+      "wall": 0.0010275430977344513
+    },
+    {
+      "cpu": 0.0007575410000129068,
+      "eligible": false,
+      "id": "rtlopt-035",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "8add9ea17b54580851b94f55e23a16449a9daa8189bf49d19c237685ab249c90",
+      "top": "selector",
+      "wall": 0.0007494420278817415
+    },
+    {
+      "eligible": false,
+      "id": "rtlopt-036",
+      "reason": "already on primary panel",
+      "sha": "8d023a6b4ae896a214795cef8415e186f93bc2b73050fec0c437db3a9db5be45",
+      "top": "sub_16bit"
+    },
+    {
+      "cpu": 7.848339513000013,
+      "eligible": true,
+      "first": {
+        "defaults": {},
+        "defined": true,
+        "eqy": true,
+        "net": "bf5e0d7cf189f07bf0eeaa2e3a2d3eea6aa50238c6a6c82666975b94dc8b2191",
+        "ports": [
+          [
+            "a",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "b",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "diff",
+            "output",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "overflow",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 4096,
+          "digest": "0e56b3b84ced9c260e364e61872f644e202646fb5a69bf89a36b1633057b0c32",
+          "exhaustive": false,
+          "seed": 52427
+        },
+        "source": "16007b6265c1ba93442db3bfd47c19ed6a2964552417b736c64378a1983b2784",
+        "top": "sub_32bit"
+      },
+      "id": "rtlopt-037",
+      "replay": {
+        "defaults": {},
+        "defined": true,
+        "eqy": true,
+        "net": "bf5e0d7cf189f07bf0eeaa2e3a2d3eea6aa50238c6a6c82666975b94dc8b2191",
+        "ports": [
+          [
+            "a",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "b",
+            "input",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "diff",
+            "output",
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            "overflow",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 4096,
+          "digest": "0e56b3b84ced9c260e364e61872f644e202646fb5a69bf89a36b1633057b0c32",
+          "exhaustive": false,
+          "seed": 52427
+        },
+        "source": "16007b6265c1ba93442db3bfd47c19ed6a2964552417b736c64378a1983b2784",
+        "top": "sub_32bit"
+      },
+      "sha": "16007b6265c1ba93442db3bfd47c19ed6a2964552417b736c64378a1983b2784",
+      "top": "sub_32bit",
+      "wall": 41.752953139017336
+    },
+    {
+      "cpu": 1.9064119569999889,
+      "eligible": true,
+      "first": {
+        "defaults": {},
+        "defined": true,
+        "eqy": true,
+        "net": "1650eb034ba5a63d428bb409238240943d20e66b8c4911322fd09755f0d77093",
+        "ports": [
+          [
+            "a",
+            "input",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "b",
+            "input",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "diff",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "overflow",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 256,
+          "digest": "3baa06fe60aeafa4921e08efa3f1d21b49cf899209ee2810a766a80a1fface9a",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "8ea0aa906533970c7505df4e8dc64c138378e4a1f46cd0c9d37334f21888ff28",
+        "top": "sub_4bit"
+      },
+      "id": "rtlopt-038",
+      "replay": {
+        "defaults": {},
+        "defined": true,
+        "eqy": true,
+        "net": "1650eb034ba5a63d428bb409238240943d20e66b8c4911322fd09755f0d77093",
+        "ports": [
+          [
+            "a",
+            "input",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "b",
+            "input",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "diff",
+            "output",
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            "overflow",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 256,
+          "digest": "3baa06fe60aeafa4921e08efa3f1d21b49cf899209ee2810a766a80a1fface9a",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "8ea0aa906533970c7505df4e8dc64c138378e4a1f46cd0c9d37334f21888ff28",
+        "top": "sub_4bit"
+      },
+      "sha": "8ea0aa906533970c7505df4e8dc64c138378e4a1f46cd0c9d37334f21888ff28",
+      "top": "sub_4bit",
+      "wall": 7.802933956962079
+    },
+    {
+      "cpu": 7.57371261900002,
+      "eligible": true,
+      "first": {
+        "defaults": {},
+        "defined": true,
+        "eqy": true,
+        "net": "25f011e1a9f74cbc62dac986a52915e119fc07d53c762dfcdc1790b90f4c0a2d",
+        "ports": [
+          [
+            "a",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "b",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "diff",
+            "output",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "overflow",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 65536,
+          "digest": "96a14b508683114bf2b4d0be4b421196193c73d3abafc24d680d02adc59a92da",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "0652256e6aba9c957c036bccd317ea40dc917389370f7970d6761e70fc9383e8",
+        "top": "sub_8bit"
+      },
+      "id": "rtlopt-039",
+      "replay": {
+        "defaults": {},
+        "defined": true,
+        "eqy": true,
+        "net": "25f011e1a9f74cbc62dac986a52915e119fc07d53c762dfcdc1790b90f4c0a2d",
+        "ports": [
+          [
+            "a",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "b",
+            "input",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "diff",
+            "output",
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            "overflow",
+            "output",
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sat": true,
+        "simulation": {
+          "count": 65536,
+          "digest": "96a14b508683114bf2b4d0be4b421196193c73d3abafc24d680d02adc59a92da",
+          "exhaustive": true,
+          "seed": 52427
+        },
+        "source": "0652256e6aba9c957c036bccd317ea40dc917389370f7970d6761e70fc9383e8",
+        "top": "sub_8bit"
+      },
+      "sha": "0652256e6aba9c957c036bccd317ea40dc917389370f7970d6761e70fc9383e8",
+      "top": "sub_8bit",
+      "wall": 37.95045178302098
+    },
+    {
+      "cpu": 0.001680049999990274,
+      "eligible": false,
+      "id": "rtlopt-040",
+      "reason": "ValueError outside fixed elaboration grammar",
+      "sha": "990c07b612825a70b3b420454a1493be27928d57d6f71c1d561d83494105caaa",
+      "top": "ticket_machine",
+      "wall": 0.0016732090152800083
+    }
+  ]
+}

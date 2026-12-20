@@ -1,0 +1,35 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_exe_operand_32bit
+Import def constraint for this timestep: \in_exe_prefix_2byte
+Import def constraint for this timestep: \in_cflag
+Import def constraint for this timestep: \in_exe_is_8bit
+Import def constraint for this timestep: \in_exe_operand_16bit
+Import def constraint for this timestep: \in_exe_cmdex
+Import def constraint for this timestep: \in_exe_cmd
+Import def constraint for this timestep: \in_exe_modregrm_imm
+Import def constraint for this timestep: \in_ecx
+Import def constraint for this timestep: \in_dst
+Import def constraint for this timestep: \in_src
+Import def constraint for this timestep: \in_exe_decoder
+Imported 803 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_cflag
+Import show expression: \in_dst
+Import show expression: \in_ecx
+Import show expression: \in_exe_cmd
+Import show expression: \in_exe_cmdex
+Import show expression: \in_exe_decoder
+Import show expression: \in_exe_is_8bit
+Import show expression: \in_exe_modregrm_imm
+Import show expression: \in_exe_operand_16bit
+Import show expression: \in_exe_operand_32bit
+Import show expression: \in_exe_prefix_2byte
+Import show expression: \in_src
+Import show expression: \trigger
+
+Solving problem with 188687 variables and 522151 clauses..
+SAT proof finished - no model found: SUCCESS!

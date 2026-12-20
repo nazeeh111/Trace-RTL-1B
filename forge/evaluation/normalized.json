@@ -1,0 +1,146 @@
+[
+  {
+    "sha256": "326d9fcfd34917acc5fe34ecfdd13286d13049c676a2ca8a896210995a913c06",
+    "top": "IntALU"
+  },
+  {
+    "sha256": "4a30a09086697721ff9a06b093c4f2f7875172ba6fb08ae9e56f91b63473d07a",
+    "top": "Shifter"
+  },
+  {
+    "sha256": "6b367ca131b4a87adc191ba50c2194b994cb705ba22a7c21fec0de95d33de671",
+    "top": "aq_fadd_double_cmp_max"
+  },
+  {
+    "sha256": "67c9e1e19dbc3c825e49e42e5844f564de554d53fd694846acf9d71f5ae8eaff",
+    "top": "aq_fadd_double_round"
+  },
+  {
+    "sha256": "bc853eb1a0e184f6b8f0f19aaebe84b8935b5991d4ea57fad81ddfd8978e6b91",
+    "top": "aq_fadd_double_special"
+  },
+  {
+    "sha256": "0bb86f41cb656f2b17d027d56d949529a0868edc0dc08a96b92077fd469f189c",
+    "top": "aq_fadd_shift_sub_h_double"
+  },
+  {
+    "sha256": "43371feba6661dc33cd0c6f4d0028c69764588806c8fa789aa6df90b66935169",
+    "top": "aq_fdsu_denorm_shift"
+  },
+  {
+    "sha256": "300443af412a393e4f8c029427def729882b70f8ed1e9ddca0f2893cd2c60a33",
+    "top": "aq_idu_id_decd"
+  },
+  {
+    "sha256": "e444cc28b3ca992436fda1e110a42245e92920307d640356ee575794839a2494",
+    "top": "aq_iu_addr_gen"
+  },
+  {
+    "sha256": "a13a11e2d21058fe8d8c0125d18d8d576450d4c5a907bb615d8879e9af033fd8",
+    "top": "aq_left_shift_64"
+  },
+  {
+    "sha256": "17284ad3e5e144b414fd37d4b3590937b5e9df6c02ce1cedcde3d4f0b47d7d3f",
+    "top": "aq_vfmau_lza_double"
+  },
+  {
+    "sha256": "1730f2d953784e0f705f61d9e2b767780de9765bb476ddd84c229e82bb542204",
+    "top": "decode_ready"
+  },
+  {
+    "sha256": "966ebaee83b3842dca0c8d16a5b58b6c86cc3646422c60e3fa446bdc9d835fd1",
+    "top": "e203_exu_decode"
+  },
+  {
+    "sha256": "641f96bb88e61bef791d7f9bf35813661827f265f691705a57cd6e04177cc2b8",
+    "top": "execute_offset"
+  },
+  {
+    "sha256": "bbfa24bb9390063de935a7d11e322067ff2f4232d4aa9553e7c23cbccdbf2353",
+    "top": "execute_shift"
+  },
+  {
+    "sha256": "ff1c1abb38db8eb7d11f1850e81cc5d26ea36b770dbce0fd1758ee7294532968",
+    "top": "ibex_alu"
+  },
+  {
+    "sha256": "6d66ef9b6b0cd8a4c1d88becdcbd9a1d7607412f06076de57c38637ad328a6f3",
+    "top": "ifu_compress_ctl"
+  },
+  {
+    "sha256": "a7f676883e671fb72f2867ed54d8b1dbebcb6e613d0099480424d768ea070680",
+    "top": "scr1_pipe_ialu"
+  },
+  {
+    "sha256": "9b4b7547cdf555cca6a5e51bd04c308f6d246cd0bb071f011a31b7b1b4e2354a",
+    "top": "scr1_pipe_idu"
+  },
+  {
+    "sha256": "4ce35c700b413e06cfdce538df825b0565af98abfe7f3208424780e2601273ae",
+    "top": "wally_alu"
+  },
+  {
+    "sha256": "03f1395049de3b01bfa5e4eb74a1bb5cf8b3246ba99a33c3727f4301d9650c5f",
+    "top": "wally_fmaalign"
+  },
+  {
+    "sha256": "f1a19b61654adba81733ce2cb7e5a0eeb05a8c24a7e52ab72df0672e8342828c",
+    "top": "wally_negateintres"
+  },
+  {
+    "sha256": "f3f8b626c13c0ee4fae87e6332fa30ddd4fc9981e1241400aba6e99d69876008",
+    "top": "wally_subwordread"
+  },
+  {
+    "sha256": "6d48b933b2d0fd8630dbb1f45f21845e894a1ffc84e672deabedb97f457ce26d",
+    "top": "write_stack"
+  },
+  {
+    "sha256": "6fce75e9edc244e3188e049398be62c51c65ba86313a375c301177b187657d77",
+    "top": "write_string"
+  },
+  {
+    "sha256": "e8bd2685201e56812d672e1ff36139f166c89e5c52bdc3432d5b073b0346823d",
+    "top": "addr_calcu"
+  },
+  {
+    "sha256": "124923bcfc331ad6e6a622df7b6e57aba43e0bbd4ac7ee2887bd5910de610d68",
+    "top": "decoder_6bit"
+  },
+  {
+    "sha256": "ff451432e041b8275c4c838b45741a95255f006fbebc91939958633798278764",
+    "top": "decoder_8bit"
+  },
+  {
+    "sha256": "1ec813ff3a3884d5da14f61de38a816a377ca250dcc2a7897f8933bc4507f022",
+    "top": "divider_4bit"
+  },
+  {
+    "sha256": "6a08c9f5bc3bfd792f7ef827ccd2d4df025b267db6476d71462dd13409be269a",
+    "top": "divider_8bit"
+  },
+  {
+    "sha256": "c6b03625872af05aeb93bac692c7040747cc92dbd8ce1fa1cb852832d6dfaeec",
+    "top": "mul_subexpression"
+  },
+  {
+    "sha256": "672c5bcfc3ee30640c68d92c9d015bea0bca370b28d0a391d1073a7c5ae8813d",
+    "top": "mux_4to1_16bit"
+  },
+  {
+    "sha256": "0dba063006d9977e3ebd4193911d5c9629ae8b9ee661d76315113cdb0bb17263",
+    "top": "mux_4to1_64bit"
+  },
+  {
+    "sha256": "bf5e0d7cf189f07bf0eeaa2e3a2d3eea6aa50238c6a6c82666975b94dc8b2191",
+    "top": "sub_32bit"
+  },
+  {
+    "sha256": "1650eb034ba5a63d428bb409238240943d20e66b8c4911322fd09755f0d77093",
+    "top": "sub_4bit"
+  },
+  {
+    "sha256": "25f011e1a9f74cbc62dac986a52915e119fc07d53c762dfcdc1790b90f4c0a2d",
+    "top": "sub_8bit"
+  }
+]

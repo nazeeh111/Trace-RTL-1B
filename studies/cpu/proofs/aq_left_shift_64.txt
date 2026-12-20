@@ -1,0 +1,29 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_input_size
+Import def constraint for this timestep: \in_input_l16_3_shift_cnt
+Import def constraint for this timestep: \in_input_l16_1_shift_cnt
+Import def constraint for this timestep: \in_input_l16_2_shift_cnt
+Import def constraint for this timestep: \in_input_l16_0_shift_cnt
+Import def constraint for this timestep: \in_input_l32_1_shift_cnt
+Import def constraint for this timestep: \in_input_l32_0_shift_cnt
+Import def constraint for this timestep: \in_input_l64_shift_cnt
+Import def constraint for this timestep: \in_input_org_src
+Imported 86 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_input_l16_0_shift_cnt
+Import show expression: \in_input_l16_1_shift_cnt
+Import show expression: \in_input_l16_2_shift_cnt
+Import show expression: \in_input_l16_3_shift_cnt
+Import show expression: \in_input_l32_0_shift_cnt
+Import show expression: \in_input_l32_1_shift_cnt
+Import show expression: \in_input_l64_shift_cnt
+Import show expression: \in_input_org_src
+Import show expression: \in_input_size
+Import show expression: \trigger
+
+Solving problem with 23930 variables and 66021 clauses..
+SAT proof finished - no model found: SUCCESS!

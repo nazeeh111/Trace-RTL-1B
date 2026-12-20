@@ -1,0 +1,71 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_ex2_src1_0
+Import def constraint for this timestep: \in_ex2_src1_cnan
+Import def constraint for this timestep: \in_ex2_src0_qnan
+Import def constraint for this timestep: \in_ex2_src0_snan
+Import def constraint for this timestep: \in_ex2_src1_snan
+Import def constraint for this timestep: \in_ex2_src1_inf
+Import def constraint for this timestep: \in_ex2_src1_qnan
+Import def constraint for this timestep: \in_ex2_op_min
+Import def constraint for this timestep: \in_ex2_op_sel
+Import def constraint for this timestep: \in_ex2_op_ford
+Import def constraint for this timestep: \in_ex2_op_max
+Import def constraint for this timestep: \in_ex2_src0_cnan
+Import def constraint for this timestep: \in_ex2_src0_inf
+Import def constraint for this timestep: \in_ex2_op_sub
+Import def constraint for this timestep: \in_ex2_src0_0
+Import def constraint for this timestep: \in_ex2_op_add_sub
+Import def constraint for this timestep: \in_ex2_op_cmp
+Import def constraint for this timestep: \in_dp_maxmin_src_chg
+Import def constraint for this timestep: \in_ex2_act_sub
+Import def constraint for this timestep: \in_ex2_op_flt
+Import def constraint for this timestep: \in_ex2_op_fne
+Import def constraint for this timestep: \in_ex2_op_feq
+Import def constraint for this timestep: \in_ex2_op_fle
+Import def constraint for this timestep: \in_cp0_vpu_xx_dqnan
+Import def constraint for this timestep: \in_dp_maxmin_src_b_s
+Import def constraint for this timestep: \in_dp_maxmin_src_a_s
+Import def constraint for this timestep: \in_dp_maxmin_src_a_e
+Import def constraint for this timestep: \in_dp_maxmin_src_b_e
+Import def constraint for this timestep: \in_dp_maxmin_src_a_f
+Import def constraint for this timestep: \in_dp_maxmin_src_b_f
+Imported 323 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_cp0_vpu_xx_dqnan
+Import show expression: \in_dp_maxmin_src_a_e
+Import show expression: \in_dp_maxmin_src_a_f
+Import show expression: \in_dp_maxmin_src_a_s
+Import show expression: \in_dp_maxmin_src_b_e
+Import show expression: \in_dp_maxmin_src_b_f
+Import show expression: \in_dp_maxmin_src_b_s
+Import show expression: \in_dp_maxmin_src_chg
+Import show expression: \in_ex2_act_sub
+Import show expression: \in_ex2_op_add_sub
+Import show expression: \in_ex2_op_cmp
+Import show expression: \in_ex2_op_feq
+Import show expression: \in_ex2_op_fle
+Import show expression: \in_ex2_op_flt
+Import show expression: \in_ex2_op_fne
+Import show expression: \in_ex2_op_ford
+Import show expression: \in_ex2_op_max
+Import show expression: \in_ex2_op_min
+Import show expression: \in_ex2_op_sel
+Import show expression: \in_ex2_op_sub
+Import show expression: \in_ex2_src0_0
+Import show expression: \in_ex2_src0_cnan
+Import show expression: \in_ex2_src0_inf
+Import show expression: \in_ex2_src0_qnan
+Import show expression: \in_ex2_src0_snan
+Import show expression: \in_ex2_src1_0
+Import show expression: \in_ex2_src1_cnan
+Import show expression: \in_ex2_src1_inf
+Import show expression: \in_ex2_src1_qnan
+Import show expression: \in_ex2_src1_snan
+Import show expression: \trigger
+
+Solving problem with 38554 variables and 104738 clauses..
+SAT proof finished - no model found: SUCCESS!

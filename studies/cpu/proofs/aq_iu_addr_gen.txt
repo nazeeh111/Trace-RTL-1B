@@ -1,0 +1,27 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_mmu_xx_mmu_en
+Import def constraint for this timestep: \in_idu_bju_ex1_gateclk_sel
+Import def constraint for this timestep: \in_bju_ag_offset_sel
+Import def constraint for this timestep: \in_bju_ag_use_pc
+Import def constraint for this timestep: \in_bju_ag_cur_pc
+Import def constraint for this timestep: \in_idu_iu_ex1_src2
+Import def constraint for this timestep: \in_idu_iu_ex1_src0
+Import def constraint for this timestep: \in_bju_ag_offset
+Imported 14 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_bju_ag_cur_pc
+Import show expression: \in_bju_ag_offset
+Import show expression: \in_bju_ag_offset_sel
+Import show expression: \in_bju_ag_use_pc
+Import show expression: \in_idu_bju_ex1_gateclk_sel
+Import show expression: \in_idu_iu_ex1_src0
+Import show expression: \in_idu_iu_ex1_src2
+Import show expression: \in_mmu_xx_mmu_en
+Import show expression: \trigger
+
+Solving problem with 14438 variables and 38636 clauses..
+SAT proof finished - no model found: SUCCESS!

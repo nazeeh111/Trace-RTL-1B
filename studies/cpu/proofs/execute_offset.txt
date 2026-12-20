@@ -1,0 +1,71 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_offset_ret
+Import def constraint for this timestep: \in_offset_iret_glob_param_4
+Import def constraint for this timestep: \in_offset_pop
+Import def constraint for this timestep: \in_offset_enter_last
+Import def constraint for this timestep: \in_offset_esp
+Import def constraint for this timestep: \in_offset_call
+Import def constraint for this timestep: \in_offset_iret
+Import def constraint for this timestep: \in_offset_ret_imm
+Import def constraint for this timestep: \in_offset_ret_far_se
+Import def constraint for this timestep: \in_offset_new_stack_continue
+Import def constraint for this timestep: \in_offset_leave
+Import def constraint for this timestep: \in_offset_new_stack
+Import def constraint for this timestep: \in_offset_new_stack_minus
+Import def constraint for this timestep: \in_exe_operand_16bit
+Import def constraint for this timestep: \in_offset_call_int_same_next
+Import def constraint for this timestep: \in_offset_int_real
+Import def constraint for this timestep: \in_offset_call_keep
+Import def constraint for this timestep: \in_offset_call_int_same_first
+Import def constraint for this timestep: \in_offset_int_real_next
+Import def constraint for this timestep: \in_offset_task
+Import def constraint for this timestep: \in_wr_stack_offset
+Import def constraint for this timestep: \in_glob_param_4
+Import def constraint for this timestep: \in_exe_address_effective
+Import def constraint for this timestep: \in_ebp
+Import def constraint for this timestep: \in_esp
+Import def constraint for this timestep: \in_glob_param_1
+Import def constraint for this timestep: \in_glob_param_3
+Import def constraint for this timestep: \in_exe_decoder
+Import def constraint for this timestep: \in_ss_cache
+Import def constraint for this timestep: \in_glob_descriptor
+Imported 124 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_ebp
+Import show expression: \in_esp
+Import show expression: \in_exe_address_effective
+Import show expression: \in_exe_decoder
+Import show expression: \in_exe_operand_16bit
+Import show expression: \in_glob_descriptor
+Import show expression: \in_glob_param_1
+Import show expression: \in_glob_param_3
+Import show expression: \in_glob_param_4
+Import show expression: \in_offset_call
+Import show expression: \in_offset_call_int_same_first
+Import show expression: \in_offset_call_int_same_next
+Import show expression: \in_offset_call_keep
+Import show expression: \in_offset_enter_last
+Import show expression: \in_offset_esp
+Import show expression: \in_offset_int_real
+Import show expression: \in_offset_int_real_next
+Import show expression: \in_offset_iret
+Import show expression: \in_offset_iret_glob_param_4
+Import show expression: \in_offset_leave
+Import show expression: \in_offset_new_stack
+Import show expression: \in_offset_new_stack_continue
+Import show expression: \in_offset_new_stack_minus
+Import show expression: \in_offset_pop
+Import show expression: \in_offset_ret
+Import show expression: \in_offset_ret_far_se
+Import show expression: \in_offset_ret_imm
+Import show expression: \in_offset_task
+Import show expression: \in_ss_cache
+Import show expression: \in_wr_stack_offset
+Import show expression: \trigger
+
+Solving problem with 76004 variables and 205780 clauses..
+SAT proof finished - no model found: SUCCESS!

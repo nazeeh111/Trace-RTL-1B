@@ -1,0 +1,190 @@
+{
+  "Cores-VeeR-EH1": {
+    "commit": "d04b1c7ae675a63dc4307cacfd10547ec937b928",
+    "files": {
+      "LICENSE": "eb3203ed1cc2086e377b0d6cc7603be45d19739d47101ee2f8813f724be9c353",
+      "design/ifu/ifu_compress_ctl.sv": "79c8bcabc5e135525bc45104d61c59c424f9f787db89a798db93b1491f0b3496"
+    },
+    "fork": false,
+    "license": "Apache-2.0",
+    "origin": "chipsalliance/Cores-VeeR-EH1",
+    "tree": "a2c8b10a15e0fb97e977f22a9c0788ef470c07fd",
+    "visibility": "public"
+  },
+  "SimpleCPU": {
+    "commit": "434e24e042fbe7686171e17a9924f1f894e847bd",
+    "files": {
+      "LICENSE": "005c3d47684b9a11043ec82a5722d365066b79966acc3d4862f2a9267bb8ffb0",
+      "mips/mips-pipeline/verilog/adder.v": "e54ef6199a1c9e93251c4ade43151a989fdddd7e108f9b6d218ecb7a108e4210",
+      "mips/mips-pipeline/verilog/alu.v": "d47d0392507691f3945481596a98a22cc6349d0b3e0e472bd28085eb9013eb8f",
+      "mips/mips-pipeline/verilog/carry_lookahead_adder.v": "2c3297d27ffd26b4476918b34e30c03945d0cc7c7fcfc4a02ddc53dc66ba57f1",
+      "mips/mips-pipeline/verilog/carry_lookahead_gen.v": "474db1b12fde708a669b24702bbf23eec804232db283b57532ecbf420bcf0ceb",
+      "mips/mips-pipeline/verilog/comparator.v": "8a89bba428039c0bfbdfcf258b30260cc1b7a3b84c32e9cdf7002f7fabb26e73",
+      "mips/mips-pipeline/verilog/control.v": "257b1148c2ab76d2b4ef01db158e33b4b5d7cc434b239aa2c49accdbb62e5037",
+      "mips/mips-pipeline/verilog/decode.v": "18f7125b819a062affd7fa38e6e8b0ef68ddf1b4fa3c38ba5079a844a9ed1bf3",
+      "mips/mips-pipeline/verilog/hazard_unit.v": "568eee98f06fae9219dca7e01e9e22ed09a9f4c487e621165eb5f508c69e0d39",
+      "mips/mips-pipeline/verilog/logical.v": "da07339c89a2fc3f0ff479b25a0f177057aac494f4bbf6989a3fb9d1a7c6ff05",
+      "mips/mips-pipeline/verilog/mips_alu_defines.v": "e74d052aaef662a3ad9c5e87876df762a974a751d48c445eaea0843867c7528a",
+      "mips/mips-pipeline/verilog/mips_instr_defines.v": "25c0d57108fe028cae29756de4f81cbf70d6213382ef467c7f84ccaa3e723666",
+      "mips/mips-pipeline/verilog/reduced_full_adder.v": "4fb541d66f9e255a356256fe67fae32ae2bfe68ca79874f6da675e4e77ae7487",
+      "mips/mips-pipeline/verilog/shifter.v": "a3e7912f357a574e31ff0c979743fe38495aef90c75da4b65887727da1888bc7"
+    },
+    "fork": false,
+    "license": "BSD-3-Clause",
+    "origin": "SimpleCPU/SimpleCPU",
+    "tree": "35108705a2fbb23b43f56b0ded589a3656ea6e11",
+    "visibility": "public"
+  },
+  "ao486": {
+    "commit": "df6eba123654fdf3e3058c6129d605ce1393e0db",
+    "files": {
+      "LICENSE": "7c3d0a85738daa5054ce49cbe8b944f29811d6c27d37265cb29de83090637d22",
+      "rtl/ao486/autogen/defines.v": "9ba3c2e6ac35c8af824dcaad0be94b261b36fa6282377a5d5ebd602dcecb8965",
+      "rtl/ao486/defines.v": "796990764ec5722e2bdf547a96bed20c91e47424d12994aff4fb1ec053b927be",
+      "rtl/ao486/pipeline/decode_ready.v": "82f2cb8dab44f79708c35a7ce0d5590a3efb07525d602ddd5402ea46dcefe071",
+      "rtl/ao486/pipeline/execute_offset.v": "0ec4547878ef19d00a5098b626c624d8388b311b2b6029a3c9fab9a8534a7452",
+      "rtl/ao486/pipeline/execute_shift.v": "dab6a841e742029f37ff4bf40e5afa421a577c33f216397f498960aef5224c8c",
+      "rtl/ao486/pipeline/write_stack.v": "5ee789c1c781dcb94ffef8ffbac806bfbbeb214732bea896d2501afa36228d72",
+      "rtl/ao486/pipeline/write_string.v": "c0453d712958c95e9569f0d5fb47874155a7d395dc7fcf5ee0abd27c7f898e89",
+      "rtl/ao486/startup_default.v": "04cfea3ba94415061fa0173d102ae390450f98edfd0d181d0a06aa0615dd33ea"
+    },
+    "fork": false,
+    "license": "BSD-2-Clause (rtl/)",
+    "origin": "alfikpl/ao486",
+    "tree": "f5cd1f5e2245e03d2e97ff7e1679077a15c6eb4b",
+    "visibility": "public"
+  },
+  "cvw": {
+    "commit": "4a741a101ad5f04d494d7c2a8c1e17d099ad463e",
+    "files": {
+      "LICENSE": "9a610ed291f447c9c9f5d4f3966a3a9fb01bafc394d8d43fcfc48d74e12e2942",
+      "config/rv64gc/config.vh": "3c2048117c90942689f90ca2c1f52147a028661ab7aa35e26325cc56bb1f4ed9",
+      "config/rv64i/config.vh": "b37748de3d377dc11fe2cc0bb4bf8806d8f1034086ccd2eea3a67afbc7ec721b",
+      "config/shared/config-shared.vh": "2f10c70f1d8dcaa83edc8450856fbc4681516352404316f41919755babe48934",
+      "config/shared/parameter-defs.vh": "62b85c30ce9919e8ac21cce4c7d07a5a0bfdeb29d61a1bb146522ddeaf8a0969",
+      "src/cvw.sv": "ba1319d2f2c07ae3cdf31d86edc4479dbb69f0060e9700e02b1086b691968b28",
+      "src/fpu/fclassify.sv": "a4265ab106f168c1fa62b7ff8885753cff0a050905f21a5dbdc8aa126b55f52e",
+      "src/fpu/fcmp.sv": "978ca6afd9ab0d57d2461108f31a7b3d2e4e496933462ab84f0bbc8b3c52313a",
+      "src/fpu/fma/fmaalign.sv": "e085470c4abc9d5e3ea75c1bfb769bb90779eec09a403e1608e55d5644854c4c",
+      "src/fpu/postproc/negateintres.sv": "3e80bd7350dfb910934e5159116bb53aff2ebcd5f66da90fc49d0ee6a4294c87",
+      "src/generic/mux.sv": "d37e00c066ada77b11aedde0e351b1c9a3b19ce0ab12e0b3ea560a56244b4c89",
+      "src/ieu/alu.sv": "5515bfef2c9128f5ada2dcb9841c794b92eca3e2be6ddb853d66d6913032af56",
+      "src/ieu/comparator.sv": "0e54a0cf2a253d9fb0c13e90a1115985c91ed2273d61e8b970943cbfee73b6f7",
+      "src/ieu/extend.sv": "6edef1893095771890e30b83e7f23a704804cf25ed52b5ffb9545c8ac0201821",
+      "src/ieu/shifter.sv": "81401ace5ba99f480451c092e1da651cc092822f40dfc0a872dce63ff7cdc4e2",
+      "src/lsu/amoalu.sv": "aec3364399fdb4874487e5f709427bc496b70945c014bb4049cdba682ecacb29",
+      "src/lsu/subwordread.sv": "f2936edd8869f31f4dba9b4d21450b5d4521b6ef096bf79ae82f4a833775fe28",
+      "src/lsu/subwordwrite.sv": "d187256a43222c565e25ea803aa85d6fb1d4f5e6b4a84aa9d60aca9470b42bab"
+    },
+    "fork": false,
+    "license": "Apache-2.0 WITH SHL-2.1",
+    "origin": "openhwfoundation/cvw",
+    "tree": "66cc418a3a95a60bb0d760a07f8c7c5762d39ceb",
+    "visibility": "public"
+  },
+  "e203_hbirdv2": {
+    "commit": "9f3e34f337f5d0a1236a285871ffa2032491617a",
+    "files": {
+      "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "rtl/e203/core/config.v": "235fc827eb88290dab3e4d6ecaf9cd22aa897ac8f5da9abf562a308ded191d9c",
+      "rtl/e203/core/e203_defines.v": "50348b28a961b87eff4040cecc44b35e163acc28042eb6fa53bd1c2e69682109",
+      "rtl/e203/core/e203_exu_decode.v": "432c5e7134e1544e9edf4ecfdf941831083dacad8139346b0aa082aa31d84d62"
+    },
+    "fork": false,
+    "license": "Apache-2.0",
+    "origin": "riscv-mcu/e203_hbirdv2",
+    "tree": "9678213bdea9c208ddd56592517b7e79505af7a8",
+    "visibility": "public"
+  },
+  "ibex": {
+    "commit": "b7dbf47a631d6b6485e3a06a8183d33dfc26c5d7",
+    "files": {
+      "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "rtl/ibex_alu.sv": "6fb9a6a300bb040ab62d6c12ccd9e29dc241f44d52ac2982b63e037cf66afee2",
+      "rtl/ibex_pkg.sv": "18c986c83664daee64660dab3a57796d9b6ae2cb95fd4fc76543753cfe57110e"
+    },
+    "fork": false,
+    "license": "Apache-2.0",
+    "origin": "lowRISC/ibex",
+    "tree": "21a340f8a7fc5d7cbe4f2899c6cb7f2a50f78528",
+    "visibility": "public"
+  },
+  "openc906": {
+    "commit": "b0c06eb1f8b3bae663bd8b87eac89ff48e68a57f",
+    "files": {
+      "C906_RTL_FACTORY/gen_rtl/cpu/rtl/cpu_cfig.h": "2c1395b1ab8152f46402419a868a6421651ea7a4015174ed41978aea6c8e1719",
+      "C906_RTL_FACTORY/gen_rtl/idu/rtl/aq_idu_cfig.h": "28b87ca4d569daccb5cc7105f00b9d0df69efefdd6d2d4885e6c4262f6171707",
+      "C906_RTL_FACTORY/gen_rtl/idu/rtl/aq_idu_expand_32.v": "3b8c0f72dfd0d1ffc0e7322259e106f725dc96c4034565ec95b87a0b0a1cc9c8",
+      "C906_RTL_FACTORY/gen_rtl/idu/rtl/aq_idu_id_decd.v": "1629febd392f33231f9b3b6268ba6e3870b67f6a9eaf8239ec9a71447079bf33",
+      "C906_RTL_FACTORY/gen_rtl/iu/rtl/aq_iu_addr_gen.v": "40a2e2c7cb28f21ebd02bb6cfdf2785d7864a50b8d857649c93e239834b37f36",
+      "C906_RTL_FACTORY/gen_rtl/iu/rtl/aq_iu_alu.v": "f6c8208815c9d661c27c186df6397f4c3ca532558900ea744330b7b66529310e",
+      "C906_RTL_FACTORY/gen_rtl/lsu/rtl/aq_lsu_cfig.h": "feed9a30c2ec90bb85a1f3ce73146c15368fd956869da169a6b06eec7e34a135",
+      "C906_RTL_FACTORY/gen_rtl/lsu/rtl/aq_vlsu_rot_data.v": "6f10a3da42a16331f6375321751bddd7a1948d5e23f2cc57a753753ee373e22f",
+      "C906_RTL_FACTORY/gen_rtl/vfalu/rtl/aq_fadd_double_cmp_max.v": "0c6e1e835151faffedf5d87b74168e1bd5e17d7762e5694fec86994c433eb17f",
+      "C906_RTL_FACTORY/gen_rtl/vfalu/rtl/aq_fadd_double_round.v": "057a68a08518560c7c03eeeeae2b4340888e0c5806861cef3c1da5f7f6ddffe7",
+      "C906_RTL_FACTORY/gen_rtl/vfalu/rtl/aq_fadd_double_special.v": "f84787585a7ea7f6a636910a25b5a1db4ed5d483e390f385014a9523799e2d14",
+      "C906_RTL_FACTORY/gen_rtl/vfalu/rtl/aq_fadd_shift_sub_h_double.v": "eb848021a6118932395fd327e6fcd68b0b6be769636b09711a2dd7a0ace1cc48",
+      "C906_RTL_FACTORY/gen_rtl/vfalu/rtl/aq_left_shift_64.v": "0fc606461732b871407775cb3f07242e231b805db4a53f4e1b209e67a842005a",
+      "C906_RTL_FACTORY/gen_rtl/vfdsu/rtl/aq_fdsu_denorm_shift.v": "bd2bc76a0c28771016574a0ad75e0c5c3ea20cd7cc9f9f74ac229af06ee56743",
+      "C906_RTL_FACTORY/gen_rtl/vfdsu/rtl/aq_fdsu_right_shift.v": "34eecc091470ba52e09a3f3e08ec16fd62a1f00a77ad8535cd28ea231095dc1b",
+      "C906_RTL_FACTORY/gen_rtl/vfmau/rtl/aq_vfmau_frac_shift_double.v": "da5d34ebb21be97cc480fcd67292447e7d5b30397b5fb75faaee138ce2cf09b0",
+      "C906_RTL_FACTORY/gen_rtl/vfmau/rtl/aq_vfmau_lza_double.v": "b091d2cf573848651e8ede3e8783c329586d23e14bd12fd3b214d1506cfd04e6",
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "fork": false,
+    "license": "Apache-2.0",
+    "origin": "XUANTIE-RV/openc906",
+    "tree": "61cd13178f862032ac50bc8fff8668e92086d425",
+    "visibility": "public"
+  },
+  "rsd": {
+    "commit": "3ac575a1b997d826173ef9e7c890a5a1a1a94f32",
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "Processor/Src/BasicMacros.sv": "566c1c5ef295800abeeab66bd783604c0fdba0eee586cc7039ae1fb2791bc29f",
+      "Processor/Src/BasicTypes.sv": "8bc6dfee8967b5b9d06369c2150a91ebcfeffe55b0c59ff6cc71f4abcb9ed7ca",
+      "Processor/Src/Cache/CacheSystemTypes.sv": "1e7d2e24db5d89002a0a5e07b534ca79d336dececae1d55035effc5d6f51709f",
+      "Processor/Src/Config/MemoryMapTypes.sv": "c2209d04b408c1afad482f9d2f0dd335c5610e8bb23b87d8fbbd0af35fff89e9",
+      "Processor/Src/Config/MicroArchConf.sv": "5bc80ee574954a705d90f6d00119f9a32d7ee9a59a44090c6e42fa834ca43346",
+      "Processor/Src/Config/MicroArchMacros.svh": "d76e508184aedf343f2aac4ba3f0718e19f9dce350c12a7f125ef684fcd9037d",
+      "Processor/Src/Config/SynthesisMacros.sv": "032d54da53209cf03e496fffa4c559bf913138af75fc50da3c4c4cabbbe60698",
+      "Processor/Src/Decoder/MicroOp.sv": "09ce082176da4b9aef99d4b1b2aa534b861e21d25d13d2143af98e984647a235",
+      "Processor/Src/Decoder/OpFormat.sv": "58acd663453beed1483f09b8353fdd219948a78528b1cf0ff2226405aec29f02",
+      "Processor/Src/ExecUnit/IntALU.sv": "9b3da65ad86b99c666abde13eb8c5c699cb0d128e1a5d671ba0052ffa8fbf873",
+      "Processor/Src/ExecUnit/Shifter.sv": "0d0456d8af93db6b6bc6b8c598ccb0f777376a72e5e2d50d088f619065a28a81",
+      "Processor/Src/FetchUnit/FetchUnitTypes.sv": "d219a3fe4c5bfb1c53d9383396488cd17f3cfa05c1dea353e6bd38b30b1e597b",
+      "Processor/Src/FloatingPointUnit/FPUTypes.sv": "3f0c5aa50d5933cca9d86eb77c135406a587f9437b8be9c8a9da5baebb2dc70b",
+      "Processor/Src/LoadStoreUnit/LoadStoreUnitTypes.sv": "321f9a0b9f661b8da3566e4158b9aca635eaba2bad94e9c20f83ff20a5162e8a",
+      "Processor/Src/Pipeline/PipelineTypes.sv": "7c057cfefa4920dd5098d9fbb908a5b3b537f9d7e4f90b2a94281113c34da9d8",
+      "Processor/Src/RegisterFile/BypassTypes.sv": "0b0c7fd043cdc7245477c7544b2dd5b2308e32b04ab4f46f4fbe43dc42586847",
+      "Processor/Src/RenameLogic/ActiveListIndexTypes.sv": "1e481436d7dc9a15eeaa0493995dcddbfb98b89f9e7b0e3e5d30dc9559909726",
+      "Processor/Src/RenameLogic/RenameLogicTypes.sv": "f43fd964f7700815741621e0531414d4066063218f00dfefb1cf95d69ea14217",
+      "Processor/Src/Scheduler/SchedulerTypes.sv": "071303777890f0f3952a4ee181e938e7296bf5a3d5ed380acf952fbb1b6b5656",
+      "Processor/Src/SysDeps/SynthesisMacros.svh": "d5115023cf04f8aace2a3b664496e63c135b5d7d15c81f175a40bd7a3c0cf10f"
+    },
+    "fork": false,
+    "license": "Apache-2.0",
+    "origin": "rsd-devel/rsd",
+    "tree": "de57fcd8d0bcf4a6046a95d92976ac4b310264c6",
+    "visibility": "public"
+  },
+  "scr1": {
+    "commit": "6a4ed70df7f45f639d9b066e44d13eff760357eb",
+    "files": {
+      "LICENSE": "6823a19d8397f32c94d1197c0b1e917d93d5f2efdfcb10ef0deb6afd9bc15da7",
+      "src/core/pipeline/scr1_pipe_ialu.sv": "09b31bfa747857b892ff8a5ba6eef903dc8e06b4e702a2459f3947e9fb0da0f9",
+      "src/core/pipeline/scr1_pipe_idu.sv": "ceac5f232972e909d2fe63f33b2fce2d8826455c51b47a27926a0dbb44ef681b",
+      "src/includes/scr1_arch_description.svh": "474e53eaf8cec160651485513c9f1bf06eb443e88ce8df088b3901842766b7f5",
+      "src/includes/scr1_arch_types.svh": "89a04a4e867a0570dc66d8b568cc0fda05277acc055515b29077533e9e1b5e23",
+      "src/includes/scr1_csr.svh": "3bb54f60a31ae31480943910d9d31a55172e1ea4d2f3dda7800df325efa51168",
+      "src/includes/scr1_memif.svh": "acf30a9e62eb1a70917996b15be21d2b7f39fd7d79dae40bb6b3fa801f511405",
+      "src/includes/scr1_riscv_isa_decoding.svh": "a2a0e2d6a5d984c81ddaa05036e2d258c723fca0724cbde391f5f7c07607c717",
+      "src/includes/scr1_search_ms1.svh": "dd3b9a13ddf8fcdd4cacbd5954063b7198151e91d9806f774a23f1d92ef46ef1"
+    },
+    "fork": false,
+    "license": "SHL-2.0",
+    "origin": "syntacore/scr1",
+    "tree": "8bcdfb1d2cbc9e95b904442c4a36d98bd973985b",
+    "visibility": "public"
+  }
+}

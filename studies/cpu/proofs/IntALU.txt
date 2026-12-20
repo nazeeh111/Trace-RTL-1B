@@ -1,0 +1,17 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_aluCode
+Import def constraint for this timestep: \in_fuOpA_In
+Import def constraint for this timestep: \in_fuOpB_In
+Imported 73 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_aluCode
+Import show expression: \in_fuOpA_In
+Import show expression: \in_fuOpB_In
+Import show expression: \trigger
+
+Solving problem with 21002 variables and 58078 clauses..
+SAT proof finished - no model found: SUCCESS!

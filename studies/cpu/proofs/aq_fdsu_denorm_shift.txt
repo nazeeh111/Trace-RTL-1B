@@ -1,0 +1,85 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_bhalf0_denorm_to_tiny_frac
+Import def constraint for this timestep: \in_bhalf2_denorm_to_tiny_frac
+Import def constraint for this timestep: \in_bhalf1_denorm_to_tiny_frac
+Import def constraint for this timestep: \in_single1_denorm_to_tiny_frac
+Import def constraint for this timestep: \in_single0_denorm_to_tiny_frac
+Import def constraint for this timestep: \in_half3_denorm_to_tiny_frac
+Import def constraint for this timestep: \in_input_half
+Import def constraint for this timestep: \in_input_single
+Import def constraint for this timestep: \in_input_bhalf
+Import def constraint for this timestep: \in_input_double
+Import def constraint for this timestep: \in_half1_denorm_to_tiny_frac
+Import def constraint for this timestep: \in_half0_denorm_to_tiny_frac
+Import def constraint for this timestep: \in_half2_denorm_to_tiny_frac
+Import def constraint for this timestep: \in_bhalf3_denorm_to_tiny_frac
+Import def constraint for this timestep: \in_double_denorm_to_tiny_frac
+Import def constraint for this timestep: \in_half3_shift_val
+Import def constraint for this timestep: \in_half2_shift_val
+Import def constraint for this timestep: \in_half0_shift_val
+Import def constraint for this timestep: \in_half1_shift_val
+Import def constraint for this timestep: \in_bhalf0_shift_num_in
+Import def constraint for this timestep: \in_bhalf1_shift_num_in
+Import def constraint for this timestep: \in_bhalf3_shift_num_in
+Import def constraint for this timestep: \in_bhalf2_shift_num_in
+Import def constraint for this timestep: \in_bhalf0_shift_val
+Import def constraint for this timestep: \in_bhalf1_shift_val
+Import def constraint for this timestep: \in_single0_shift_val
+Import def constraint for this timestep: \in_single1_shift_val
+Import def constraint for this timestep: \in_bhalf2_shift_val
+Import def constraint for this timestep: \in_bhalf3_shift_val
+Import def constraint for this timestep: \in_half3_shift_num_in
+Import def constraint for this timestep: \in_half0_shift_num_in
+Import def constraint for this timestep: \in_half2_shift_num_in
+Import def constraint for this timestep: \in_half1_shift_num_in
+Import def constraint for this timestep: \in_double_shift_val
+Import def constraint for this timestep: \in_single0_shift_num_in
+Import def constraint for this timestep: \in_single1_shift_num_in
+Import def constraint for this timestep: \in_double_shift_num_in
+Imported 356 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_bhalf0_denorm_to_tiny_frac
+Import show expression: \in_bhalf0_shift_num_in
+Import show expression: \in_bhalf0_shift_val
+Import show expression: \in_bhalf1_denorm_to_tiny_frac
+Import show expression: \in_bhalf1_shift_num_in
+Import show expression: \in_bhalf1_shift_val
+Import show expression: \in_bhalf2_denorm_to_tiny_frac
+Import show expression: \in_bhalf2_shift_num_in
+Import show expression: \in_bhalf2_shift_val
+Import show expression: \in_bhalf3_denorm_to_tiny_frac
+Import show expression: \in_bhalf3_shift_num_in
+Import show expression: \in_bhalf3_shift_val
+Import show expression: \in_double_denorm_to_tiny_frac
+Import show expression: \in_double_shift_num_in
+Import show expression: \in_double_shift_val
+Import show expression: \in_half0_denorm_to_tiny_frac
+Import show expression: \in_half0_shift_num_in
+Import show expression: \in_half0_shift_val
+Import show expression: \in_half1_denorm_to_tiny_frac
+Import show expression: \in_half1_shift_num_in
+Import show expression: \in_half1_shift_val
+Import show expression: \in_half2_denorm_to_tiny_frac
+Import show expression: \in_half2_shift_num_in
+Import show expression: \in_half2_shift_val
+Import show expression: \in_half3_denorm_to_tiny_frac
+Import show expression: \in_half3_shift_num_in
+Import show expression: \in_half3_shift_val
+Import show expression: \in_input_bhalf
+Import show expression: \in_input_double
+Import show expression: \in_input_half
+Import show expression: \in_input_single
+Import show expression: \in_single0_denorm_to_tiny_frac
+Import show expression: \in_single0_shift_num_in
+Import show expression: \in_single0_shift_val
+Import show expression: \in_single1_denorm_to_tiny_frac
+Import show expression: \in_single1_shift_num_in
+Import show expression: \in_single1_shift_val
+Import show expression: \trigger
+
+Solving problem with 54005 variables and 147404 clauses..
+SAT proof finished - no model found: SUCCESS!

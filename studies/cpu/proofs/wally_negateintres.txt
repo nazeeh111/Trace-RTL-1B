@@ -1,0 +1,21 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_Signed
+Import def constraint for this timestep: \in_Xs
+Import def constraint for this timestep: \in_Int64
+Import def constraint for this timestep: \in_Plus1
+Import def constraint for this timestep: \in_Shifted
+Imported 14 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_Int64
+Import show expression: \in_Plus1
+Import show expression: \in_Shifted
+Import show expression: \in_Signed
+Import show expression: \in_Xs
+Import show expression: \trigger
+
+Solving problem with 9380 variables and 25155 clauses..
+SAT proof finished - no model found: SUCCESS!

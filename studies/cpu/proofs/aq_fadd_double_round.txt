@@ -1,0 +1,61 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_ex2_rup
+Import def constraint for this timestep: \in_ex2_rne
+Import def constraint for this timestep: \in_ex2_rtz
+Import def constraint for this timestep: \in_ex2_special_value_vld
+Import def constraint for this timestep: \in_ex2_r_sel000xx
+Import def constraint for this timestep: \in_ex2_r_sub000xx
+Import def constraint for this timestep: \in_ex2_r_add01xxx
+Import def constraint for this timestep: \in_ex2_r_add1xxxx
+Import def constraint for this timestep: \in_ex2_rdn
+Import def constraint for this timestep: \in_ex2_rmm
+Import def constraint for this timestep: \in_ex2_r_sub001xx
+Import def constraint for this timestep: \in_ex2_r_sub01xxx
+Import def constraint for this timestep: \in_ex2_both_dn_no_widden
+Import def constraint for this timestep: \in_ex2_act_s
+Import def constraint for this timestep: \in_ex2_bhalf0_sub000xx_rslt
+Import def constraint for this timestep: \in_ex2_half0_sub000xx_rslt
+Import def constraint for this timestep: \in_ex2_single0_sub000xx_rslt
+Import def constraint for this timestep: \in_ex2_double_sub000xx_rslt
+Import def constraint for this timestep: \in_ex2_adder_sub_r
+Import def constraint for this timestep: \in_ex2_double_add_r
+Import def constraint for this timestep: \in_ex2_double_add_inc1_r
+Import def constraint for this timestep: \in_ex2_double_add_inc2_r
+Import def constraint for this timestep: \in_ex2_double_sub_r
+Import def constraint for this timestep: \in_ex2_double_sub_inc1_r
+Import def constraint for this timestep: \in_ex2_double_sub_inc2_r
+Imported 222 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_ex2_act_s
+Import show expression: \in_ex2_adder_sub_r
+Import show expression: \in_ex2_bhalf0_sub000xx_rslt
+Import show expression: \in_ex2_both_dn_no_widden
+Import show expression: \in_ex2_double_add_inc1_r
+Import show expression: \in_ex2_double_add_inc2_r
+Import show expression: \in_ex2_double_add_r
+Import show expression: \in_ex2_double_sub000xx_rslt
+Import show expression: \in_ex2_double_sub_inc1_r
+Import show expression: \in_ex2_double_sub_inc2_r
+Import show expression: \in_ex2_double_sub_r
+Import show expression: \in_ex2_half0_sub000xx_rslt
+Import show expression: \in_ex2_r_add01xxx
+Import show expression: \in_ex2_r_add1xxxx
+Import show expression: \in_ex2_r_sel000xx
+Import show expression: \in_ex2_r_sub000xx
+Import show expression: \in_ex2_r_sub001xx
+Import show expression: \in_ex2_r_sub01xxx
+Import show expression: \in_ex2_rdn
+Import show expression: \in_ex2_rmm
+Import show expression: \in_ex2_rne
+Import show expression: \in_ex2_rtz
+Import show expression: \in_ex2_rup
+Import show expression: \in_ex2_single0_sub000xx_rslt
+Import show expression: \in_ex2_special_value_vld
+Import show expression: \trigger
+
+Solving problem with 38267 variables and 102061 clauses..
+SAT proof finished - no model found: SUCCESS!

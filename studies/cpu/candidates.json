@@ -1,0 +1,504 @@
+{
+  "aq_idu_expand_32": {
+    "repo": "openc906",
+    "top": "aq_idu_expand_32",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/idu/rtl/aq_idu_expand_32.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_idu_id_decd": {
+    "repo": "openc906",
+    "top": "aq_idu_id_decd",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/cpu/rtl/cpu_cfig.h",
+      "C906_RTL_FACTORY/gen_rtl/idu/rtl/aq_idu_cfig.h",
+      "C906_RTL_FACTORY/gen_rtl/idu/rtl/aq_idu_id_decd.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_iu_addr_gen": {
+    "repo": "openc906",
+    "top": "aq_iu_addr_gen",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/iu/rtl/aq_iu_addr_gen.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_iu_alu": {
+    "repo": "openc906",
+    "top": "aq_iu_alu",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/iu/rtl/aq_iu_alu.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_vlsu_rot_data": {
+    "repo": "openc906",
+    "top": "aq_vlsu_rot_data",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/cpu/rtl/cpu_cfig.h",
+      "C906_RTL_FACTORY/gen_rtl/lsu/rtl/aq_lsu_cfig.h",
+      "C906_RTL_FACTORY/gen_rtl/lsu/rtl/aq_vlsu_rot_data.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_fadd_double_cmp_max": {
+    "repo": "openc906",
+    "top": "aq_fadd_double_cmp_max",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/vfalu/rtl/aq_fadd_double_cmp_max.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_fadd_double_round": {
+    "repo": "openc906",
+    "top": "aq_fadd_double_round",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/vfalu/rtl/aq_fadd_double_round.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_fadd_double_special": {
+    "repo": "openc906",
+    "top": "aq_fadd_double_special",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/vfalu/rtl/aq_fadd_double_special.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_fadd_shift_sub_h_double": {
+    "repo": "openc906",
+    "top": "aq_fadd_shift_sub_h_double",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/vfalu/rtl/aq_fadd_shift_sub_h_double.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_left_shift_64": {
+    "repo": "openc906",
+    "top": "aq_left_shift_64",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/vfalu/rtl/aq_left_shift_64.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_fdsu_denorm_shift": {
+    "repo": "openc906",
+    "top": "aq_fdsu_denorm_shift",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/vfdsu/rtl/aq_fdsu_right_shift.v",
+      "C906_RTL_FACTORY/gen_rtl/vfdsu/rtl/aq_fdsu_denorm_shift.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_fdsu_right_shift": {
+    "repo": "openc906",
+    "top": "aq_fdsu_right_shift",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/vfdsu/rtl/aq_fdsu_right_shift.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_vfmau_frac_shift_double": {
+    "repo": "openc906",
+    "top": "aq_vfmau_frac_shift_double",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/vfmau/rtl/aq_vfmau_frac_shift_double.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "aq_vfmau_lza_double": {
+    "repo": "openc906",
+    "top": "aq_vfmau_lza_double",
+    "units": [
+      "C906_RTL_FACTORY/gen_rtl/vfmau/rtl/aq_vfmau_lza_double.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "mips_alu": {
+    "repo": "SimpleCPU",
+    "top": "alu",
+    "units": [
+      "mips/mips-pipeline/verilog/alu.v",
+      "mips/mips-pipeline/verilog/adder.v",
+      "mips/mips-pipeline/verilog/carry_lookahead_adder.v",
+      "mips/mips-pipeline/verilog/carry_lookahead_gen.v",
+      "mips/mips-pipeline/verilog/comparator.v",
+      "mips/mips-pipeline/verilog/logical.v",
+      "mips/mips-pipeline/verilog/reduced_full_adder.v",
+      "mips/mips-pipeline/verilog/shifter.v"
+    ],
+    "deps": [
+      "mips/mips-pipeline/verilog/mips_alu_defines.v"
+    ],
+    "config": ""
+  },
+  "mips_control": {
+    "repo": "SimpleCPU",
+    "top": "control",
+    "units": [
+      "mips/mips-pipeline/verilog/control.v"
+    ],
+    "deps": [
+      "mips/mips-pipeline/verilog/mips_instr_defines.v"
+    ],
+    "config": ""
+  },
+  "mips_decode": {
+    "repo": "SimpleCPU",
+    "top": "decode",
+    "units": [
+      "mips/mips-pipeline/verilog/decode.v"
+    ],
+    "deps": [
+      "mips/mips-pipeline/verilog/mips_instr_defines.v"
+    ],
+    "config": ""
+  },
+  "mips_hazard_unit": {
+    "repo": "SimpleCPU",
+    "top": "hazard_unit",
+    "units": [
+      "mips/mips-pipeline/verilog/hazard_unit.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "e203_exu_decode": {
+    "repo": "e203_hbirdv2",
+    "top": "e203_exu_decode",
+    "units": [
+      "rtl/e203/core/e203_exu_decode.v"
+    ],
+    "deps": [
+      "rtl/e203/core/config.v",
+      "rtl/e203/core/e203_defines.v"
+    ],
+    "config": ""
+  },
+  "ifu_compress_ctl": {
+    "repo": "Cores-VeeR-EH1",
+    "top": "ifu_compress_ctl",
+    "units": [
+      "design/ifu/ifu_compress_ctl.sv"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "ibex_alu": {
+    "repo": "ibex",
+    "top": "ibex_alu",
+    "units": [
+      "rtl/ibex_pkg.sv",
+      "rtl/ibex_alu.sv"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "scr1_pipe_ialu": {
+    "repo": "scr1",
+    "top": "scr1_pipe_ialu",
+    "units": [
+      "src/core/pipeline/scr1_pipe_ialu.sv"
+    ],
+    "deps": [
+      "src/includes/scr1_arch_description.svh",
+      "src/includes/scr1_arch_types.svh",
+      "src/includes/scr1_csr.svh",
+      "src/includes/scr1_riscv_isa_decoding.svh",
+      "src/includes/scr1_memif.svh",
+      "src/includes/scr1_search_ms1.svh"
+    ],
+    "config": "RV32IC_BASE"
+  },
+  "scr1_pipe_idu": {
+    "repo": "scr1",
+    "top": "scr1_pipe_idu",
+    "units": [
+      "src/core/pipeline/scr1_pipe_idu.sv"
+    ],
+    "deps": [
+      "src/includes/scr1_arch_description.svh",
+      "src/includes/scr1_arch_types.svh",
+      "src/includes/scr1_csr.svh",
+      "src/includes/scr1_riscv_isa_decoding.svh",
+      "src/includes/scr1_memif.svh",
+      "src/includes/scr1_search_ms1.svh"
+    ],
+    "config": "RV32IC_BASE"
+  },
+  "IntALU": {
+    "repo": "rsd",
+    "top": "IntALU",
+    "units": [
+      "Processor/Src/Config/SynthesisMacros.sv",
+      "Processor/Src/BasicMacros.sv",
+      "Processor/Src/Config/MicroArchConf.sv",
+      "Processor/Src/FloatingPointUnit/FPUTypes.sv",
+      "Processor/Src/BasicTypes.sv",
+      "Processor/Src/Decoder/OpFormat.sv",
+      "Processor/Src/Decoder/MicroOp.sv",
+      "Processor/Src/RegisterFile/BypassTypes.sv",
+      "Processor/Src/RenameLogic/ActiveListIndexTypes.sv",
+      "Processor/Src/Config/MemoryMapTypes.sv",
+      "Processor/Src/Cache/CacheSystemTypes.sv",
+      "Processor/Src/FetchUnit/FetchUnitTypes.sv",
+      "Processor/Src/LoadStoreUnit/LoadStoreUnitTypes.sv",
+      "Processor/Src/RenameLogic/RenameLogicTypes.sv",
+      "Processor/Src/Scheduler/SchedulerTypes.sv",
+      "Processor/Src/Pipeline/PipelineTypes.sv",
+      "Processor/Src/ExecUnit/IntALU.sv"
+    ],
+    "deps": [
+      "Processor/Src/Config/MicroArchMacros.svh",
+      "Processor/Src/SysDeps/SynthesisMacros.svh"
+    ],
+    "config": ""
+  },
+  "Shifter": {
+    "repo": "rsd",
+    "top": "Shifter",
+    "units": [
+      "Processor/Src/Config/SynthesisMacros.sv",
+      "Processor/Src/BasicMacros.sv",
+      "Processor/Src/Config/MicroArchConf.sv",
+      "Processor/Src/FloatingPointUnit/FPUTypes.sv",
+      "Processor/Src/BasicTypes.sv",
+      "Processor/Src/Decoder/OpFormat.sv",
+      "Processor/Src/ExecUnit/Shifter.sv"
+    ],
+    "deps": [
+      "Processor/Src/Config/MicroArchMacros.svh",
+      "Processor/Src/SysDeps/SynthesisMacros.svh"
+    ],
+    "config": ""
+  },
+  "wally_alu": {
+    "repo": "cvw",
+    "top": "alu",
+    "units": [
+      "src/cvw.sv",
+      "src/generic/mux.sv",
+      "src/ieu/shifter.sv",
+      "src/ieu/alu.sv"
+    ],
+    "deps": [
+      "config/rv64i/config.vh",
+      "config/shared/config-shared.vh",
+      "config/shared/parameter-defs.vh"
+    ],
+    "config": "rv64i"
+  },
+  "wally_shifter": {
+    "repo": "cvw",
+    "top": "shifter",
+    "units": [
+      "src/cvw.sv",
+      "src/generic/mux.sv",
+      "src/ieu/shifter.sv"
+    ],
+    "deps": [
+      "config/rv64gc/config.vh",
+      "config/shared/config-shared.vh",
+      "config/shared/parameter-defs.vh"
+    ],
+    "config": "rv64gc"
+  },
+  "wally_amoalu": {
+    "repo": "cvw",
+    "top": "amoalu",
+    "units": [
+      "src/cvw.sv",
+      "src/generic/mux.sv",
+      "src/ieu/comparator.sv",
+      "src/lsu/amoalu.sv"
+    ],
+    "deps": [
+      "config/rv64gc/config.vh",
+      "config/shared/config-shared.vh",
+      "config/shared/parameter-defs.vh"
+    ],
+    "config": "rv64gc"
+  },
+  "wally_extend": {
+    "repo": "cvw",
+    "top": "extend",
+    "units": [
+      "src/cvw.sv",
+      "src/generic/mux.sv",
+      "src/ieu/extend.sv"
+    ],
+    "deps": [
+      "config/rv64gc/config.vh",
+      "config/shared/config-shared.vh",
+      "config/shared/parameter-defs.vh"
+    ],
+    "config": "rv64gc"
+  },
+  "wally_fcmp": {
+    "repo": "cvw",
+    "top": "fcmp",
+    "units": [
+      "src/cvw.sv",
+      "src/generic/mux.sv",
+      "src/fpu/fcmp.sv"
+    ],
+    "deps": [
+      "config/rv64gc/config.vh",
+      "config/shared/config-shared.vh",
+      "config/shared/parameter-defs.vh"
+    ],
+    "config": "rv64gc"
+  },
+  "wally_fmaalign": {
+    "repo": "cvw",
+    "top": "fmaalign",
+    "units": [
+      "src/cvw.sv",
+      "src/generic/mux.sv",
+      "src/fpu/fma/fmaalign.sv"
+    ],
+    "deps": [
+      "config/rv64gc/config.vh",
+      "config/shared/config-shared.vh",
+      "config/shared/parameter-defs.vh"
+    ],
+    "config": "rv64gc"
+  },
+  "wally_negateintres": {
+    "repo": "cvw",
+    "top": "negateintres",
+    "units": [
+      "src/cvw.sv",
+      "src/generic/mux.sv",
+      "src/fpu/postproc/negateintres.sv"
+    ],
+    "deps": [
+      "config/rv64gc/config.vh",
+      "config/shared/config-shared.vh",
+      "config/shared/parameter-defs.vh"
+    ],
+    "config": "rv64gc"
+  },
+  "wally_subwordread": {
+    "repo": "cvw",
+    "top": "subwordread",
+    "units": [
+      "src/cvw.sv",
+      "src/generic/mux.sv",
+      "src/lsu/subwordread.sv"
+    ],
+    "deps": [
+      "config/rv64gc/config.vh",
+      "config/shared/config-shared.vh",
+      "config/shared/parameter-defs.vh"
+    ],
+    "config": "rv64gc"
+  },
+  "wally_subwordwrite": {
+    "repo": "cvw",
+    "top": "subwordwrite",
+    "units": [
+      "src/cvw.sv",
+      "src/generic/mux.sv",
+      "src/lsu/subwordwrite.sv"
+    ],
+    "deps": [
+      "config/rv64gc/config.vh",
+      "config/shared/config-shared.vh",
+      "config/shared/parameter-defs.vh"
+    ],
+    "config": "rv64gc"
+  },
+  "wally_fclassify": {
+    "repo": "cvw",
+    "top": "fclassify",
+    "units": [
+      "src/cvw.sv",
+      "src/generic/mux.sv",
+      "src/fpu/fclassify.sv"
+    ],
+    "deps": [
+      "config/rv64gc/config.vh",
+      "config/shared/config-shared.vh",
+      "config/shared/parameter-defs.vh"
+    ],
+    "config": "rv64gc"
+  },
+  "decode_ready": {
+    "repo": "ao486",
+    "top": "decode_ready",
+    "units": [
+      "rtl/ao486/pipeline/decode_ready.v"
+    ],
+    "deps": [],
+    "config": ""
+  },
+  "execute_offset": {
+    "repo": "ao486",
+    "top": "execute_offset",
+    "units": [
+      "rtl/ao486/pipeline/execute_offset.v"
+    ],
+    "deps": [
+      "rtl/ao486/defines.v",
+      "rtl/ao486/autogen/defines.v",
+      "rtl/ao486/startup_default.v"
+    ],
+    "config": ""
+  },
+  "execute_shift": {
+    "repo": "ao486",
+    "top": "execute_shift",
+    "units": [
+      "rtl/ao486/pipeline/execute_shift.v"
+    ],
+    "deps": [
+      "rtl/ao486/defines.v",
+      "rtl/ao486/autogen/defines.v",
+      "rtl/ao486/startup_default.v"
+    ],
+    "config": ""
+  },
+  "write_stack": {
+    "repo": "ao486",
+    "top": "write_stack",
+    "units": [
+      "rtl/ao486/pipeline/write_stack.v"
+    ],
+    "deps": [
+      "rtl/ao486/defines.v",
+      "rtl/ao486/autogen/defines.v",
+      "rtl/ao486/startup_default.v"
+    ],
+    "config": ""
+  },
+  "write_string": {
+    "repo": "ao486",
+    "top": "write_string",
+    "units": [
+      "rtl/ao486/pipeline/write_string.v"
+    ],
+    "deps": [
+      "rtl/ao486/defines.v",
+      "rtl/ao486/autogen/defines.v",
+      "rtl/ao486/startup_default.v"
+    ],
+    "config": ""
+  }
+}

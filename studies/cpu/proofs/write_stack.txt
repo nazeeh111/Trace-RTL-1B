@@ -1,0 +1,37 @@
+Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Import def constraint for this timestep: \in_wr_push_length_dword
+Import def constraint for this timestep: \in_wr_push_ss_fault_check
+Import def constraint for this timestep: \in_wr_new_push_ss_fault_check
+Import def constraint for this timestep: \in_wr_push_length_word
+Import def constraint for this timestep: \in_wr_operand_16bit
+Import def constraint for this timestep: \in_glob_desc_base
+Import def constraint for this timestep: \in_glob_desc_limit
+Import def constraint for this timestep: \in_ss_base
+Import def constraint for this timestep: \in_ss_limit
+Import def constraint for this timestep: \in_wr_stack_offset
+Import def constraint for this timestep: \in_esp
+Import def constraint for this timestep: \in_ss_cache
+Import def constraint for this timestep: \in_glob_descriptor
+Imported 117 cells to SAT database.
+Import proof-constraint: \trigger = 1'0
+Final proof equation: \trigger = 1'0
+Import show expression: \in_esp
+Import show expression: \in_glob_desc_base
+Import show expression: \in_glob_desc_limit
+Import show expression: \in_glob_descriptor
+Import show expression: \in_ss_base
+Import show expression: \in_ss_cache
+Import show expression: \in_ss_limit
+Import show expression: \in_wr_new_push_ss_fault_check
+Import show expression: \in_wr_operand_16bit
+Import show expression: \in_wr_push_length_dword
+Import show expression: \in_wr_push_length_word
+Import show expression: \in_wr_push_ss_fault_check
+Import show expression: \in_wr_stack_offset
+Import show expression: \trigger
+
+Solving problem with 17031 variables and 45697 clauses..
+SAT proof finished - no model found: SUCCESS!
