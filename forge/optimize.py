@@ -31,8 +31,8 @@ def inspect_source(src,top,path,benchmark=False):
     canonical=benchmark and trusted(top,src)
     if benchmark and not canonical:raise ValueError('unrecognized benchmark source')
     spec=unrestricted(src) if canonical else src
-    check_syntax(spec,canonical)
-    if not canonical:
+    process=check_syntax(spec,canonical)
+    if not canonical and not process:
         # This small dialect has no elaboration, ambiguous values, special
         # net types, synthesis directives, procedural or timing semantics.
         if not spec.isascii() or re.search(rb"(?i)\b(?:casex|casez|real|event|wor|wand|uwire|supply0|supply1|force|large|tri\w*|pull\w*|specparam|time|alias|let|fork|wait|config|synthesis|synopsys|pragma|translate_\w*|full_case|parallel_case)\b|[\\$@]|\x00|===|!==|/\*",spec):
@@ -85,6 +85,13 @@ class Proposer:
                 self.backbone=Backbone(Path(backbone),int8)
                 self.meta['pretrained_backbone']=meta['sha']
                 self.meta['backbone_precision']='dynamic-int8' if int8 else 'float32'
+        elif meta['kind']=='conditional-ffn-operand-v1':
+            from switch_model import Policy
+            base=ROOT/'weights/wide-scratch-327.safetensors'
+            self.model=Policy(path,base,int8=int8)
+            self.meta.update(mode='scratch',scratch=sha(base),parameters=meta['parameters'],
+                             shards=len(meta['shards']),residual_precision='int8-row',
+                             decoder_precision='dynamic-int8' if int8 else 'float32')
         elif meta['kind']=='operand-int8-v1':
             from portable import Portable
             self.model=Portable(path)
@@ -99,6 +106,15 @@ class Proposer:
         elif meta['kind']=='pair-rel-v1':
             from network_joint import obtain
             self.model=obtain(('q8:' if int8 else '')+str(path))
+        elif meta['kind']=='conditioned-operands-v1':
+            from set_policy import Policy
+            from set_encoder import Backbone,REV,SHA
+            base=ROOT/'weights/operand-early.safetensors'
+            if not backbone:raise ValueError('provide the pinned encoder')
+            self.backbone=Backbone(Path(backbone),int8)
+            self.model=Policy(path,base,self.backbone,q8=int8)
+            self.meta.update(mode=meta['config']['mode'],scratch=sha(base),
+                   pretrained_backbone=SHA,revision=REV,backbone_precision='dynamic-int8' if int8 else 'float32')
         elif meta['kind']=='conditional-rel-v1':
             from deep import Policy,REV,SHA
             base=ROOT/'weights/paired-f17.safetensors'
@@ -237,18 +253,18 @@ def certify(d,source,candidate,top,*,canonical=False,baseline='abc',route=None,p
     old,new=first['original_impl'],first['result_impl']
     info['mapped_fraction']=1-new['area']/old['area']
     if route is not None:
-        from physical import route as physical
-        items={}
-        for name in ['original','candidate']:
-            items[name]=physical(d/'replay',d/('route-'+name),Path(route),name,repair=True,targeted=targeted)
-        info['routing']=items
-        a,b=items['original'],items['candidate']
-        if not all(t.get('verified') and t.get('cec') and t.get('violations')==0 and
-                   t.get('meets') and 0<=t['slack']<=2 for t in [a,b]):
-            info['reason']='invalid routed equivalence, timing or design rules'
-            return info
-        if a['side']!=b['side'] or a['density']!=b['density'] or not 0<b['area']<a['area']:
-            info['reason']='incomparable or unimproved route'
+        from physical import route as physical,comparable,consistent
+        for label,folder,prefix in [('routing','check','route-'),('routing_replay','replay','reroute-')]:
+            items={}
+            for name in ['original','candidate']:
+                items[name]=physical(d/folder,d/(prefix+name),Path(route),name,repair=True,targeted=targeted)
+            info[label]=items
+            a,b=items['original'],items['candidate']
+            if not comparable(a,b):
+                info['reason']='unverified route or no routed improvement'
+                return info
+        if not consistent(info['routing'],info['routing_replay']):
+            info['reason']='routed replay mismatch'
             return info
         info['routed_fraction']=1-b['area']/a['area']
     info['accepted']=True
@@ -279,7 +295,7 @@ def optimize(source,top,output,*,weights,contract=None,scorer=None,backbone=None
         aux=None
         if paired is not None:
             other=paired if isinstance(paired,Proposer) else Proposer(paired,backbone=backbone,int8=int8)
-            if other.meta['type'] not in ('pair-rel-v1','conditional-rel-v1','operand-attention-v1','operand-int8-v1'):raise ValueError('need paired weights')
+            if other.meta['type'] not in ('pair-rel-v1','conditional-rel-v1','operand-attention-v1','operand-int8-v1','conditioned-operands-v1','conditional-ffn-operand-v1'):raise ValueError('need paired weights')
             rep['paired_model']=other.meta
             aux=other.model
         comparator=None
@@ -290,13 +306,21 @@ def optimize(source,top,output,*,weights,contract=None,scorer=None,backbone=None
             rep['comparison_model']=sha(judge)
         rep['load_cpu']=cpu()-before
         before=cpu()
-        joint=runner.meta['type'] in ('pair-rel-v1','conditional-rel-v1','operand-attention-v1','operand-int8-v1')
+        joint=runner.meta['type'] in ('pair-rel-v1','conditional-rel-v1','operand-attention-v1','operand-int8-v1','conditioned-operands-v1','conditional-ffn-operand-v1')
         if joint!=(approach=='relation'):raise ValueError('relation weights and approach must agree')
         policy=runner.condition(source,top)
+        prior={tag:decoder.visits.copy() for tag,decoder in [('model',policy),('paired_model',aux)]
+               if rep.get(tag,{}).get('type')=='conditional-ffn-operand-v1'}
         candidate,info=generate(mod,top,policy,approach=approach,beam=beam,limit=limit,radix=radix,
                                 abc_id=abc_id,scorer=runner.scorer,prices=runner.prices,blend=blend,discover=discover,paired=aux,
                                 judge=comparator,strength=strength)
         rep['infer_cpu']=cpu()-before;rep['proposal']=info
+        for tag,decoder in [('model',policy),('paired_model',aux)]:
+            if rep.get(tag,{}).get('type')=='conditional-ffn-operand-v1':
+                # Weights may be cached across API calls. Preserve only
+                # per-call counts in the result, even for a reused proposer.
+                visits=decoder.visits-prior[tag]
+                rep[tag]=dict(rep[tag],distinct_routes=len(visits),decisions=sum(visits.values()))
         (d/'proposal.v').write_bytes(candidate)
         if source==candidate:raise ValueError('unchanged bytes')
         decision=certify(d,source,candidate,top,canonical=canonical,baseline=baseline,route=route,proof=proof,targeted=targeted)

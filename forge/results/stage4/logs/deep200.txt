@@ -1,0 +1,62 @@
+data {'dev': 24, 'dev_tasks': 1169, 'dev_states': 2317, 'mixed': 40, 'mixed_tasks': 1827, 'mixed_states': 3647, 'fit': 126, 'fit_tasks': 5217, 'fit_states': 10341, 'manifest': 'ef838c46aee6dbe8aacf47f73cdc81cbcedf5917bb00257a611ce2f428b34046', 'decoder': 'a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc', 'samples': 72} cpu 1.158 wall 6.023 367508
+loaded fe8a4ea1ffedaf415f4da2f062534de366a451e6 17.528 125.001 frozen block parameters 968974336 5669244
+deep prior {'loss': 1.466389, 'top1': 0.572292, 'top5': 0.860164, 'kl': 0.0, 'states': 2317} parameters 1308385
+deep 1 epoch 1 seen 24 loss 1.58349 norm 0.8634 cpu 23.956 wall 139.488 5669244
+data {'dev': 24, 'dev_tasks': 1169, 'dev_states': 2317, 'mixed': 40, 'mixed_tasks': 1827, 'mixed_states': 3647, 'fit': 126, 'fit_tasks': 5217, 'fit_states': 10341, 'manifest': 'ef838c46aee6dbe8aacf47f73cdc81cbcedf5917bb00257a611ce2f428b34046', 'decoder': 'a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc', 'samples': 72} cpu 1.102 wall 7.402 366464
+deep resume 0 1 24
+loaded fe8a4ea1ffedaf415f4da2f062534de366a451e6 17.848 102.784 frozen block parameters 968974336 5604388
+deep 5 epoch 1 seen 120 loss 1.02245 norm 0.3475 cpu 107.052 wall 511.811 5604388
+deep {"epoch": 1, "step": 6, "train": {"loss": 1.32596, "top1": 0.610676, "top5": 0.900106, "kl": 0.033374, "states": 10341}, "dev": {"loss": 1.145279, "top1": 0.653431, "top5": 0.925766, "kl": 0.305127, "states": 2317}, "cpu": 124.6395, "wall": 582.5149, "rss_kib": 5604388}
+deep 10 epoch 2 seen 96 loss 1.04627 norm 0.3747 cpu 324.842 wall 1661.183 5604388
+deep {"epoch": 2, "step": 12, "train": {"loss": 0.985296, "top1": 0.684363, "top5": 0.944976, "kl": 0.564714, "states": 10341}, "dev": {"loss": 1.019766, "top1": 0.681916, "top5": 0.927492, "kl": 0.583572, "states": 2317}, "cpu": 361.0066, "wall": 1808.4724, "rss_kib": 5604388}
+deep 15 epoch 3 seen 72 loss 0.89459 norm 0.2568 cpu 420.176 wall 2090.664 5604388
+deep {"epoch": 3, "step": 18, "train": {"loss": 0.926359, "top1": 0.708345, "top5": 0.948844, "kl": 0.480921, "states": 10341}, "dev": {"loss": 1.009272, "top1": 0.706517, "top5": 0.935261, "kl": 0.354215, "states": 2317}, "cpu": 474.3572, "wall": 2325.6116, "rss_kib": 5604388}
+deep 20 epoch 4 seen 48 loss 1.08203 norm 0.2496 cpu 514.464 wall 2521.43 5604388
+deep {"epoch": 4, "step": 24, "train": {"loss": 0.876193, "top1": 0.734262, "top5": 0.956097, "kl": 0.438661, "states": 10341}, "dev": {"loss": 0.930784, "top1": 0.71817, "top5": 0.946483, "kl": 0.546021, "states": 2317}, "cpu": 588.3735, "wall": 2848.3742, "rss_kib": 5604388}
+deep 25 epoch 5 seen 24 loss 0.97035 norm 0.1926 cpu 608.064 wall 2943.709 5604388
+deep 30 epoch 5 seen 126 loss 0.94528 norm 0.3094 cpu 689.449 wall 3225.866 5604388
+deep {"epoch": 5, "step": 30, "train": {"loss": 0.805452, "top1": 0.752248, "top5": 0.96451, "kl": 0.574279, "states": 10341}, "dev": {"loss": 0.924395, "top1": 0.724212, "top5": 0.947777, "kl": 0.462371, "states": 2317}, "cpu": 697.2159, "wall": 3262.9137, "rss_kib": 5604388}
+deep 35 epoch 6 seen 120 loss 0.92361 norm 0.1693 cpu 788.955 wall 3680.407 5604388
+deep {"epoch": 6, "step": 36, "train": {"loss": 0.817652, "top1": 0.751571, "top5": 0.965961, "kl": 0.458804, "states": 10341}, "dev": {"loss": 0.903632, "top1": 0.733276, "top5": 0.949072, "kl": 0.511507, "states": 2317}, "cpu": 807.1003, "wall": 3761.3625, "rss_kib": 5604388}
+deep 40 epoch 7 seen 96 loss 0.82066 norm 0.2089 cpu 890.635 wall 4162.669 5604388
+deep {"epoch": 7, "step": 42, "train": {"loss": 0.775505, "top1": 0.762015, "top5": 0.969635, "kl": 0.561745, "states": 10341}, "dev": {"loss": 0.888249, "top1": 0.736729, "top5": 0.947777, "kl": 0.560693, "states": 2317}, "cpu": 931.5325, "wall": 4335.1372, "rss_kib": 5604388}
+deep 45 epoch 8 seen 72 loss 0.872 norm 0.145 cpu 993.816 wall 4675.016 5604388
+deep {"epoch": 8, "step": 48, "train": {"loss": 0.769945, "top1": 0.766947, "top5": 0.969635, "kl": 0.540574, "states": 10341}, "dev": {"loss": 0.894298, "top1": 0.740181, "top5": 0.947777, "kl": 0.483067, "states": 2317}, "cpu": 1053.796, "wall": 5043.2948, "rss_kib": 5604388}
+deep 50 epoch 9 seen 48 loss 0.92149 norm 0.1865 cpu 1098.148 wall 5339.531 5604388
+deep {"epoch": 9, "step": 54, "train": {"loss": 0.780953, "top1": 0.769461, "top5": 0.969539, "kl": 0.478685, "states": 10341}, "dev": {"loss": 0.891283, "top1": 0.742771, "top5": 0.947346, "kl": 0.479383, "states": 2317}, "cpu": 1175.9791, "wall": 5779.3105, "rss_kib": 5604388}
+deep 55 epoch 10 seen 24 loss 0.83406 norm 0.1765 cpu 1198.097 wall 5922.507 5604388
+deep 60 epoch 10 seen 126 loss 0.96671 norm 0.1724 cpu 1295.564 wall 6582.078 5604388
+deep {"epoch": 10, "step": 60, "train": {"loss": 0.770216, "top1": 0.771492, "top5": 0.969829, "kl": 0.499997, "states": 10341}, "dev": {"loss": 0.880384, "top1": 0.742339, "top5": 0.947346, "kl": 0.525824, "states": 2317}, "cpu": 1302.7493, "wall": 6630.6, "rss_kib": 5604388}
+deep mixed prior {'loss': 1.404374, 'top1': 0.605703, 'top5': 0.883192, 'kl': 0.0, 'states': 3647}
+deep mixed normal {'loss': 0.782538, 'top1': 0.786948, 'top5': 0.956403, 'kl': 0.52178, 'states': 3647}
+deep mixed shuffle {'loss': 0.781358, 'top1': 0.786674, 'top5': 0.956951, 'kl': 0.523265, 'states': 3647}
+deep mixed remove {'loss': 0.775229, 'top1': 0.785851, 'top5': 0.956951, 'kl': 0.55068, 'states': 3647}
+deep mixed off {'loss': 1.135545, 'top1': 0.711544, 'top5': 0.932273, 'kl': 0.051688, 'states': 3647}
+fixed prior {'loss': 1.466389, 'top1': 0.572292, 'top5': 0.860164, 'kl': 0.0, 'states': 2317} parameters 69345
+fixed 1 epoch 1 seen 24 loss 1.58349 norm 0.862 cpu 11.484 wall 109.835 5604388
+fixed 5 epoch 1 seen 120 loss 1.02246 norm 0.3474 cpu 56.813 wall 419.061 5604388
+fixed {"epoch": 1, "step": 6, "train": {"loss": 1.325966, "top1": 0.610676, "top5": 0.900106, "kl": 0.033377, "states": 10341}, "dev": {"loss": 1.145302, "top1": 0.653, "top5": 0.925766, "kl": 0.305302, "states": 2317}, "cpu": 69.911, "wall": 501.3475, "rss_kib": 5604388}
+fixed 10 epoch 2 seen 96 loss 1.04636 norm 0.3751 cpu 110.924 wall 756.225 5604388
+fixed {"epoch": 2, "step": 12, "train": {"loss": 0.985249, "top1": 0.68475, "top5": 0.945073, "kl": 0.565714, "states": 10341}, "dev": {"loss": 1.020019, "top1": 0.681485, "top5": 0.927492, "kl": 0.584226, "states": 2317}, "cpu": 136.3241, "wall": 912.6832, "rss_kib": 5604388}
+fixed 15 epoch 3 seen 72 loss 0.89504 norm 0.2566 cpu 165.591 wall 1122.378 5604388
+fixed {"epoch": 3, "step": 18, "train": {"loss": 0.926316, "top1": 0.708636, "top5": 0.948941, "kl": 0.483095, "states": 10341}, "dev": {"loss": 1.010587, "top1": 0.707812, "top5": 0.93483, "kl": 0.351367, "states": 2317}, "cpu": 193.2804, "wall": 1221.7604, "rss_kib": 5604388}
+fixed 20 epoch 4 seen 48 loss 1.08364 norm 0.2523 cpu 211.332 wall 1295.183 5604388
+fixed {"epoch": 4, "step": 24, "train": {"loss": 0.877146, "top1": 0.733681, "top5": 0.956, "kl": 0.438639, "states": 10341}, "dev": {"loss": 0.932682, "top1": 0.720328, "top5": 0.946051, "kl": 0.538762, "states": 2317}, "cpu": 253.7961, "wall": 1566.1676, "rss_kib": 5604388}
+fixed 25 epoch 5 seen 24 loss 0.97066 norm 0.1934 cpu 264.584 wall 1637.767 5604388
+fixed 30 epoch 5 seen 126 loss 0.94831 norm 0.3426 cpu 308.801 wall 1859.294 5604388
+fixed {"epoch": 5, "step": 30, "train": {"loss": 0.80634, "top1": 0.750411, "top5": 0.964704, "kl": 0.575941, "states": 10341}, "dev": {"loss": 0.92848, "top1": 0.725939, "top5": 0.946051, "kl": 0.451844, "states": 2317}, "cpu": 317.2944, "wall": 1902.7996, "rss_kib": 5604388}
+fixed 35 epoch 6 seen 120 loss 0.9269 norm 0.1941 cpu 368.671 wall 2165.85 5604388
+fixed {"epoch": 6, "step": 36, "train": {"loss": 0.821514, "top1": 0.749831, "top5": 0.965574, "kl": 0.452478, "states": 10341}, "dev": {"loss": 0.910999, "top1": 0.731549, "top5": 0.949072, "kl": 0.483856, "states": 2317}, "cpu": 381.4282, "wall": 2235.2559, "rss_kib": 5604388}
+fixed 40 epoch 7 seen 96 loss 0.82044 norm 0.2052 cpu 422.002 wall 2457.361 5604388
+fixed {"epoch": 7, "step": 42, "train": {"loss": 0.780864, "top1": 0.759018, "top5": 0.969055, "kl": 0.549515, "states": 10341}, "dev": {"loss": 0.892331, "top1": 0.736729, "top5": 0.948209, "kl": 0.548071, "states": 2317}, "cpu": 446.4184, "wall": 2567.9337, "rss_kib": 5604388}
+fixed 45 epoch 8 seen 72 loss 0.8725 norm 0.1464 cpu 474.501 wall 2738.547 5604388
+fixed {"epoch": 8, "step": 48, "train": {"loss": 0.772639, "top1": 0.76627, "top5": 0.969152, "kl": 0.541665, "states": 10341}, "dev": {"loss": 0.897673, "top1": 0.738455, "top5": 0.94864, "kl": 0.475511, "states": 2317}, "cpu": 511.1005, "wall": 2939.8501, "rss_kib": 5604388}
+fixed 50 epoch 9 seen 48 loss 0.92394 norm 0.1839 cpu 530.936 wall 3079.364 5604388
+fixed {"epoch": 9, "step": 54, "train": {"loss": 0.783781, "top1": 0.768784, "top5": 0.969539, "kl": 0.479982, "states": 10341}, "dev": {"loss": 0.896535, "top1": 0.740613, "top5": 0.949935, "kl": 0.463604, "states": 2317}, "cpu": 574.1908, "wall": 3301.259, "rss_kib": 5604388}
+fixed 55 epoch 10 seen 24 loss 0.83957 norm 0.1835 cpu 583.661 wall 3371.394 5604388
+fixed 60 epoch 10 seen 126 loss 0.96687 norm 0.171 cpu 629.456 wall 3648.132 5604388
+fixed {"epoch": 10, "step": 60, "train": {"loss": 0.775496, "top1": 0.769848, "top5": 0.970022, "kl": 0.493656, "states": 10341}, "dev": {"loss": 0.886279, "top1": 0.742339, "top5": 0.949072, "kl": 0.505827, "states": 2317}, "cpu": 639.3285, "wall": 3703.4791, "rss_kib": 5604388}
+fixed mixed prior {'loss': 1.404374, 'top1': 0.605703, 'top5': 0.883192, 'kl': 0.0, 'states': 3647}
+fixed mixed normal {'loss': 0.784553, 'top1': 0.787771, 'top5': 0.957225, 'kl': 0.511319, 'states': 3647}
+fixed mixed shuffle {'loss': 0.783983, 'top1': 0.787771, 'top5': 0.957499, 'kl': 0.5121, 'states': 3647}
+fixed mixed off {'loss': 1.144436, 'top1': 0.710173, 'top5': 0.930902, 'kl': 0.047597, 'states': 3647}

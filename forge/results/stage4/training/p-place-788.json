@@ -1,0 +1,233 @@
+{
+  "run": {
+    "history": [
+      {
+        "cpu": 10.35,
+        "dev": {
+          "accuracy": 0.71951,
+          "area_mape": 0.102178,
+          "charge_mae": 0.68308,
+          "decisive": 82,
+          "delay_mae": 0.059944,
+          "loss": 2.494524,
+          "mean_regret": 0.03302,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 1,
+        "rss_kib": 543436,
+        "train": 3.27643,
+        "wall": 78.268
+      },
+      {
+        "cpu": 12.761,
+        "dev": {
+          "accuracy": 0.7439,
+          "area_mape": 0.084804,
+          "charge_mae": 0.67819,
+          "decisive": 82,
+          "delay_mae": 0.058735,
+          "loss": 2.289022,
+          "mean_regret": 0.032513,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 2,
+        "rss_kib": 548588,
+        "train": 2.18962,
+        "wall": 93.456
+      },
+      {
+        "cpu": 15.432,
+        "dev": {
+          "accuracy": 0.70732,
+          "area_mape": 0.082441,
+          "charge_mae": 0.67614,
+          "decisive": 82,
+          "delay_mae": 0.057363,
+          "loss": 2.175219,
+          "mean_regret": 0.033771,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 3,
+        "rss_kib": 548588,
+        "train": 1.98054,
+        "wall": 116.519
+      },
+      {
+        "cpu": 18.027,
+        "dev": {
+          "accuracy": 0.67073,
+          "area_mape": 0.080269,
+          "charge_mae": 0.67299,
+          "decisive": 82,
+          "delay_mae": 0.050887,
+          "loss": 2.131339,
+          "mean_regret": 0.034946,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 4,
+        "rss_kib": 549744,
+        "train": 1.87438,
+        "wall": 134.88
+      },
+      {
+        "cpu": 20.805,
+        "dev": {
+          "accuracy": 0.69512,
+          "area_mape": 0.078622,
+          "charge_mae": 0.67861,
+          "decisive": 82,
+          "delay_mae": 0.050528,
+          "loss": 2.126888,
+          "mean_regret": 0.033343,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 5,
+        "rss_kib": 549744,
+        "train": 1.82275,
+        "wall": 157.31
+      },
+      {
+        "cpu": 23.683,
+        "dev": {
+          "accuracy": 0.69512,
+          "area_mape": 0.07477,
+          "charge_mae": 0.67367,
+          "decisive": 82,
+          "delay_mae": 0.050408,
+          "loss": 2.101607,
+          "mean_regret": 0.033343,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 6,
+        "rss_kib": 549744,
+        "train": 1.77798,
+        "wall": 174.29
+      },
+      {
+        "cpu": 26.325,
+        "dev": {
+          "accuracy": 0.70732,
+          "area_mape": 0.075132,
+          "charge_mae": 0.67534,
+          "decisive": 82,
+          "delay_mae": 0.050613,
+          "loss": 2.095782,
+          "mean_regret": 0.031871,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 7,
+        "rss_kib": 549744,
+        "train": 1.75729,
+        "wall": 189.451
+      },
+      {
+        "cpu": 28.857,
+        "dev": {
+          "accuracy": 0.70732,
+          "area_mape": 0.074142,
+          "charge_mae": 0.67445,
+          "decisive": 82,
+          "delay_mae": 0.0506,
+          "loss": 2.093625,
+          "mean_regret": 0.031871,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 8,
+        "rss_kib": 549744,
+        "train": 1.74432,
+        "wall": 206.684
+      }
+    ],
+    "meta": {
+      "config": {
+        "depth": 1,
+        "h": 24
+      },
+      "control": {
+        "batch": 32,
+        "credit": 0.7,
+        "epochs": 8,
+        "init": "9631f3721ced6a9e6dcc43f03ba09e437c8e74582630cd7399eaba3e69a7030a",
+        "lr": 0.0012,
+        "seed": 788,
+        "stop": 300,
+        "trade": 2.5
+      },
+      "epoch": 8,
+      "features": "68635610cc364e5b483985cadedc9d523dfa9b2ac6e9bc79962ceee863d7484a",
+      "kind": "signed-cut-charge-v1",
+      "manifest": "8a11d5aef2db0f20b3e0d816bab76b100a8b8ae535b17c893a655c7a9d2b2acf",
+      "parameters": 7709,
+      "physical": true
+    },
+    "mixed": {
+      "analytic": {
+        "accuracy": 0.648,
+        "area_mape": 0.220323,
+        "charge_mae": 0.62809,
+        "decisive": 125,
+        "delay_mae": 0.235948,
+        "loss": 3.687041,
+        "mean_regret": 0.038533,
+        "n": 175,
+        "nodes_accuracy": 0.672,
+        "nodes_regret": 0.025652
+      },
+      "float": {
+        "accuracy": 0.664,
+        "area_mape": 0.176319,
+        "charge_mae": 0.68001,
+        "decisive": 125,
+        "delay_mae": 0.11178,
+        "loss": 2.628511,
+        "mean_regret": 0.042956,
+        "n": 175,
+        "nodes_accuracy": 0.672,
+        "nodes_regret": 0.025652
+      },
+      "int8": {
+        "accuracy": 0.648,
+        "area_mape": 0.176061,
+        "charge_mae": 0.6816,
+        "decisive": 125,
+        "delay_mae": 0.112969,
+        "loss": 2.62389,
+        "mean_regret": 0.044201,
+        "n": 175,
+        "nodes_accuracy": 0.672,
+        "nodes_regret": 0.025652
+      }
+    },
+    "stats": {
+      "dev": 104,
+      "dev_gates": 39179,
+      "fit": 520,
+      "fit_gates": 151656,
+      "manifest": "8a11d5aef2db0f20b3e0d816bab76b100a8b8ae535b17c893a655c7a9d2b2acf",
+      "mixed": 175,
+      "mixed_gates": 123730,
+      "placed_charges": 0,
+      "total": 799
+    }
+  },
+  "weights": {
+    "p-place-788": "70334e256d54013b3d39667bc7d2235b6705cfe24798629930f96fcfbb10e6c7",
+    "p-place-788-initial": "4093db7e989c669ea421240a719fc2c5333cd701659dd59eb434cc57825206ef"
+  }
+}

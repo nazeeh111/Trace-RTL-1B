@@ -1,0 +1,55 @@
+loaded a78d23b25ec50b2a03e660673e364197fd46bb313224e458b8b0ee37afb9ee7e Counter({'fit_programs': 3597, 'mixed_programs': 1430, 'fit': 719, 'dev_programs': 627, 'mixed': 240, 'dev': 126}) 0.19658064200000025 0.9494943729951046
+conditional 211 {'epoch': 8, 'train': 0.154003, 'dev': 0.1747719, 'selection': 0.089338448}
+conditional 211 {'epoch': 16, 'train': -0.0133938, 'dev': 0.0778851, 'selection': 0.078071624}
+conditional 211 {'epoch': 24, 'train': -0.0792947, 'dev': 0.1085089, 'selection': 0.082454994}
+conditional 211 {'epoch': 32, 'train': -0.162938, 'dev': 0.1234887, 'selection': 0.08656648}
+conditional 211 {'epoch': 40, 'train': -0.2044507, 'dev': 0.1267068, 'selection': 0.08401762000000002}
+complete conditional 211 16 [16.899694618999998, 133.1848105820245] {'1-posterior': 0.0770838, '1-prior': 0.067464, '1-shuffled': 0.070511, '1-nodes': 0.04456, '1-typed': 0.0370906, '1-virtual': 0.0628092}
+independent 211 {'epoch': 8, 'train': 0.3766757, 'dev': 0.2755732, 'selection': 0.085472992}
+independent 211 {'epoch': 16, 'train': 0.1308793, 'dev': 0.1670192, 'selection': 0.074660376}
+independent 211 {'epoch': 24, 'train': 0.0388398, 'dev': 0.1844509, 'selection': 0.082627052}
+independent 211 {'epoch': 32, 'train': -0.0377874, 'dev': 0.1918426, 'selection': 0.091920472}
+independent 211 {'epoch': 40, 'train': -0.0793708, 'dev': 0.1526749, 'selection': 0.09245252}
+complete independent 211 16 [13.913433485999999, 102.11946556699695] {'1-posterior': 0.0501584, '1-prior': 0.0501584, '1-shuffled': 0.0501584, '1-nodes': 0.04456, '1-typed': 0.0370906, '1-virtual': 0.0628092}
+regression 211 {'epoch': 8, 'train': 0.7719614, 'dev': 0.7285832, 'selection': 0.087212666}
+regression 211 {'epoch': 16, 'train': 0.610538, 'dev': 0.6804173, 'selection': 0.082601892}
+regression 211 {'epoch': 24, 'train': 0.5632757, 'dev': 0.6784853, 'selection': 0.087426246}
+regression 211 {'epoch': 32, 'train': 0.5013986, 'dev': 0.6868971, 'selection': 0.09132912400000001}
+regression 211 {'epoch': 40, 'train': 0.4688706, 'dev': 0.6945586, 'selection': 0.092733312}
+complete regression 211 11 [12.303897321, 80.5577813879936] {'1-posterior': 0.053182, '1-prior': 0.053182, '1-shuffled': 0.053182, '1-nodes': 0.04456, '1-typed': 0.0370906, '1-virtual': 0.0628092}
+conditional 557 {'epoch': 8, 'train': 0.2130745, 'dev': 0.1610704, 'selection': 0.08927884200000001}
+conditional 557 {'epoch': 16, 'train': 0.0126628, 'dev': 0.0781125, 'selection': 0.080414772}
+conditional 557 {'epoch': 24, 'train': -0.0638628, 'dev': 0.1127337, 'selection': 0.082904806}
+conditional 557 {'epoch': 32, 'train': -0.1634814, 'dev': 0.0907389, 'selection': 0.08197509800000001}
+conditional 557 {'epoch': 40, 'train': -0.2055242, 'dev': 0.10148, 'selection': 0.083754274}
+complete conditional 557 6 [15.421108381000003, 46.98131173604634] {'1-posterior': 0.0498988, '1-prior': 0.0551493, '1-shuffled': 0.0557052, '1-nodes': 0.04456, '1-typed': 0.0370906, '1-virtual': 0.0628092}
+independent 557 {'epoch': 8, 'train': 0.3189573, 'dev': 0.280937, 'selection': 0.08196650800000001}
+independent 557 {'epoch': 16, 'train': 0.1528045, 'dev': 0.178357, 'selection': 0.07972137600000001}
+independent 557 {'epoch': 24, 'train': 0.0958497, 'dev': 0.1570596, 'selection': 0.072725842}
+independent 557 {'epoch': 32, 'train': -0.0225173, 'dev': 0.114433, 'selection': 0.074679992}
+independent 557 {'epoch': 40, 'train': -0.0683721, 'dev': 0.1175742, 'selection': 0.07798274599999999}
+complete independent 557 26 [13.436743448000001, 72.48619915096788] {'1-posterior': 0.0640373, '1-prior': 0.0640373, '1-shuffled': 0.0640373, '1-nodes': 0.04456, '1-typed': 0.0370906, '1-virtual': 0.0628092}
+regression 557 {'epoch': 8, 'train': 0.8070922, 'dev': 0.7422917, 'selection': 0.08547343800000001}
+regression 557 {'epoch': 16, 'train': 0.6356704, 'dev': 0.6893061, 'selection': 0.091236902}
+regression 557 {'epoch': 24, 'train': 0.5858496, 'dev': 0.6977342, 'selection': 0.08813934400000001}
+regression 557 {'epoch': 32, 'train': 0.5009239, 'dev': 0.6787945, 'selection': 0.08925375399999999}
+regression 557 {'epoch': 40, 'train': 0.4705099, 'dev': 0.6888898, 'selection': 0.09336606}
+complete regression 557 13 [11.36247825400001, 59.61146437097341] {'1-posterior': 0.0571318, '1-prior': 0.0571318, '1-shuffled': 0.0571318, '1-nodes': 0.04456, '1-typed': 0.0370906, '1-virtual': 0.0628092}
+conditional 831 {'epoch': 8, 'train': 0.1303083, 'dev': 0.1511061, 'selection': 0.084404722}
+conditional 831 {'epoch': 16, 'train': 0.011977, 'dev': 0.1152773, 'selection': 0.080912082}
+conditional 831 {'epoch': 24, 'train': -0.0839764, 'dev': 0.1246985, 'selection': 0.08268001999999999}
+conditional 831 {'epoch': 32, 'train': -0.1719266, 'dev': 0.1145681, 'selection': 0.087140824}
+conditional 831 {'epoch': 40, 'train': -0.2048764, 'dev': 0.1243743, 'selection': 0.08616497000000001}
+complete conditional 831 10 [14.712996457999992, 102.91334394802107] {'1-posterior': 0.0580217, '1-prior': 0.0478588, '1-shuffled': 0.0470012, '1-nodes': 0.04456, '1-typed': 0.0370906, '1-virtual': 0.0628092}
+independent 831 {'epoch': 8, 'train': 0.2973043, 'dev': 0.2993882, 'selection': 0.092735236}
+independent 831 {'epoch': 16, 'train': 0.1741035, 'dev': 0.2485058, 'selection': 0.083332906}
+independent 831 {'epoch': 24, 'train': 0.0521971, 'dev': 0.197881, 'selection': 0.08818321200000001}
+independent 831 {'epoch': 32, 'train': -0.0465908, 'dev': 0.2230754, 'selection': 0.09330680400000001}
+independent 831 {'epoch': 40, 'train': -0.0922865, 'dev': 0.2029212, 'selection': 0.092749366}
+complete independent 831 22 [12.79103717000001, 83.15759482601425] {'1-posterior': 0.0512729, '1-prior': 0.0512729, '1-shuffled': 0.0512729, '1-nodes': 0.04456, '1-typed': 0.0370906, '1-virtual': 0.0628092}
+regression 831 {'epoch': 8, 'train': 0.6928211, 'dev': 0.7647, 'selection': 0.093904124}
+regression 831 {'epoch': 16, 'train': 0.6430578, 'dev': 0.73854, 'selection': 0.091384282}
+regression 831 {'epoch': 24, 'train': 0.5411666, 'dev': 0.7195703, 'selection': 0.093914566}
+regression 831 {'epoch': 32, 'train': 0.4780946, 'dev': 0.7196872, 'selection': 0.09319000799999999}
+regression 831 {'epoch': 40, 'train': 0.4517335, 'dev': 0.6987138, 'selection': 0.09075053}
+complete regression 831 6 [10.980565033000005, 64.70013766398188] {'1-posterior': 0.0498988, '1-prior': 0.0498988, '1-shuffled': 0.0498988, '1-nodes': 0.04456, '1-typed': 0.0370906, '1-virtual': 0.0628092}

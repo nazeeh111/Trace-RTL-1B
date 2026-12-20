@@ -37,11 +37,17 @@ def record(d,identity,make):
     write(d,val)
     return val
 
+def original(dest,tag,src,method,reason,store):
+    pick=dict(result=digest(src),selected=0,accepted=False,area=None,slack=None,gain=0.)
+    record(dest/'result.json',tag,
+           lambda:dict(method=method,reason=reason,first=pick,best=pick,proposal_cpu=0.,verification_cpu=0.))
+    if store:(dest/'result.v').write_bytes(src)
+
 def describe(trace):
     # Program hashes include full traces. The portable receipt excludes
     # module bodies, raw graph fragments and intermediate tool paths.
     take=['method','mode','approach','beam','limit','selection','graph','seed_graphs','count',
-          'queries','candidate','rank','program','prompt','seed','prefill','generated','stats','selected','choices']
+          'queries','candidate','rank','program','prompt','moments','observer','observer_q8','observations','excluded','seed','prefill','generated','stats','selected','choices']
     item={k:trace[k] for k in take if k in trace}
     if 'selection' in trace:
         entry=next(x for x in trace['programs'] if x['name']==trace['selection'])
@@ -104,6 +110,10 @@ def invoke(out,stamp,src,info,mod,canonical,runner,arm,plan,base,store):
         results.append(row)
         spent+=row['proposal_cpu']
         message=dict(program=row.get('trace',{}).get('program',''))
+        trace=row.get('trace',{})
+        if 'selected_graph' in trace:message['graph_id']=trace['selected_graph']
+        if 'moments' in trace:
+            message.update({k:trace[k] for k in ('moments','observer','observer_q8')})
         if q.get('verified') and q.get('area') is not None:
             message.update(area=q['area'],slack=q['slack'])
         else:
@@ -166,7 +176,10 @@ def evaluate(args):
                 message=dict(design=data,reason=reason(exc),status='unsupported',front_cpu=round(cpu()-t0,5),
                              accepted=False,gain=0.,result=digest(src))
                 print(data['id'],'unsupported',message['reason'],flush=True)
-                record(d/'front.json',key,lambda:message)
+                old=record(d/'front.json',key,lambda:message)
+                if old['status']!='unsupported':raise ValueError('different eligibility')
+                for arm in arms:
+                    original(d/arm,digest(encode([key,arm,'unsupported'])),src,arm,'unsupported',args.store_rtl)
                 continue
         supported=dict(design=data,status='supported',front_cpu=round(cpu()-t0,5))
         cached=record(d/'front.json',key,lambda:supported)
@@ -181,9 +194,8 @@ def evaluate(args):
         for arm in arms:
             dest=d/arm
             if not base['valid']:
-                record(dest/'result.json',digest(encode([key,arm,base['request']])),
-                       lambda:dict(method=arm,reason='reference failed equivalence or timing',
-                                   selected=0,accepted=False,gain=0.,result=digest(src)))
+                original(dest,digest(encode([key,arm,base['request']])),src,arm,
+                         'reference failed equivalence or timing',args.store_rtl)
                 continue
             result=invoke(dest,key,src,data,mod,canonical,runner,arm,plans[arm],base,args.store_rtl)
             pick=rank(result,src,base)

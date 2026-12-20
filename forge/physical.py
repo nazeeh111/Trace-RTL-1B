@@ -4,6 +4,33 @@ from math import ceil,sqrt
 FILES={'make_tracks.tcl':'8f8fbff8d8e0dfd232307058f6766973742e36f8f27bd1c717ea001e142cba99',
        'setRC.tcl':'521df813bf4da9d7400df33e3f680c9a328cc720830dbfca1188083741503fa5',
        'rcx_patterns.rules':'2f65fafbe2c704b378563c53a680b93cef080c2799997019d43df7d1e5a563e9'}
+def extraction(spef):
+    """Exclude exactly one non-electrical SPEF timestamp from replay."""
+    body,n=re.subn(rb'(?m)^\*DATE "[^"\r\n]*"\r?\n',b'',spef)
+    if n!=1 or b'*D_NET ' not in body:raise ValueError('unrecognized extracted RC file')
+    return digest(body)
+
+def comparable(a,b):
+    for r in (a,b):
+        if not (r.get('verified') and r.get('cec') and r.get('meets')
+                and not r.get('error') and r.get('violations')==0
+                and r.get('electrical_violations')==0 and 0<=r['slack']<=2):
+            return False
+    for k in ('top','source','spec','side','density','repair','reload_buffers','targeted'):
+        if a[k]!=b[k]:return False
+    return (a.get('sizing_sha')==b.get('sizing_sha') and
+            a['input']=='original' and b['input']=='candidate' and 0<b['area']<a['area'])
+
+def consistent(one,two):
+    for pair in (one,two):
+        if not comparable(pair['original'],pair['candidate']):return False
+    keys=('top','source','spec','input','area','slack','side','density','repair','targeted',
+          'mapped','routed.v','routed.def','extraction','tie_pins','reload_buffers','placement_slack')
+    for name in ('original','candidate'):
+        a,b=one[name],two[name]
+        if any(a[k]!=b[k] for k in keys) or a.get('sizing_sha')!=b.get('sizing_sha'):return False
+    return True
+
 def route(src,d,platform,name='candidate',side=None,density=.40,repair=False,targeted=False):
     t=cpu();start=time.monotonic()
     data=json.loads((src/'audit.json').read_text())
@@ -132,9 +159,10 @@ puts TRACE_ELECTRICAL_END
         r['slack']=parse_timing(report,pins)
         r['meets']=r['slack']>=0
         verify_stage('routed')
-        r.update(cec=True,verified=True)
         for f in ['routed.spef','routed.v','routed.def']:r[f]=digest((d/f).read_bytes())
-    except Exception as e:r['error']=str(e)[:200]
+        r['extraction']=extraction((d/'routed.spef').read_bytes())
+        r.update(cec=True,verified=True)
+    except Exception as e:r.update(verified=False,error=str(e)[:200])
     r['cpu']=round(cpu()-t,3);r['wall']=round(time.monotonic()-start,3)
     write(d/'route.json',r)
     return r

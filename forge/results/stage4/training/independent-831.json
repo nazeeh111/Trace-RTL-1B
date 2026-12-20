@@ -1,0 +1,828 @@
+{
+  "run": {
+    "cpu_wall": [
+      12.79103717000001,
+      83.15759482601425
+    ],
+    "data": {
+      "dev": 126,
+      "dev_programs": 627,
+      "fit": 719,
+      "fit_programs": 3597,
+      "mixed": 240,
+      "mixed_programs": 1430
+    },
+    "dev": {
+      "loss": 0.2439007,
+      "scores": {
+        "0-nodes": {
+          "accuracy": 0.6727273,
+          "area_mape": null,
+          "delay_mae": null,
+          "episodes": 126,
+          "mean_regret": 0.063307,
+          "optimal": 57,
+          "pairs": 1045,
+          "programs": 627,
+          "timing_misses": 1
+        },
+        "0-posterior": {
+          "accuracy": 0.7617225,
+          "area_mape": 0.074902,
+          "delay_mae": 0.0865843,
+          "episodes": 126,
+          "mean_regret": 0.0310091,
+          "optimal": 65,
+          "pairs": 1045,
+          "programs": 627,
+          "timing_misses": 2
+        },
+        "0-typed": {
+          "accuracy": 0.6315789,
+          "area_mape": 0.3282645,
+          "delay_mae": null,
+          "episodes": 126,
+          "mean_regret": 0.051536,
+          "optimal": 65,
+          "pairs": 1045,
+          "programs": 627,
+          "timing_misses": 2
+        },
+        "0-virtual": {
+          "accuracy": 0.6779904,
+          "area_mape": 0.2388555,
+          "delay_mae": null,
+          "episodes": 126,
+          "mean_regret": 0.0575603,
+          "optimal": 56,
+          "pairs": 1045,
+          "programs": 627,
+          "timing_misses": 2
+        },
+        "1-nodes": {
+          "accuracy": 0.674727,
+          "area_mape": null,
+          "delay_mae": null,
+          "episodes": 125,
+          "mean_regret": 0.0522564,
+          "optimal": 65,
+          "pairs": 641,
+          "programs": 500,
+          "timing_misses": 1
+        },
+        "1-posterior": {
+          "accuracy": 0.7644306,
+          "area_mape": 0.0730913,
+          "delay_mae": 0.0870189,
+          "episodes": 125,
+          "mean_regret": 0.0266249,
+          "optimal": 72,
+          "pairs": 641,
+          "programs": 500,
+          "timing_misses": 2
+        },
+        "1-prior": {
+          "accuracy": 0.7644306,
+          "area_mape": 0.0730913,
+          "delay_mae": 0.0870189,
+          "episodes": 125,
+          "mean_regret": 0.0266249,
+          "optimal": 72,
+          "pairs": 641,
+          "programs": 500,
+          "timing_misses": 2
+        },
+        "1-shuffled": {
+          "accuracy": 0.7644306,
+          "area_mape": 0.0730913,
+          "delay_mae": null,
+          "episodes": 125,
+          "mean_regret": 0.0266249,
+          "optimal": 72,
+          "pairs": 641,
+          "programs": 500,
+          "timing_misses": 2
+        },
+        "1-typed": {
+          "accuracy": 0.6310452,
+          "area_mape": 0.3339938,
+          "delay_mae": null,
+          "episodes": 125,
+          "mean_regret": 0.0511824,
+          "optimal": 63,
+          "pairs": 641,
+          "programs": 500,
+          "timing_misses": 2
+        },
+        "1-virtual": {
+          "accuracy": 0.6560062,
+          "area_mape": 0.2422602,
+          "delay_mae": null,
+          "episodes": 125,
+          "mean_regret": 0.0562528,
+          "optimal": 60,
+          "pairs": 641,
+          "programs": 500,
+          "timing_misses": 2
+        },
+        "2-nodes": {
+          "accuracy": 0.6701493,
+          "area_mape": null,
+          "delay_mae": null,
+          "episodes": 118,
+          "mean_regret": 0.0416415,
+          "optimal": 75,
+          "pairs": 335,
+          "programs": 368,
+          "timing_misses": 1
+        },
+        "2-posterior": {
+          "accuracy": 0.780597,
+          "area_mape": 0.0745315,
+          "delay_mae": 0.0911725,
+          "episodes": 118,
+          "mean_regret": 0.0206525,
+          "optimal": 76,
+          "pairs": 335,
+          "programs": 368,
+          "timing_misses": 2
+        },
+        "2-prior": {
+          "accuracy": 0.780597,
+          "area_mape": 0.0745315,
+          "delay_mae": 0.0911725,
+          "episodes": 118,
+          "mean_regret": 0.0206525,
+          "optimal": 76,
+          "pairs": 335,
+          "programs": 368,
+          "timing_misses": 2
+        },
+        "2-shuffled": {
+          "accuracy": 0.780597,
+          "area_mape": 0.0745315,
+          "delay_mae": null,
+          "episodes": 118,
+          "mean_regret": 0.0206525,
+          "optimal": 76,
+          "pairs": 335,
+          "programs": 368,
+          "timing_misses": 2
+        },
+        "2-typed": {
+          "accuracy": 0.6298507,
+          "area_mape": 0.3373496,
+          "delay_mae": null,
+          "episodes": 118,
+          "mean_regret": 0.0605298,
+          "optimal": 66,
+          "pairs": 335,
+          "programs": 368,
+          "timing_misses": 1
+        },
+        "2-virtual": {
+          "accuracy": 0.6776119,
+          "area_mape": 0.2416022,
+          "delay_mae": null,
+          "episodes": 118,
+          "mean_regret": 0.0421417,
+          "optimal": 70,
+          "pairs": 335,
+          "programs": 368,
+          "timing_misses": 1
+        }
+      }
+    },
+    "history": [
+      {
+        "dev": 0.6619105,
+        "epoch": 1,
+        "selection": 0.10469611000000001,
+        "train": 1.9202411
+      },
+      {
+        "dev": 0.4470814,
+        "epoch": 2,
+        "selection": 0.086085614,
+        "train": 0.6674263
+      },
+      {
+        "dev": 0.4795799,
+        "epoch": 3,
+        "selection": 0.092273684,
+        "train": 0.5160123
+      },
+      {
+        "dev": 0.3856742,
+        "epoch": 4,
+        "selection": 0.10789269,
+        "train": 0.4592157
+      },
+      {
+        "dev": 0.5776097,
+        "epoch": 5,
+        "selection": 0.09571848399999999,
+        "train": 0.4141423
+      },
+      {
+        "dev": 0.367233,
+        "epoch": 6,
+        "selection": 0.091447004,
+        "train": 0.4121765
+      },
+      {
+        "dev": 0.3384817,
+        "epoch": 7,
+        "selection": 0.10310805,
+        "train": 0.4467323
+      },
+      {
+        "dev": 0.2993882,
+        "epoch": 8,
+        "selection": 0.092735236,
+        "train": 0.2973043
+      },
+      {
+        "dev": 0.4766105,
+        "epoch": 9,
+        "selection": 0.111012942,
+        "train": 0.3615469
+      },
+      {
+        "dev": 0.2554987,
+        "epoch": 10,
+        "selection": 0.08352558800000001,
+        "train": 0.3530497
+      },
+      {
+        "dev": 0.285493,
+        "epoch": 11,
+        "selection": 0.098038106,
+        "train": 0.2561726
+      },
+      {
+        "dev": 0.2609061,
+        "epoch": 12,
+        "selection": 0.08428580199999999,
+        "train": 0.235548
+      },
+      {
+        "dev": 0.3952716,
+        "epoch": 13,
+        "selection": 0.10802109200000001,
+        "train": 0.1956295
+      },
+      {
+        "dev": 0.2326665,
+        "epoch": 14,
+        "selection": 0.08628286,
+        "train": 0.2324794
+      },
+      {
+        "dev": 0.2752852,
+        "epoch": 15,
+        "selection": 0.08266957,
+        "train": 0.2573808
+      },
+      {
+        "dev": 0.2485058,
+        "epoch": 16,
+        "selection": 0.083332906,
+        "train": 0.1741035
+      },
+      {
+        "dev": 0.2271331,
+        "epoch": 17,
+        "selection": 0.096699332,
+        "train": 0.1445055
+      },
+      {
+        "dev": 0.2428886,
+        "epoch": 18,
+        "selection": 0.08687795000000001,
+        "train": 0.0970453
+      },
+      {
+        "dev": 0.2447936,
+        "epoch": 19,
+        "selection": 0.093213708,
+        "train": 0.1239225
+      },
+      {
+        "dev": 0.2606868,
+        "epoch": 20,
+        "selection": 0.083850128,
+        "train": 0.0902976
+      },
+      {
+        "dev": 0.2316483,
+        "epoch": 21,
+        "selection": 0.09604911,
+        "train": 0.1047413
+      },
+      {
+        "dev": 0.2439007,
+        "epoch": 22,
+        "selection": 0.078353062,
+        "train": 0.125192
+      },
+      {
+        "dev": 0.2253299,
+        "epoch": 23,
+        "selection": 0.092083102,
+        "train": 0.0763024
+      },
+      {
+        "dev": 0.197881,
+        "epoch": 24,
+        "selection": 0.08818321200000001,
+        "train": 0.0521971
+      },
+      {
+        "dev": 0.2371591,
+        "epoch": 25,
+        "selection": 0.092980688,
+        "train": 0.0489531
+      },
+      {
+        "dev": 0.2336451,
+        "epoch": 26,
+        "selection": 0.090593876,
+        "train": 0.0395979
+      },
+      {
+        "dev": 0.2123141,
+        "epoch": 27,
+        "selection": 0.09110398,
+        "train": 0.0124628
+      },
+      {
+        "dev": 0.2121692,
+        "epoch": 28,
+        "selection": 0.09146536000000001,
+        "train": -0.0131707
+      },
+      {
+        "dev": 0.1991579,
+        "epoch": 29,
+        "selection": 0.090440418,
+        "train": -0.0093818
+      },
+      {
+        "dev": 0.1994234,
+        "epoch": 30,
+        "selection": 0.08993975600000001,
+        "train": -0.0292432
+      },
+      {
+        "dev": 0.2117516,
+        "epoch": 31,
+        "selection": 0.091610374,
+        "train": -0.0264744
+      },
+      {
+        "dev": 0.2230754,
+        "epoch": 32,
+        "selection": 0.09330680400000001,
+        "train": -0.0465908
+      },
+      {
+        "dev": 0.2324118,
+        "epoch": 33,
+        "selection": 0.09527519200000001,
+        "train": -0.0579205
+      },
+      {
+        "dev": 0.2022596,
+        "epoch": 34,
+        "selection": 0.09254251599999999,
+        "train": -0.0647535
+      },
+      {
+        "dev": 0.212386,
+        "epoch": 35,
+        "selection": 0.09188816,
+        "train": -0.0632191
+      },
+      {
+        "dev": 0.2193314,
+        "epoch": 36,
+        "selection": 0.09471195200000002,
+        "train": -0.0732093
+      },
+      {
+        "dev": 0.1971731,
+        "epoch": 37,
+        "selection": 0.091068636,
+        "train": -0.0785447
+      },
+      {
+        "dev": 0.2105519,
+        "epoch": 38,
+        "selection": 0.095209602,
+        "train": -0.0867693
+      },
+      {
+        "dev": 0.192058,
+        "epoch": 39,
+        "selection": 0.09189486000000001,
+        "train": -0.091192
+      },
+      {
+        "dev": 0.2029212,
+        "epoch": 40,
+        "selection": 0.092749366,
+        "train": -0.0922865
+      }
+    ],
+    "int8": {
+      "loss": 2.5785792,
+      "scores": {
+        "0-nodes": {
+          "accuracy": 0.624613,
+          "area_mape": null,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0507644,
+          "optimal": 65,
+          "pairs": 2584,
+          "programs": 1430,
+          "timing_misses": 13
+        },
+        "0-posterior": {
+          "accuracy": 0.6319659,
+          "area_mape": 0.1364212,
+          "delay_mae": 0.172348,
+          "episodes": 240,
+          "mean_regret": 0.0612059,
+          "optimal": 77,
+          "pairs": 2584,
+          "programs": 1430,
+          "timing_misses": 12
+        },
+        "0-typed": {
+          "accuracy": 0.6474458,
+          "area_mape": 0.3561809,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0445497,
+          "optimal": 76,
+          "pairs": 2584,
+          "programs": 1430,
+          "timing_misses": 13
+        },
+        "0-virtual": {
+          "accuracy": 0.5988777,
+          "area_mape": 0.3295178,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.070671,
+          "optimal": 63,
+          "pairs": 2584,
+          "programs": 1430,
+          "timing_misses": 13
+        },
+        "1-nodes": {
+          "accuracy": 0.6240514,
+          "area_mape": null,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.04456,
+          "optimal": 88,
+          "pairs": 1713,
+          "programs": 1190,
+          "timing_misses": 10
+        },
+        "1-posterior": {
+          "accuracy": 0.6258027,
+          "area_mape": 0.1372603,
+          "delay_mae": 0.1715524,
+          "episodes": 240,
+          "mean_regret": 0.0520453,
+          "optimal": 92,
+          "pairs": 1713,
+          "programs": 1190,
+          "timing_misses": 11
+        },
+        "1-prior": {
+          "accuracy": 0.6258027,
+          "area_mape": 0.1372603,
+          "delay_mae": 0.1715524,
+          "episodes": 240,
+          "mean_regret": 0.0520453,
+          "optimal": 92,
+          "pairs": 1713,
+          "programs": 1190,
+          "timing_misses": 11
+        },
+        "1-shuffled": {
+          "accuracy": 0.6258027,
+          "area_mape": 0.1372603,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0520453,
+          "optimal": 92,
+          "pairs": 1713,
+          "programs": 1190,
+          "timing_misses": 11
+        },
+        "1-typed": {
+          "accuracy": 0.6406888,
+          "area_mape": 0.3564845,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0370906,
+          "optimal": 96,
+          "pairs": 1713,
+          "programs": 1190,
+          "timing_misses": 10
+        },
+        "1-virtual": {
+          "accuracy": 0.604495,
+          "area_mape": 0.330003,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0628092,
+          "optimal": 81,
+          "pairs": 1713,
+          "programs": 1190,
+          "timing_misses": 12
+        },
+        "2-nodes": {
+          "accuracy": 0.6356016,
+          "area_mape": null,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0435441,
+          "optimal": 99,
+          "pairs": 1014,
+          "programs": 950,
+          "timing_misses": 11
+        },
+        "2-posterior": {
+          "accuracy": 0.6183432,
+          "area_mape": 0.1371623,
+          "delay_mae": 0.1730003,
+          "episodes": 240,
+          "mean_regret": 0.0496802,
+          "optimal": 102,
+          "pairs": 1014,
+          "programs": 950,
+          "timing_misses": 11
+        },
+        "2-prior": {
+          "accuracy": 0.6183432,
+          "area_mape": 0.1371623,
+          "delay_mae": 0.1730003,
+          "episodes": 240,
+          "mean_regret": 0.0496802,
+          "optimal": 102,
+          "pairs": 1014,
+          "programs": 950,
+          "timing_misses": 11
+        },
+        "2-shuffled": {
+          "accuracy": 0.6183432,
+          "area_mape": 0.1371623,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0496802,
+          "optimal": 102,
+          "pairs": 1014,
+          "programs": 950,
+          "timing_misses": 11
+        },
+        "2-typed": {
+          "accuracy": 0.6360947,
+          "area_mape": 0.3576969,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0332962,
+          "optimal": 108,
+          "pairs": 1014,
+          "programs": 950,
+          "timing_misses": 11
+        },
+        "2-virtual": {
+          "accuracy": 0.6119329,
+          "area_mape": 0.3311913,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0587518,
+          "optimal": 91,
+          "pairs": 1014,
+          "programs": 950,
+          "timing_misses": 12
+        }
+      }
+    },
+    "meta": {
+      "config": {
+        "dim": 250,
+        "hidden": 48,
+        "mode": "independent",
+        "rank": 6
+      },
+      "control": {
+        "batch": 40,
+        "epochs": 40,
+        "lr": 0.002,
+        "seed": 831,
+        "stop": 1200
+      },
+      "epoch": 22,
+      "features": "75ddb683fb099cfc76efe60dd291d8355a6dcec05d9c3f105d4e3e58fb25f264",
+      "kind": "conditional-area-v1",
+      "manifest": "a78d23b25ec50b2a03e660673e364197fd46bb313224e458b8b0ee37afb9ee7e",
+      "parameters": 22826,
+      "training": "097d1534de758c2bb2c8fe8ae2311a011a9a464cf747f155439d38c70e0a497d"
+    },
+    "mixed": {
+      "loss": 2.5777564,
+      "scores": {
+        "0-nodes": {
+          "accuracy": 0.624613,
+          "area_mape": null,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0507644,
+          "optimal": 65,
+          "pairs": 2584,
+          "programs": 1430,
+          "timing_misses": 13
+        },
+        "0-posterior": {
+          "accuracy": 0.6339009,
+          "area_mape": 0.1362385,
+          "delay_mae": 0.171787,
+          "episodes": 240,
+          "mean_regret": 0.0611221,
+          "optimal": 76,
+          "pairs": 2584,
+          "programs": 1430,
+          "timing_misses": 12
+        },
+        "0-typed": {
+          "accuracy": 0.6474458,
+          "area_mape": 0.3561809,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0445497,
+          "optimal": 76,
+          "pairs": 2584,
+          "programs": 1430,
+          "timing_misses": 13
+        },
+        "0-virtual": {
+          "accuracy": 0.5988777,
+          "area_mape": 0.3295178,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.070671,
+          "optimal": 63,
+          "pairs": 2584,
+          "programs": 1430,
+          "timing_misses": 13
+        },
+        "1-nodes": {
+          "accuracy": 0.6240514,
+          "area_mape": null,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.04456,
+          "optimal": 88,
+          "pairs": 1713,
+          "programs": 1190,
+          "timing_misses": 10
+        },
+        "1-posterior": {
+          "accuracy": 0.6293053,
+          "area_mape": 0.1371047,
+          "delay_mae": 0.1710839,
+          "episodes": 240,
+          "mean_regret": 0.0512729,
+          "optimal": 93,
+          "pairs": 1713,
+          "programs": 1190,
+          "timing_misses": 11
+        },
+        "1-prior": {
+          "accuracy": 0.6293053,
+          "area_mape": 0.1371047,
+          "delay_mae": 0.1710839,
+          "episodes": 240,
+          "mean_regret": 0.0512729,
+          "optimal": 93,
+          "pairs": 1713,
+          "programs": 1190,
+          "timing_misses": 11
+        },
+        "1-shuffled": {
+          "accuracy": 0.6293053,
+          "area_mape": 0.1371047,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0512729,
+          "optimal": 93,
+          "pairs": 1713,
+          "programs": 1190,
+          "timing_misses": 11
+        },
+        "1-typed": {
+          "accuracy": 0.6406888,
+          "area_mape": 0.3564845,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0370906,
+          "optimal": 96,
+          "pairs": 1713,
+          "programs": 1190,
+          "timing_misses": 10
+        },
+        "1-virtual": {
+          "accuracy": 0.604495,
+          "area_mape": 0.330003,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0628092,
+          "optimal": 81,
+          "pairs": 1713,
+          "programs": 1190,
+          "timing_misses": 12
+        },
+        "2-nodes": {
+          "accuracy": 0.6356016,
+          "area_mape": null,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0435441,
+          "optimal": 99,
+          "pairs": 1014,
+          "programs": 950,
+          "timing_misses": 11
+        },
+        "2-posterior": {
+          "accuracy": 0.6203156,
+          "area_mape": 0.1370133,
+          "delay_mae": 0.1723924,
+          "episodes": 240,
+          "mean_regret": 0.0493081,
+          "optimal": 102,
+          "pairs": 1014,
+          "programs": 950,
+          "timing_misses": 11
+        },
+        "2-prior": {
+          "accuracy": 0.6203156,
+          "area_mape": 0.1370133,
+          "delay_mae": 0.1723924,
+          "episodes": 240,
+          "mean_regret": 0.0493081,
+          "optimal": 102,
+          "pairs": 1014,
+          "programs": 950,
+          "timing_misses": 11
+        },
+        "2-shuffled": {
+          "accuracy": 0.6203156,
+          "area_mape": 0.1370133,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0493081,
+          "optimal": 102,
+          "pairs": 1014,
+          "programs": 950,
+          "timing_misses": 11
+        },
+        "2-typed": {
+          "accuracy": 0.6360947,
+          "area_mape": 0.3576969,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0332962,
+          "optimal": 108,
+          "pairs": 1014,
+          "programs": 950,
+          "timing_misses": 11
+        },
+        "2-virtual": {
+          "accuracy": 0.6119329,
+          "area_mape": 0.3311913,
+          "delay_mae": null,
+          "episodes": 240,
+          "mean_regret": 0.0587518,
+          "optimal": 91,
+          "pairs": 1014,
+          "programs": 950,
+          "timing_misses": 12
+        }
+      }
+    },
+    "rss_kib": 314644
+  },
+  "weights": {
+    "independent-831": "231285cad188db2d98a9a29655852c3f1d0aeb812132d56f88a632c9ab507264",
+    "independent-831-final": "8ca08e523507fa67e583be4be23aa7b84913898f89042b24fef4cb8544642704",
+    "independent-831-initial": "f240710edf5b832cf89dc6f3e58c184b8443d180bc2b1319c549470fd566f417"
+  }
+}

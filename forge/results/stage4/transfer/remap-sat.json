@@ -1,0 +1,376 @@
+{
+  "batches": [
+    {
+      "cpu": 1.7069,
+      "net": "5001192ee368345101b8641216c08c8b165aa3f8ff699751954fc617d23beea0",
+      "wall": 11.0895
+    },
+    {
+      "cpu": 1.6407,
+      "net": "dbf2e54c624b9523b01b3c8335bf311f23c8e7cbffa5630287f50c50a9aea87b",
+      "wall": 5.503
+    },
+    {
+      "cpu": 1.5084,
+      "net": "d66b6d25634778796543a43ddf3a409e92a4af4213883ade81a22c2ff7b7025f",
+      "wall": 5.4087
+    },
+    {
+      "cpu": 1.5526,
+      "net": "6d910def35dfbd8e3217324367e473dc43874a1f8258a5bb4d18fa00d53d15b8",
+      "wall": 7.1335
+    },
+    {
+      "cpu": 1.5526,
+      "net": "71220430049ce21fb411b756fc7903b38618f14363bf08855a008eec62dc5601",
+      "wall": 8.0185
+    },
+    {
+      "cpu": 1.5112,
+      "net": "36710808dde296e7a9acb9f91b31df16698b80e7ba55c0988df472b3ef1b2dc3",
+      "wall": 7.1582
+    },
+    {
+      "cpu": 1.6295,
+      "net": "980e3dab61ae0f2e35ab9964e93af2383381ca0937218b7568bb2ed2d2fde6ee",
+      "wall": 9.231
+    },
+    {
+      "cpu": 1.5114,
+      "net": "801fe026528978792dafcb1fc2da3f8b4ab762caf0a0f59e150e7c7f20af29de",
+      "wall": 8.2955
+    },
+    {
+      "cpu": 1.4372,
+      "net": "4d22a88f04dcf39750dbeb65b77c137360b67b52e2bab2dec2be6f8ef68af01b",
+      "wall": 7.4532
+    },
+    {
+      "cpu": 1.5188,
+      "net": "b00f05056d17df0aefc277997675c0b336c18cf63d440413d3c417fbdf7c74fc",
+      "wall": 7.4856
+    },
+    {
+      "cpu": 1.4552,
+      "net": "13a51337d28465f8c898ec1c061985e1ff7f16c3513310607a971c99270117e0",
+      "wall": 7.1174
+    },
+    {
+      "cpu": 1.3779,
+      "net": "7520ea634e91959f1e784c6c9439f2e401089c11762e3f62db5efe364dcb0ed8",
+      "wall": 4.5089
+    },
+    {
+      "cpu": 1.3788,
+      "net": "915488f1597783f78cbdb8e4762f5041a4ce8c2e6bf263fef0eee6f4bd6611d2",
+      "wall": 4.9639
+    },
+    {
+      "cpu": 1.4887,
+      "net": "914d071ee405294f1302bb59905dc67eb7d32888ed15cd9bed5b384ee12d8e69",
+      "wall": 8.7129
+    },
+    {
+      "cpu": 1.4825,
+      "net": "6597514e501ab46b18768e7cd95106b0740265cbe1ff76c4acd8bf670f1b97c4",
+      "wall": 5.1187
+    },
+    {
+      "cpu": 1.3535,
+      "net": "2d49c51d1ff4a81fc4265ce3a3810691f99129d3dff77e166441ad6f4846fe05",
+      "wall": 7.1187
+    },
+    {
+      "cpu": 1.3475,
+      "net": "cbf33f4ccf3aacb8665f3a201b5639c25126665da2ea5212043d62e51e6a3a94",
+      "wall": 7.0359
+    },
+    {
+      "cpu": 1.3211,
+      "net": "1a9b150ee52e6cc8af426ae517db76f33cf031ed9a37666a49b6c88c3779ec49",
+      "wall": 6.6096
+    },
+    {
+      "cpu": 1.4435,
+      "net": "0272ca919870989d5b975d4adb60a9ebfcd09e1f49717b1ff0d786c6ed8d739e",
+      "wall": 7.5995
+    },
+    {
+      "cpu": 1.4655,
+      "net": "2b69e76493c4901cbb0956fcc002cb291ff9fb2465cd3b35a0c1c10326f0e482",
+      "wall": 7.5125
+    },
+    {
+      "cpu": 1.132,
+      "net": "273dacc807a5183fc31c2a3c8c5e81586f6e024993837048d6bed254c430f3fd",
+      "wall": 5.1718
+    }
+  ],
+  "execution_cpu": 54.2193,
+  "execution_wall": 254.5098,
+  "measured": 1935,
+  "n": 512,
+  "peak_kib": 74912,
+  "settings": {
+    "batch": 96,
+    "code": "c163ba48d031a2b63162d07d48626460634ffb913d936d16514c4f8ebf62ea6c",
+    "identity": "63505c030f23dec252efebb617526c3f3724277a206126207d2ad22022c9ce35",
+    "timed": true
+  },
+  "summary": {
+    "contract-counterexample": {
+      "cost": 3385.116,
+      "gain": 0.0006286,
+      "keep": 3382.988,
+      "loss": 5,
+      "miss": 0,
+      "raw": -0.0001572,
+      "request": 3385.648,
+      "untimed": 0,
+      "win": 3
+    },
+    "contract-full": {
+      "cost": 3385.116,
+      "gain": 0.0018859,
+      "keep": 3378.732,
+      "loss": 22,
+      "miss": 0,
+      "raw": -0.0052648,
+      "request": 3402.938,
+      "untimed": 0,
+      "win": 9
+    },
+    "contract-random": {
+      "cost": 3385.116,
+      "gain": 0.0005501,
+      "keep": 3383.254,
+      "loss": 3,
+      "miss": 0,
+      "raw": -7.86e-05,
+      "request": 3385.382,
+      "untimed": 0,
+      "win": 2
+    },
+    "early-counterexample": {
+      "cost": 3385.116,
+      "gain": 0.0031432,
+      "keep": 3374.476,
+      "loss": 18,
+      "miss": 0,
+      "raw": -0.0022788,
+      "request": 3392.83,
+      "untimed": 0,
+      "win": 12
+    },
+    "early-full": {
+      "cost": 3385.116,
+      "gain": 0.0058149,
+      "keep": 3365.432,
+      "loss": 32,
+      "miss": 0,
+      "raw": -0.002436,
+      "request": 3393.362,
+      "untimed": 0,
+      "win": 31
+    },
+    "early-random": {
+      "cost": 3385.116,
+      "gain": 0.0020431,
+      "keep": 3378.2,
+      "loss": 13,
+      "miss": 0,
+      "raw": -0.0018073,
+      "request": 3391.234,
+      "untimed": 0,
+      "win": 6
+    },
+    "fold-counterexample": {
+      "cost": 3385.116,
+      "gain": 0.0011787,
+      "keep": 3381.126,
+      "loss": 11,
+      "miss": 0,
+      "raw": -0.0025145,
+      "request": 3393.628,
+      "untimed": 0,
+      "win": 5
+    },
+    "fold-full": {
+      "cost": 3385.116,
+      "gain": 0.0023574,
+      "keep": 3377.136,
+      "loss": 19,
+      "miss": 0,
+      "raw": -0.0018073,
+      "request": 3391.234,
+      "untimed": 0,
+      "win": 10
+    },
+    "fold-random": {
+      "cost": 3385.116,
+      "gain": 0.000943,
+      "keep": 3381.924,
+      "loss": 9,
+      "miss": 0,
+      "raw": -0.0015716,
+      "request": 3390.436,
+      "untimed": 0,
+      "win": 3
+    },
+    "frozen-counterexample": {
+      "cost": 3385.116,
+      "gain": 0.0020431,
+      "keep": 3378.2,
+      "loss": 11,
+      "miss": 0,
+      "raw": -0.0003143,
+      "request": 3386.18,
+      "untimed": 0,
+      "win": 10
+    },
+    "frozen-full": {
+      "cost": 3385.116,
+      "gain": 0.0048719,
+      "keep": 3368.624,
+      "loss": 27,
+      "miss": 0,
+      "raw": -0.0008644,
+      "request": 3388.042,
+      "untimed": 0,
+      "win": 21
+    },
+    "frozen-random": {
+      "cost": 3385.116,
+      "gain": 0.0014144,
+      "keep": 3380.328,
+      "loss": 7,
+      "miss": 0,
+      "raw": -0.0001572,
+      "request": 3385.648,
+      "untimed": 0,
+      "win": 7
+    },
+    "int8-counterexample": {
+      "cost": 3385.116,
+      "gain": 0.0032218,
+      "keep": 3374.21,
+      "loss": 19,
+      "miss": 0,
+      "raw": -0.0025931,
+      "request": 3393.894,
+      "untimed": 0,
+      "win": 13
+    },
+    "int8-full": {
+      "cost": 3385.116,
+      "gain": 0.0051077,
+      "keep": 3367.826,
+      "loss": 33,
+      "miss": 0,
+      "raw": -0.0030646,
+      "request": 3395.49,
+      "untimed": 0,
+      "win": 25
+    },
+    "int8-random": {
+      "cost": 3385.116,
+      "gain": 0.0020431,
+      "keep": 3378.2,
+      "loss": 13,
+      "miss": 0,
+      "raw": -0.0021216,
+      "request": 3392.298,
+      "untimed": 0,
+      "win": 7
+    },
+    "sat-both": {
+      "cost": 3385.116,
+      "gain": 0.0,
+      "keep": 3385.116,
+      "loss": 0,
+      "miss": 0,
+      "raw": 0.0,
+      "request": 3385.116,
+      "untimed": 0,
+      "win": 0
+    },
+    "sat-cold": {
+      "cost": 3385.116,
+      "gain": 0.0,
+      "keep": 3385.116,
+      "loss": 1,
+      "miss": 0,
+      "raw": -0.0001572,
+      "request": 3385.648,
+      "untimed": 0,
+      "win": 0
+    },
+    "sat-heuristic": {
+      "cost": 3385.116,
+      "gain": 0.0,
+      "keep": 3385.116,
+      "loss": 0,
+      "miss": 0,
+      "raw": 0.0,
+      "request": 3385.116,
+      "untimed": 0,
+      "win": 0
+    },
+    "sat-phase": {
+      "cost": 3385.116,
+      "gain": 0.0,
+      "keep": 3385.116,
+      "loss": 1,
+      "miss": 0,
+      "raw": -0.0001572,
+      "request": 3385.648,
+      "untimed": 0,
+      "win": 0
+    },
+    "sat-witness": {
+      "cost": 3385.116,
+      "gain": 0.0,
+      "keep": 3385.116,
+      "loss": 0,
+      "miss": 0,
+      "raw": 0.0,
+      "request": 3385.116,
+      "untimed": 0,
+      "win": 0
+    },
+    "wide-counterexample": {
+      "cost": 3385.116,
+      "gain": 0.0033789,
+      "keep": 3373.678,
+      "loss": 17,
+      "miss": 0,
+      "raw": -0.0004715,
+      "request": 3386.712,
+      "untimed": 0,
+      "win": 15
+    },
+    "wide-full": {
+      "cost": 3385.116,
+      "gain": 0.0047933,
+      "keep": 3368.89,
+      "loss": 25,
+      "miss": 0,
+      "raw": -0.000943,
+      "request": 3388.308,
+      "untimed": 0,
+      "win": 22
+    },
+    "wide-random": {
+      "cost": 3385.116,
+      "gain": 0.0018073,
+      "keep": 3378.998,
+      "loss": 9,
+      "miss": 0,
+      "raw": -0.0001572,
+      "request": 3385.648,
+      "untimed": 0,
+      "win": 7
+    }
+  },
+  "total_measurement_cpu": 30.8155
+}

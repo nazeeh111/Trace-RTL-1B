@@ -1,0 +1,53 @@
+cold 32 0 27 0.42
+cold 160 4 140 2.23
+cold 288 6 255 4.02
+cold 416 8 361 5.83
+complete cold {'unknown': 445, 'calls': 951, 'rows': 8296, 'conflicts': 324762, 'hint_valid': 0, 'cheaper': 9, 'worse': 0, 'saved': 126, 'cost': 30350, 'rescue': 9, 'support': 53, 'unsat': 58, 'sat': 9, 'n': 512, 'cpu': 7.17676142, 'wall': 43.24462366098305, 'prior_cpu': 1.2353999999881182e-05, 'prior_wall': 8.215021807700396e-06, 'rss_kib': 259696, 'nominal': 0.004151565074135055, 'answers': '4dca081df015aa8c6c282a7b255f1e88f0cc6b702dba345192b877e3c8c12272', 'queries': '65a8eb51018c19fdb33ac727e38a6d56a215c0114097bebbf08bf225764c179d'}
+both 32 0 27 0.43
+both 160 3 141 2.32
+both 288 6 255 4.33
+both 416 8 361 5.97
+complete both {'unknown': 445, 'calls': 1087, 'rows': 9163, 'conflicts': 324566, 'hint_valid': 6, 'cheaper': 9, 'worse': 0, 'saved': 110, 'cost': 30350, 'rescue': 7, 'support': 53, 'unsat': 58, 'sat': 9, 'n': 512, 'cpu': 7.32199626800001, 'wall': 35.98784528399119, 'prior_cpu': 7.668946751000002, 'prior_wall': 33.75891616399167, 'rss_kib': 322536, 'nominal': 0.003624382207578214, 'answers': '2c4c88821d87a3caf428a7c79d25d08ce2d5c5f71fb69c403db47b0a8fcaca08', 'queries': '0163094ea237eefb83aa48ee8d1bafd765085440dbec5c5ea6c685b61bfabf34'}
+heuristic 32 0 27 0.51
+heuristic 160 3 141 2.5
+heuristic 288 4 256 4.47
+heuristic 416 7 361 6.33
+complete heuristic {'unknown': 443, 'calls': 1090, 'rows': 9189, 'conflicts': 323424, 'hint_valid': 4, 'cheaper': 9, 'worse': 1, 'saved': 103, 'cost': 30350, 'rescue': 7, 'support': 53, 'unsat': 59, 'sat': 10, 'n': 512, 'cpu': 8.003552361000004, 'wall': 40.40552091202699, 'prior_cpu': 1.1915516349999997, 'prior_wall': 7.180245115014259, 'rss_kib': 322536, 'nominal': 0.003393739703459686, 'answers': 'a136901f3c0c1673fc11f9b3d140388bfd5c831a1fcecc601dddd6f59778d441', 'queries': '860b7417e7579fb6ae880a1bb1a7d86644e271c85185944bf3c29397df353caf'}
+phase 32 0 27 0.53
+phase 160 4 140 2.42
+phase 288 5 256 4.26
+phase 416 7 362 5.94
+complete phase {'unknown': 446, 'calls': 956, 'rows': 8326, 'conflicts': 325279, 'hint_valid': 6, 'cheaper': 8, 'worse': 0, 'saved': 103, 'cost': 30350, 'rescue': 6, 'support': 53, 'unsat': 58, 'sat': 8, 'n': 512, 'cpu': 7.248847576999992, 'wall': 40.25793431093916, 'prior_cpu': 7.668946751000002, 'prior_wall': 33.75891616399167, 'rss_kib': 322536, 'nominal': 0.003393739703459686, 'answers': 'b98a64977343f33d79dddf8dfc2ea75e1e76f5b5ef80504e1d17da94b85f4440', 'queries': '40722ca3588ac40a6d6cebba3f4d291ced2fcc0f362abcda3cc1e8c52380ae56'}
+witness 32 0 27 0.48
+witness 160 3 141 2.31
+witness 288 6 255 4.69
+witness 416 9 360 6.63
+complete witness {'unknown': 444, 'calls': 1082, 'rows': 9134, 'conflicts': 324113, 'hint_valid': 6, 'cheaper': 10, 'worse': 0, 'saved': 130, 'cost': 30350, 'rescue': 8, 'support': 53, 'unsat': 58, 'sat': 10, 'n': 512, 'cpu': 8.214148850999997, 'wall': 41.70827622793149, 'prior_cpu': 7.668946751000002, 'prior_wall': 33.75891616399167, 'rss_kib': 322536, 'nominal': 0.004283360790774293, 'answers': 'ea40e428ea112bb9d35c73d035ee099eb62227117557330da11aea23d33c9b46', 'queries': 'b6e80192810dee1f232a46cde5f9011910c55b50308f576b85c4a74dc378c8d5'}
+tasks 512 circuits 1935 cpu 23.302 {'code': 'c163ba48d031a2b63162d07d48626460634ffb913d936d16514c4f8ebf62ea6c', 'identity': '63505c030f23dec252efebb617526c3f3724277a206126207d2ad22022c9ce35', 'batch': 96, 'timed': True}
+0 96 cpu 25.011 wall 116.917
+960 96 cpu 40.352 wall 189.799
+1920 15 cpu 54.158 wall 254.184
+early-full {'cost': 3385.116, 'request': 3393.362, 'keep': 3365.432, 'win': 31, 'loss': 32, 'untimed': 0, 'miss': 0, 'gain': 0.0058149, 'raw': -0.002436}
+early-counterexample {'cost': 3385.116, 'request': 3392.83, 'keep': 3374.476, 'win': 12, 'loss': 18, 'untimed': 0, 'miss': 0, 'gain': 0.0031432, 'raw': -0.0022788}
+early-random {'cost': 3385.116, 'request': 3391.234, 'keep': 3378.2, 'win': 6, 'loss': 13, 'untimed': 0, 'miss': 0, 'gain': 0.0020431, 'raw': -0.0018073}
+frozen-full {'cost': 3385.116, 'request': 3388.042, 'keep': 3368.624, 'win': 21, 'loss': 27, 'untimed': 0, 'miss': 0, 'gain': 0.0048719, 'raw': -0.0008644}
+frozen-counterexample {'cost': 3385.116, 'request': 3386.18, 'keep': 3378.2, 'win': 10, 'loss': 11, 'untimed': 0, 'miss': 0, 'gain': 0.0020431, 'raw': -0.0003143}
+frozen-random {'cost': 3385.116, 'request': 3385.648, 'keep': 3380.328, 'win': 7, 'loss': 7, 'untimed': 0, 'miss': 0, 'gain': 0.0014144, 'raw': -0.0001572}
+contract-full {'cost': 3385.116, 'request': 3402.938, 'keep': 3378.732, 'win': 9, 'loss': 22, 'untimed': 0, 'miss': 0, 'gain': 0.0018859, 'raw': -0.0052648}
+contract-counterexample {'cost': 3385.116, 'request': 3385.648, 'keep': 3382.988, 'win': 3, 'loss': 5, 'untimed': 0, 'miss': 0, 'gain': 0.0006286, 'raw': -0.0001572}
+contract-random {'cost': 3385.116, 'request': 3385.382, 'keep': 3383.254, 'win': 2, 'loss': 3, 'untimed': 0, 'miss': 0, 'gain': 0.0005501, 'raw': -7.86e-05}
+fold-full {'cost': 3385.116, 'request': 3391.234, 'keep': 3377.136, 'win': 10, 'loss': 19, 'untimed': 0, 'miss': 0, 'gain': 0.0023574, 'raw': -0.0018073}
+fold-counterexample {'cost': 3385.116, 'request': 3393.628, 'keep': 3381.126, 'win': 5, 'loss': 11, 'untimed': 0, 'miss': 0, 'gain': 0.0011787, 'raw': -0.0025145}
+fold-random {'cost': 3385.116, 'request': 3390.436, 'keep': 3381.924, 'win': 3, 'loss': 9, 'untimed': 0, 'miss': 0, 'gain': 0.000943, 'raw': -0.0015716}
+wide-full {'cost': 3385.116, 'request': 3388.308, 'keep': 3368.89, 'win': 22, 'loss': 25, 'untimed': 0, 'miss': 0, 'gain': 0.0047933, 'raw': -0.000943}
+wide-counterexample {'cost': 3385.116, 'request': 3386.712, 'keep': 3373.678, 'win': 15, 'loss': 17, 'untimed': 0, 'miss': 0, 'gain': 0.0033789, 'raw': -0.0004715}
+wide-random {'cost': 3385.116, 'request': 3385.648, 'keep': 3378.998, 'win': 7, 'loss': 9, 'untimed': 0, 'miss': 0, 'gain': 0.0018073, 'raw': -0.0001572}
+int8-full {'cost': 3385.116, 'request': 3395.49, 'keep': 3367.826, 'win': 25, 'loss': 33, 'untimed': 0, 'miss': 0, 'gain': 0.0051077, 'raw': -0.0030646}
+int8-counterexample {'cost': 3385.116, 'request': 3393.894, 'keep': 3374.21, 'win': 13, 'loss': 19, 'untimed': 0, 'miss': 0, 'gain': 0.0032218, 'raw': -0.0025931}
+int8-random {'cost': 3385.116, 'request': 3392.298, 'keep': 3378.2, 'win': 7, 'loss': 13, 'untimed': 0, 'miss': 0, 'gain': 0.0020431, 'raw': -0.0021216}
+sat-cold {'cost': 3385.116, 'request': 3385.648, 'keep': 3385.116, 'win': 0, 'loss': 1, 'untimed': 0, 'miss': 0, 'gain': 0.0, 'raw': -0.0001572}
+sat-both {'cost': 3385.116, 'request': 3385.116, 'keep': 3385.116, 'win': 0, 'loss': 0, 'untimed': 0, 'miss': 0, 'gain': 0.0, 'raw': 0.0}
+sat-heuristic {'cost': 3385.116, 'request': 3385.116, 'keep': 3385.116, 'win': 0, 'loss': 0, 'untimed': 0, 'miss': 0, 'gain': 0.0, 'raw': 0.0}
+sat-phase {'cost': 3385.116, 'request': 3385.648, 'keep': 3385.116, 'win': 0, 'loss': 1, 'untimed': 0, 'miss': 0, 'gain': 0.0, 'raw': -0.0001572}
+sat-witness {'cost': 3385.116, 'request': 3385.116, 'keep': 3385.116, 'win': 0, 'loss': 0, 'untimed': 0, 'miss': 0, 'gain': 0.0, 'raw': 0.0}
+COMPLETE

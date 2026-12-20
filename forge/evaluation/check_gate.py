@@ -1,0 +1,85 @@
+"""Conservative decisions for rejected inputs, checkpoint replays and routes."""
+from local import export,replay,CONTRACT
+from match import rank,original,manifest
+from physical import comparable,consistent,extraction
+from proof import digest
+from pathlib import Path
+from argparse import Namespace
+import tempfile,copy,json,unittest
+
+class Gate(unittest.TestCase):
+    def test_unverified_retains_every_byte(self):
+        src=b'module demo(input a, output y);\r\n assign y=a;\r\nendmodule\r\n'
+        with tempfile.TemporaryDirectory() as folder:
+            d=Path(folder)
+            for j,kw in enumerate(({},dict(contract='guess'),dict(contract=CONTRACT,attempts=0),
+                                   dict(contract=CONTRACT,attempts=4),dict(contract=CONTRACT,benchmark=True))):
+                code,info=export(src,'demo',d/str(j),**kw)
+                self.assertEqual(code,src)
+                self.assertFalse(info['accepted'])
+                self.assertEqual(info['result'],digest(src))
+            code,info=replay(src,'demo',d/'0',d/'again',contract=CONTRACT)
+            self.assertFalse(info['accepted'])
+            self.assertEqual(code,src)
+            with self.assertRaises(FileExistsError):export(src,'demo',d/'0')
+            original(d/'unsupported','abc',src,'trace','ineligible',True)
+            self.assertEqual((d/'unsupported/result.v').read_bytes(),src)
+    def test_manifest(self):
+        with tempfile.TemporaryDirectory() as folder:
+            d=Path(folder)
+            q=d/'in'
+            q.mkdir()
+            (d/'out.v').write_bytes(b'sentinel')
+            request=[dict(id='unit',file='../out.v',benchmark=False,sha256=digest(b'sentinel'))]
+            args=Namespace(cases=d/'cases.json',input=q,only=None)
+            args.cases.write_text(json.dumps(request))
+            with self.assertRaises(ValueError):manifest(args)
+            (q/'link.v').symlink_to(d/'out.v')
+            request[0]['file']='link.v'
+            args.cases.write_text(json.dumps(request))
+            with self.assertRaises(ValueError):manifest(args)
+    def test_program(self):
+        # Exercise the import order of the actual CLI, including both
+        # the word decoder and the independent graph intervention policy.
+        from models import Models
+        model=Models()
+        top='demo'
+        module=dict(ports=dict(a=dict(bits=list(range(2,10)),direction='input'),
+                  z=dict(bits=[10],direction='output')),
+                  cells={'inner':dict(type='$reduce_or',parameters={},
+                                      connections={'A':list(range(2,10)),'Y':[10]})})
+        cfg=dict(method='intervention',value='typed',pair='operand-early',int8=True,sites=16,abc=0,input_abc=0)
+        out,trace=model.propose(cfg,module,top,[])
+        self.assertTrue(out.startswith(b'module demo('))
+        self.assertTrue(trace['stats'])
+    def test_selection(self):
+        src=b'a'
+        first=dict(index=1,accepted=False,verification=dict(area=5,slack=-.1))
+        other=dict(index=2,accepted=True,candidate=digest(b'b'),verification=dict(area=6,slack=.2,saved=.4))
+        last=dict(index=3,accepted=True,candidate=digest(b'c'),verification=dict(area=6,slack=.4,saved=.4))
+        baseline=dict(area=10,slack=.3)
+        self.assertEqual(rank([first],src,baseline)['result'],digest(src))
+        self.assertEqual(rank([first,last,other],src,baseline)['selected'],2)
+    def test_route(self):
+        spef=b'*SPEF "ieee 1481-1999"\n*DATE "today"\n*D_NET *1 0.072\n'
+        self.assertEqual(extraction(spef),extraction(spef.replace(b'today',b'tomorrow')))
+        self.assertNotEqual(extraction(spef),extraction(spef.replace(b'072',b'073')))
+        with self.assertRaises(ValueError):extraction(spef+spef)
+        row=dict(top='demo',source='original',spec='abc',input='original',mapped='dead',
+                area=185.,slack=.2,side=64,density=.4,repair=True,targeted='guarded',sizing_sha='s',
+                verified=True,cec=True,meets=True,violations=0,electrical_violations=0,
+                extraction=extraction(spef),tie_pins=0,reload_buffers=True,placement_slack=[.1,.2])
+        row.update({'routed.v':'a','routed.def':'b'})
+        second=dict(row,area=170.,input='candidate',mapped='beef')
+        pair=dict(original=row,candidate=second)
+        self.assertTrue(comparable(row,second))
+        self.assertTrue(consistent(pair,copy.deepcopy(pair)))
+        for k,v in dict(area=186.,slack=-.1,side=72,density=.5,verified=False,cec=False,meets=False,
+                        sizing_sha='other',electrical_violations=1,violations=1,source='edited',error='unknown').items():
+            self.assertFalse(comparable(row,dict(second,**{k:v})),k)
+        for key in ('mapped','routed.v','routed.def','extraction','placement_slack','slack','area'):
+            changed=copy.deepcopy(pair)
+            changed['candidate'][key]=.1
+            self.assertFalse(consistent(pair,changed),key)
+
+if __name__=='__main__':unittest.main()

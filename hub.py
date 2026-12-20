@@ -1,10 +1,10 @@
 """Stage a clean snapshot of trained research exports without local caches."""
-import hashlib,subprocess,sys
+import argparse,hashlib,subprocess,sys
 from pathlib import Path
-def stage(out):
+def stage(out,experts=None):
     root=Path(__file__).resolve().parent
     out.mkdir(parents=True,exist_ok=False)
-    names=subprocess.check_output(['git','ls-files','-z'],cwd=root).decode().strip('\0').split('\0')
+    names=subprocess.check_output(['git','ls-tree','--name-only','-r','-z','HEAD'],cwd=root).decode().strip('\0').split('\0')
     for name in names:
         if name.endswith(('.pt','.log','.mp4')) or name.startswith('results/comparator8/'):continue
         b=subprocess.check_output(['git','show','HEAD:'+name],cwd=root)
@@ -19,10 +19,23 @@ tags:
 ---
 '''+b.replace(b'](parity/walkthrough.mp4)',b'](https://github.com/nazeeh111/Trace-RTL-1B/blob/main/parity/walkthrough.mp4)').replace(b'](demo.mp4)',b'](https://github.com/nazeeh111/Trace-RTL-1B/blob/main/demo.mp4)')
             b=b.replace(b'](cover/walkthrough.mp4)',b'](https://github.com/nazeeh111/Trace-RTL-1B/blob/main/cover/walkthrough.mp4)')
-            b=b.split(b'## Earlier CPU experiments')[0]+b'Full logs, earlier experiments, prerequisites and releases are on [GitHub](https://github.com/nazeeh111/Trace-RTL-1B). Use the full Git checkout to reproduce all experiments.\n\n'+(root/'parity/README.md').read_bytes()
+            b=b.split(b'## Earlier CPU experiments')[0]+b'Full logs, earlier experiments, prerequisites and releases are on [GitHub](https://github.com/nazeeh111/Trace-RTL-1B). Use the full Git checkout to reproduce all experiments.\n\n'+subprocess.check_output(['git','show','HEAD:parity/README.md'],cwd=root)
         dest=out/name
         dest.parent.mkdir(parents=True,exist_ok=True)
         dest.write_bytes(b)
+    dst=out/'forge/weights'
+    if (dst/'switch-1b.safetensors').is_file():
+        if experts is None:raise ValueError('provide --experts with the verified shard directory')
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('verified_shards',root/'forge/weights/fetch.py')
+        module=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        module.install(dst,local=experts,link=True)
+    elif experts is not None:raise ValueError('missing committed model index')
     files=sorted(p for p in out.rglob('*') if p.is_file())
     (out/'SHA256SUMS').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+str(p.relative_to(out))+'\n' for p in files))
-if __name__=='__main__':stage(Path(sys.argv[1]))
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('out',type=Path)
+    p.add_argument('--experts',type=Path)
+    stage(**vars(p.parse_args()))

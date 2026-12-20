@@ -1,0 +1,34 @@
+fit {'cfg': {'start': 0, 'stop': 560, 'count': 8192, 'group': 256, 'limit': 7, 'beam': 3, 'fraction': 0.35, 'witnesses': 6}, 'program': 'f5167f055792c72a0d2aba2913cbb3d97abd1f776ef5aacf1e48a3c648e09d02', 'features': 'd7a8d5012a22a4d9545d2868f27c2453969391760d2388695a5ca4c3dc9f9d2a', 'policy': 'ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e', 'fit': '2440a3949906e214bf2cd7aa9964402c797da4f3c91c33e122897a30818aee28', 'families': Counter({'priority': 2523, 'test': 1574, 'table': 1043, 'logic': 967, 'arith': 875, 'align': 871, 'router': 275, 'prefix': 64})}
+refutations 256 134 76 3.991
+refutations 512 258 150 8.223
+refutations 768 392 227 11.817
+refutations 1024 513 308 17.251
+refutations 1280 626 387 22.85
+refutations 1536 758 468 27.212
+refutations 1792 876 545 31.647
+refutations 2048 993 615 36.535
+refutations 2304 1117 682 41.047
+refutations 2560 1244 765 45.168
+refutations 2816 1359 837 49.478
+refutations 3072 1467 922 53.888
+refutations 3328 1588 1004 58.375
+refutations 3584 1719 1074 63.701
+refutations 3840 1850 1149 68.193
+refutations 4096 1955 1231 72.809
+refutations 4352 2075 1310 77.15
+refutations 4608 2192 1388 81.921
+refutations 4864 2313 1465 86.183
+refutations 5120 2422 1546 90.435
+refutations 5376 2541 1624 94.715
+refutations 5632 2663 1703 99.018
+refutations 5888 2792 1773 103.163
+refutations 6144 2907 1844 107.966
+refutations 6400 3032 1916 112.108
+refutations 6656 3141 1986 116.802
+refutations 6912 3262 2073 121.045
+refutations 7168 3375 2152 125.749
+refutations 7424 3503 2228 129.873
+refutations 7680 3636 2307 134.797
+refutations 7936 3760 2383 139.272
+refutations 8192 3881 2459 143.849
+complete {'meta': {'cfg': {'start': 0, 'stop': 560, 'count': 8192, 'group': 256, 'limit': 7, 'beam': 3, 'fraction': 0.35, 'witnesses': 6}, 'program': 'f5167f055792c72a0d2aba2913cbb3d97abd1f776ef5aacf1e48a3c648e09d02', 'features': 'd7a8d5012a22a4d9545d2868f27c2453969391760d2388695a5ca4c3dc9f9d2a', 'policy': 'ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e', 'fit': '2440a3949906e214bf2cd7aa9964402c797da4f3c91c33e122897a30818aee28', 'families': Counter({'priority': 2523, 'test': 1574, 'table': 1043, 'logic': 967, 'arith': 875, 'align': 871, 'router': 275, 'prefix': 64})}, 'stats': Counter({'observed': 592704, 'expanded': 62016, 'exhaustive_errors': 28332, 'revealed': 19082, 'n': 8192, 'distinct_refutations': 5728, 'has_error': 3881, 'has_full': 2459, 'same': 5}), 'labels': '5f69c5ae801a245abdd5f55de751d077c85f9137ff16cc506c4d82b5bfbc5991', 'cpu': 143.84897500000005, 'wall': 817.2481300000003, 'process_cpu': 145.276599743, 'process_wall': 827.3325045510428, 'rss_kib': 316416}

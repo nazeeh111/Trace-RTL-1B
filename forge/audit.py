@@ -35,6 +35,8 @@ def unrestricted(src):
     # parallel-case directive to suppress a counterexample.
     return re.sub(rb'//\s*synopsys\s+parallel_case[ \t]*(?=\r?\n)',b'',src)
 def check_syntax(src,canonical=False):
+    from procedural import recognize
+    if recognize(src):return True
     if len(src)>1_000_000 or re.search(rb"(?i)\b(?:initial|generate|parameter|localparam|genvar|posedge|negedge|assume|assert|restrict|cover|inout|tri|tri0|tri1|wand|wor|specify|defparam|force|release|always\w*|trireg|tran|supply0|supply1|primitive|rand|extern)\b|[\x60#]|\(\*|//[^\n]*(?:translate|full_case|parallel_case)|/\*[^*]*(?:translate|full_case|parallel_case)",src):
         raise ValueError('unsupported syntax or assumption')
     if len(re.findall(rb'\bmodule\b',src))!=1:raise ValueError('one module required')

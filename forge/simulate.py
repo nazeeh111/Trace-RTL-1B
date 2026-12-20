@@ -41,7 +41,10 @@ def differential(d,top,interface,seed=67421,samples=4096):
         if n!=1:raise ValueError('simulation top')
         (d/(base+'sim.v')).write_text(src)
     ni,no=[sum(x[2] for x in interface if x[1]==direction) for direction in ('input','output')]
-    cases=vectors(interface,seed,samples)
+    from procedural import recognize
+    process=recognize((d/'spec.v').read_bytes())
+    if process and ni>16:raise ValueError('exhaustive simulation bound')
+    cases=range(1<<ni) if process else vectors(interface,seed,samples)
     num=len(cases)
     text=''.join(f'{v:0{(ni+3)//4}x}\n' for v in cases)
     (d/'vectors.hex').write_text(text)
@@ -74,7 +77,7 @@ endmodule
     if 'warning' in log.lower():raise ValueError('Icarus warning')
     out=run(d,'simulate',['vvp','sim'])
     if not re.fullmatch(r'\s*PASS\s+'+str(num)+r'\s*',out):raise ValueError('incomplete simulation')
-    return dict(count=num,digest=digest(text.encode()),seed=seed,exhaustive=ni<=12)
+    return dict(count=num,digest=digest(text.encode()),seed=seed,exhaustive=process or ni<=12)
 
 if __name__=='__main__':
     for path in sys.argv[1:]:

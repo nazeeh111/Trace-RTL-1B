@@ -1,0 +1,307 @@
+{
+  "run": {
+    "actions": 15876400,
+    "actions_per_second": 3257.0511951479198,
+    "best_epoch": 8,
+    "capacity": {
+      "available": 22893850624,
+      "config": {
+        "depth": 4,
+        "edge": 48,
+        "heads": 5,
+        "mode": "scratch",
+        "width": 160
+      },
+      "disk_available": 373366747136,
+      "disk_estimate": 55107658,
+      "estimate": 1361628244,
+      "parameters": 1287121
+    },
+    "cpu_wall": [
+      910.379197969,
+      5334.9040018620435
+    ],
+    "data": {
+      "decoder": "a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc",
+      "dev": 59,
+      "dev_states": 4754,
+      "dev_tasks": 2391,
+      "fit": 344,
+      "fit_states": 24493,
+      "fit_tasks": 12361,
+      "manifest": "3d4a270c6f2ebef4d906dbfb834f633444b8badc6fbf5d84d30a3873a08e5b6a",
+      "mixed": 112,
+      "mixed_states": 7073,
+      "mixed_tasks": 3545,
+      "samples": 72
+    },
+    "fit_cpu_wall": [
+      824.6016922460012,
+      4874.4705099051935
+    ],
+    "gpu_peak": 0,
+    "history": [
+      {
+        "cpu_wall": [
+          113.72072,
+          755.68312
+        ],
+        "dev": {
+          "actions": 391785,
+          "loss": 0.641445,
+          "states": 4754,
+          "tokens": 56908,
+          "top1": 0.778502,
+          "top5": 0.977072
+        },
+        "epoch": 1,
+        "peak_kib": 995024,
+        "train": {
+          "actions": 1984550,
+          "loss": 1.433671,
+          "states": 24493,
+          "tokens": 290770,
+          "top1": 0.641326,
+          "top5": 0.872168
+        },
+        "updates": 195
+      },
+      {
+        "cpu_wall": [
+          222.4909,
+          1345.63928
+        ],
+        "dev": {
+          "actions": 391785,
+          "loss": 0.579217,
+          "states": 4754,
+          "tokens": 56908,
+          "top1": 0.806058,
+          "top5": 0.977493
+        },
+        "epoch": 2,
+        "peak_kib": 995664,
+        "train": {
+          "actions": 1984550,
+          "loss": 0.592531,
+          "states": 24493,
+          "tokens": 290770,
+          "top1": 0.802107,
+          "top5": 0.979749
+        },
+        "updates": 390
+      },
+      {
+        "cpu_wall": [
+          333.03443,
+          2096.80569
+        ],
+        "dev": {
+          "actions": 391785,
+          "loss": 0.519481,
+          "states": 4754,
+          "tokens": 56908,
+          "top1": 0.823727,
+          "top5": 0.981069
+        },
+        "epoch": 3,
+        "peak_kib": 995664,
+        "train": {
+          "actions": 1984550,
+          "loss": 0.512611,
+          "states": 24493,
+          "tokens": 290770,
+          "top1": 0.822929,
+          "top5": 0.983669
+        },
+        "updates": 585
+      },
+      {
+        "cpu_wall": [
+          441.34118,
+          2730.77747
+        ],
+        "dev": {
+          "actions": 391785,
+          "loss": 0.475554,
+          "states": 4754,
+          "tokens": 56908,
+          "top1": 0.834666,
+          "top5": 0.980438
+        },
+        "epoch": 4,
+        "peak_kib": 995664,
+        "train": {
+          "actions": 1984550,
+          "loss": 0.452766,
+          "states": 24493,
+          "tokens": 290770,
+          "top1": 0.837831,
+          "top5": 0.986078
+        },
+        "updates": 780
+      },
+      {
+        "cpu_wall": [
+          549.43297,
+          3415.06349
+        ],
+        "dev": {
+          "actions": 391785,
+          "loss": 0.455262,
+          "states": 4754,
+          "tokens": 56908,
+          "top1": 0.8435,
+          "top5": 0.983382
+        },
+        "epoch": 5,
+        "peak_kib": 995664,
+        "train": {
+          "actions": 1984550,
+          "loss": 0.40958,
+          "states": 24493,
+          "tokens": 290770,
+          "top1": 0.849018,
+          "top5": 0.987874
+        },
+        "updates": 975
+      },
+      {
+        "cpu_wall": [
+          657.95656,
+          4054.37397
+        ],
+        "dev": {
+          "actions": 391785,
+          "loss": 0.456689,
+          "states": 4754,
+          "tokens": 56908,
+          "top1": 0.843921,
+          "top5": 0.982331
+        },
+        "epoch": 6,
+        "peak_kib": 995664,
+        "train": {
+          "actions": 1984550,
+          "loss": 0.372914,
+          "states": 24493,
+          "tokens": 290770,
+          "top1": 0.860409,
+          "top5": 0.989303
+        },
+        "updates": 1170
+      },
+      {
+        "cpu_wall": [
+          769.04053,
+          4612.30584
+        ],
+        "dev": {
+          "actions": 391785,
+          "loss": 0.456778,
+          "states": 4754,
+          "tokens": 56908,
+          "top1": 0.848128,
+          "top5": 0.982962
+        },
+        "epoch": 7,
+        "peak_kib": 995664,
+        "train": {
+          "actions": 1984550,
+          "loss": 0.339682,
+          "states": 24493,
+          "tokens": 290770,
+          "top1": 0.870371,
+          "top5": 0.991426
+        },
+        "updates": 1365
+      },
+      {
+        "cpu_wall": [
+          880.50709,
+          5198.14871
+        ],
+        "dev": {
+          "actions": 391785,
+          "loss": 0.451449,
+          "states": 4754,
+          "tokens": 56908,
+          "top1": 0.84918,
+          "top5": 0.984434
+        },
+        "epoch": 8,
+        "peak_kib": 995664,
+        "train": {
+          "actions": 1984550,
+          "loss": 0.318979,
+          "states": 24493,
+          "tokens": 290770,
+          "top1": 0.876495,
+          "top5": 0.991957
+        },
+        "updates": 1560
+      }
+    ],
+    "load": [
+      3.562229499,
+      18.418216041987762
+    ],
+    "meta": {
+      "code": "d7a8d5012a22a4d9545d2868f27c2453969391760d2388695a5ca4c3dc9f9d2a",
+      "config": {
+        "depth": 4,
+        "edge": 48,
+        "heads": 5,
+        "mode": "scratch",
+        "width": 160
+      },
+      "control": {
+        "batch": 128,
+        "device": "cpu",
+        "epochs": 8,
+        "lr": 0.0012,
+        "seed": 327,
+        "stop": 560,
+        "threads": 1
+      },
+      "decoder": null,
+      "kind": "operand-attention-v1",
+      "manifest": "3d4a270c6f2ebef4d906dbfb834f633444b8badc6fbf5d84d30a3873a08e5b6a",
+      "parameters": 1287121,
+      "training": "40a821d03a3a7849f42726878371a1b2457d8c0e8f8249efede642dbb3c8c244"
+    },
+    "mixed": {
+      "int8": {
+        "actions": 597235,
+        "loss": 0.563275,
+        "states": 7073,
+        "tokens": 85540,
+        "top1": 0.822141,
+        "top5": 0.976106
+      },
+      "no_context": {
+        "actions": 597235,
+        "loss": 1.722639,
+        "states": 7073,
+        "tokens": 85540,
+        "top1": 0.484236,
+        "top5": 0.809982
+      },
+      "trained": {
+        "actions": 597235,
+        "loss": 0.548249,
+        "states": 7073,
+        "tokens": 85540,
+        "top1": 0.827089,
+        "top5": 0.973561
+      }
+    },
+    "peak_kib": 995664,
+    "tokens": 2326160,
+    "tokens_per_second": 477.2128573294503
+  },
+  "weights": {
+    "wide-scratch-327": "41ffee3bdfaf4354c0bf61f739f5edea44ee63ccd3def631be6abc69b450a678",
+    "wide-scratch-327-initial": "2f90e823f37cc2ae3d76ca4584942201c16512b8d344d26fd0a62c47c843e257"
+  }
+}

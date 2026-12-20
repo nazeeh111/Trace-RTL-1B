@@ -1,0 +1,93 @@
+{
+  "run": {
+    "config": {
+      "adaptation": {
+        "arm": "counterexample",
+        "base": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+        "labels": "5f69c5ae801a245abdd5f55de751d077c85f9137ff16cc506c4d82b5bfbc5991",
+        "seed": 404,
+        "settings": {
+          "anchor": 0.5,
+          "batch": 96,
+          "epochs": 3,
+          "lr": 0.00025,
+          "task": "refute"
+        },
+        "training": "f19ad638e88dd545909be65cae75c3d9250a06463637d6da3cd0a29aa489659c"
+      },
+      "code": "d7a8d5012a22a4d9545d2868f27c2453969391760d2388695a5ca4c3dc9f9d2a",
+      "config": {
+        "depth": 3,
+        "edge": 32,
+        "heads": 4,
+        "mode": "scratch",
+        "width": 96
+      },
+      "control": {
+        "batch": 128,
+        "device": "cpu",
+        "epochs": 12,
+        "lr": 0.0017,
+        "seed": 327,
+        "stop": 560,
+        "threads": 1
+      },
+      "decoder": null,
+      "epoch": 2,
+      "kind": "operand-attention-v1",
+      "manifest": "3d4a270c6f2ebef4d906dbfb834f633444b8badc6fbf5d84d30a3873a08e5b6a",
+      "parameters": 356577,
+      "training": "40a821d03a3a7849f42726878371a1b2457d8c0e8f8249efede642dbb3c8c244"
+    },
+    "cpu_wall": [
+      42.844578100999996,
+      192.74435302900383
+    ],
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.129661,
+        "steps": 85,
+        "time": [
+          13.708303567000002,
+          60.39929073798703
+        ]
+      },
+      {
+        "epoch": 2,
+        "loss": 1.088854,
+        "steps": 85,
+        "time": [
+          28.168250443999995,
+          123.66943988396088
+        ]
+      },
+      {
+        "epoch": 3,
+        "loss": 1.074967,
+        "steps": 85,
+        "time": [
+          42.79280694799999,
+          192.5608994779759
+        ]
+      }
+    ],
+    "peak_kib": 566988,
+    "prepare": [
+      8.568342934000015,
+      45.56817507999949
+    ],
+    "stats": {
+      "actions": 579015,
+      "revealed": 250026,
+      "states": 7705,
+      "tasks": 3881,
+      "tokens": 88508,
+      "witnesses": 19082
+    },
+    "weights": "29050fd0e3838bd84dc7d1ba81c4447dbd2ca9c48d2358d94a1e8485bc27674a"
+  },
+  "weights": {
+    "witness-counterexample-404": "29050fd0e3838bd84dc7d1ba81c4447dbd2ca9c48d2358d94a1e8485bc27674a"
+  }
+}

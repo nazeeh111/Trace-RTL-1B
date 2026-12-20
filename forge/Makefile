@@ -1,7 +1,7 @@
 CXX ?= c++
 TRACEFLAGS = -O3 -std=c++17 -mpopcnt -fPIC -shared
 .PHONY: all check
-all: phase/cover.so relation/contract.so relation/terminal.so libdiagram.so lift/front.so recover/sample.so recover/libtutor.so recover/libcofactor.so
+all: order/orders.so factor/oracle.so phase/cover.so relation/contract.so relation/terminal.so libdiagram.so lift/front.so recover/sample.so recover/libtutor.so recover/libcofactor.so
 
 recover/sample.so: recover/sample.cpp
 	$(CXX) $(TRACEFLAGS) $< -o $@
@@ -13,8 +13,17 @@ check: all
 	python3 recover/tutor.py
 	python3 relation/check.py
 	python3 relation/check_observe.py
+	python3 relation/check_ripple.py
+	python3 relation/check_set.py
+	python3 relation/check_switch.py
+	python3 relation/check_exact.py
+	python3 factor/check_factor.py
+	python3 order/check_order.py
 	python3 phase/virtual.py
 	python3 phase/check_fields.py
+	python3 phase/check_posterior.py
+	python3 evaluation/check_gate.py
+	python3 check_procedural.py
 	python3 checks.py
 	python3 check_diagram.py
 
@@ -31,4 +40,10 @@ relation/contract.so: relation/contract.cpp
 	$(CXX) $(TRACEFLAGS) $< -o $@
 
 phase/cover.so: phase/cover.cpp
+	$(CXX) $(TRACEFLAGS) $< -o $@
+
+factor/oracle.so: factor/oracle.cpp
+	$(CXX) $(TRACEFLAGS) $< -o $@
+
+order/orders.so: order/orders.cpp
 	$(CXX) $(TRACEFLAGS) $< -o $@

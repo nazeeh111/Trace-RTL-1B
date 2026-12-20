@@ -4,6 +4,8 @@
 
 **Research release for combinational RTL.** The local optimizer proposes Boolean programs, proves them and measures both implementations. The default is a compact policy trained from scratch. A separate rank-12 adaptation of the pretrained TinyLlama 1.1B backbone underperformed the compact decoder. No dense 1B model has been pretrained here.
 
+[Learning to share logic](forge/EXTENSION.md) increased exact factoring solutions from 6,438 to 7,166 of 7,349 synthetic problems. The optimum is limited to one extraction grammar. Separate physical experiments reproduced 890.834 µm² and +0.484 ns setup slack on a **development** RISC-V ALU with the compact gate policy, 2.05% smaller than the independent compiler. The [16-expert recovery test](forge/results/stage4/training/switch-replay.json) is a pilot. Its next-action accuracy fell below the unmodified checkpoint.
+
 The [operand Transformer](forge/JOINT.md) constructs two replacement functions together. Trained from scratch, it solved 420 of 512 synthetic transfer problems against 284 for a wider frozen search. Restoring losing proposals gave 0.65% lower local mapped area, behind the wider search's 0.75%. The [standalone int8 checkpoint](forge/weights/operand-early-int8.safetensors) also passed the independent processor-decoder replay. The results include stronger fixed controls and failure cases.
 
 The [int8 example](forge/results/stage2/word-discovery.json) reduced mapped area from 370.538 to 264.138 µm² with 0.705 ns setup slack. A [development RISC-V ALU](forge/results/development-riscv.json) fell from 1,213.758 to 797.202 µm² with 0.722 ns slack. The latter also has a competitive analytic solution. Neither example estimates expected gains on unseen CPUs.

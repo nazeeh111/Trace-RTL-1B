@@ -1,0 +1,509 @@
+{
+  "accepted": true,
+  "baseline": "abc",
+  "contract": "nangate45-2ns-binary-combinational",
+  "cpu": 149.5794,
+  "evidence": {
+    "accepted": true,
+    "check": {
+      "all_outputs_defined": true,
+      "candidate": "a52f6a8bcf3999b0756442aff6013dfabb5a446b7a8594d71c83da29841d254c",
+      "canonical": true,
+      "cpu": 6.637,
+      "eligible": true,
+      "front_cpu": 1.0311,
+      "interface": [
+        [
+          "valid_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "fetch_fault_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "enable_muldiv_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "opcode_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "invalid_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "exec_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "lsu_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "branch_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "mul_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "div_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "csr_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "rd_valid_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 94.164,
+        "cec": true,
+        "cec_cpu": 0.5435,
+        "constants": {},
+        "met": true,
+        "sha": "5d7f467ad45edf67a6cc13bef65cbb267f2660bcf204e7e32b9c956743601554",
+        "slack": 1.373967,
+        "sta_cpu": 0.6979,
+        "synth_cpu": 1.6868
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 76.608,
+        "cec": true,
+        "cec_cpu": 0.511,
+        "constants": {},
+        "met": true,
+        "sha": "07cb3a9e1efe16bd4d7e278bf9d2e7147fcccef84f9fae70cbf185953159d9d1",
+        "slack": 1.441576,
+        "sta_cpu": 0.6181,
+        "synth_cpu": 1.0669
+      },
+      "sat": true,
+      "sat_cpu": 0.4818,
+      "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+      "spec": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+      "timing_rescue": false,
+      "top": "riscv_decoder",
+      "verified": true,
+      "wall": 31.774
+    },
+    "independent": {
+      "all_outputs_defined": true,
+      "candidate": "a52f6a8bcf3999b0756442aff6013dfabb5a446b7a8594d71c83da29841d254c",
+      "canonical": true,
+      "cpu": 7.917,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 1.2262,
+      "front_cpu": 0.969,
+      "interface": [
+        [
+          "valid_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "fetch_fault_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "enable_muldiv_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "opcode_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "invalid_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "exec_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "lsu_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "branch_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "mul_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "div_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "csr_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "rd_valid_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 94.164,
+        "cec": true,
+        "cec_cpu": 0.567,
+        "constants": {},
+        "met": true,
+        "sha": "5d7f467ad45edf67a6cc13bef65cbb267f2660bcf204e7e32b9c956743601554",
+        "slack": 1.373967,
+        "sta_cpu": 0.7197,
+        "synth_cpu": 1.6821
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 76.608,
+        "cec": true,
+        "cec_cpu": 0.4967,
+        "constants": {},
+        "met": true,
+        "sha": "07cb3a9e1efe16bd4d7e278bf9d2e7147fcccef84f9fae70cbf185953159d9d1",
+        "slack": 1.441576,
+        "sta_cpu": 0.5589,
+        "synth_cpu": 1.0348
+      },
+      "sat": true,
+      "sat_cpu": 0.4523,
+      "sim_cpu": 0.2066,
+      "simulation": {
+        "count": 3129,
+        "digest": "249f5b2aac2f2557582158fad62e4af729c7cfccb5f4ef8c5abfe356228c95a1",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+      "spec": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+      "timing_rescue": false,
+      "top": "riscv_decoder",
+      "verified": true,
+      "wall": 37.469
+    },
+    "mapped_fraction": 0.18644067796610164,
+    "reason": "verified improvement",
+    "routed_fraction": 0.1366459627329193,
+    "routing": {
+      "candidate": {
+        "area": 110.922,
+        "cec": true,
+        "cpu": 17.591,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "extraction": "5b3fce6dc34b317b540fcafcfcbec4fabecdeb454aeccd6b1451e4bb80c4cc8f",
+        "input": "candidate",
+        "mapped": "07cb3a9e1efe16bd4d7e278bf9d2e7147fcccef84f9fae70cbf185953159d9d1",
+        "meets": true,
+        "placement_slack": [
+          1.388417,
+          1.386474
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 111,
+        "routed.def": "9e1b9f1c5afe15e5df0fc9508df398ee174a36f49b2bd39e9179da4503090043",
+        "routed.spef": "81b8d5d5e3a34a1b9fd5f686ae0ac5c7151d9ff8cd31bae04740c9f1132b41c8",
+        "routed.v": "fc20e72876602e29c93ef3e62e7d804de68a23e227c6c2aaf8f306bc90c31610",
+        "side": 64,
+        "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+        "slack": 1.386451,
+        "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+        "spec": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+        "targeted": "guarded",
+        "tie_pins": 0,
+        "top": "riscv_decoder",
+        "verified": true,
+        "violations": 0,
+        "wall": 111.945
+      },
+      "original": {
+        "area": 128.478,
+        "cec": true,
+        "cpu": 46.023,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "extraction": "a2859bea80ede41d2a254783a6b21f8bcb1f11f843d1ba01abff0e8fb3674e06",
+        "input": "original",
+        "mapped": "5d7f467ad45edf67a6cc13bef65cbb267f2660bcf204e7e32b9c956743601554",
+        "meets": true,
+        "placement_slack": [
+          1.284299,
+          1.28196
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 128,
+        "routed.def": "d022225867f6cc0d8f69ca1aac876919a7a8d9f63c9c8e6669b92666063ddc24",
+        "routed.spef": "c24f10051e3b9f489e9e7eaf360bd821e0c66c93fe844f8f0c764895960e510f",
+        "routed.v": "419d5c4780234092dd207cf0f98b6853f5d63c3c1613016085be235016a47a9c",
+        "side": 64,
+        "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+        "slack": 1.281002,
+        "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+        "spec": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+        "targeted": "guarded",
+        "tie_pins": 0,
+        "top": "riscv_decoder",
+        "verified": true,
+        "violations": 0,
+        "wall": 271.057
+      }
+    },
+    "routing_replay": {
+      "candidate": {
+        "area": 110.922,
+        "cec": true,
+        "cpu": 16.981,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "extraction": "5b3fce6dc34b317b540fcafcfcbec4fabecdeb454aeccd6b1451e4bb80c4cc8f",
+        "input": "candidate",
+        "mapped": "07cb3a9e1efe16bd4d7e278bf9d2e7147fcccef84f9fae70cbf185953159d9d1",
+        "meets": true,
+        "placement_slack": [
+          1.388417,
+          1.386474
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 111,
+        "routed.def": "9e1b9f1c5afe15e5df0fc9508df398ee174a36f49b2bd39e9179da4503090043",
+        "routed.spef": "b74e1e4d4b8ad169ec6d244a1c7a3778b7a2ea05615c2aa935065fcf10497a09",
+        "routed.v": "fc20e72876602e29c93ef3e62e7d804de68a23e227c6c2aaf8f306bc90c31610",
+        "side": 64,
+        "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+        "slack": 1.386451,
+        "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+        "spec": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+        "targeted": "guarded",
+        "tie_pins": 0,
+        "top": "riscv_decoder",
+        "verified": true,
+        "violations": 0,
+        "wall": 96.308
+      },
+      "original": {
+        "area": 128.478,
+        "cec": true,
+        "cpu": 46.935,
+        "density": 0.4,
+        "electrical_violations": 0,
+        "extraction": "a2859bea80ede41d2a254783a6b21f8bcb1f11f843d1ba01abff0e8fb3674e06",
+        "input": "original",
+        "mapped": "5d7f467ad45edf67a6cc13bef65cbb267f2660bcf204e7e32b9c956743601554",
+        "meets": true,
+        "placement_slack": [
+          1.284299,
+          1.28196
+        ],
+        "reload_buffers": true,
+        "repair": true,
+        "reported_area": 128,
+        "routed.def": "d022225867f6cc0d8f69ca1aac876919a7a8d9f63c9c8e6669b92666063ddc24",
+        "routed.spef": "2add032b03f8e6d7a6625001b6e28c4722c345f2435aef15803b49a353211e98",
+        "routed.v": "419d5c4780234092dd207cf0f98b6853f5d63c3c1613016085be235016a47a9c",
+        "side": 64,
+        "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+        "slack": 1.281002,
+        "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+        "spec": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+        "targeted": "guarded",
+        "tie_pins": 0,
+        "top": "riscv_decoder",
+        "verified": true,
+        "violations": 0,
+        "wall": 208.494
+      }
+    }
+  },
+  "infer_cpu": 3.54290107,
+  "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "load_cpu": 3.640424775,
+  "model": {
+    "decoder": "2344707bb840fce84e6f8bd9711a7eb998d939d16086e5d3507c5b8ffc214b6e",
+    "decoder_precision": "int8",
+    "mode": "scratch",
+    "quantize": true,
+    "type": "operand-int8-v1",
+    "unquantized": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e"
+  },
+  "proof": "direct",
+  "proposal": {
+    "abc": 1,
+    "after": [
+      145,
+      13
+    ],
+    "approach": "relation",
+    "beam": 4,
+    "before": [
+      163,
+      12
+    ],
+    "candidate": "a52f6a8bcf3999b0756442aff6013dfabb5a446b7a8594d71c83da29841d254c",
+    "graph": [
+      119,
+      12
+    ],
+    "iterations": 3,
+    "limit": 7,
+    "samples": 192,
+    "sites": 96,
+    "stats": {
+      "available": 7,
+      "checks": 1,
+      "counterexamples": 165,
+      "expanded": 990,
+      "mutual": 4,
+      "nominal": 17,
+      "proposed": 280,
+      "proved": 20,
+      "refined": 20,
+      "refinement": [
+        {
+          "new_patterns": 70,
+          "pending": 99,
+          "proved": 0,
+          "tasks": 69
+        },
+        {
+          "new_patterns": 61,
+          "pending": 71,
+          "proved": 10,
+          "tasks": 96
+        },
+        {
+          "new_patterns": 34,
+          "pending": 33,
+          "proved": 20,
+          "tasks": 71
+        }
+      ],
+      "relaxed": 101,
+      "relaxed_selected": 5,
+      "sat": 281,
+      "saved": 18,
+      "selected": 7,
+      "sites": 101,
+      "solved": 219,
+      "tasks": 236,
+      "unknown": 0
+    }
+  },
+  "reason": "verified improvement",
+  "require_routing": true,
+  "result": "a52f6a8bcf3999b0756442aff6013dfabb5a446b7a8594d71c83da29841d254c",
+  "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+  "top": "riscv_decoder",
+  "wall": 795.0774
+}

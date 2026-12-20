@@ -2,6 +2,8 @@
 
 The standalone CPU release includes a small network trained from random initialization to emit Boolean instructions, a second learned model that guides the synthesis of shared words, and a separate experimental [TinyLlama](https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0) adaptation. The adaptation underperformed compact models. The default uses the compact inverse policy. No dense 1B model has been trained from scratch.
 
+See [learning to share logic](EXTENSION.md) for the extended experiments, model sizes, conditional pilot, exact targets and the repeated physical comparison.
+
 ## Run the optimizer
 
 Use a local Linux x86-64 host with Python 3.12, GNU C++17 with POPCNT, GNU Make, Yosys 0.33 (2584903a060) and its ABC, EQY from tag yosys-0.33, Icarus Verilog with vvp and OpenROAD v2.0-17598-ga008522d8. Training the mapping teachers also requires OpenSTA 2.6.0 (aa598a2f14). The technology files are a separate download. The paths below start at the repository root.
@@ -33,9 +35,13 @@ rtl, report = optimize(Path("forge/examples/word_ops.v").read_bytes(),
 print(report["accepted"], report["reason"])
 ```
 
-Use trusted local Verilog and a fresh output directory. The runner executes external EDA tools without sandboxing them. Nothing in inference calls an external service. The contract requires a single combinational module with continuous assignments, unsigned descending zero-based ports, binary unconstrained inputs, no environment assumptions, no special clock/reset behavior, no hold requirement, and the pinned typical Nangate45 library. The fixed virtual clock is 2 ns. Each input and output has 0.1 ns delay, input transition is 0.05 ns and each output load is 5 fF. Supplying the flag asserts that these constraints describe the intended job. Unsupported semantics, protected clock/reset/test ports, unknown constraints, proof failures and timeouts retain the source bytes. A fallback does not certify the source.
+Use trusted local Verilog and a fresh output directory. The runner executes external EDA tools without sandboxing them. Nothing in inference calls an external service. The contract requires a single combinational module with continuous assignments or a restricted wildcard process, unsigned descending zero-based ports, binary unconstrained inputs, no environment assumptions, no special clock/reset behavior, no hold requirement, and the pinned typical Nangate45 library. The fixed virtual clock is 2 ns. Each input and output has 0.1 ns delay, input transition is 0.05 ns and each output load is 5 fF. Supplying the flag asserts that these constraints describe the intended job. Unsupported semantics, protected clock/reset/test ports, unknown constraints, proof failures and timeouts retain the source bytes. A fallback does not certify the source.
 
 The acceptance path requires strict cell-area reduction and nonnegative setup slack on both sides. A second run starts from source bytes in a separate directory. It must agree on interface, hashes, area, slack and constant endpoints. The evidence includes Yosys SAT with defined inputs and undefined-value tracking, ABC equivalence checks from the reference to both technology maps, EQY and differential Icarus simulation. Only identical constant outputs may be excluded from timing. Use `python3 parity/fetch_rc.py "$d/platform"` followed by `--route "$d/platform"` on a fresh optimization to require a matched placement, buffer repair, detailed route, clean routing check, extracted SPEF timing and equivalence of both routed netlists. A timing rescue alone cannot replace RTL. The flow does not certify hold, power, manufacturing signoff or process corners.
+
+A [restricted procedural front end](procedural.py) also permits one `always @*` or `always @(*)` process in an ANSI module with at most 16 binary input bits and 128 output bits. Only complete blocking writes to output registers are permitted. Reads of any output, storage, nonblocking assignments and explicit sensitivity lists are excluded. The process must elaborate to defined combinational logic. Differential simulation is exhaustive over these inputs. [Examples and rejection tests](check_procedural.py) exercise both paths.
+
+The `--guarded` routing option adds headroom for detours to the selective sizing rule by considering predicted loads above 87% of the permitted capacitance. Use it with `--route`. Replays compare routed netlists, placement and routing DEF, and extracted SPEF after removing exactly one date line.
 
 ## Models and controls
 

@@ -1,0 +1,96 @@
+{
+  "run": {
+    "config": {
+      "adaptation": {
+        "arm": "mapped",
+        "base": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+        "labels": "a2205688933726da2c283bfe89229924fe05efe28448aa05c1276cf46973f40b",
+        "seed": 404,
+        "settings": {
+          "anchor": 0.5,
+          "batch": 96,
+          "epochs": 3,
+          "lr": 0.00025,
+          "task": "cost"
+        },
+        "training": "f19ad638e88dd545909be65cae75c3d9250a06463637d6da3cd0a29aa489659c"
+      },
+      "code": "d7a8d5012a22a4d9545d2868f27c2453969391760d2388695a5ca4c3dc9f9d2a",
+      "config": {
+        "depth": 3,
+        "edge": 32,
+        "heads": 4,
+        "mode": "scratch",
+        "width": 96
+      },
+      "control": {
+        "batch": 128,
+        "device": "cpu",
+        "epochs": 12,
+        "lr": 0.0017,
+        "seed": 327,
+        "stop": 560,
+        "threads": 1
+      },
+      "decoder": null,
+      "epoch": 2,
+      "kind": "operand-attention-v1",
+      "manifest": "3d4a270c6f2ebef4d906dbfb834f633444b8badc6fbf5d84d30a3873a08e5b6a",
+      "parameters": 356577,
+      "training": "40a821d03a3a7849f42726878371a1b2457d8c0e8f8249efede642dbb3c8c244"
+    },
+    "cpu_wall": [
+      1052.667410867,
+      6303.942377008963
+    ],
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 0.439291,
+        "steps": 70,
+        "time": [
+          13.439759319999979,
+          76.90715086396085
+        ]
+      },
+      {
+        "epoch": 2,
+        "loss": 0.402351,
+        "steps": 70,
+        "time": [
+          1038.496578005,
+          6221.251749254996
+        ]
+      },
+      {
+        "epoch": 3,
+        "loss": 0.379831,
+        "steps": 70,
+        "time": [
+          1052.628180707,
+          6303.739831441955
+        ]
+      }
+    ],
+    "peak_kib": 703860,
+    "prepare": [
+      9.37245425499998,
+      63.18992891901871
+    ],
+    "stats": {
+      "actions": 792400,
+      "decisive": 1270,
+      "programs": 29940,
+      "ranked": 965,
+      "reverse": 644,
+      "states": 6437,
+      "tasks": 6437,
+      "tokens": 96080,
+      "wins": 690
+    },
+    "weights": "f6fde1511d842549a71b52e5c8124d3b37a6bcce453c08f2f522114c7cff5793"
+  },
+  "weights": {
+    "cost-mapped-404": "f6fde1511d842549a71b52e5c8124d3b37a6bcce453c08f2f522114c7cff5793"
+  }
+}

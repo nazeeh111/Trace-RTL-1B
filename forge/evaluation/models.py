@@ -4,7 +4,7 @@ import importlib.util,sys,hashlib,math
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from optimize import Proposer,generate
-for name in ('opponent','backbone'):
+for name in ('opponent','backbone','factor','order'):
     sys.path.append(str(ROOT/name))
 from study import abc
 from compiler import Compiler
@@ -53,12 +53,27 @@ def compiler(module,top,mode):
 def bind(path,role,quantized=False,base=None):
     meta,weights=read(path)
     kind=meta['kind']
+    if role=='order':
+        from axis_model import Policy as Axis
+        return Axis(path,int8=quantized)
+    if role=='factor':
+        from incidence import Policy as Divisor
+        return Divisor(path,int8=quantized)
+    if role=='value':
+        from ripple import Score as Value
+        return Value(path,quantized)
+    if role=='predictor':
+        from posterior import Score as Predictor
+        return Predictor(path,quantized)
     if role=='price':
         factory={'circuit-credit-v1':GraphScore,'signed-cut-charge-v1':CellScore}[kind]
         return factory(path,quantized)
     if role=='word':return Scorer(path,quantized)
     if role=='guard':return Proposer(path,int8=quantized).model
     if role=='pair':
+        if kind=='conditioned-operands-v1':
+            from set_policy import Policy as SetPolicy
+            return SetPolicy(path,ROOT/'weights/operand-early.safetensors',base,q8=quantized)
         if kind=='conditional-rel-v1':
             return Policy(path,ROOT/'weights/paired-f17.safetensors',base,quantized=quantized)
         if kind=='operand-attention-v1':
@@ -87,6 +102,9 @@ class Models:
                 return opponent.Agent(self.compact,key)
             if role=='guard' and key in ('fold','random','entropy','error'):return load_model(key)
             if role=='word' and key in ('uniform','random','analytic'):return None if key=='analytic' else key
+            if role=='order' and key in ('natural','size','swap','lookahead','influence','support'):return key
+            if role=='factor' and key in ('greedy','equal','lookahead'):return key
+            if role=='value' and key in ('nodes','typed','virtual','blend'):return key
             if role=='price' and key in ('virtual','unit','typed'):
                 return Analytic() if key=='virtual' else Typed(key=='unit')
             if role=='judge':
@@ -99,6 +117,11 @@ class Models:
             if self.extra and not path.is_file():path=Path(self.extra)/path.name
             self.meta[key]=sha(path)
             if role=='judge':return Duel(path,q8)
+            if role=='pair' and read(path)[0]['kind']=='conditional-ffn-operand-v1':
+                from switch_model import Policy as ConditionalFFN
+                trunk=ROOT/'weights/wide-scratch-327.safetensors'
+                self.meta[trunk.stem]=sha(trunk)
+                return ConditionalFFN(path,trunk,int8=q8,ablation=ablation)
             base=None
             if role=='pair' and read(path)[0].get('backbone') and ablation!='off':
                 if not self.backbone:raise ValueError('missing pinned backbone')
@@ -106,6 +129,9 @@ class Models:
                     self.cache['backbone',q8]=Backbone(Path(self.backbone),q8)
                 base=self.cache['backbone',q8]
             if ablation:
+                if role=='pair' and read(path)[0]['kind']=='conditioned-operands-v1':
+                    from set_policy import Policy as SetPolicy
+                    return SetPolicy(path,ROOT/'weights/operand-early.safetensors',base,q8=q8,mode=ablation)
                 if ablation=='mask' and role=='pair' and read(path)[0]['kind']=='operand-attention-v1':
                     from operand import Policy as OperandPolicy
                     return OperandPolicy(path,ROOT/'weights/paired-f17.safetensors',q8=q8,ablate=True)
@@ -118,7 +144,7 @@ class Models:
     def prepare(self,cfg):
         if cfg['method'] in opponent.MODELS:return {'bot':self.net(cfg['method'],'agent')}
         return {k:self.net(cfg[k],k,cfg.get('int8',False),cfg.get('ablation','') if k=='pair' else '')
-                for k in ('guard','word','price','pair','judge') if k in cfg}
+                for k in ('guard','word','price','pair','judge','predictor','value','factor','order') if k in cfg}
     def propose(self,cfg,module,top,history):
         kind=cfg['method']
         nets=self.prepare(cfg)
@@ -142,6 +168,9 @@ class Models:
         pair=('contract',cfg.get('contraction',2),nets['pair']) if 'pair' in nets else None
         beam=cfg.get('beam',12)
         limit=cfg.get('limit',18)
+        if kind=='calibrated':
+            from calibrate import guided
+            return guided(module,top,cfg,nets,history)
         if kind=='weave':
             from compete import weave
             return weave(module,top,guard,word,price,nets['judge'],beam=beam,limit=limit,
@@ -150,7 +179,60 @@ class Models:
         if kind=='assemble':
             return construct(module,top,guard,word,price,beam=beam,limit=limit,
                     cycles=cfg.get('cycles',2),rank=cfg.get('rank',0),refresh=cfg.get('refresh',True),
-                    specialized=pair,sites=cfg.get('sites',96))
+                    specialized=pair,sites=cfg.get('sites',96),divisor=nets.get('factor'),
+                    cover=cfg.get('cover',1),learned_cost=nets.get('value'),ordering=nets.get('order'),
+                    order_width=cfg.get('variables',9),
+                    intervention=cfg.get('intervention','reference'),iterations=cfg.get('iterations',3),
+                    exclude={item['graph_id'] for item in history if item.get('graph_id')} if cfg.get('unique') else ())
+        if kind=='order':
+            from reorder import bind as ordered
+            from quotient import Synthesis
+            from study import Plan
+            if guard is not None:
+                host=Synthesis(module,Plan(),guard,beam=beam,scorer=word,limit=limit)
+                host.plus=True
+            else:host=Compiler(module,1)
+            start=abc(host.run(),cfg.get('input_abc',0))
+            h,stats=ordered(start,nets['order'],capacity=cfg.get('variables',9),stages=cfg.get('stages',0),
+                            growth=cfg.get('growth',1.2),limit=cfg.get('sites',96))
+            z=abc(h,cfg.get('abc',1))
+            return z.verilog(top,module['ports']).encode(),dict(stats=stats,graph=z.score())
+        if kind=='factor':
+            from recompose import synthesize
+            from quotient import Synthesis
+            from study import Plan
+            if guard is not None:
+                host=Synthesis(module,Plan(),guard,beam=beam,scorer=word,limit=limit)
+                host.plus=True
+            else:host=Compiler(module,1)
+            start=abc(host.run(),cfg.get('input_abc',0))
+            h,stats=synthesize(start,nets['factor'],cover_mode=cfg.get('cover',0),
+                         variables=cfg.get('variables',10),cap=cfg.get('cap',12))
+            z=abc(h,cfg.get('abc',1))
+            return z.verilog(top,module['ports']).encode(),dict(stats=stats,graph=z.score())
+        if kind=='intervention':
+            from guided_change import apply as intervention
+            start=abc(Compiler(module,1).run(),cfg.get('input_abc',1))
+            stats=[];edits=[]
+            rounds=cfg.get('rounds',1)
+            if not 1<=rounds<=3:raise ValueError('rounds')
+            for i in range(rounds):
+                out,step,items=intervention(start,pair,nets['value'],amount=cfg.get('sites',128),
+                        beam=cfg.get('beam',6),depth=cfg.get('depth',3),limit=cfg.get('limit',7),
+                        alpha=cfg.get('alpha',.6),margin=cfg.get('margin',.14))
+                stats.append(step);edits.append(items)
+                start=out
+                if not items:break
+            z=abc(start,cfg.get('abc',1))
+            return z.verilog(top,module['ports']).encode(),dict(stats=stats,edits=edits,graph=z.score())
+        if kind=='retrieve':
+            from retrieve import apply as wider
+            start=abc(Compiler(module,1).run(),cfg.get('input_abc',1))
+            out,stats,edits=wider(start,pair,kind=cfg.get('retrieval','active'),
+                count=cfg.get('count',3),sites=cfg.get('sites',80),iterations=cfg.get('iterations',3),
+                beam=cfg.get('beam',4),limit=cfg.get('limit',7),scorer=price)
+            z=abc(out,cfg.get('abc',1))
+            return z.verilog(top,module['ports']).encode(),dict(stats=stats,edits=edits,graph=z.score())
         if kind=='relation':
             start=abc(Compiler(module,1).run(),1)
             out,stats,edits=apply(start,pair,amount=cfg.get('sites',96),samples=cfg.get('samples',192),

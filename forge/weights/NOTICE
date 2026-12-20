@@ -15,3 +15,9 @@ No TinyLlama weights are required by the standalone compact models.
 
 The lane-adapter exports target the same TinyLlama revision. These learned
 updates and their readout are distributed under Apache-2.0 as well.
+
+The files beginning rel-deep-911, rel-fixed-911, s-set-, s-embedding-
+and s-off- are experimental adaptation heads, initial states or low-rank
+updates for the same pinned TinyLlama release. We also distribute these
+under Apache-2.0. The embedding-only and disabled controls belong to
+that experiment. No file here contains the full 1.1B base.

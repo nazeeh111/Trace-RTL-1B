@@ -1,0 +1,234 @@
+{
+  "run": {
+    "history": [
+      {
+        "cpu": 10.185,
+        "dev": {
+          "accuracy": 0.80723,
+          "area_mape": 0.076811,
+          "charge_mae": 0.43619,
+          "decisive": 83,
+          "delay_mae": 0.0891,
+          "loss": 2.532876,
+          "mean_regret": 0.016844,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 1,
+        "rss_kib": 547072,
+        "train": 2.29423,
+        "wall": 70.197
+      },
+      {
+        "cpu": 12.678,
+        "dev": {
+          "accuracy": 0.80723,
+          "area_mape": 0.077074,
+          "charge_mae": 0.43179,
+          "decisive": 83,
+          "delay_mae": 0.09192,
+          "loss": 2.516372,
+          "mean_regret": 0.016482,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 2,
+        "rss_kib": 547072,
+        "train": 2.13091,
+        "wall": 85.319
+      },
+      {
+        "cpu": 14.994,
+        "dev": {
+          "accuracy": 0.80723,
+          "area_mape": 0.075994,
+          "charge_mae": 0.43303,
+          "decisive": 83,
+          "delay_mae": 0.084181,
+          "loss": 2.486552,
+          "mean_regret": 0.016482,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 3,
+        "rss_kib": 547932,
+        "train": 2.06548,
+        "wall": 101.431
+      },
+      {
+        "cpu": 17.821,
+        "dev": {
+          "accuracy": 0.80723,
+          "area_mape": 0.085588,
+          "charge_mae": 0.44015,
+          "decisive": 83,
+          "delay_mae": 0.08174,
+          "loss": 2.499322,
+          "mean_regret": 0.016778,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 4,
+        "rss_kib": 547932,
+        "train": 2.04836,
+        "wall": 126.07
+      },
+      {
+        "cpu": 20.53,
+        "dev": {
+          "accuracy": 0.79518,
+          "area_mape": 0.094205,
+          "charge_mae": 0.44158,
+          "decisive": 83,
+          "delay_mae": 0.08883,
+          "loss": 2.521555,
+          "mean_regret": 0.016778,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 5,
+        "rss_kib": 547932,
+        "train": 2.03205,
+        "wall": 145.352
+      },
+      {
+        "cpu": 23.159,
+        "dev": {
+          "accuracy": 0.81928,
+          "area_mape": 0.074741,
+          "charge_mae": 0.43533,
+          "decisive": 83,
+          "delay_mae": 0.082314,
+          "loss": 2.478935,
+          "mean_regret": 0.016778,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 6,
+        "rss_kib": 548104,
+        "train": 2.01215,
+        "wall": 164.643
+      },
+      {
+        "cpu": 25.701,
+        "dev": {
+          "accuracy": 0.81928,
+          "area_mape": 0.074883,
+          "charge_mae": 0.43551,
+          "decisive": 83,
+          "delay_mae": 0.083092,
+          "loss": 2.485491,
+          "mean_regret": 0.016778,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 7,
+        "rss_kib": 548104,
+        "train": 1.97839,
+        "wall": 184.629
+      },
+      {
+        "cpu": 28.134,
+        "dev": {
+          "accuracy": 0.81928,
+          "area_mape": 0.075108,
+          "charge_mae": 0.43576,
+          "decisive": 83,
+          "delay_mae": 0.085177,
+          "loss": 2.48074,
+          "mean_regret": 0.016778,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 8,
+        "rss_kib": 548104,
+        "train": 1.96902,
+        "wall": 209.116
+      }
+    ],
+    "meta": {
+      "config": {
+        "depth": 1,
+        "h": 24
+      },
+      "control": {
+        "batch": 32,
+        "credit": 0.7,
+        "epochs": 8,
+        "init": "9631f3721ced6a9e6dcc43f03ba09e437c8e74582630cd7399eaba3e69a7030a",
+        "lr": 0.0012,
+        "seed": 788,
+        "stop": 300,
+        "trade": 2.5
+      },
+      "epoch": 6,
+      "features": "68635610cc364e5b483985cadedc9d523dfa9b2ac6e9bc79962ceee863d7484a",
+      "kind": "signed-cut-charge-v1",
+      "manifest": "fe3165c72ff41e578a05750b3c625a4113ff047b8c932f56713e0c7e83c32c5a",
+      "parameters": 7709,
+      "physical": true
+    },
+    "mixed": {
+      "analytic": {
+        "accuracy": 0.66016,
+        "area_mape": 0.346064,
+        "charge_mae": 0.49603,
+        "decisive": 128,
+        "delay_mae": 0.250345,
+        "loss": 4.120516,
+        "mean_regret": 0.036802,
+        "n": 175,
+        "nodes_accuracy": 0.67578,
+        "nodes_regret": 0.02636
+      },
+      "float": {
+        "accuracy": 0.64844,
+        "area_mape": 0.173214,
+        "charge_mae": 0.48529,
+        "decisive": 128,
+        "delay_mae": 0.152623,
+        "loss": 2.987969,
+        "mean_regret": 0.029983,
+        "n": 175,
+        "nodes_accuracy": 0.67578,
+        "nodes_regret": 0.02636
+      },
+      "int8": {
+        "accuracy": 0.64844,
+        "area_mape": 0.173046,
+        "charge_mae": 0.48578,
+        "decisive": 128,
+        "delay_mae": 0.15235,
+        "loss": 2.995589,
+        "mean_regret": 0.029983,
+        "n": 175,
+        "nodes_accuracy": 0.67578,
+        "nodes_regret": 0.02636
+      }
+    },
+    "stats": {
+      "dev": 104,
+      "dev_gates": 39179,
+      "fit": 520,
+      "fit_gates": 151656,
+      "manifest": "fe3165c72ff41e578a05750b3c625a4113ff047b8c932f56713e0c7e83c32c5a",
+      "mixed": 175,
+      "mixed_gates": 123730,
+      "placed_charges": 0,
+      "total": 799
+    }
+  },
+  "weights": {
+    "p-premap-788": "abbc1396f8c04174c4941b3e0f914413f8cf1064700781769f1a80428aeac4fd",
+    "p-premap-788-final": "4eff40102b8448ec69987d9ce4036bc2de14bbf06bfc1fb7887b858245d64bcc",
+    "p-premap-788-initial": "64f92af19ef7f667fd43b6d7b20578bac093e9b9d33eb5b5baf644a9d6fec445"
+  }
+}

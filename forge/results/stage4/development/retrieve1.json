@@ -1,0 +1,3898 @@
+[
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "fold"
+    },
+    "cpu": 5.3635,
+    "digest": "3c10f08d116c0959d61c15542b5da1bb5b06baf0233771c84b39c8425da6f9a7",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "fold",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 999.894,
+      "cpu": 8.7604,
+      "digest": "3c10f08d116c0959d61c15542b5da1bb5b06baf0233771c84b39c8425da6f9a7",
+      "ok": true,
+      "slack": -0.303941,
+      "warning": 0
+    },
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu",
+    "trace": {
+      "graph": [
+        1573,
+        57
+      ],
+      "stats": {
+        "available": 1,
+        "checks": 1,
+        "expanded": 879,
+        "features": 219,
+        "proved": 1,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 27,
+        "rounds": [
+          {
+            "pending": 52,
+            "proved": 1,
+            "tasks": 80,
+            "witnesses": 39
+          },
+          {
+            "pending": 13,
+            "proved": 1,
+            "tasks": 52,
+            "witnesses": 11
+          },
+          {
+            "pending": 5,
+            "proved": 1,
+            "tasks": 13,
+            "witnesses": 5
+          }
+        ],
+        "sat": 95,
+        "saved": 4,
+        "selected": 1,
+        "sites": 80,
+        "solved": 84,
+        "targeted": 9,
+        "tasks": 145,
+        "tested": 84,
+        "unknown": 2,
+        "witnesses": 55
+      }
+    },
+    "wall": 17.9125
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "goals"
+    },
+    "cpu": 9.2591,
+    "digest": "8e8c244cce923349ce81a4ebe331ff16cd805826fe169d9c53900931ebc63c57",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "goals",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 945.364,
+      "cpu": 7.5895,
+      "digest": "8e8c244cce923349ce81a4ebe331ff16cd805826fe169d9c53900931ebc63c57",
+      "ok": true,
+      "slack": -0.104363,
+      "warning": 0
+    },
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu",
+    "trace": {
+      "graph": [
+        1570,
+        57
+      ],
+      "stats": {
+        "available": 2,
+        "checks": 1,
+        "expanded": 949,
+        "features": 219,
+        "proved": 2,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 52,
+        "rounds": [
+          {
+            "pending": 59,
+            "proved": 2,
+            "tasks": 80,
+            "witnesses": 48
+          },
+          {
+            "pending": 22,
+            "proved": 2,
+            "tasks": 59,
+            "witnesses": 18
+          },
+          {
+            "pending": 9,
+            "proved": 2,
+            "tasks": 22,
+            "witnesses": 9
+          }
+        ],
+        "sat": 127,
+        "saved": 5,
+        "selected": 2,
+        "sites": 80,
+        "solved": 115,
+        "targeted": 9,
+        "tasks": 161,
+        "tested": 116,
+        "unknown": 2,
+        "witnesses": 75
+      }
+    },
+    "wall": 29.7104
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early"
+    },
+    "cpu": 9.7239,
+    "digest": "2acf21e6427d33a82af5f611de41cd4c340f8999f3206a72a2a881d96f29c8f2",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "learned",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 998.032,
+      "cpu": 7.6714,
+      "digest": "2acf21e6427d33a82af5f611de41cd4c340f8999f3206a72a2a881d96f29c8f2",
+      "ok": true,
+      "slack": -0.199229,
+      "warning": 0
+    },
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu",
+    "trace": {
+      "graph": [
+        1571,
+        58
+      ],
+      "stats": {
+        "available": 2,
+        "checks": 1,
+        "expanded": 975,
+        "features": 219,
+        "proved": 2,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 54,
+        "rounds": [
+          {
+            "pending": 60,
+            "proved": 2,
+            "tasks": 80,
+            "witnesses": 42
+          },
+          {
+            "pending": 26,
+            "proved": 2,
+            "tasks": 60,
+            "witnesses": 23
+          },
+          {
+            "pending": 7,
+            "proved": 2,
+            "tasks": 26,
+            "witnesses": 7
+          }
+        ],
+        "sat": 138,
+        "saved": 5,
+        "selected": 2,
+        "sites": 80,
+        "solved": 120,
+        "targeted": 9,
+        "tasks": 166,
+        "tested": 127,
+        "unknown": 4,
+        "witnesses": 72
+      }
+    },
+    "wall": 34.1595
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "none"
+    },
+    "cpu": 6.9223,
+    "digest": "2acf21e6427d33a82af5f611de41cd4c340f8999f3206a72a2a881d96f29c8f2",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "none",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 998.032,
+      "cpu": 7.6714,
+      "digest": "2acf21e6427d33a82af5f611de41cd4c340f8999f3206a72a2a881d96f29c8f2",
+      "ok": true,
+      "slack": -0.199229,
+      "warning": 0
+    },
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu",
+    "trace": {
+      "graph": [
+        1571,
+        58
+      ],
+      "stats": {
+        "available": 2,
+        "checks": 1,
+        "expanded": 925,
+        "features": 0,
+        "proved": 2,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 0,
+        "rounds": [
+          {
+            "pending": 58,
+            "proved": 2,
+            "tasks": 80,
+            "witnesses": 40
+          },
+          {
+            "pending": 20,
+            "proved": 2,
+            "tasks": 58,
+            "witnesses": 14
+          },
+          {
+            "pending": 7,
+            "proved": 2,
+            "tasks": 20,
+            "witnesses": 8
+          }
+        ],
+        "sat": 122,
+        "saved": 5,
+        "selected": 2,
+        "sites": 80,
+        "solved": 129,
+        "targeted": 9,
+        "tasks": 158,
+        "tested": 111,
+        "unknown": 1,
+        "witnesses": 62
+      }
+    },
+    "wall": 32.1653
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "price": "phase9"
+    },
+    "cpu": 10.2987,
+    "digest": "2acf21e6427d33a82af5f611de41cd4c340f8999f3206a72a2a881d96f29c8f2",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "priced",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 998.032,
+      "cpu": 7.6714,
+      "digest": "2acf21e6427d33a82af5f611de41cd4c340f8999f3206a72a2a881d96f29c8f2",
+      "ok": true,
+      "slack": -0.199229,
+      "warning": 0
+    },
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu",
+    "trace": {
+      "graph": [
+        1571,
+        58
+      ],
+      "stats": {
+        "available": 2,
+        "checks": 3,
+        "expanded": 975,
+        "features": 219,
+        "proved": 2,
+        "proved_subsets": 3,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 54,
+        "rounds": [
+          {
+            "pending": 60,
+            "proved": 2,
+            "tasks": 80,
+            "witnesses": 42
+          },
+          {
+            "pending": 26,
+            "proved": 2,
+            "tasks": 60,
+            "witnesses": 23
+          },
+          {
+            "pending": 7,
+            "proved": 2,
+            "tasks": 26,
+            "witnesses": 7
+          }
+        ],
+        "sat": 140,
+        "saved": 5,
+        "selected": 2,
+        "sites": 80,
+        "solved": 120,
+        "targeted": 9,
+        "tasks": 166,
+        "tested": 127,
+        "unknown": 4,
+        "witnesses": 72
+      }
+    },
+    "wall": 44.9981
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "random"
+    },
+    "cpu": 8.6728,
+    "digest": "8e8c244cce923349ce81a4ebe331ff16cd805826fe169d9c53900931ebc63c57",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "random",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 945.364,
+      "cpu": 7.5895,
+      "digest": "8e8c244cce923349ce81a4ebe331ff16cd805826fe169d9c53900931ebc63c57",
+      "ok": true,
+      "slack": -0.104363,
+      "warning": 0
+    },
+    "source": "c0c243185b35b7921087ca2c129a3d8070ca5bce401ff5e1d25672d80f95fb13",
+    "top": "hazard3_alu",
+    "trace": {
+      "graph": [
+        1570,
+        57
+      ],
+      "stats": {
+        "available": 2,
+        "checks": 1,
+        "expanded": 859,
+        "features": 219,
+        "proved": 2,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 31,
+        "rounds": [
+          {
+            "pending": 58,
+            "proved": 2,
+            "tasks": 80,
+            "witnesses": 41
+          },
+          {
+            "pending": 25,
+            "proved": 2,
+            "tasks": 58,
+            "witnesses": 18
+          },
+          {
+            "pending": 12,
+            "proved": 2,
+            "tasks": 25,
+            "witnesses": 10
+          }
+        ],
+        "sat": 131,
+        "saved": 5,
+        "selected": 2,
+        "sites": 80,
+        "solved": 127,
+        "targeted": 9,
+        "tasks": 163,
+        "tested": 120,
+        "unknown": 2,
+        "witnesses": 69
+      }
+    },
+    "wall": 21.1702
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "fold"
+    },
+    "cpu": 1.6078,
+    "digest": "9df09273257332f81c860f2d941b3dd6d0ba254cfe683a8be5c64e2350a8a267",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "fold",
+    "rss_kib": 306568,
+    "screen": {
+      "area": 120.232,
+      "cpu": 1.9017,
+      "digest": "9df09273257332f81c860f2d941b3dd6d0ba254cfe683a8be5c64e2350a8a267",
+      "ok": true,
+      "slack": 1.263418,
+      "warning": 0
+    },
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp",
+    "trace": {
+      "graph": [
+        174,
+        25
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 703,
+        "features": 111,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 11,
+        "rounds": [
+          {
+            "pending": 78,
+            "proved": 0,
+            "tasks": 75,
+            "witnesses": 65
+          },
+          {
+            "pending": 60,
+            "proved": 0,
+            "tasks": 77,
+            "witnesses": 56
+          },
+          {
+            "pending": 27,
+            "proved": 0,
+            "tasks": 59,
+            "witnesses": 29
+          }
+        ],
+        "sat": 200,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 179,
+        "targeted": 0,
+        "tasks": 211,
+        "tested": 200,
+        "unknown": 0,
+        "witnesses": 150
+      }
+    },
+    "wall": 4.5484
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "goals"
+    },
+    "cpu": 2.6544,
+    "digest": "53d4289398317659d34c09fa470e15d2221a29f6bb01e5a5bb657aeefaf56c36",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "goals",
+    "rss_kib": 306568,
+    "screen": {
+      "area": 122.892,
+      "cpu": 1.624,
+      "digest": "53d4289398317659d34c09fa470e15d2221a29f6bb01e5a5bb657aeefaf56c36",
+      "ok": true,
+      "slack": 1.309561,
+      "warning": 0
+    },
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp",
+    "trace": {
+      "graph": [
+        173,
+        23
+      ],
+      "stats": {
+        "available": 1,
+        "checks": 1,
+        "expanded": 572,
+        "features": 111,
+        "proved": 1,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 10,
+        "rounds": [
+          {
+            "pending": 78,
+            "proved": 1,
+            "tasks": 75,
+            "witnesses": 63
+          },
+          {
+            "pending": 59,
+            "proved": 1,
+            "tasks": 77,
+            "witnesses": 55
+          },
+          {
+            "pending": 45,
+            "proved": 1,
+            "tasks": 58,
+            "witnesses": 45
+          }
+        ],
+        "sat": 216,
+        "saved": 1,
+        "selected": 1,
+        "sites": 80,
+        "solved": 197,
+        "targeted": 0,
+        "tasks": 210,
+        "tested": 215,
+        "unknown": 0,
+        "witnesses": 163
+      }
+    },
+    "wall": 10.6626
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early"
+    },
+    "cpu": 3.1126,
+    "digest": "53d4289398317659d34c09fa470e15d2221a29f6bb01e5a5bb657aeefaf56c36",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "learned",
+    "rss_kib": 306568,
+    "screen": {
+      "area": 122.892,
+      "cpu": 1.624,
+      "digest": "53d4289398317659d34c09fa470e15d2221a29f6bb01e5a5bb657aeefaf56c36",
+      "ok": true,
+      "slack": 1.309561,
+      "warning": 0
+    },
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp",
+    "trace": {
+      "graph": [
+        173,
+        23
+      ],
+      "stats": {
+        "available": 1,
+        "checks": 1,
+        "expanded": 798,
+        "features": 111,
+        "proved": 1,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 12,
+        "rounds": [
+          {
+            "pending": 78,
+            "proved": 1,
+            "tasks": 76,
+            "witnesses": 65
+          },
+          {
+            "pending": 56,
+            "proved": 1,
+            "tasks": 77,
+            "witnesses": 56
+          },
+          {
+            "pending": 32,
+            "proved": 1,
+            "tasks": 55,
+            "witnesses": 27
+          }
+        ],
+        "sat": 211,
+        "saved": 1,
+        "selected": 1,
+        "sites": 80,
+        "solved": 194,
+        "targeted": 0,
+        "tasks": 208,
+        "tested": 210,
+        "unknown": 0,
+        "witnesses": 148
+      }
+    },
+    "wall": 11.5912
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "none"
+    },
+    "cpu": 2.2146,
+    "digest": "d5e4c4b1511a1134b4f6d905d2641f71adc17aca50c2813a6ef3c40799f1722b",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "none",
+    "rss_kib": 306568,
+    "screen": {
+      "area": 119.7,
+      "cpu": 1.5508,
+      "digest": "d5e4c4b1511a1134b4f6d905d2641f71adc17aca50c2813a6ef3c40799f1722b",
+      "ok": true,
+      "slack": 1.276288,
+      "warning": 0
+    },
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp",
+    "trace": {
+      "graph": [
+        173,
+        23
+      ],
+      "stats": {
+        "available": 1,
+        "checks": 1,
+        "expanded": 655,
+        "features": 0,
+        "proved": 1,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 0,
+        "rounds": [
+          {
+            "pending": 78,
+            "proved": 1,
+            "tasks": 75,
+            "witnesses": 63
+          },
+          {
+            "pending": 61,
+            "proved": 1,
+            "tasks": 77,
+            "witnesses": 52
+          },
+          {
+            "pending": 42,
+            "proved": 1,
+            "tasks": 61,
+            "witnesses": 46
+          }
+        ],
+        "sat": 233,
+        "saved": 1,
+        "selected": 1,
+        "sites": 80,
+        "solved": 201,
+        "targeted": 0,
+        "tasks": 213,
+        "tested": 232,
+        "unknown": 0,
+        "witnesses": 161
+      }
+    },
+    "wall": 6.7877
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "price": "phase9"
+    },
+    "cpu": 3.6986,
+    "digest": "53d4289398317659d34c09fa470e15d2221a29f6bb01e5a5bb657aeefaf56c36",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "priced",
+    "rss_kib": 307940,
+    "screen": {
+      "area": 122.892,
+      "cpu": 1.624,
+      "digest": "53d4289398317659d34c09fa470e15d2221a29f6bb01e5a5bb657aeefaf56c36",
+      "ok": true,
+      "slack": 1.309561,
+      "warning": 0
+    },
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp",
+    "trace": {
+      "graph": [
+        173,
+        23
+      ],
+      "stats": {
+        "available": 1,
+        "checks": 1,
+        "expanded": 798,
+        "features": 111,
+        "proved": 1,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 12,
+        "rounds": [
+          {
+            "pending": 78,
+            "proved": 1,
+            "tasks": 76,
+            "witnesses": 65
+          },
+          {
+            "pending": 56,
+            "proved": 1,
+            "tasks": 77,
+            "witnesses": 56
+          },
+          {
+            "pending": 32,
+            "proved": 1,
+            "tasks": 55,
+            "witnesses": 27
+          }
+        ],
+        "sat": 211,
+        "saved": 1,
+        "selected": 1,
+        "sites": 80,
+        "solved": 194,
+        "targeted": 0,
+        "tasks": 208,
+        "tested": 210,
+        "unknown": 0,
+        "witnesses": 148
+      }
+    },
+    "wall": 10.8663
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "random"
+    },
+    "cpu": 3.226,
+    "digest": "9df09273257332f81c860f2d941b3dd6d0ba254cfe683a8be5c64e2350a8a267",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "random",
+    "rss_kib": 306568,
+    "screen": {
+      "area": 120.232,
+      "cpu": 1.9017,
+      "digest": "9df09273257332f81c860f2d941b3dd6d0ba254cfe683a8be5c64e2350a8a267",
+      "ok": true,
+      "slack": 1.263418,
+      "warning": 0
+    },
+    "source": "6a20b20e4664b74ab83866bf74c69e2fc833b357b0880a67a19b3c0d3c2dc2a5",
+    "top": "hazard3_branchcmp",
+    "trace": {
+      "graph": [
+        174,
+        25
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 587,
+        "features": 111,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 6,
+        "rounds": [
+          {
+            "pending": 78,
+            "proved": 0,
+            "tasks": 77,
+            "witnesses": 70
+          },
+          {
+            "pending": 61,
+            "proved": 0,
+            "tasks": 77,
+            "witnesses": 53
+          },
+          {
+            "pending": 51,
+            "proved": 0,
+            "tasks": 61,
+            "witnesses": 49
+          }
+        ],
+        "sat": 246,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 203,
+        "targeted": 0,
+        "tasks": 215,
+        "tested": 246,
+        "unknown": 0,
+        "witnesses": 172
+      }
+    },
+    "wall": 24.2598
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "fold"
+    },
+    "cpu": 2.6006,
+    "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "fold",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 403.788,
+      "cpu": 2.2244,
+      "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+      "ok": true,
+      "slack": 1.326375,
+      "warning": 0
+    },
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel",
+    "trace": {
+      "graph": [
+        646,
+        14
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1285,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 4,
+        "rounds": [
+          {
+            "pending": 2,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 2
+          },
+          {
+            "pending": 1,
+            "proved": 0,
+            "tasks": 2,
+            "witnesses": 1
+          },
+          {
+            "pending": 0,
+            "proved": 0,
+            "tasks": 1,
+            "witnesses": 0
+          }
+        ],
+        "sat": 5,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 6,
+        "targeted": 0,
+        "tasks": 83,
+        "tested": 5,
+        "unknown": 0,
+        "witnesses": 3
+      }
+    },
+    "wall": 8.7044
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "goals"
+    },
+    "cpu": 4.3201,
+    "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "goals",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 403.788,
+      "cpu": 2.2244,
+      "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+      "ok": true,
+      "slack": 1.326375,
+      "warning": 0
+    },
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel",
+    "trace": {
+      "graph": [
+        646,
+        14
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1305,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 8,
+        "rounds": [
+          {
+            "pending": 5,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 3
+          },
+          {
+            "pending": 1,
+            "proved": 0,
+            "tasks": 5,
+            "witnesses": 1
+          },
+          {
+            "pending": 1,
+            "proved": 0,
+            "tasks": 1,
+            "witnesses": 2
+          }
+        ],
+        "sat": 12,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 13,
+        "targeted": 0,
+        "tasks": 86,
+        "tested": 12,
+        "unknown": 0,
+        "witnesses": 6
+      }
+    },
+    "wall": 10.394
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early"
+    },
+    "cpu": 4.9567,
+    "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "learned",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 403.788,
+      "cpu": 2.2244,
+      "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+      "ok": true,
+      "slack": 1.326375,
+      "warning": 0
+    },
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel",
+    "trace": {
+      "graph": [
+        646,
+        14
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1301,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 5,
+        "rounds": [
+          {
+            "pending": 4,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 6
+          },
+          {
+            "pending": 2,
+            "proved": 0,
+            "tasks": 4,
+            "witnesses": 2
+          },
+          {
+            "pending": 2,
+            "proved": 0,
+            "tasks": 2,
+            "witnesses": 2
+          }
+        ],
+        "sat": 15,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 13,
+        "targeted": 0,
+        "tasks": 86,
+        "tested": 15,
+        "unknown": 0,
+        "witnesses": 10
+      }
+    },
+    "wall": 20.1778
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "none"
+    },
+    "cpu": 3.265,
+    "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "none",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 403.788,
+      "cpu": 2.2244,
+      "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+      "ok": true,
+      "slack": 1.326375,
+      "warning": 0
+    },
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel",
+    "trace": {
+      "graph": [
+        646,
+        14
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1326,
+        "features": 0,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 0,
+        "rounds": [
+          {
+            "pending": 5,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 6
+          },
+          {
+            "pending": 1,
+            "proved": 0,
+            "tasks": 5,
+            "witnesses": 1
+          },
+          {
+            "pending": 0,
+            "proved": 0,
+            "tasks": 1,
+            "witnesses": 0
+          }
+        ],
+        "sat": 12,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 22,
+        "targeted": 0,
+        "tasks": 86,
+        "tested": 12,
+        "unknown": 0,
+        "witnesses": 7
+      }
+    },
+    "wall": 14.924
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "price": "phase9"
+    },
+    "cpu": 5.3374,
+    "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "priced",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 403.788,
+      "cpu": 2.2244,
+      "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+      "ok": true,
+      "slack": 1.326375,
+      "warning": 0
+    },
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel",
+    "trace": {
+      "graph": [
+        646,
+        14
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1301,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 5,
+        "rounds": [
+          {
+            "pending": 4,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 6
+          },
+          {
+            "pending": 2,
+            "proved": 0,
+            "tasks": 4,
+            "witnesses": 2
+          },
+          {
+            "pending": 2,
+            "proved": 0,
+            "tasks": 2,
+            "witnesses": 2
+          }
+        ],
+        "sat": 15,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 13,
+        "targeted": 0,
+        "tasks": 86,
+        "tested": 15,
+        "unknown": 0,
+        "witnesses": 10
+      }
+    },
+    "wall": 30.9983
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "random"
+    },
+    "cpu": 5.2068,
+    "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "random",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 403.788,
+      "cpu": 2.2244,
+      "digest": "5bfc2f9c7365a4e137a90bcad7875b1c5a4378a51c6bfa3bbae8716c77fd2395",
+      "ok": true,
+      "slack": 1.326375,
+      "warning": 0
+    },
+    "source": "18716735c462ae3be278fec4ea8933de9f1e019e60467d7d531c08fd069a561a",
+    "top": "hazard3_shift_barrel",
+    "trace": {
+      "graph": [
+        646,
+        14
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1291,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 2,
+        "rounds": [
+          {
+            "pending": 2,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 2
+          },
+          {
+            "pending": 1,
+            "proved": 0,
+            "tasks": 2,
+            "witnesses": 1
+          },
+          {
+            "pending": 1,
+            "proved": 0,
+            "tasks": 1,
+            "witnesses": 1
+          }
+        ],
+        "sat": 4,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 13,
+        "targeted": 0,
+        "tasks": 83,
+        "tested": 4,
+        "unknown": 0,
+        "witnesses": 4
+      }
+    },
+    "wall": 21.5691
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "fold"
+    },
+    "cpu": 2.7996,
+    "digest": "ea86293ed5ea5b007cb8828de22322ca2f2ba76092625922863f4861ed890ce9",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "fold",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 341.012,
+      "cpu": 4.3255,
+      "digest": "ea86293ed5ea5b007cb8828de22322ca2f2ba76092625922863f4861ed890ce9",
+      "ok": true,
+      "slack": 0.888764,
+      "warning": 1
+    },
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id",
+    "trace": {
+      "graph": [
+        496,
+        9
+      ],
+      "stats": {
+        "available": 1,
+        "checks": 1,
+        "expanded": 761,
+        "features": 195,
+        "proved": 2,
+        "proved_subsets": 1,
+        "remote_proved": 2,
+        "remote_selected": 1,
+        "remote_tested": 32,
+        "rounds": [
+          {
+            "pending": 41,
+            "proved": 2,
+            "tasks": 63,
+            "witnesses": 32
+          },
+          {
+            "pending": 10,
+            "proved": 2,
+            "tasks": 41,
+            "witnesses": 7
+          },
+          {
+            "pending": 2,
+            "proved": 2,
+            "tasks": 10,
+            "witnesses": 2
+          }
+        ],
+        "sat": 123,
+        "saved": 2,
+        "selected": 1,
+        "sites": 65,
+        "solved": 60,
+        "targeted": 32,
+        "tasks": 114,
+        "tested": 75,
+        "unknown": 0,
+        "witnesses": 41
+      }
+    },
+    "wall": 12.349
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "goals"
+    },
+    "cpu": 5.4791,
+    "digest": "0080b3a973cfe09a17b11653e4348b5e0463ddb0c43c379897b4d5e76b956fea",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "goals",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 341.278,
+      "cpu": 4.228,
+      "digest": "0080b3a973cfe09a17b11653e4348b5e0463ddb0c43c379897b4d5e76b956fea",
+      "ok": true,
+      "slack": 0.878529,
+      "warning": 1
+    },
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id",
+    "trace": {
+      "graph": [
+        495,
+        9
+      ],
+      "stats": {
+        "available": 2,
+        "checks": 1,
+        "expanded": 828,
+        "features": 195,
+        "proved": 3,
+        "proved_subsets": 1,
+        "remote_proved": 3,
+        "remote_selected": 2,
+        "remote_tested": 35,
+        "rounds": [
+          {
+            "pending": 50,
+            "proved": 2,
+            "tasks": 63,
+            "witnesses": 31
+          },
+          {
+            "pending": 13,
+            "proved": 2,
+            "tasks": 50,
+            "witnesses": 10
+          },
+          {
+            "pending": 6,
+            "proved": 3,
+            "tasks": 13,
+            "witnesses": 4
+          }
+        ],
+        "sat": 127,
+        "saved": 4,
+        "selected": 2,
+        "sites": 65,
+        "solved": 83,
+        "targeted": 32,
+        "tasks": 126,
+        "tested": 79,
+        "unknown": 0,
+        "witnesses": 45
+      }
+    },
+    "wall": 31.0737
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early"
+    },
+    "cpu": 6.875,
+    "digest": "74776495f8d9dead285678e6f5f82c4eb02d94ff0c45e213442a044b418caf33",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "learned",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 343.406,
+      "cpu": 4.2368,
+      "digest": "74776495f8d9dead285678e6f5f82c4eb02d94ff0c45e213442a044b418caf33",
+      "ok": true,
+      "slack": 0.888945,
+      "warning": 1
+    },
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id",
+    "trace": {
+      "graph": [
+        497,
+        9
+      ],
+      "stats": {
+        "available": 1,
+        "checks": 1,
+        "expanded": 894,
+        "features": 195,
+        "proved": 3,
+        "proved_subsets": 1,
+        "remote_proved": 3,
+        "remote_selected": 1,
+        "remote_tested": 42,
+        "rounds": [
+          {
+            "pending": 51,
+            "proved": 2,
+            "tasks": 63,
+            "witnesses": 33
+          },
+          {
+            "pending": 22,
+            "proved": 3,
+            "tasks": 49,
+            "witnesses": 12
+          },
+          {
+            "pending": 3,
+            "proved": 3,
+            "tasks": 20,
+            "witnesses": 3
+          }
+        ],
+        "sat": 133,
+        "saved": 1,
+        "selected": 1,
+        "sites": 65,
+        "solved": 87,
+        "targeted": 32,
+        "tasks": 132,
+        "tested": 85,
+        "unknown": 0,
+        "witnesses": 48
+      }
+    },
+    "wall": 36.4955
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "none"
+    },
+    "cpu": 4.9627,
+    "digest": "fe36a9cbb22cb63914e5929743b0ed3952961086101d35d5a8f528ee76278311",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "none",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 353.514,
+      "cpu": 4.029,
+      "digest": "fe36a9cbb22cb63914e5929743b0ed3952961086101d35d5a8f528ee76278311",
+      "ok": true,
+      "slack": 1.044836,
+      "warning": 1
+    },
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id",
+    "trace": {
+      "graph": [
+        499,
+        10
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 946,
+        "features": 0,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 0,
+        "rounds": [
+          {
+            "pending": 56,
+            "proved": 0,
+            "tasks": 63,
+            "witnesses": 29
+          },
+          {
+            "pending": 18,
+            "proved": 0,
+            "tasks": 56,
+            "witnesses": 14
+          },
+          {
+            "pending": 10,
+            "proved": 0,
+            "tasks": 18,
+            "witnesses": 6
+          }
+        ],
+        "sat": 164,
+        "saved": 0,
+        "selected": 0,
+        "sites": 65,
+        "solved": 118,
+        "targeted": 32,
+        "tasks": 137,
+        "tested": 117,
+        "unknown": 0,
+        "witnesses": 49
+      }
+    },
+    "wall": 11.3129
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "price": "phase9"
+    },
+    "cpu": 5.7009,
+    "digest": "74776495f8d9dead285678e6f5f82c4eb02d94ff0c45e213442a044b418caf33",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "priced",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 343.406,
+      "cpu": 4.2368,
+      "digest": "74776495f8d9dead285678e6f5f82c4eb02d94ff0c45e213442a044b418caf33",
+      "ok": true,
+      "slack": 0.888945,
+      "warning": 1
+    },
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id",
+    "trace": {
+      "graph": [
+        497,
+        9
+      ],
+      "stats": {
+        "available": 1,
+        "checks": 1,
+        "expanded": 894,
+        "features": 195,
+        "proved": 3,
+        "proved_subsets": 1,
+        "remote_proved": 3,
+        "remote_selected": 1,
+        "remote_tested": 42,
+        "rounds": [
+          {
+            "pending": 51,
+            "proved": 2,
+            "tasks": 63,
+            "witnesses": 33
+          },
+          {
+            "pending": 22,
+            "proved": 3,
+            "tasks": 49,
+            "witnesses": 12
+          },
+          {
+            "pending": 3,
+            "proved": 3,
+            "tasks": 20,
+            "witnesses": 3
+          }
+        ],
+        "sat": 133,
+        "saved": 1,
+        "selected": 1,
+        "sites": 65,
+        "solved": 87,
+        "targeted": 32,
+        "tasks": 132,
+        "tested": 85,
+        "unknown": 0,
+        "witnesses": 48
+      }
+    },
+    "wall": 25.9818
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "random"
+    },
+    "cpu": 4.339,
+    "digest": "fe36a9cbb22cb63914e5929743b0ed3952961086101d35d5a8f528ee76278311",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "random",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 353.514,
+      "cpu": 4.029,
+      "digest": "fe36a9cbb22cb63914e5929743b0ed3952961086101d35d5a8f528ee76278311",
+      "ok": true,
+      "slack": 1.044836,
+      "warning": 1
+    },
+    "source": "6cb97daa579d2ddb9d0020ecc4620c4cf07c3fd71c79d24e38f394dc5a4d6cd6",
+    "top": "id",
+    "trace": {
+      "graph": [
+        499,
+        10
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 850,
+        "features": 195,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 0,
+        "rounds": [
+          {
+            "pending": 43,
+            "proved": 0,
+            "tasks": 65,
+            "witnesses": 27
+          },
+          {
+            "pending": 11,
+            "proved": 0,
+            "tasks": 43,
+            "witnesses": 9
+          },
+          {
+            "pending": 1,
+            "proved": 0,
+            "tasks": 11,
+            "witnesses": 1
+          }
+        ],
+        "sat": 115,
+        "saved": 0,
+        "selected": 0,
+        "sites": 65,
+        "solved": 71,
+        "targeted": 32,
+        "tasks": 119,
+        "tested": 68,
+        "unknown": 0,
+        "witnesses": 37
+      }
+    },
+    "wall": 19.6566
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "fold"
+    },
+    "cpu": 1.6711,
+    "digest": "136ab4ca74215b72042397b8c993acfd0f480d1954ef262a01486fbf397ecd37",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "fold",
+    "rss_kib": 299096,
+    "screen": {
+      "area": 193.382,
+      "cpu": 2.0299,
+      "digest": "136ab4ca74215b72042397b8c993acfd0f480d1954ef262a01486fbf397ecd37",
+      "ok": true,
+      "slack": 1.366744,
+      "warning": 1
+    },
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode",
+    "trace": {
+      "graph": [
+        244,
+        9
+      ],
+      "stats": {
+        "available": 2,
+        "checks": 1,
+        "expanded": 752,
+        "features": 240,
+        "proved": 7,
+        "proved_subsets": 1,
+        "remote_proved": 6,
+        "remote_selected": 2,
+        "remote_tested": 28,
+        "rounds": [
+          {
+            "pending": 20,
+            "proved": 1,
+            "tasks": 80,
+            "witnesses": 18
+          },
+          {
+            "pending": 1,
+            "proved": 7,
+            "tasks": 20,
+            "witnesses": 1
+          },
+          {
+            "pending": 0,
+            "proved": 7,
+            "tasks": 1,
+            "witnesses": 0
+          }
+        ],
+        "sat": 67,
+        "saved": 4,
+        "selected": 2,
+        "sites": 80,
+        "solved": 35,
+        "targeted": 21,
+        "tasks": 101,
+        "tested": 44,
+        "unknown": 0,
+        "witnesses": 19
+      }
+    },
+    "wall": 5.405
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "goals"
+    },
+    "cpu": 3.2981,
+    "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "goals",
+    "rss_kib": 297048,
+    "screen": {
+      "area": 195.776,
+      "cpu": 2.2932,
+      "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+      "ok": true,
+      "slack": 1.314685,
+      "warning": 1
+    },
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode",
+    "trace": {
+      "graph": [
+        246,
+        9
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 899,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 23,
+        "rounds": [
+          {
+            "pending": 23,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 22
+          },
+          {
+            "pending": 4,
+            "proved": 0,
+            "tasks": 23,
+            "witnesses": 3
+          },
+          {
+            "pending": 0,
+            "proved": 0,
+            "tasks": 4,
+            "witnesses": 0
+          }
+        ],
+        "sat": 63,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 45,
+        "targeted": 21,
+        "tasks": 107,
+        "tested": 41,
+        "unknown": 0,
+        "witnesses": 25
+      }
+    },
+    "wall": 12.7961
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early"
+    },
+    "cpu": 2.9673,
+    "digest": "0906e580b9b9175e8b98dce9c21dacd24c74c137ed7e000db8ba81627025d51b",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "learned",
+    "rss_kib": 297048,
+    "screen": {
+      "area": 190.456,
+      "cpu": 2.0886,
+      "digest": "0906e580b9b9175e8b98dce9c21dacd24c74c137ed7e000db8ba81627025d51b",
+      "ok": true,
+      "slack": 1.352738,
+      "warning": 1
+    },
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode",
+    "trace": {
+      "graph": [
+        244,
+        9
+      ],
+      "stats": {
+        "available": 3,
+        "checks": 1,
+        "expanded": 833,
+        "features": 240,
+        "proved": 4,
+        "proved_subsets": 1,
+        "remote_proved": 4,
+        "remote_selected": 3,
+        "remote_tested": 19,
+        "rounds": [
+          {
+            "pending": 21,
+            "proved": 1,
+            "tasks": 80,
+            "witnesses": 20
+          },
+          {
+            "pending": 3,
+            "proved": 4,
+            "tasks": 21,
+            "witnesses": 3
+          },
+          {
+            "pending": 1,
+            "proved": 4,
+            "tasks": 3,
+            "witnesses": 1
+          }
+        ],
+        "sat": 59,
+        "saved": 4,
+        "selected": 3,
+        "sites": 80,
+        "solved": 43,
+        "targeted": 21,
+        "tasks": 104,
+        "tested": 36,
+        "unknown": 0,
+        "witnesses": 24
+      }
+    },
+    "wall": 8.4405
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "none"
+    },
+    "cpu": 2.3452,
+    "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "none",
+    "rss_kib": 297048,
+    "screen": {
+      "area": 195.776,
+      "cpu": 2.2932,
+      "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+      "ok": true,
+      "slack": 1.314685,
+      "warning": 1
+    },
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode",
+    "trace": {
+      "graph": [
+        246,
+        9
+      ],
+      "stats": {
+        "available": 1,
+        "checks": 1,
+        "expanded": 923,
+        "features": 0,
+        "proved": 1,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 0,
+        "rounds": [
+          {
+            "pending": 30,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 23
+          },
+          {
+            "pending": 7,
+            "proved": 1,
+            "tasks": 30,
+            "witnesses": 6
+          },
+          {
+            "pending": 0,
+            "proved": 1,
+            "tasks": 7,
+            "witnesses": 0
+          }
+        ],
+        "sat": 79,
+        "saved": 1,
+        "selected": 1,
+        "sites": 80,
+        "solved": 79,
+        "targeted": 21,
+        "tasks": 117,
+        "tested": 56,
+        "unknown": 0,
+        "witnesses": 29
+      }
+    },
+    "wall": 6.6193
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "price": "phase9"
+    },
+    "cpu": 3.589,
+    "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "priced",
+    "rss_kib": 306568,
+    "screen": {
+      "area": 195.776,
+      "cpu": 2.2932,
+      "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+      "ok": true,
+      "slack": 1.314685,
+      "warning": 1
+    },
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode",
+    "trace": {
+      "graph": [
+        246,
+        9
+      ],
+      "stats": {
+        "available": 3,
+        "checks": 5,
+        "expanded": 833,
+        "features": 240,
+        "proved": 4,
+        "proved_subsets": 5,
+        "remote_proved": 4,
+        "remote_selected": 1,
+        "remote_tested": 19,
+        "rounds": [
+          {
+            "pending": 21,
+            "proved": 1,
+            "tasks": 80,
+            "witnesses": 20
+          },
+          {
+            "pending": 3,
+            "proved": 4,
+            "tasks": 21,
+            "witnesses": 3
+          },
+          {
+            "pending": 1,
+            "proved": 4,
+            "tasks": 3,
+            "witnesses": 1
+          }
+        ],
+        "sat": 63,
+        "saved": 2,
+        "selected": 1,
+        "sites": 80,
+        "solved": 43,
+        "targeted": 21,
+        "tasks": 104,
+        "tested": 36,
+        "unknown": 0,
+        "witnesses": 24
+      }
+    },
+    "wall": 17.6804
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "random"
+    },
+    "cpu": 3.4734,
+    "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "random",
+    "rss_kib": 299096,
+    "screen": {
+      "area": 195.776,
+      "cpu": 2.2932,
+      "digest": "4c13adc5e5518e418a08d67ade50b4b8d3447417dda95d806637f909c42369c3",
+      "ok": true,
+      "slack": 1.314685,
+      "warning": 1
+    },
+    "source": "4fb111717eaceea241bcea1b02b4ea4e6d3cb3efabeca95d8bf41c676ec3bdae",
+    "top": "mor1kx_decode",
+    "trace": {
+      "graph": [
+        246,
+        9
+      ],
+      "stats": {
+        "available": 1,
+        "checks": 1,
+        "expanded": 912,
+        "features": 240,
+        "proved": 2,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 3,
+        "rounds": [
+          {
+            "pending": 25,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 23
+          },
+          {
+            "pending": 4,
+            "proved": 2,
+            "tasks": 25,
+            "witnesses": 3
+          },
+          {
+            "pending": 0,
+            "proved": 2,
+            "tasks": 4,
+            "witnesses": 0
+          }
+        ],
+        "sat": 64,
+        "saved": 1,
+        "selected": 1,
+        "sites": 80,
+        "solved": 55,
+        "targeted": 21,
+        "tasks": 109,
+        "tested": 41,
+        "unknown": 0,
+        "witnesses": 26
+      }
+    },
+    "wall": 12.921
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "fold"
+    },
+    "cpu": 1.3747,
+    "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "fold",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 140.714,
+      "cpu": 2.1377,
+      "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+      "ok": true,
+      "slack": 1.262789,
+      "warning": 0
+    },
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg",
+    "trace": {
+      "graph": [
+        244,
+        7
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1139,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "rounds": [
+          {
+            "pending": 0,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 0
+          }
+        ],
+        "sat": 0,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 1,
+        "targeted": 0,
+        "tasks": 80,
+        "unknown": 0,
+        "witnesses": 0
+      }
+    },
+    "wall": 3.9799
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "goals"
+    },
+    "cpu": 4.4735,
+    "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "goals",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 140.714,
+      "cpu": 2.1377,
+      "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+      "ok": true,
+      "slack": 1.262789,
+      "warning": 0
+    },
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg",
+    "trace": {
+      "graph": [
+        244,
+        7
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1148,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "rounds": [
+          {
+            "pending": 0,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 0
+          }
+        ],
+        "sat": 0,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 31,
+        "targeted": 0,
+        "tasks": 80,
+        "unknown": 0,
+        "witnesses": 0
+      }
+    },
+    "wall": 18.5392
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early"
+    },
+    "cpu": 4.0709,
+    "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "learned",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 140.714,
+      "cpu": 2.1377,
+      "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+      "ok": true,
+      "slack": 1.262789,
+      "warning": 0
+    },
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg",
+    "trace": {
+      "graph": [
+        244,
+        7
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1148,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "rounds": [
+          {
+            "pending": 0,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 0
+          }
+        ],
+        "sat": 0,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 29,
+        "targeted": 0,
+        "tasks": 80,
+        "unknown": 0,
+        "witnesses": 0
+      }
+    },
+    "wall": 13.7293
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "none"
+    },
+    "cpu": 2.1163,
+    "digest": "5c76ddb8e878cae555ff40ff9ea8f2a5551d84f8bee6b6dd472170b1c5be497a",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "none",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 131.67,
+      "cpu": 1.9865,
+      "digest": "5c76ddb8e878cae555ff40ff9ea8f2a5551d84f8bee6b6dd472170b1c5be497a",
+      "ok": true,
+      "slack": 1.321119,
+      "warning": 0
+    },
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg",
+    "trace": {
+      "graph": [
+        237,
+        7
+      ],
+      "stats": {
+        "available": 1,
+        "checks": 1,
+        "expanded": 1144,
+        "features": 0,
+        "proved": 1,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 0,
+        "rounds": [
+          {
+            "pending": 0,
+            "proved": 1,
+            "tasks": 80,
+            "witnesses": 0
+          }
+        ],
+        "sat": 2,
+        "saved": 1,
+        "selected": 1,
+        "sites": 80,
+        "solved": 47,
+        "targeted": 0,
+        "tasks": 80,
+        "tested": 1,
+        "unknown": 0,
+        "witnesses": 0
+      }
+    },
+    "wall": 4.5693
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "price": "phase9"
+    },
+    "cpu": 3.7447,
+    "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "priced",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 140.714,
+      "cpu": 2.1377,
+      "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+      "ok": true,
+      "slack": 1.262789,
+      "warning": 0
+    },
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg",
+    "trace": {
+      "graph": [
+        244,
+        7
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1148,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "rounds": [
+          {
+            "pending": 0,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 0
+          }
+        ],
+        "sat": 0,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 29,
+        "targeted": 0,
+        "tasks": 80,
+        "unknown": 0,
+        "witnesses": 0
+      }
+    },
+    "wall": 21.0804
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "random"
+    },
+    "cpu": 3.6567,
+    "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "random",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 140.714,
+      "cpu": 2.1377,
+      "digest": "7be3033a48f028d8e443d2240989cc6b4c703c5895733b0878fee9a1325dc5fb",
+      "ok": true,
+      "slack": 1.262789,
+      "warning": 0
+    },
+    "source": "7e8b2033a5dded8531e0f1a1889c28ec493f04bd23f9e4d803f1f181ec30517c",
+    "top": "or1200_mem2reg",
+    "trace": {
+      "graph": [
+        244,
+        7
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1148,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "rounds": [
+          {
+            "pending": 0,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 0
+          }
+        ],
+        "sat": 0,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 31,
+        "targeted": 0,
+        "tasks": 80,
+        "unknown": 0,
+        "witnesses": 0
+      }
+    },
+    "wall": 15.987
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "fold"
+    },
+    "cpu": 3.6869,
+    "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "fold",
+    "rss_kib": 333464,
+    "screen": {
+      "area": 251.636,
+      "cpu": 2.2895,
+      "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+      "ok": true,
+      "slack": 1.114015,
+      "warning": 0
+    },
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder",
+    "trace": {
+      "graph": [
+        276,
+        20
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1007,
+        "features": 198,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 12,
+        "rounds": [
+          {
+            "pending": 61,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 56
+          },
+          {
+            "pending": 20,
+            "proved": 0,
+            "tasks": 61,
+            "witnesses": 17
+          },
+          {
+            "pending": 8,
+            "proved": 0,
+            "tasks": 20,
+            "witnesses": 8
+          }
+        ],
+        "sat": 125,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 97,
+        "targeted": 6,
+        "tasks": 161,
+        "tested": 116,
+        "unknown": 0,
+        "witnesses": 81
+      }
+    },
+    "wall": 11.0042
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "goals"
+    },
+    "cpu": 6.6767,
+    "digest": "3a5378743a51f97a3cbef8935fb9e7a8f7a7ba5b436ef6672bc4fc2dec9a59b3",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "goals",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 230.622,
+      "cpu": 2.2717,
+      "digest": "3a5378743a51f97a3cbef8935fb9e7a8f7a7ba5b436ef6672bc4fc2dec9a59b3",
+      "ok": true,
+      "slack": 0.703631,
+      "warning": 0
+    },
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder",
+    "trace": {
+      "graph": [
+        273,
+        20
+      ],
+      "stats": {
+        "available": 3,
+        "checks": 1,
+        "expanded": 1117,
+        "features": 198,
+        "proved": 4,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 15,
+        "rounds": [
+          {
+            "pending": 65,
+            "proved": 1,
+            "tasks": 80,
+            "witnesses": 60
+          },
+          {
+            "pending": 19,
+            "proved": 3,
+            "tasks": 65,
+            "witnesses": 21
+          },
+          {
+            "pending": 6,
+            "proved": 4,
+            "tasks": 19,
+            "witnesses": 5
+          }
+        ],
+        "sat": 125,
+        "saved": 4,
+        "selected": 3,
+        "sites": 80,
+        "solved": 112,
+        "targeted": 6,
+        "tasks": 164,
+        "tested": 115,
+        "unknown": 0,
+        "witnesses": 86
+      }
+    },
+    "wall": 31.4508
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early"
+    },
+    "cpu": 6.576,
+    "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "learned",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 251.636,
+      "cpu": 2.2895,
+      "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+      "ok": true,
+      "slack": 1.114015,
+      "warning": 0
+    },
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder",
+    "trace": {
+      "graph": [
+        276,
+        20
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1055,
+        "features": 198,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 18,
+        "rounds": [
+          {
+            "pending": 62,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 54
+          },
+          {
+            "pending": 25,
+            "proved": 0,
+            "tasks": 62,
+            "witnesses": 24
+          },
+          {
+            "pending": 14,
+            "proved": 0,
+            "tasks": 25,
+            "witnesses": 13
+          }
+        ],
+        "sat": 122,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 117,
+        "targeted": 6,
+        "tasks": 167,
+        "tested": 113,
+        "unknown": 0,
+        "witnesses": 91
+      }
+    },
+    "wall": 44.8354
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "none"
+    },
+    "cpu": 6.9717,
+    "digest": "84f14604d668f4c2347add1e2630ccf91486c703a1f8e42a08f80b4c8730883c",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "none",
+    "rss_kib": 319816,
+    "screen": {
+      "area": 223.706,
+      "cpu": 2.0305,
+      "digest": "84f14604d668f4c2347add1e2630ccf91486c703a1f8e42a08f80b4c8730883c",
+      "ok": true,
+      "slack": 1.079257,
+      "warning": 0
+    },
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder",
+    "trace": {
+      "graph": [
+        273,
+        20
+      ],
+      "stats": {
+        "available": 3,
+        "checks": 1,
+        "expanded": 1077,
+        "features": 0,
+        "proved": 8,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 0,
+        "rounds": [
+          {
+            "pending": 66,
+            "proved": 4,
+            "tasks": 80,
+            "witnesses": 60
+          },
+          {
+            "pending": 28,
+            "proved": 7,
+            "tasks": 66,
+            "witnesses": 25
+          },
+          {
+            "pending": 14,
+            "proved": 8,
+            "tasks": 28,
+            "witnesses": 14
+          }
+        ],
+        "sat": 164,
+        "saved": 5,
+        "selected": 3,
+        "sites": 80,
+        "solved": 147,
+        "targeted": 6,
+        "tasks": 174,
+        "tested": 154,
+        "unknown": 0,
+        "witnesses": 99
+      }
+    },
+    "wall": 31.0936
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "price": "phase9"
+    },
+    "cpu": 7.1696,
+    "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "priced",
+    "rss_kib": 342020,
+    "screen": {
+      "area": 251.636,
+      "cpu": 2.2895,
+      "digest": "2ece0b9c627b01489d57cbc855941634df3ed79d2a2d848ec4fd115ca5caae68",
+      "ok": true,
+      "slack": 1.114015,
+      "warning": 0
+    },
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder",
+    "trace": {
+      "graph": [
+        276,
+        20
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1055,
+        "features": 198,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 18,
+        "rounds": [
+          {
+            "pending": 62,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 54
+          },
+          {
+            "pending": 25,
+            "proved": 0,
+            "tasks": 62,
+            "witnesses": 24
+          },
+          {
+            "pending": 14,
+            "proved": 0,
+            "tasks": 25,
+            "witnesses": 13
+          }
+        ],
+        "sat": 122,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 117,
+        "targeted": 6,
+        "tasks": 167,
+        "tested": 113,
+        "unknown": 0,
+        "witnesses": 91
+      }
+    },
+    "wall": 52.3883
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "random"
+    },
+    "cpu": 5.8782,
+    "digest": "d339785bb68a70c958fe488ea3b32fe3874c3d6f070311266c760de5531bbcc8",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "random",
+    "rss_kib": 333464,
+    "screen": {
+      "area": 250.838,
+      "cpu": 2.0845,
+      "digest": "d339785bb68a70c958fe488ea3b32fe3874c3d6f070311266c760de5531bbcc8",
+      "ok": true,
+      "slack": 1.104247,
+      "warning": 0
+    },
+    "source": "8537154bb9f3d6bda2ef8274c8c5cb3cb615c24752b5b9d8e9822307ca569cdd",
+    "top": "priority_encoder",
+    "trace": {
+      "graph": [
+        274,
+        20
+      ],
+      "stats": {
+        "available": 1,
+        "checks": 1,
+        "expanded": 1026,
+        "features": 198,
+        "proved": 1,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 18,
+        "rounds": [
+          {
+            "pending": 65,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 60
+          },
+          {
+            "pending": 27,
+            "proved": 1,
+            "tasks": 65,
+            "witnesses": 23
+          },
+          {
+            "pending": 15,
+            "proved": 1,
+            "tasks": 27,
+            "witnesses": 12
+          }
+        ],
+        "sat": 130,
+        "saved": 1,
+        "selected": 1,
+        "sites": 80,
+        "solved": 124,
+        "targeted": 6,
+        "tasks": 172,
+        "tested": 120,
+        "unknown": 0,
+        "witnesses": 95
+      }
+    },
+    "wall": 18.959
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "fold"
+    },
+    "cpu": 3.6449,
+    "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "fold",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 839.762,
+      "cpu": 6.2594,
+      "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+      "ok": true,
+      "slack": 0.516048,
+      "warning": 0
+    },
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu",
+    "trace": {
+      "graph": [
+        1366,
+        49
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 991,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 33,
+        "rounds": [
+          {
+            "pending": 51,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 32
+          },
+          {
+            "pending": 11,
+            "proved": 0,
+            "tasks": 51,
+            "witnesses": 11
+          },
+          {
+            "pending": 4,
+            "proved": 0,
+            "tasks": 11,
+            "witnesses": 4
+          }
+        ],
+        "sat": 79,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 79,
+        "targeted": 0,
+        "tasks": 142,
+        "tested": 79,
+        "unknown": 0,
+        "witnesses": 47
+      }
+    },
+    "wall": 16.5296
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "goals"
+    },
+    "cpu": 6.5059,
+    "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "goals",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 839.762,
+      "cpu": 6.2594,
+      "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+      "ok": true,
+      "slack": 0.516048,
+      "warning": 0
+    },
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu",
+    "trace": {
+      "graph": [
+        1366,
+        49
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1120,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 75,
+        "rounds": [
+          {
+            "pending": 61,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 50
+          },
+          {
+            "pending": 26,
+            "proved": 0,
+            "tasks": 61,
+            "witnesses": 24
+          },
+          {
+            "pending": 9,
+            "proved": 0,
+            "tasks": 26,
+            "witnesses": 9
+          }
+        ],
+        "sat": 118,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 118,
+        "targeted": 0,
+        "tasks": 167,
+        "tested": 118,
+        "unknown": 0,
+        "witnesses": 83
+      }
+    },
+    "wall": 26.0587
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early"
+    },
+    "cpu": 6.3694,
+    "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "learned",
+    "rss_kib": 342020,
+    "screen": {
+      "area": 839.762,
+      "cpu": 6.2594,
+      "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+      "ok": true,
+      "slack": 0.516048,
+      "warning": 0
+    },
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu",
+    "trace": {
+      "graph": [
+        1366,
+        49
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1038,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 63,
+        "rounds": [
+          {
+            "pending": 60,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 34
+          },
+          {
+            "pending": 24,
+            "proved": 0,
+            "tasks": 60,
+            "witnesses": 20
+          },
+          {
+            "pending": 12,
+            "proved": 0,
+            "tasks": 24,
+            "witnesses": 13
+          }
+        ],
+        "sat": 120,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 124,
+        "targeted": 0,
+        "tasks": 164,
+        "tested": 120,
+        "unknown": 0,
+        "witnesses": 67
+      }
+    },
+    "wall": 27.6092
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "none"
+    },
+    "cpu": 4.6446,
+    "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "none",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 839.762,
+      "cpu": 6.2594,
+      "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+      "ok": true,
+      "slack": 0.516048,
+      "warning": 0
+    },
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu",
+    "trace": {
+      "graph": [
+        1366,
+        49
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1123,
+        "features": 0,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 0,
+        "rounds": [
+          {
+            "pending": 53,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 39
+          },
+          {
+            "pending": 31,
+            "proved": 0,
+            "tasks": 53,
+            "witnesses": 29
+          },
+          {
+            "pending": 4,
+            "proved": 0,
+            "tasks": 31,
+            "witnesses": 4
+          }
+        ],
+        "sat": 114,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 129,
+        "targeted": 0,
+        "tasks": 164,
+        "tested": 114,
+        "unknown": 0,
+        "witnesses": 72
+      }
+    },
+    "wall": 21.1078
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "price": "phase9"
+    },
+    "cpu": 5.6226,
+    "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "priced",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 839.762,
+      "cpu": 6.2594,
+      "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+      "ok": true,
+      "slack": 0.516048,
+      "warning": 0
+    },
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu",
+    "trace": {
+      "graph": [
+        1366,
+        49
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1038,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 63,
+        "rounds": [
+          {
+            "pending": 60,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 34
+          },
+          {
+            "pending": 24,
+            "proved": 0,
+            "tasks": 60,
+            "witnesses": 20
+          },
+          {
+            "pending": 12,
+            "proved": 0,
+            "tasks": 24,
+            "witnesses": 13
+          }
+        ],
+        "sat": 120,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 124,
+        "targeted": 0,
+        "tasks": 164,
+        "tested": 120,
+        "unknown": 0,
+        "witnesses": 67
+      }
+    },
+    "wall": 18.1851
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "random"
+    },
+    "cpu": 5.3703,
+    "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "random",
+    "rss_kib": 342164,
+    "screen": {
+      "area": 839.762,
+      "cpu": 6.2594,
+      "digest": "e5a2305ed11ba8de8b15e7c5cfec6a463d6d97a5bc0ab3831d7d8780e3a56b70",
+      "ok": true,
+      "slack": 0.516048,
+      "warning": 0
+    },
+    "source": "f945e0a392ba2afcf13c999fd48128f481ac620fabaaa383bed159f9239be4f3",
+    "top": "riscv_alu",
+    "trace": {
+      "graph": [
+        1366,
+        49
+      ],
+      "stats": {
+        "available": 0,
+        "checks": 0,
+        "expanded": 1114,
+        "features": 240,
+        "proved": 0,
+        "proved_subsets": 0,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 34,
+        "rounds": [
+          {
+            "pending": 49,
+            "proved": 0,
+            "tasks": 80,
+            "witnesses": 30
+          },
+          {
+            "pending": 25,
+            "proved": 0,
+            "tasks": 49,
+            "witnesses": 21
+          },
+          {
+            "pending": 6,
+            "proved": 0,
+            "tasks": 25,
+            "witnesses": 6
+          }
+        ],
+        "sat": 98,
+        "saved": 0,
+        "selected": 0,
+        "sites": 80,
+        "solved": 110,
+        "targeted": 0,
+        "tasks": 154,
+        "tested": 98,
+        "unknown": 0,
+        "witnesses": 57
+      }
+    },
+    "wall": 16.3968
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "fold"
+    },
+    "cpu": 1.538,
+    "digest": "255759f57bb579995db7c60323512d34d92652e7b89125e739f4b0ee89ba0597",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "fold",
+    "rss_kib": 287908,
+    "screen": {
+      "area": 77.406,
+      "cpu": 1.4258,
+      "digest": "255759f57bb579995db7c60323512d34d92652e7b89125e739f4b0ee89ba0597",
+      "ok": true,
+      "slack": 1.378941,
+      "warning": 0
+    },
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder",
+    "trace": {
+      "graph": [
+        119,
+        12
+      ],
+      "stats": {
+        "available": 2,
+        "checks": 1,
+        "expanded": 593,
+        "features": 177,
+        "proved": 6,
+        "proved_subsets": 1,
+        "remote_proved": 2,
+        "remote_selected": 1,
+        "remote_tested": 32,
+        "rounds": [
+          {
+            "pending": 61,
+            "proved": 2,
+            "tasks": 80,
+            "witnesses": 41
+          },
+          {
+            "pending": 45,
+            "proved": 5,
+            "tasks": 61,
+            "witnesses": 38
+          },
+          {
+            "pending": 35,
+            "proved": 6,
+            "tasks": 45,
+            "witnesses": 34
+          }
+        ],
+        "sat": 213,
+        "saved": 6,
+        "selected": 2,
+        "sites": 80,
+        "solved": 153,
+        "targeted": 32,
+        "tasks": 186,
+        "tested": 172,
+        "unknown": 0,
+        "witnesses": 112
+      }
+    },
+    "wall": 7.1125
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "goals"
+    },
+    "cpu": 2.7641,
+    "digest": "8a897ed42e0b1012a63dabb8732681434a25bfa302c996aba0fe6ed9418a8560",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "goals",
+    "rss_kib": 285380,
+    "screen": {
+      "area": 81.396,
+      "cpu": 1.4656,
+      "digest": "8a897ed42e0b1012a63dabb8732681434a25bfa302c996aba0fe6ed9418a8560",
+      "ok": true,
+      "slack": 1.411553,
+      "warning": 0
+    },
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder",
+    "trace": {
+      "graph": [
+        127,
+        13
+      ],
+      "stats": {
+        "available": 3,
+        "checks": 1,
+        "expanded": 604,
+        "features": 177,
+        "proved": 7,
+        "proved_subsets": 1,
+        "remote_proved": 2,
+        "remote_selected": 1,
+        "remote_tested": 32,
+        "rounds": [
+          {
+            "pending": 65,
+            "proved": 2,
+            "tasks": 80,
+            "witnesses": 50
+          },
+          {
+            "pending": 43,
+            "proved": 6,
+            "tasks": 65,
+            "witnesses": 39
+          },
+          {
+            "pending": 36,
+            "proved": 7,
+            "tasks": 43,
+            "witnesses": 33
+          }
+        ],
+        "sat": 210,
+        "saved": 8,
+        "selected": 3,
+        "sites": 80,
+        "solved": 164,
+        "targeted": 32,
+        "tasks": 188,
+        "tested": 169,
+        "unknown": 0,
+        "witnesses": 119
+      }
+    },
+    "wall": 12.542
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early"
+    },
+    "cpu": 3.379,
+    "digest": "e2fa2319825c6a1dcab3f11b948695d7d434688f6b5d09946109256eeaccc69e",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "learned",
+    "rss_kib": 285380,
+    "screen": {
+      "area": 84.322,
+      "cpu": 1.6233,
+      "digest": "e2fa2319825c6a1dcab3f11b948695d7d434688f6b5d09946109256eeaccc69e",
+      "ok": true,
+      "slack": 1.358815,
+      "warning": 0
+    },
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder",
+    "trace": {
+      "graph": [
+        134,
+        12
+      ],
+      "stats": {
+        "available": 2,
+        "checks": 1,
+        "expanded": 620,
+        "features": 177,
+        "proved": 7,
+        "proved_subsets": 1,
+        "remote_proved": 2,
+        "remote_selected": 0,
+        "remote_tested": 29,
+        "rounds": [
+          {
+            "pending": 67,
+            "proved": 2,
+            "tasks": 80,
+            "witnesses": 49
+          },
+          {
+            "pending": 48,
+            "proved": 4,
+            "tasks": 67,
+            "witnesses": 38
+          },
+          {
+            "pending": 39,
+            "proved": 7,
+            "tasks": 48,
+            "witnesses": 33
+          }
+        ],
+        "sat": 222,
+        "saved": 7,
+        "selected": 2,
+        "sites": 80,
+        "solved": 174,
+        "targeted": 32,
+        "tasks": 195,
+        "tested": 181,
+        "unknown": 0,
+        "witnesses": 120
+      }
+    },
+    "wall": 8.9108
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "none"
+    },
+    "cpu": 2.5478,
+    "digest": "b0e088229340c28b414d39f6f3ad1dfbe23bfdd78e16475b1ee8bf64f984c5e6",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "none",
+    "rss_kib": 285380,
+    "screen": {
+      "area": 83.79,
+      "cpu": 1.6271,
+      "digest": "b0e088229340c28b414d39f6f3ad1dfbe23bfdd78e16475b1ee8bf64f984c5e6",
+      "ok": true,
+      "slack": 1.464209,
+      "warning": 0
+    },
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder",
+    "trace": {
+      "graph": [
+        126,
+        12
+      ],
+      "stats": {
+        "available": 4,
+        "checks": 1,
+        "expanded": 602,
+        "features": 0,
+        "proved": 8,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 0,
+        "rounds": [
+          {
+            "pending": 70,
+            "proved": 3,
+            "tasks": 80,
+            "witnesses": 52
+          },
+          {
+            "pending": 52,
+            "proved": 7,
+            "tasks": 70,
+            "witnesses": 40
+          },
+          {
+            "pending": 44,
+            "proved": 8,
+            "tasks": 52,
+            "witnesses": 42
+          }
+        ],
+        "sat": 249,
+        "saved": 11,
+        "selected": 4,
+        "sites": 80,
+        "solved": 189,
+        "targeted": 32,
+        "tasks": 202,
+        "tested": 208,
+        "unknown": 0,
+        "witnesses": 133
+      }
+    },
+    "wall": 12.8304
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "price": "phase9"
+    },
+    "cpu": 3.2041,
+    "digest": "e2fa2319825c6a1dcab3f11b948695d7d434688f6b5d09946109256eeaccc69e",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "priced",
+    "rss_kib": 289892,
+    "screen": {
+      "area": 84.322,
+      "cpu": 1.6233,
+      "digest": "e2fa2319825c6a1dcab3f11b948695d7d434688f6b5d09946109256eeaccc69e",
+      "ok": true,
+      "slack": 1.358815,
+      "warning": 0
+    },
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder",
+    "trace": {
+      "graph": [
+        134,
+        12
+      ],
+      "stats": {
+        "available": 2,
+        "checks": 4,
+        "expanded": 620,
+        "features": 177,
+        "proved": 7,
+        "proved_subsets": 4,
+        "remote_proved": 2,
+        "remote_selected": 0,
+        "remote_tested": 29,
+        "rounds": [
+          {
+            "pending": 67,
+            "proved": 2,
+            "tasks": 80,
+            "witnesses": 49
+          },
+          {
+            "pending": 48,
+            "proved": 4,
+            "tasks": 67,
+            "witnesses": 38
+          },
+          {
+            "pending": 39,
+            "proved": 7,
+            "tasks": 48,
+            "witnesses": 33
+          }
+        ],
+        "sat": 225,
+        "saved": 7,
+        "selected": 2,
+        "sites": 80,
+        "solved": 174,
+        "targeted": 32,
+        "tasks": 195,
+        "tested": 181,
+        "unknown": 0,
+        "witnesses": 120
+      }
+    },
+    "wall": 23.3366
+  },
+  {
+    "cfg": {
+      "int8": true,
+      "method": "retrieve",
+      "pair": "operand-early",
+      "retrieval": "random"
+    },
+    "cpu": 2.8545,
+    "digest": "93ddbb55a93e4991d0b5a0bf3a73655daf09173f42d7cf020730a6ae9dba387c",
+    "models": {
+      "operand-early": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+      "phase9": "4fa38e0cdce5ad781f430db73d77237027780fe3a2193f5a27a199a1c041b762"
+    },
+    "name": "random",
+    "rss_kib": 287908,
+    "screen": {
+      "area": 89.908,
+      "cpu": 1.6983,
+      "digest": "93ddbb55a93e4991d0b5a0bf3a73655daf09173f42d7cf020730a6ae9dba387c",
+      "ok": true,
+      "slack": 1.352206,
+      "warning": 0
+    },
+    "source": "7a6ba60fb8f5934b09bc3370e3657913fbd70aec650a17643d9e83ac4adb24bf",
+    "top": "riscv_decoder",
+    "trace": {
+      "graph": [
+        136,
+        13
+      ],
+      "stats": {
+        "available": 3,
+        "checks": 1,
+        "expanded": 616,
+        "features": 177,
+        "proved": 5,
+        "proved_subsets": 1,
+        "remote_proved": 0,
+        "remote_selected": 0,
+        "remote_tested": 7,
+        "rounds": [
+          {
+            "pending": 67,
+            "proved": 1,
+            "tasks": 80,
+            "witnesses": 53
+          },
+          {
+            "pending": 45,
+            "proved": 5,
+            "tasks": 67,
+            "witnesses": 39
+          },
+          {
+            "pending": 39,
+            "proved": 5,
+            "tasks": 45,
+            "witnesses": 33
+          }
+        ],
+        "sat": 217,
+        "saved": 8,
+        "selected": 3,
+        "sites": 80,
+        "solved": 169,
+        "targeted": 32,
+        "tasks": 192,
+        "tested": 176,
+        "unknown": 0,
+        "witnesses": 122
+      }
+    },
+    "wall": 14.3613
+  }
+]

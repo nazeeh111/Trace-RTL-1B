@@ -1,0 +1,42 @@
+imitate-101-full solved 406 cheaper 126 nominal 0.053542 cpu 16.4233 wall 128.2596
+nominal-101-full solved 418 cheaper 132 nominal 0.0571005 cpu 15.9741 wall 121.6073
+mapped-101-full solved 411 cheaper 126 nominal 0.0524217 cpu 16.1482 wall 116.1894
+imitate-404-full solved 406 cheaper 128 nominal 0.0545305 cpu 16.5404 wall 107.7303
+waiting nominal 404
+nominal-404-full solved 418 cheaper 133 nominal 0.05743 cpu 16.1117 wall 110.5139
+mapped-404-full solved 413 cheaper 128 nominal 0.0535091 cpu 16.1559 wall 82.0943
+imitate-607-full solved 404 cheaper 124 nominal 0.0533443 cpu 16.7814 wall 119.3518
+nominal-607-full solved 420 cheaper 135 nominal 0.0576277 cpu 16.3603 wall 123.3279
+mapped-607-full solved 418 cheaper 130 nominal 0.0556178 cpu 16.5756 wall 120.7688
+tasks 512 circuits 2294 cpu 23.329 {'code': 'c163ba48d031a2b63162d07d48626460634ffb913d936d16514c4f8ebf62ea6c', 'identity': 'd8f2d51bfbb8f1f2730ab819ae1bbc6bb4dcc1f94c28e7fa74b65d0786b2b660', 'batch': 96, 'timed': True}
+0 96 cpu 24.774 wall 168.692
+960 96 cpu 39.952 wall 252.61
+1920 96 cpu 55.979 wall 344.107
+early-full {'cost': 3383.786, 'request': 3396.82, 'keep': 3366.496, 'win': 28, 'loss': 33, 'untimed': 0, 'miss': 0, 'gain': 0.0051097, 'raw': -0.0038519}
+early-counterexample {'cost': 3383.786, 'request': 3389.106, 'keep': 3372.348, 'win': 14, 'loss': 17, 'untimed': 0, 'miss': 0, 'gain': 0.0033802, 'raw': -0.0015722}
+early-random {'cost': 3383.786, 'request': 3389.106, 'keep': 3376.604, 'win': 7, 'loss': 12, 'untimed': 0, 'miss': 0, 'gain': 0.0021225, 'raw': -0.0015722}
+frozen-full {'cost': 3383.786, 'request': 3384.052, 'keep': 3366.762, 'win': 23, 'loss': 26, 'untimed': 0, 'miss': 0, 'gain': 0.0050311, 'raw': -7.86e-05}
+frozen-counterexample {'cost': 3383.786, 'request': 3382.722, 'keep': 3376.87, 'win': 10, 'loss': 10, 'untimed': 0, 'miss': 0, 'gain': 0.0020439, 'raw': 0.0003144}
+frozen-random {'cost': 3383.786, 'request': 3383.254, 'keep': 3378.998, 'win': 7, 'loss': 6, 'untimed': 0, 'miss': 0, 'gain': 0.001415, 'raw': 0.0001572}
+contract-full {'cost': 3383.786, 'request': 3398.682, 'keep': 3376.072, 'win': 11, 'loss': 21, 'untimed': 0, 'miss': 0, 'gain': 0.0022797, 'raw': -0.0044022}
+contract-counterexample {'cost': 3383.786, 'request': 3384.052, 'keep': 3381.658, 'win': 3, 'loss': 4, 'untimed': 0, 'miss': 0, 'gain': 0.0006289, 'raw': -7.86e-05}
+contract-random {'cost': 3383.786, 'request': 3384.052, 'keep': 3381.924, 'win': 2, 'loss': 3, 'untimed': 0, 'miss': 0, 'gain': 0.0005503, 'raw': -7.86e-05}
+fold-full {'cost': 3383.786, 'request': 3386.446, 'keep': 3374.476, 'win': 12, 'loss': 18, 'untimed': 0, 'miss': 0, 'gain': 0.0027514, 'raw': -0.0007861}
+fold-counterexample {'cost': 3383.786, 'request': 3390.968, 'keep': 3379.796, 'win': 5, 'loss': 11, 'untimed': 0, 'miss': 0, 'gain': 0.0011792, 'raw': -0.0021225}
+fold-random {'cost': 3383.786, 'request': 3389.106, 'keep': 3380.594, 'win': 3, 'loss': 9, 'untimed': 0, 'miss': 0, 'gain': 0.0009433, 'raw': -0.0015722}
+wide-full {'cost': 3383.786, 'request': 3382.988, 'keep': 3367.028, 'win': 24, 'loss': 24, 'untimed': 0, 'miss': 0, 'gain': 0.0049524, 'raw': 0.0002358}
+wide-counterexample {'cost': 3383.786, 'request': 3383.254, 'keep': 3372.348, 'win': 15, 'loss': 16, 'untimed': 0, 'miss': 0, 'gain': 0.0033802, 'raw': 0.0001572}
+wide-random {'cost': 3383.786, 'request': 3383.254, 'keep': 3377.668, 'win': 7, 'loss': 8, 'untimed': 0, 'miss': 0, 'gain': 0.001808, 'raw': 0.0001572}
+int8-full {'cost': 3383.786, 'request': 3394.16, 'keep': 3366.23, 'win': 26, 'loss': 32, 'untimed': 0, 'miss': 0, 'gain': 0.0051883, 'raw': -0.0030658}
+int8-counterexample {'cost': 3383.786, 'request': 3390.436, 'keep': 3373.146, 'win': 13, 'loss': 19, 'untimed': 0, 'miss': 0, 'gain': 0.0031444, 'raw': -0.0019653}
+int8-random {'cost': 3383.786, 'request': 3389.106, 'keep': 3376.604, 'win': 8, 'loss': 12, 'untimed': 0, 'miss': 0, 'gain': 0.0021225, 'raw': -0.0015722}
+imitate-101-full {'cost': 3383.786, 'request': 3394.426, 'keep': 3363.836, 'win': 31, 'loss': 34, 'untimed': 0, 'miss': 0, 'gain': 0.0058958, 'raw': -0.0031444}
+nominal-101-full {'cost': 3383.786, 'request': 3399.48, 'keep': 3366.496, 'win': 26, 'loss': 39, 'untimed': 0, 'miss': 0, 'gain': 0.0051097, 'raw': -0.004638}
+mapped-101-full {'cost': 3383.786, 'request': 3400.012, 'keep': 3366.762, 'win': 26, 'loss': 37, 'untimed': 0, 'miss': 0, 'gain': 0.0050311, 'raw': -0.0047952}
+imitate-404-full {'cost': 3383.786, 'request': 3395.756, 'keep': 3364.634, 'win': 29, 'loss': 36, 'untimed': 0, 'miss': 0, 'gain': 0.0056599, 'raw': -0.0035375}
+nominal-404-full {'cost': 3383.786, 'request': 3400.012, 'keep': 3366.496, 'win': 26, 'loss': 39, 'untimed': 0, 'miss': 0, 'gain': 0.0051097, 'raw': -0.0047952}
+mapped-404-full {'cost': 3383.786, 'request': 3400.278, 'keep': 3367.294, 'win': 27, 'loss': 35, 'untimed': 0, 'miss': 0, 'gain': 0.0048738, 'raw': -0.0048738}
+imitate-607-full {'cost': 3383.786, 'request': 3394.426, 'keep': 3365.166, 'win': 29, 'loss': 32, 'untimed': 0, 'miss': 0, 'gain': 0.0055027, 'raw': -0.0031444}
+nominal-607-full {'cost': 3383.786, 'request': 3397.352, 'keep': 3364.9, 'win': 29, 'loss': 36, 'untimed': 0, 'miss': 0, 'gain': 0.0055813, 'raw': -0.0040091}
+mapped-607-full {'cost': 3383.786, 'request': 3397.618, 'keep': 3366.496, 'win': 29, 'loss': 35, 'untimed': 0, 'miss': 0, 'gain': 0.0051097, 'raw': -0.0040877}
+COMPLETE

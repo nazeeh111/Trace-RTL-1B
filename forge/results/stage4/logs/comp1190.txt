@@ -1,0 +1,37 @@
+prepare {'dev': 122, 'dev_tasks': 3952, 'dev_states': 7851, 'mixed': 238, 'mixed_tasks': 5811, 'mixed_states': 11602, 'fit': 702, 'fit_tasks': 21400, 'fit_states': 42487, 'manifest': '7a7b6a4c353b4dfd2235b55949a05b73ed07bb1d9b63faf3c83dfef849ac0d79', 'decoder': 'a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc', 'samples': 72} [6.13626852, 32.13839205901604] 1329164
+coverage 0 steps 25 elapsed [8, 48]
+prepare {'dev': 122, 'dev_tasks': 3952, 'dev_states': 7851, 'mixed': 238, 'mixed_tasks': 5811, 'mixed_states': 11602, 'fit': 702, 'fit_tasks': 21400, 'fit_states': 42487, 'manifest': '7a7b6a4c353b4dfd2235b55949a05b73ed07bb1d9b63faf3c83dfef849ac0d79', 'decoder': 'a05fe9cb4052019d5e91d3d1be2c1f268e4517ca37ccf6349aba3d1d3c17f9fc', 'samples': 72} [5.8348346200000005, 35.4197235419997] 1327440
+recovered coverage 25 0 25
+coverage 0 steps 160 elapsed [40, 303]
+coverage 0 steps 320 elapsed [75, 456]
+coverage epoch 1 dev@1 0.811998 search 224 0.0799083
+coverage 1 steps 480 elapsed [124, 770]
+coverage 1 steps 640 elapsed [160, 973]
+coverage epoch 2 dev@1 0.818877 search 224 0.0782082
+coverage 2 steps 800 elapsed [208, 1253]
+coverage 2 steps 960 elapsed [244, 1380]
+coverage epoch 3 dev@1 0.826137 search 224 0.0767297
+coverage 3 steps 1120 elapsed [293, 1625]
+coverage 3 steps 1280 elapsed [332, 1809]
+coverage epoch 4 dev@1 0.827283 search 220 0.0737729
+coverage 4 steps 1440 elapsed [380, 2045]
+coverage 4 steps 1600 elapsed [417, 2248]
+coverage epoch 5 dev@1 0.833779 search 223 0.0730337
+coverage mixed {'states': 11602, 'tokens': 140572, 'actions': 978935, 'loss': 0.672057, 'top1': 0.786244, 'top5': 0.974573} best 1 cpu,wall [452.91272718600004, 2441.9681448659976]
+marginal 0 steps 160 elapsed [38, 180]
+marginal 0 steps 320 elapsed [76, 401]
+marginal epoch 1 dev@1 0.82015 search 217 0.0717771
+marginal 1 steps 480 elapsed [126, 679]
+marginal 1 steps 640 elapsed [163, 840]
+marginal epoch 2 dev@1 0.82308 search 219 0.0702986
+marginal 2 steps 800 elapsed [212, 1133]
+marginal 2 steps 960 elapsed [247, 1339]
+marginal epoch 3 dev@1 0.832633 search 214 0.0732555
+marginal 3 steps 1120 elapsed [293, 1601]
+marginal 3 steps 1280 elapsed [331, 1847]
+marginal epoch 4 dev@1 0.837091 search 220 0.0702986
+marginal 4 steps 1440 elapsed [378, 2095]
+marginal 4 steps 1600 elapsed [412, 2304]
+marginal epoch 5 dev@1 0.840657 search 212 0.0702986
+marginal mixed {'states': 11602, 'tokens': 140572, 'actions': 978935, 'loss': 0.614569, 'top1': 0.797966, 'top5': 0.974056} best 3 cpu,wall [1376.319528239, 8503.971563359955]
+COMPLETE

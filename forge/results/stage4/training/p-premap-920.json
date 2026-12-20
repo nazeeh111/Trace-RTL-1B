@@ -1,0 +1,234 @@
+{
+  "run": {
+    "history": [
+      {
+        "cpu": 10.426,
+        "dev": {
+          "accuracy": 0.81928,
+          "area_mape": 0.086115,
+          "charge_mae": 0.43176,
+          "decisive": 83,
+          "delay_mae": 0.081715,
+          "loss": 2.594017,
+          "mean_regret": 0.016136,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 1,
+        "rss_kib": 552292,
+        "train": 2.26232,
+        "wall": 96.436
+      },
+      {
+        "cpu": 13.153,
+        "dev": {
+          "accuracy": 0.80723,
+          "area_mape": 0.078228,
+          "charge_mae": 0.43351,
+          "decisive": 83,
+          "delay_mae": 0.095376,
+          "loss": 2.485072,
+          "mean_regret": 0.016482,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 2,
+        "rss_kib": 552292,
+        "train": 2.20134,
+        "wall": 118.024
+      },
+      {
+        "cpu": 15.782,
+        "dev": {
+          "accuracy": 0.81928,
+          "area_mape": 0.090297,
+          "charge_mae": 0.43013,
+          "decisive": 83,
+          "delay_mae": 0.096112,
+          "loss": 2.616582,
+          "mean_regret": 0.016482,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 3,
+        "rss_kib": 552292,
+        "train": 2.12201,
+        "wall": 135.88
+      },
+      {
+        "cpu": 18.428,
+        "dev": {
+          "accuracy": 0.80723,
+          "area_mape": 0.08773,
+          "charge_mae": 0.4311,
+          "decisive": 83,
+          "delay_mae": 0.083617,
+          "loss": 2.557631,
+          "mean_regret": 0.016482,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 4,
+        "rss_kib": 552292,
+        "train": 2.09663,
+        "wall": 152.539
+      },
+      {
+        "cpu": 21.38,
+        "dev": {
+          "accuracy": 0.81928,
+          "area_mape": 0.08367,
+          "charge_mae": 0.44196,
+          "decisive": 83,
+          "delay_mae": 0.0855,
+          "loss": 2.493922,
+          "mean_regret": 0.016778,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 5,
+        "rss_kib": 552292,
+        "train": 2.08769,
+        "wall": 166.853
+      },
+      {
+        "cpu": 24.028,
+        "dev": {
+          "accuracy": 0.83133,
+          "area_mape": 0.075223,
+          "charge_mae": 0.43719,
+          "decisive": 83,
+          "delay_mae": 0.084502,
+          "loss": 2.489547,
+          "mean_regret": 0.016778,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 6,
+        "rss_kib": 552292,
+        "train": 2.00746,
+        "wall": 177.423
+      },
+      {
+        "cpu": 26.635,
+        "dev": {
+          "accuracy": 0.80723,
+          "area_mape": 0.078288,
+          "charge_mae": 0.4385,
+          "decisive": 83,
+          "delay_mae": 0.084952,
+          "loss": 2.493611,
+          "mean_regret": 0.016778,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 7,
+        "rss_kib": 552292,
+        "train": 1.98931,
+        "wall": 187.549
+      },
+      {
+        "cpu": 29.211,
+        "dev": {
+          "accuracy": 0.81928,
+          "area_mape": 0.075181,
+          "charge_mae": 0.43652,
+          "decisive": 83,
+          "delay_mae": 0.084601,
+          "loss": 2.48962,
+          "mean_regret": 0.016778,
+          "n": 104,
+          "nodes_accuracy": 0.6988,
+          "nodes_regret": 0.051551
+        },
+        "epoch": 8,
+        "rss_kib": 552292,
+        "train": 1.98423,
+        "wall": 198.819
+      }
+    ],
+    "meta": {
+      "config": {
+        "depth": 1,
+        "h": 24
+      },
+      "control": {
+        "batch": 32,
+        "credit": 0.7,
+        "epochs": 8,
+        "init": "9631f3721ced6a9e6dcc43f03ba09e437c8e74582630cd7399eaba3e69a7030a",
+        "lr": 0.0012,
+        "seed": 920,
+        "stop": 300,
+        "trade": 2.5
+      },
+      "epoch": 2,
+      "features": "68635610cc364e5b483985cadedc9d523dfa9b2ac6e9bc79962ceee863d7484a",
+      "kind": "signed-cut-charge-v1",
+      "manifest": "fe3165c72ff41e578a05750b3c625a4113ff047b8c932f56713e0c7e83c32c5a",
+      "parameters": 7709,
+      "physical": true
+    },
+    "mixed": {
+      "analytic": {
+        "accuracy": 0.66016,
+        "area_mape": 0.346064,
+        "charge_mae": 0.49603,
+        "decisive": 128,
+        "delay_mae": 0.250345,
+        "loss": 4.120516,
+        "mean_regret": 0.036802,
+        "n": 175,
+        "nodes_accuracy": 0.67578,
+        "nodes_regret": 0.02636
+      },
+      "float": {
+        "accuracy": 0.64844,
+        "area_mape": 0.168773,
+        "charge_mae": 0.4808,
+        "decisive": 128,
+        "delay_mae": 0.125213,
+        "loss": 2.803601,
+        "mean_regret": 0.029983,
+        "n": 175,
+        "nodes_accuracy": 0.67578,
+        "nodes_regret": 0.02636
+      },
+      "int8": {
+        "accuracy": 0.64062,
+        "area_mape": 0.167894,
+        "charge_mae": 0.48144,
+        "decisive": 128,
+        "delay_mae": 0.125699,
+        "loss": 2.804491,
+        "mean_regret": 0.029983,
+        "n": 175,
+        "nodes_accuracy": 0.67578,
+        "nodes_regret": 0.02636
+      }
+    },
+    "stats": {
+      "dev": 104,
+      "dev_gates": 39179,
+      "fit": 520,
+      "fit_gates": 151656,
+      "manifest": "fe3165c72ff41e578a05750b3c625a4113ff047b8c932f56713e0c7e83c32c5a",
+      "mixed": 175,
+      "mixed_gates": 123730,
+      "placed_charges": 0,
+      "total": 799
+    }
+  },
+  "weights": {
+    "p-premap-920": "3c1ca4787fa67f428bb8da500d02149b019862692d20f91ab76472a4d7eb0a9f",
+    "p-premap-920-final": "edde0577c47ed3b25272a304bfef52db7bca94616870ecf79c9c7a6af61b0af8",
+    "p-premap-920-initial": "d1a600db392add8bebd4d60bed71342c18bbb47dcb669bef27454a17547a2f4e"
+  }
+}

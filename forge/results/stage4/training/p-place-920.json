@@ -1,0 +1,233 @@
+{
+  "run": {
+    "history": [
+      {
+        "cpu": 10.21,
+        "dev": {
+          "accuracy": 0.7561,
+          "area_mape": 0.106511,
+          "charge_mae": 0.69635,
+          "decisive": 82,
+          "delay_mae": 0.063839,
+          "loss": 2.575693,
+          "mean_regret": 0.029304,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 1,
+        "rss_kib": 545544,
+        "train": 3.3172,
+        "wall": 75.621
+      },
+      {
+        "cpu": 12.679,
+        "dev": {
+          "accuracy": 0.73171,
+          "area_mape": 0.092601,
+          "charge_mae": 0.6878,
+          "decisive": 82,
+          "delay_mae": 0.061429,
+          "loss": 2.299688,
+          "mean_regret": 0.033984,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 2,
+        "rss_kib": 553940,
+        "train": 2.24752,
+        "wall": 96.385
+      },
+      {
+        "cpu": 15.168,
+        "dev": {
+          "accuracy": 0.70732,
+          "area_mape": 0.083322,
+          "charge_mae": 0.6668,
+          "decisive": 82,
+          "delay_mae": 0.056786,
+          "loss": 2.245399,
+          "mean_regret": 0.033065,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 3,
+        "rss_kib": 553940,
+        "train": 1.99888,
+        "wall": 113.548
+      },
+      {
+        "cpu": 17.977,
+        "dev": {
+          "accuracy": 0.67073,
+          "area_mape": 0.0824,
+          "charge_mae": 0.66986,
+          "decisive": 82,
+          "delay_mae": 0.049686,
+          "loss": 2.201695,
+          "mean_regret": 0.034509,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 4,
+        "rss_kib": 553940,
+        "train": 1.89457,
+        "wall": 131.458
+      },
+      {
+        "cpu": 21.038,
+        "dev": {
+          "accuracy": 0.69512,
+          "area_mape": 0.081312,
+          "charge_mae": 0.66628,
+          "decisive": 82,
+          "delay_mae": 0.051295,
+          "loss": 2.20536,
+          "mean_regret": 0.031871,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 5,
+        "rss_kib": 553940,
+        "train": 1.84645,
+        "wall": 158.197
+      },
+      {
+        "cpu": 24.128,
+        "dev": {
+          "accuracy": 0.70732,
+          "area_mape": 0.081708,
+          "charge_mae": 0.67816,
+          "decisive": 82,
+          "delay_mae": 0.051613,
+          "loss": 2.17494,
+          "mean_regret": 0.031871,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 6,
+        "rss_kib": 553940,
+        "train": 1.80252,
+        "wall": 187.364
+      },
+      {
+        "cpu": 26.691,
+        "dev": {
+          "accuracy": 0.70732,
+          "area_mape": 0.078185,
+          "charge_mae": 0.67327,
+          "decisive": 82,
+          "delay_mae": 0.050759,
+          "loss": 2.156198,
+          "mean_regret": 0.031871,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 7,
+        "rss_kib": 553940,
+        "train": 1.78027,
+        "wall": 191.344
+      },
+      {
+        "cpu": 29.286,
+        "dev": {
+          "accuracy": 0.70732,
+          "area_mape": 0.077279,
+          "charge_mae": 0.67199,
+          "decisive": 82,
+          "delay_mae": 0.05054,
+          "loss": 2.151946,
+          "mean_regret": 0.031871,
+          "n": 104,
+          "nodes_accuracy": 0.67073,
+          "nodes_regret": 0.028836
+        },
+        "epoch": 8,
+        "rss_kib": 553940,
+        "train": 1.76323,
+        "wall": 211.414
+      }
+    ],
+    "meta": {
+      "config": {
+        "depth": 1,
+        "h": 24
+      },
+      "control": {
+        "batch": 32,
+        "credit": 0.7,
+        "epochs": 8,
+        "init": "9631f3721ced6a9e6dcc43f03ba09e437c8e74582630cd7399eaba3e69a7030a",
+        "lr": 0.0012,
+        "seed": 920,
+        "stop": 300,
+        "trade": 2.5
+      },
+      "epoch": 8,
+      "features": "68635610cc364e5b483985cadedc9d523dfa9b2ac6e9bc79962ceee863d7484a",
+      "kind": "signed-cut-charge-v1",
+      "manifest": "8a11d5aef2db0f20b3e0d816bab76b100a8b8ae535b17c893a655c7a9d2b2acf",
+      "parameters": 7709,
+      "physical": true
+    },
+    "mixed": {
+      "analytic": {
+        "accuracy": 0.648,
+        "area_mape": 0.220323,
+        "charge_mae": 0.62809,
+        "decisive": 125,
+        "delay_mae": 0.235948,
+        "loss": 3.687041,
+        "mean_regret": 0.038533,
+        "n": 175,
+        "nodes_accuracy": 0.672,
+        "nodes_regret": 0.025652
+      },
+      "float": {
+        "accuracy": 0.672,
+        "area_mape": 0.180521,
+        "charge_mae": 0.67317,
+        "decisive": 125,
+        "delay_mae": 0.112478,
+        "loss": 2.672527,
+        "mean_regret": 0.038568,
+        "n": 175,
+        "nodes_accuracy": 0.672,
+        "nodes_regret": 0.025652
+      },
+      "int8": {
+        "accuracy": 0.664,
+        "area_mape": 0.180656,
+        "charge_mae": 0.67479,
+        "decisive": 125,
+        "delay_mae": 0.113807,
+        "loss": 2.670463,
+        "mean_regret": 0.038372,
+        "n": 175,
+        "nodes_accuracy": 0.672,
+        "nodes_regret": 0.025652
+      }
+    },
+    "stats": {
+      "dev": 104,
+      "dev_gates": 39179,
+      "fit": 520,
+      "fit_gates": 151656,
+      "manifest": "8a11d5aef2db0f20b3e0d816bab76b100a8b8ae535b17c893a655c7a9d2b2acf",
+      "mixed": 175,
+      "mixed_gates": 123730,
+      "placed_charges": 0,
+      "total": 799
+    }
+  },
+  "weights": {
+    "p-place-920": "5e50c42e673a6a052cff36eb144c30cf04c121bbd4cc975a766786a37b179b3d",
+    "p-place-920-initial": "1f107a5517efb03c9b2a69db79fd4c61025bb14e8aa5229a6684a5eac2853d0d"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "fold": {
+    "int8": true,
+    "method": "retrieve",
+    "pair": "fold"
+  },
+  "goals": {
+    "int8": true,
+    "method": "retrieve",
+    "pair": "operand-early",
+    "retrieval": "goals"
+  },
+  "learned": {
+    "int8": true,
+    "method": "retrieve",
+    "pair": "operand-early"
+  },
+  "none": {
+    "int8": true,
+    "method": "retrieve",
+    "pair": "operand-early",
+    "retrieval": "none"
+  },
+  "priced": {
+    "int8": true,
+    "method": "retrieve",
+    "pair": "operand-early",
+    "price": "phase9"
+  },
+  "random": {
+    "int8": true,
+    "method": "retrieve",
+    "pair": "operand-early",
+    "retrieval": "random"
+  }
+}

@@ -1,0 +1,266 @@
+make: Entering directory './forge'
+python3 recover/tutor.py
+0 [ 4.48730469  0.64404297 32.        ] [  0   0 329 353 349 351 340 326]
+1 [ 3.9921875   0.82080078 32.        ] [  0   0 539 416 325 288 250 230]
+2 [ 4.01269531  0.77783203 32.        ] [  0   0 542 402 319 293 257 235]
+python3 relation/check.py
+980 terminal problems, 8 code symmetries, input permutations, 769 graph witnesses verified
+python3 relation/check_observe.py
+exhaustive intervention checks 272 selected 75 refuted patterns 228 refinements 262
+python3 relation/check_ripple.py
+verified node interventions 283 edits 51 priced 28 batch isolation and training loss
+python3 relation/check_set.py
+set attention agrees with dense reference, permuting operands preserves logits
+python3 relation/check_switch.py
+Gradient, order invariance, two independent routers, float and int8 replay, damaged export checks passed.
+python3 relation/check_exact.py
+bounded relation synthesis agrees with independent enumeration on 1173 questions
+python3 factor/check_factor.py
+matched exact 309 resource bounds 91 symmetries 143 covers 1044 rewrites 2367 circuits 315
+python3 order/check_order.py
+Cofactor, multi-output reconstruction and 912 exhaustive ordering checks passed.
+python3 phase/virtual.py
+signed virtual mappings 8659 CPU 0.7324
+python3 phase/check_fields.py
+amortized area conserved across 48 graphs with repeated pins
+antisymmetric comparison verified in float and dynamic int8
+tested permutation and zero dependence on auxiliary predictions for 20 scratch states
+python3 phase/check_posterior.py
+sequential and direct prediction agree, positive costs sum to area, cache resets
+python3 evaluation/check_gate.py
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 15.097s
+
+OK
+python3 checks.py
+........
+----------------------------------------------------------------------
+Ran 8 tests in 1.120s
+
+OK
+python3 check_diagram.py
+cross-checked Python and C++ on 64 graphs, 128 corruptions, 64 truth tables and malformed artifacts
+make: Leaving directory './forge'
+checked transitions 30372 verified complete plans 11
+base24.safetensors: OK
+c-coverage-222-final.safetensors: OK
+c-coverage-222.safetensors: OK
+c-marginal-222-final.safetensors: OK
+c-marginal-222.safetensors: OK
+circuit-291.safetensors: OK
+circuit-503.safetensors: OK
+circuit-731-final.safetensors: OK
+circuit-731-initial.safetensors: OK
+circuit-731.safetensors: OK
+conditional-211-final.safetensors: OK
+conditional-211-initial.safetensors: OK
+conditional-211.safetensors: OK
+conditional-557-final.safetensors: OK
+conditional-557-initial.safetensors: OK
+conditional-557.safetensors: OK
+conditional-831-final.safetensors: OK
+conditional-831-initial.safetensors: OK
+conditional-831.safetensors: OK
+cone-291.safetensors: OK
+cone-503.safetensors: OK
+cone-731-final.safetensors: OK
+cone-731-initial.safetensors: OK
+cone-731.safetensors: OK
+cost-imitate-101.safetensors: OK
+cost-imitate-404.safetensors: OK
+cost-imitate-607.safetensors: OK
+cost-mapped-101.safetensors: OK
+cost-mapped-404.safetensors: OK
+cost-mapped-607.safetensors: OK
+cost-nominal-101.safetensors: OK
+cost-nominal-404.safetensors: OK
+cost-nominal-607.safetensors: OK
+cut-area-int8.safetensors: OK
+cut-area.safetensors: OK
+cut-rank-int8.safetensors: OK
+cut-rank.safetensors: OK
+factor-local-508-final.safetensors: OK
+factor-local-508-initial.safetensors: OK
+factor-local-508.safetensors: OK
+factor-local-71-final.safetensors: OK
+factor-local-71-initial.safetensors: OK
+factor-local-71.safetensors: OK
+factor-pair-508-final.safetensors: OK
+factor-pair-508-initial.safetensors: OK
+factor-pair-508.safetensors: OK
+factor-pair-71-final.safetensors: OK
+factor-pair-71-initial.safetensors: OK
+factor-pair-71.safetensors: OK
+factor-shared-508-final.safetensors: OK
+factor-shared-508-initial.safetensors: OK
+factor-shared-508.safetensors: OK
+factor-shared-71-final.safetensors: OK
+factor-shared-71-initial.safetensors: OK
+factor-shared-71.safetensors: OK
+factor-shared-871-final.safetensors: OK
+factor-shared-871-initial.safetensors: OK
+factor-shared-871.safetensors: OK
+fixed-313.safetensors: OK
+independent-211-final.safetensors: OK
+independent-211-initial.safetensors: OK
+independent-211.safetensors: OK
+independent-557-final.safetensors: OK
+independent-557-initial.safetensors: OK
+independent-557.safetensors: OK
+independent-831-final.safetensors: OK
+independent-831-initial.safetensors: OK
+independent-831.safetensors: OK
+initial-int8.safetensors: OK
+initial.safetensors: OK
+lane-adapter-initial.safetensors: OK
+lane-adapter.safetensors: OK
+lora-313.safetensors: OK
+operand-early-initial.safetensors: OK
+operand-early-int8.safetensors: OK
+operand-early.safetensors: OK
+operand-edge-327-initial.safetensors: OK
+operand-edge-327.safetensors: OK
+operand-prior-327-final.safetensors: OK
+operand-prior-327-initial.safetensors: OK
+operand-prior-327.safetensors: OK
+operand-scratch-327-initial.safetensors: OK
+operand-scratch-327-int8.safetensors: OK
+operand-scratch-327.safetensors: OK
+p-place-313-initial.safetensors: OK
+p-place-313.safetensors: OK
+p-place-788-initial.safetensors: OK
+p-place-788.safetensors: OK
+p-place-920-initial.safetensors: OK
+p-place-920.safetensors: OK
+p-premap-313-final.safetensors: OK
+p-premap-313-initial.safetensors: OK
+p-premap-313.safetensors: OK
+p-premap-788-final.safetensors: OK
+p-premap-788-initial.safetensors: OK
+p-premap-788.safetensors: OK
+p-premap-920-final.safetensors: OK
+p-premap-920-initial.safetensors: OK
+p-premap-920.safetensors: OK
+pair-313.safetensors: OK
+paired-c17-int8.safetensors: OK
+paired-c17.safetensors: OK
+paired-f17-int8.safetensors: OK
+paired-f17.safetensors: OK
+paired-r17-int8.safetensors: OK
+paired-r17.safetensors: OK
+phase1200-final.safetensors: OK
+phase1200-initial.safetensors: OK
+phase1200.safetensors: OK
+phase600-final.safetensors: OK
+phase600-initial.safetensors: OK
+phase600.safetensors: OK
+phase9.safetensors: OK
+pretrain3600-int8.safetensors: OK
+pretrain3600.safetensors: OK
+prices300-initial.safetensors: OK
+prices300.safetensors: OK
+prices600-initial.safetensors: OK
+prices600.safetensors: OK
+r-effect-103-initial.safetensors: OK
+r-effect-103.safetensors: OK
+r-nominal-103-initial.safetensors: OK
+r-nominal-103.safetensors: OK
+r-regression-103-initial.safetensors: OK
+r-regression-103.safetensors: OK
+r-structure-103-initial.safetensors: OK
+r-structure-103.safetensors: OK
+regression-211-final.safetensors: OK
+regression-211-initial.safetensors: OK
+regression-211.safetensors: OK
+regression-557-final.safetensors: OK
+regression-557-initial.safetensors: OK
+regression-557.safetensors: OK
+regression-831-final.safetensors: OK
+regression-831-initial.safetensors: OK
+regression-831.safetensors: OK
+rel-coached-final.safetensors: OK
+rel-coached-initial.safetensors: OK
+rel-coached.safetensors: OK
+rel-deep-911-initial.safetensors: OK
+rel-deep-911.safetensors: OK
+rel-fixed-911-initial.safetensors: OK
+rel-fixed-911.safetensors: OK
+rel-joint-initial.safetensors: OK
+rel-joint.safetensors: OK
+rel-linear.safetensors: OK
+rel-local-initial.safetensors: OK
+rel-local.safetensors: OK
+rel-off-initial.safetensors: OK
+rel-off.safetensors: OK
+rel-raw.safetensors: OK
+rel-separate.safetensors: OK
+rel560-local-173.safetensors: OK
+rel560-local-229.safetensors: OK
+rel560-local-911-initial.safetensors: OK
+rel560-local-911.safetensors: OK
+rel560-off-173.safetensors: OK
+rel560-off-229.safetensors: OK
+rel560-off-911-final.safetensors: OK
+rel560-off-911-initial.safetensors: OK
+rel560-off-911.safetensors: OK
+s-embedding-441-final.safetensors: OK
+s-embedding-441-initial.safetensors: OK
+s-embedding-441.safetensors: OK
+s-embedding-724-final.safetensors: OK
+s-embedding-724-initial.safetensors: OK
+s-embedding-724.safetensors: OK
+s-off-441-final.safetensors: OK
+s-off-441-initial.safetensors: OK
+s-off-441.safetensors: OK
+s-off-724-final.safetensors: OK
+s-off-724-initial.safetensors: OK
+s-off-724.safetensors: OK
+s-set-441-final.safetensors: OK
+s-set-441-initial.safetensors: OK
+s-set-441.safetensors: OK
+s-set-724-final.safetensors: OK
+s-set-724-initial.safetensors: OK
+s-set-724.safetensors: OK
+single-area.safetensors: OK
+single-first.safetensors: OK
+single-length.safetensors: OK
+single-rank-int8.safetensors: OK
+single-rank.safetensors: OK
+source-313.safetensors: OK
+target-313.safetensors: OK
+u-cost-101.safetensors: OK
+u-cost-404.safetensors: OK
+u-cost-607.safetensors: OK
+u-imitate-101.safetensors: OK
+u-imitate-404.safetensors: OK
+u-imitate-607.safetensors: OK
+u-nominal-101.safetensors: OK
+u-nominal-404.safetensors: OK
+u-nominal-607.safetensors: OK
+value-291.safetensors: OK
+value-503.safetensors: OK
+value-731-final.safetensors: OK
+value-731-initial.safetensors: OK
+value-731.safetensors: OK
+wide-scratch-327-initial.safetensors: OK
+wide-scratch-327.safetensors: OK
+witness-counterexample-101.safetensors: OK
+witness-counterexample-404.safetensors: OK
+witness-counterexample-607.safetensors: OK
+witness-exact-101.safetensors: OK
+witness-exact-404.safetensors: OK
+witness-exact-607.safetensors: OK
+witness-random-101.safetensors: OK
+witness-random-404.safetensors: OK
+witness-random-607.safetensors: OK
+word-initial.safetensors: OK
+word.safetensors: OK
+word3000-initial.safetensors: OK
+word3000.safetensors: OK
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 65.202s
+
+OK
+DONE

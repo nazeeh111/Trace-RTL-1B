@@ -1,0 +1,1149 @@
+{
+  "arms": {
+    "equal": {
+      "actions": 201668,
+      "choices": "173048c74e736f78f2fc26c748ecf40db5df89b8dd60cd9e96ce77c1fc192675",
+      "cpu": 0.48798400100000006,
+      "decisions": 30237,
+      "families": {
+        "decompose": {
+          "gap": 500,
+          "n": 3089,
+          "optimal": 2620,
+          "oracle": 16770,
+          "saved": 16270
+        },
+        "interval": {
+          "gap": 199,
+          "n": 2248,
+          "optimal": 2055,
+          "oracle": 19460,
+          "saved": 19261
+        },
+        "stride": {
+          "gap": 260,
+          "n": 2012,
+          "optimal": 1763,
+          "oracle": 11820,
+          "saved": 11560
+        }
+      },
+      "gap": 959,
+      "identity": "equal",
+      "n": 7349,
+      "optimal": 6438,
+      "oracle": 48050,
+      "rss": 228652,
+      "saved": 47091,
+      "transcript": "3458d4f1f1492d1595be96fd5cf7ad6e87022123db303e99fe5c710f8dbf56f2",
+      "versus-greedy": {
+        "better": 304,
+        "gates": 219,
+        "worse": 111
+      },
+      "wall": 3.828701509977691
+    },
+    "greedy": {
+      "actions": 197626,
+      "choices": "77eaae9c7e19f302246cdf7da39188e24df18f21e3ad2a4d7cc5af86501a74a5",
+      "cpu": 0.431074588,
+      "decisions": 30065,
+      "families": {
+        "decompose": {
+          "gap": 583,
+          "n": 3089,
+          "optimal": 2555,
+          "oracle": 16770,
+          "saved": 16187
+        },
+        "interval": {
+          "gap": 268,
+          "n": 2248,
+          "optimal": 1994,
+          "oracle": 19460,
+          "saved": 19192
+        },
+        "stride": {
+          "gap": 327,
+          "n": 2012,
+          "optimal": 1705,
+          "oracle": 11820,
+          "saved": 11493
+        }
+      },
+      "gap": 1178,
+      "identity": "greedy",
+      "n": 7349,
+      "optimal": 6254,
+      "oracle": 48050,
+      "rss": 228268,
+      "saved": 46872,
+      "transcript": "108371ba90f734d73fd0f10155c94214341b7ef49a10b3614a2da595c90ea2ff",
+      "wall": 3.821390261000488
+    },
+    "init-shared-508": {
+      "actions": 251687,
+      "choices": "f0b7801258d2d3b08df60fc758e0de0129dd5ff2bc1537b020ad1fdb1d93a1b9",
+      "cpu": 9.317978780999997,
+      "decisions": 36962,
+      "families": {
+        "decompose": {
+          "gap": 2600,
+          "n": 3089,
+          "optimal": 1324,
+          "oracle": 16770,
+          "saved": 14170
+        },
+        "interval": {
+          "gap": 4891,
+          "n": 2248,
+          "optimal": 252,
+          "oracle": 19460,
+          "saved": 14569
+        },
+        "stride": {
+          "gap": 1983,
+          "n": 2012,
+          "optimal": 871,
+          "oracle": 11820,
+          "saved": 9837
+        }
+      },
+      "gap": 9474,
+      "identity": [
+        "2f3c4e88c149cf124a30735e35e59c9d7b7cc248c34ccf3906cbe4a7206b9ec4",
+        "float"
+      ],
+      "n": 7349,
+      "optimal": 2447,
+      "oracle": 48050,
+      "rss": 257664,
+      "saved": 38576,
+      "transcript": "fbcb6db6584f0c88e08eec6347bfb65d0e7a92032a925ab4b093f57e564b7962",
+      "versus-equal": {
+        "better": 171,
+        "gates": -8515,
+        "worse": 4571
+      },
+      "versus-greedy": {
+        "better": 196,
+        "gates": -8296,
+        "worse": 4508
+      },
+      "versus-lookahead": {
+        "better": 149,
+        "gates": -8444,
+        "worse": 4562
+      },
+      "wall": 36.6551233829814
+    },
+    "init-shared-71": {
+      "actions": 221313,
+      "choices": "92c2b8845400982a97d7f3008ac62f31acd39ca7bf0f5aec7aec4d0f6bbae9da",
+      "cpu": 7.484656874999999,
+      "decisions": 35131,
+      "families": {
+        "decompose": {
+          "gap": 2945,
+          "n": 3089,
+          "optimal": 1177,
+          "oracle": 16770,
+          "saved": 13825
+        },
+        "interval": {
+          "gap": 5062,
+          "n": 2248,
+          "optimal": 197,
+          "oracle": 19460,
+          "saved": 14398
+        },
+        "stride": {
+          "gap": 1977,
+          "n": 2012,
+          "optimal": 865,
+          "oracle": 11820,
+          "saved": 9843
+        }
+      },
+      "gap": 9984,
+      "identity": [
+        "d74f3173a9a704ab2649c2d8c77eda0915cd3445aba136a3c752ba214645cf91",
+        "float"
+      ],
+      "n": 7349,
+      "optimal": 2239,
+      "oracle": 48050,
+      "rss": 257500,
+      "saved": 38066,
+      "transcript": "f51f8ef8497acae0b2e1b8a2079749a8a641ddc9065f91b3b3bc24006fdbc66c",
+      "versus-equal": {
+        "better": 115,
+        "gates": -9025,
+        "worse": 4770
+      },
+      "versus-greedy": {
+        "better": 150,
+        "gates": -8806,
+        "worse": 4697
+      },
+      "versus-lookahead": {
+        "better": 110,
+        "gates": -8954,
+        "worse": 4750
+      },
+      "wall": 36.29605674603954
+    },
+    "init-shared-871": {
+      "actions": 209498,
+      "choices": "31c90cabeb5aee1362664ef09bcaea2370f2d66002ab24db7cd5b73c9de80dec",
+      "cpu": 8.223203783000002,
+      "decisions": 32526,
+      "families": {
+        "decompose": {
+          "gap": 4107,
+          "n": 3089,
+          "optimal": 918,
+          "oracle": 16770,
+          "saved": 12663
+        },
+        "interval": {
+          "gap": 6896,
+          "n": 2248,
+          "optimal": 157,
+          "oracle": 19460,
+          "saved": 12564
+        },
+        "stride": {
+          "gap": 2939,
+          "n": 2012,
+          "optimal": 623,
+          "oracle": 11820,
+          "saved": 8881
+        }
+      },
+      "gap": 13942,
+      "identity": [
+        "a09d0ab4873be83fc3d80c765ed0cd9b21570a667e5390d7597ad4882bebbcd6",
+        "float"
+      ],
+      "n": 7349,
+      "optimal": 1698,
+      "oracle": 48050,
+      "rss": 257692,
+      "saved": 34108,
+      "transcript": "033e06cdaeea8e75e3b3893fd7c5a30a3e8e42d177b6d6a871981a353da9742e",
+      "versus-equal": {
+        "better": 77,
+        "gates": -12983,
+        "worse": 5444
+      },
+      "versus-greedy": {
+        "better": 76,
+        "gates": -12764,
+        "worse": 5388
+      },
+      "versus-lookahead": {
+        "better": 55,
+        "gates": -12912,
+        "worse": 5441
+      },
+      "wall": 52.32662202900974
+    },
+    "int8-shared-508": {
+      "actions": 225793,
+      "choices": "0a58cc4ca748d0a24ef834b3ad88a95e0c65705694e07b387300b2a394efc3e2",
+      "cpu": 9.685576947,
+      "decisions": 32327,
+      "families": {
+        "decompose": {
+          "gap": 88,
+          "n": 3089,
+          "optimal": 3001,
+          "oracle": 16770,
+          "saved": 16682
+        },
+        "interval": {
+          "gap": 67,
+          "n": 2248,
+          "optimal": 2182,
+          "oracle": 19460,
+          "saved": 19393
+        },
+        "stride": {
+          "gap": 56,
+          "n": 2012,
+          "optimal": 1956,
+          "oracle": 11820,
+          "saved": 11764
+        }
+      },
+      "gap": 211,
+      "identity": [
+        "38df1ec5500979c4c819436b84edf44eb187270863e3f3b6d571380fbfd72213",
+        "int8"
+      ],
+      "n": 7349,
+      "optimal": 7139,
+      "oracle": 48050,
+      "rss": 257664,
+      "saved": 47839,
+      "transcript": "869d12194c2d54752fc7b10af6565d49e928ae1eb6079d17cb35bfbd7543558a",
+      "versus-equal": {
+        "better": 795,
+        "gates": 748,
+        "worse": 83
+      },
+      "versus-greedy": {
+        "better": 977,
+        "gates": 967,
+        "worse": 78
+      },
+      "versus-lookahead": {
+        "better": 852,
+        "gates": 819,
+        "worse": 82
+      },
+      "wall": 64.18591852096142
+    },
+    "int8-shared-71": {
+      "actions": 223985,
+      "choices": "ef91a08c0c49beb967c08476879533d9935457241ed970fb20fb2c3175ccdac8",
+      "cpu": 9.555229669000001,
+      "decisions": 32228,
+      "families": {
+        "decompose": {
+          "gap": 92,
+          "n": 3089,
+          "optimal": 2997,
+          "oracle": 16770,
+          "saved": 16678
+        },
+        "interval": {
+          "gap": 58,
+          "n": 2248,
+          "optimal": 2190,
+          "oracle": 19460,
+          "saved": 19402
+        },
+        "stride": {
+          "gap": 42,
+          "n": 2012,
+          "optimal": 1970,
+          "oracle": 11820,
+          "saved": 11778
+        }
+      },
+      "gap": 192,
+      "identity": [
+        "3bb97adcb5c9bc45ce13e6989ea70017fade1ccf6d28a99466f9ba1ca748a2f7",
+        "int8"
+      ],
+      "n": 7349,
+      "optimal": 7157,
+      "oracle": 48050,
+      "rss": 257500,
+      "saved": 47858,
+      "transcript": "13aa243c9e39bdd3494ab059d2273a2f439a7f5f417128e317bacdb954f062ab",
+      "versus-equal": {
+        "better": 804,
+        "gates": 767,
+        "worse": 70
+      },
+      "versus-greedy": {
+        "better": 985,
+        "gates": 986,
+        "worse": 65
+      },
+      "versus-lookahead": {
+        "better": 862,
+        "gates": 838,
+        "worse": 71
+      },
+      "wall": 66.39003400300862
+    },
+    "int8-shared-871": {
+      "actions": 223291,
+      "choices": "2bd6bbf9d1f02d480d8539043070faeeff0fe3c63c8719c8a5d5d275831f5be0",
+      "cpu": 9.242620349,
+      "decisions": 32255,
+      "families": {
+        "decompose": {
+          "gap": 87,
+          "n": 3089,
+          "optimal": 3002,
+          "oracle": 16770,
+          "saved": 16683
+        },
+        "interval": {
+          "gap": 50,
+          "n": 2248,
+          "optimal": 2198,
+          "oracle": 19460,
+          "saved": 19410
+        },
+        "stride": {
+          "gap": 47,
+          "n": 2012,
+          "optimal": 1965,
+          "oracle": 11820,
+          "saved": 11773
+        }
+      },
+      "gap": 184,
+      "identity": [
+        "d85985913b220314063ed00f5b38d561a094d12670db4926eab84d8ede5da0b1",
+        "int8"
+      ],
+      "n": 7349,
+      "optimal": 7165,
+      "oracle": 48050,
+      "rss": 257692,
+      "saved": 47866,
+      "transcript": "c03837c146f5273abde0437e84b15abe59fb6dad69cfac4f36feb22139d279d1",
+      "versus-equal": {
+        "better": 807,
+        "gates": 775,
+        "worse": 70
+      },
+      "versus-greedy": {
+        "better": 989,
+        "gates": 994,
+        "worse": 66
+      },
+      "versus-lookahead": {
+        "better": 864,
+        "gates": 846,
+        "worse": 69
+      },
+      "wall": 45.129814658954274
+    },
+    "local-508": {
+      "actions": 226300,
+      "choices": "6b6b03da73579e2b5f027274eb5212963b15c76d62fbd733b66dc2efdf813228",
+      "cpu": 6.506463154999999,
+      "decisions": 31685,
+      "families": {
+        "decompose": {
+          "gap": 122,
+          "n": 3089,
+          "optimal": 2969,
+          "oracle": 16770,
+          "saved": 16648
+        },
+        "interval": {
+          "gap": 75,
+          "n": 2248,
+          "optimal": 2175,
+          "oracle": 19460,
+          "saved": 19385
+        },
+        "stride": {
+          "gap": 63,
+          "n": 2012,
+          "optimal": 1953,
+          "oracle": 11820,
+          "saved": 11757
+        }
+      },
+      "gap": 260,
+      "identity": [
+        "922ecf67c8a9f5a1fe04e2a1bd6f9982829a78faa22006e06de4424ccbf443f8",
+        "float"
+      ],
+      "n": 7349,
+      "optimal": 7097,
+      "oracle": 48050,
+      "rss": 257692,
+      "saved": 47790,
+      "transcript": "b124b92eee22db6eaaa149c6366efdc77a945c756e64e0cdd07b6525a3685f9f",
+      "versus-equal": {
+        "better": 741,
+        "gates": 699,
+        "worse": 76
+      },
+      "versus-greedy": {
+        "better": 939,
+        "gates": 918,
+        "worse": 88
+      },
+      "versus-lookahead": {
+        "better": 822,
+        "gates": 770,
+        "worse": 100
+      },
+      "wall": 44.29229207301978
+    },
+    "local-71": {
+      "actions": 223682,
+      "choices": "d024d77fccd027a6440f193cfb9cdc18a95389b0b7f61c609b683ebb3c7823b2",
+      "cpu": 6.678358963999997,
+      "decisions": 31456,
+      "families": {
+        "decompose": {
+          "gap": 136,
+          "n": 3089,
+          "optimal": 2955,
+          "oracle": 16770,
+          "saved": 16634
+        },
+        "interval": {
+          "gap": 73,
+          "n": 2248,
+          "optimal": 2178,
+          "oracle": 19460,
+          "saved": 19387
+        },
+        "stride": {
+          "gap": 59,
+          "n": 2012,
+          "optimal": 1955,
+          "oracle": 11820,
+          "saved": 11761
+        }
+      },
+      "gap": 268,
+      "identity": [
+        "56c374665d588a05f7e8f9105bd7a74e633b6b3bdddcd3b1f7af30db7459ba50",
+        "float"
+      ],
+      "n": 7349,
+      "optimal": 7088,
+      "oracle": 48050,
+      "rss": 257500,
+      "saved": 47782,
+      "transcript": "c245b70046cd53f363e81dcd41b3dbbecccb289220c636c5406614a5a61e1517",
+      "versus-equal": {
+        "better": 737,
+        "gates": 691,
+        "worse": 79
+      },
+      "versus-greedy": {
+        "better": 928,
+        "gates": 910,
+        "worse": 83
+      },
+      "versus-lookahead": {
+        "better": 806,
+        "gates": 762,
+        "worse": 90
+      },
+      "wall": 46.001239541044924
+    },
+    "local-871": {
+      "actions": 225890,
+      "choices": "ab51490797b2c8878c3e9f714e532f6c3c0f531d26ebc9b9a5c747126e18f55e",
+      "cpu": 7.398809194999998,
+      "decisions": 31752,
+      "families": {
+        "decompose": {
+          "gap": 114,
+          "n": 3089,
+          "optimal": 2975,
+          "oracle": 16770,
+          "saved": 16656
+        },
+        "interval": {
+          "gap": 61,
+          "n": 2248,
+          "optimal": 2188,
+          "oracle": 19460,
+          "saved": 19399
+        },
+        "stride": {
+          "gap": 63,
+          "n": 2012,
+          "optimal": 1951,
+          "oracle": 11820,
+          "saved": 11757
+        }
+      },
+      "gap": 238,
+      "identity": [
+        "2ee0db3292c8e6b3623190c4d6e7eb2ebbf5202bf69bb8ef70f4215bc911baf1",
+        "float"
+      ],
+      "n": 7349,
+      "optimal": 7114,
+      "oracle": 48050,
+      "rss": 257692,
+      "saved": 47812,
+      "transcript": "b7329ea1272f554dc995bbbc5bc3b84d1ec84a6988406c9d7ee3e4910c891c6e",
+      "versus-equal": {
+        "better": 771,
+        "gates": 721,
+        "worse": 86
+      },
+      "versus-greedy": {
+        "better": 955,
+        "gates": 940,
+        "worse": 83
+      },
+      "versus-lookahead": {
+        "better": 832,
+        "gates": 792,
+        "worse": 90
+      },
+      "wall": 36.64059330103919
+    },
+    "lookahead": {
+      "actions": 197560,
+      "choices": "c4a5be211718ba0eaa9bef755021148a3299d4ae34732d119f9d456427e88643",
+      "cpu": 2.542191204,
+      "decisions": 30151,
+      "families": {
+        "decompose": {
+          "gap": 489,
+          "n": 3089,
+          "optimal": 2636,
+          "oracle": 16770,
+          "saved": 16281
+        },
+        "interval": {
+          "gap": 238,
+          "n": 2248,
+          "optimal": 2021,
+          "oracle": 19460,
+          "saved": 19222
+        },
+        "stride": {
+          "gap": 303,
+          "n": 2012,
+          "optimal": 1726,
+          "oracle": 11820,
+          "saved": 11517
+        }
+      },
+      "gap": 1030,
+      "identity": "lookahead",
+      "n": 7349,
+      "optimal": 6383,
+      "oracle": 48050,
+      "rss": 228652,
+      "saved": 47020,
+      "transcript": "907113bd7db128a59e5c85bce842d237ee4c98107ecbd0a635e2ad799b6a0cda",
+      "versus-equal": {
+        "better": 205,
+        "gates": -71,
+        "worse": 256
+      },
+      "versus-greedy": {
+        "better": 152,
+        "gates": 148,
+        "worse": 8
+      },
+      "wall": 16.241752360016108
+    },
+    "mask-shared-508": {
+      "actions": 232471,
+      "choices": "3e16890b9be2c4a86d2dabcde67b7415182021f74b86fab32395b1787b7c1682",
+      "cpu": 7.25501225,
+      "decisions": 33868,
+      "families": {
+        "decompose": {
+          "gap": 1702,
+          "n": 3089,
+          "optimal": 1802,
+          "oracle": 16770,
+          "saved": 15068
+        },
+        "interval": {
+          "gap": 2325,
+          "n": 2248,
+          "optimal": 829,
+          "oracle": 19460,
+          "saved": 17135
+        },
+        "stride": {
+          "gap": 1108,
+          "n": 2012,
+          "optimal": 1216,
+          "oracle": 11820,
+          "saved": 10712
+        }
+      },
+      "gap": 5135,
+      "identity": [
+        "38df1ec5500979c4c819436b84edf44eb187270863e3f3b6d571380fbfd72213",
+        "mask"
+      ],
+      "n": 7349,
+      "optimal": 3847,
+      "oracle": 48050,
+      "rss": 257664,
+      "saved": 42915,
+      "transcript": "e437550d15e633026d93494f272b4ae7577d6ae4799b4da65fed81a0fda6d161",
+      "versus-equal": {
+        "better": 260,
+        "gates": -4176,
+        "worse": 3089
+      },
+      "versus-greedy": {
+        "better": 339,
+        "gates": -3957,
+        "worse": 3013
+      },
+      "versus-lookahead": {
+        "better": 287,
+        "gates": -4105,
+        "worse": 3071
+      },
+      "wall": 49.9652221390279
+    },
+    "mask-shared-71": {
+      "actions": 215937,
+      "choices": "089dcea4cf1b976130c46ff31c61eb8fa6a5107fd48d0dca86405b83082cb578",
+      "cpu": 6.490588528,
+      "decisions": 31794,
+      "families": {
+        "decompose": {
+          "gap": 1426,
+          "n": 3089,
+          "optimal": 1928,
+          "oracle": 16770,
+          "saved": 15344
+        },
+        "interval": {
+          "gap": 1773,
+          "n": 2248,
+          "optimal": 1025,
+          "oracle": 19460,
+          "saved": 17687
+        },
+        "stride": {
+          "gap": 1054,
+          "n": 2012,
+          "optimal": 1204,
+          "oracle": 11820,
+          "saved": 10766
+        }
+      },
+      "gap": 4253,
+      "identity": [
+        "3bb97adcb5c9bc45ce13e6989ea70017fade1ccf6d28a99466f9ba1ca748a2f7",
+        "mask"
+      ],
+      "n": 7349,
+      "optimal": 4157,
+      "oracle": 48050,
+      "rss": 257500,
+      "saved": 43797,
+      "transcript": "25aa2a6dbc42d99367fd6c4dd92883c25fc14cf86d51b26b51468343976a0ac3",
+      "versus-equal": {
+        "better": 292,
+        "gates": -3294,
+        "worse": 2751
+      },
+      "versus-greedy": {
+        "better": 368,
+        "gates": -3075,
+        "worse": 2667
+      },
+      "versus-lookahead": {
+        "better": 306,
+        "gates": -3223,
+        "worse": 2723
+      },
+      "wall": 54.32514335302403
+    },
+    "mask-shared-871": {
+      "actions": 233279,
+      "choices": "03da2ba42265401b2dcb3e742d30b56d37e59473ca57b79987155072edcb83de",
+      "cpu": 7.3709982689999975,
+      "decisions": 33708,
+      "families": {
+        "decompose": {
+          "gap": 2889,
+          "n": 3089,
+          "optimal": 1253,
+          "oracle": 16770,
+          "saved": 13881
+        },
+        "interval": {
+          "gap": 4432,
+          "n": 2248,
+          "optimal": 344,
+          "oracle": 19460,
+          "saved": 15028
+        },
+        "stride": {
+          "gap": 1868,
+          "n": 2012,
+          "optimal": 868,
+          "oracle": 11820,
+          "saved": 9952
+        }
+      },
+      "gap": 9189,
+      "identity": [
+        "d85985913b220314063ed00f5b38d561a094d12670db4926eab84d8ede5da0b1",
+        "mask"
+      ],
+      "n": 7349,
+      "optimal": 2465,
+      "oracle": 48050,
+      "rss": 257692,
+      "saved": 38861,
+      "transcript": "18c3bb63b9dafa69fa2e4e94b6ed87513e247d498ca0b500eec685e04eb9934c",
+      "versus-equal": {
+        "better": 153,
+        "gates": -8230,
+        "worse": 4592
+      },
+      "versus-greedy": {
+        "better": 187,
+        "gates": -8011,
+        "worse": 4518
+      },
+      "versus-lookahead": {
+        "better": 156,
+        "gates": -8159,
+        "worse": 4575
+      },
+      "wall": 41.61823181895306
+    },
+    "pair-508": {
+      "actions": 220304,
+      "choices": "f1c7bc57571109f18aa7af1feb92a602ae8584733b5a52f544e0cec04b2ffa8a",
+      "cpu": 6.853883183000001,
+      "decisions": 30817,
+      "families": {
+        "decompose": {
+          "gap": 370,
+          "n": 3089,
+          "optimal": 2738,
+          "oracle": 16770,
+          "saved": 16400
+        },
+        "interval": {
+          "gap": 184,
+          "n": 2248,
+          "optimal": 2070,
+          "oracle": 19460,
+          "saved": 19276
+        },
+        "stride": {
+          "gap": 194,
+          "n": 2012,
+          "optimal": 1827,
+          "oracle": 11820,
+          "saved": 11626
+        }
+      },
+      "gap": 748,
+      "identity": [
+        "315d40117acaa4fd002750e1e1c7764df9f787649618ac5180f3195ebce21af9",
+        "float"
+      ],
+      "n": 7349,
+      "optimal": 6635,
+      "oracle": 48050,
+      "rss": 257664,
+      "saved": 47302,
+      "transcript": "30672ff268bcd37d5ae3a941ddebc2ad71a8e7284fb10ad295bb84347bac9ce9",
+      "versus-equal": {
+        "better": 441,
+        "gates": 211,
+        "worse": 242
+      },
+      "versus-greedy": {
+        "better": 657,
+        "gates": 430,
+        "worse": 266
+      },
+      "versus-lookahead": {
+        "better": 552,
+        "gates": 282,
+        "worse": 297
+      },
+      "wall": 41.33624958299333
+    },
+    "pair-71": {
+      "actions": 220239,
+      "choices": "33c68fdfe9524b659f653fe328345efcf17c8fcd918281c7ada281f011404587",
+      "cpu": 6.626390389000001,
+      "decisions": 30774,
+      "families": {
+        "decompose": {
+          "gap": 375,
+          "n": 3089,
+          "optimal": 2731,
+          "oracle": 16770,
+          "saved": 16395
+        },
+        "interval": {
+          "gap": 185,
+          "n": 2248,
+          "optimal": 2073,
+          "oracle": 19460,
+          "saved": 19275
+        },
+        "stride": {
+          "gap": 180,
+          "n": 2012,
+          "optimal": 1843,
+          "oracle": 11820,
+          "saved": 11640
+        }
+      },
+      "gap": 740,
+      "identity": [
+        "2164eab6d190c456d25c0adeadccc47303dd103764f43a7d63369bd23d4f93a4",
+        "float"
+      ],
+      "n": 7349,
+      "optimal": 6647,
+      "oracle": 48050,
+      "rss": 257500,
+      "saved": 47310,
+      "transcript": "b8644c8050e16077f9fa980d710fad45253b17169a4f9dc889eca22dc3729fc6",
+      "versus-equal": {
+        "better": 413,
+        "gates": 219,
+        "worse": 202
+      },
+      "versus-greedy": {
+        "better": 654,
+        "gates": 438,
+        "worse": 250
+      },
+      "versus-lookahead": {
+        "better": 554,
+        "gates": 290,
+        "worse": 284
+      },
+      "wall": 52.17119043401908
+    },
+    "pair-871": {
+      "actions": 220610,
+      "choices": "bbde3b54875f86463a4493a9098433b52a2791a1fbd29d468bf452ec400f481d",
+      "cpu": 7.784102591999996,
+      "decisions": 30881,
+      "families": {
+        "decompose": {
+          "gap": 374,
+          "n": 3089,
+          "optimal": 2731,
+          "oracle": 16770,
+          "saved": 16396
+        },
+        "interval": {
+          "gap": 173,
+          "n": 2248,
+          "optimal": 2079,
+          "oracle": 19460,
+          "saved": 19287
+        },
+        "stride": {
+          "gap": 197,
+          "n": 2012,
+          "optimal": 1824,
+          "oracle": 11820,
+          "saved": 11623
+        }
+      },
+      "gap": 744,
+      "identity": [
+        "7a00f776ef6cb201058ea5db5d5aec2db6ce3c0106c00f0b409e08715a966f62",
+        "float"
+      ],
+      "n": 7349,
+      "optimal": 6634,
+      "oracle": 48050,
+      "rss": 257692,
+      "saved": 47306,
+      "transcript": "96f5df22de3b43214cb34792de1280564f7ecf51aba2ca8bb1fc45811054fa73",
+      "versus-equal": {
+        "better": 453,
+        "gates": 215,
+        "worse": 251
+      },
+      "versus-greedy": {
+        "better": 667,
+        "gates": 434,
+        "worse": 272
+      },
+      "versus-lookahead": {
+        "better": 564,
+        "gates": 286,
+        "worse": 304
+      },
+      "wall": 51.621604689978994
+    },
+    "shared-508": {
+      "actions": 226576,
+      "choices": "946e4e7df02068698dad41da93c6a64a0cced08865eb20a44099c5d313d8a097",
+      "cpu": 8.159475721,
+      "decisions": 32336,
+      "families": {
+        "decompose": {
+          "gap": 83,
+          "n": 3089,
+          "optimal": 3006,
+          "oracle": 16770,
+          "saved": 16687
+        },
+        "interval": {
+          "gap": 58,
+          "n": 2248,
+          "optimal": 2190,
+          "oracle": 19460,
+          "saved": 19402
+        },
+        "stride": {
+          "gap": 47,
+          "n": 2012,
+          "optimal": 1965,
+          "oracle": 11820,
+          "saved": 11773
+        }
+      },
+      "gap": 188,
+      "identity": [
+        "38df1ec5500979c4c819436b84edf44eb187270863e3f3b6d571380fbfd72213",
+        "float"
+      ],
+      "n": 7349,
+      "optimal": 7161,
+      "oracle": 48050,
+      "rss": 254204,
+      "saved": 47862,
+      "transcript": "c063312223c77be00a24c3be68e9914a9feaef9b23c949964de4cb289036f52d",
+      "versus-equal": {
+        "better": 793,
+        "gates": 771,
+        "worse": 60
+      },
+      "versus-greedy": {
+        "better": 982,
+        "gates": 990,
+        "worse": 63
+      },
+      "versus-lookahead": {
+        "better": 858,
+        "gates": 842,
+        "worse": 68
+      },
+      "wall": 51.67130631901091
+    },
+    "shared-71": {
+      "actions": 224292,
+      "choices": "bc06edb417dd345ae3e565d0e357deb02af344b831cd1cca1c8064dd562ea49e",
+      "cpu": 8.005738903000001,
+      "decisions": 32235,
+      "families": {
+        "decompose": {
+          "gap": 83,
+          "n": 3089,
+          "optimal": 3006,
+          "oracle": 16770,
+          "saved": 16687
+        },
+        "interval": {
+          "gap": 60,
+          "n": 2248,
+          "optimal": 2188,
+          "oracle": 19460,
+          "saved": 19400
+        },
+        "stride": {
+          "gap": 41,
+          "n": 2012,
+          "optimal": 1972,
+          "oracle": 11820,
+          "saved": 11779
+        }
+      },
+      "gap": 184,
+      "identity": [
+        "3bb97adcb5c9bc45ce13e6989ea70017fade1ccf6d28a99466f9ba1ca748a2f7",
+        "float"
+      ],
+      "n": 7349,
+      "optimal": 7166,
+      "oracle": 48050,
+      "rss": 251624,
+      "saved": 47866,
+      "transcript": "cf6a5c6c4e35c2c87bb8950b1f618c0cfbea68152cec49240f35b908ead2ece8",
+      "versus-equal": {
+        "better": 806,
+        "gates": 775,
+        "worse": 65
+      },
+      "versus-greedy": {
+        "better": 988,
+        "gates": 994,
+        "worse": 61
+      },
+      "versus-lookahead": {
+        "better": 864,
+        "gates": 846,
+        "worse": 66
+      },
+      "wall": 63.6940424630302
+    },
+    "shared-871": {
+      "actions": 224099,
+      "choices": "2575bf45899ccc65ec2151a643ac5ac4872cd251e13cfed1a218828ae82c76cc",
+      "cpu": 8.100073869,
+      "decisions": 32270,
+      "families": {
+        "decompose": {
+          "gap": 81,
+          "n": 3089,
+          "optimal": 3008,
+          "oracle": 16770,
+          "saved": 16689
+        },
+        "interval": {
+          "gap": 53,
+          "n": 2248,
+          "optimal": 2196,
+          "oracle": 19460,
+          "saved": 19407
+        },
+        "stride": {
+          "gap": 41,
+          "n": 2012,
+          "optimal": 1971,
+          "oracle": 11820,
+          "saved": 11779
+        }
+      },
+      "gap": 175,
+      "identity": [
+        "d85985913b220314063ed00f5b38d561a094d12670db4926eab84d8ede5da0b1",
+        "float"
+      ],
+      "n": 7349,
+      "optimal": 7175,
+      "oracle": 48050,
+      "rss": 257692,
+      "saved": 47875,
+      "transcript": "5933aeef2647d259111b96fabb7635229361a24769d755204c5ff370cbd54cca",
+      "versus-equal": {
+        "better": 816,
+        "gates": 784,
+        "worse": 70
+      },
+      "versus-greedy": {
+        "better": 998,
+        "gates": 1003,
+        "worse": 65
+      },
+      "versus-lookahead": {
+        "better": 871,
+        "gates": 855,
+        "worse": 66
+      },
+      "wall": 40.352023212006316
+    }
+  },
+  "inputs": {
+    "batch": 128,
+    "file": "77bbfc2c711e653043b5635af4a2ee3be87e31c9807b0abc166381b2b090b8f7",
+    "fold": "mixed",
+    "manifest": "3e317e252629358a7edd96d03b35d2d94db2472d83dab329e0e8b4cf473c3dd5",
+    "size": 7349,
+    "teacher": "4025114d526084be3be16ea8b8abb682f065fb202f9933d47a730a180988004a"
+  }
+}

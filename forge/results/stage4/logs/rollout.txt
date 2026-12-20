@@ -1,0 +1,70 @@
+training only {'settings': {'start': 0, 'stop': 560, 'count': 8192, 'batch': 96, 'group': 256, 'limit': 7, 'beam': 6, 'keep': 4, 'contraction': 1}, 'initial': 'ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e', 'program': '56f7c0f562de452f589531a1528c1633d2ef8c39ae09710ade5d251f6cb591a7', 'features': 'd7a8d5012a22a4d9545d2868f27c2453969391760d2388695a5ca4c3dc9f9d2a', 'corpus': 'ad6426ac83d45d1a409a74be0b0d5e7251f32afc536356fa0e8742cbce0a1d45', 'library': '8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1', 'flow': '13ec2a8f1f197cdfd32dc1ae8064b46f8cbae8c3e2b23331543389657e8ede26', 'fit': '2440a3949906e214bf2cd7aa9964402c797da4f3c91c33e122897a30818aee28', 'families': Counter({'priority': 2523, 'test': 1574, 'table': 1043, 'logic': 967, 'arith': 875, 'align': 871, 'router': 275, 'prefix': 64})}
+rollout {'tasks': 256, 'expanded': 5227, 'different': 239, 'alternatives': 853, 'multiple': 224} 11.826 84.768
+rollout {'tasks': 512, 'expanded': 10455, 'different': 465, 'alternatives': 1673, 'multiple': 440} 23.827 169.402
+rollout {'tasks': 768, 'expanded': 15615, 'different': 689, 'alternatives': 2473, 'multiple': 656} 34.76 199.059
+rollout {'tasks': 1024, 'expanded': 20913, 'different': 915, 'alternatives': 3278, 'multiple': 867} 47.849 300.195
+rollout {'tasks': 1280, 'expanded': 26415, 'different': 1139, 'alternatives': 4070, 'multiple': 1075} 60.168 411.215
+rollout {'tasks': 1536, 'expanded': 31748, 'different': 1371, 'alternatives': 4900, 'multiple': 1292} 71.523 479.521
+rollout {'tasks': 1792, 'expanded': 36935, 'different': 1603, 'alternatives': 5728, 'multiple': 1513} 83.77 576.554
+rollout {'tasks': 2048, 'expanded': 42376, 'different': 1825, 'alternatives': 6515, 'multiple': 1727} 96.249 665.558
+rollout {'tasks': 2304, 'expanded': 47749, 'different': 2043, 'alternatives': 7293, 'multiple': 1932} 107.594 726.626
+rollout {'tasks': 2560, 'expanded': 52632, 'different': 2277, 'alternatives': 8125, 'multiple': 2146} 117.925 760.105
+rollout {'tasks': 2816, 'expanded': 57912, 'different': 2493, 'alternatives': 8882, 'multiple': 2342} 129.363 797.09
+rollout {'tasks': 3072, 'expanded': 63144, 'different': 2713, 'alternatives': 9681, 'multiple': 2550} 141.335 831.699
+rollout {'tasks': 3328, 'expanded': 68445, 'different': 2940, 'alternatives': 10491, 'multiple': 2767} 153.407 896.374
+rollout {'tasks': 3584, 'expanded': 73738, 'different': 3160, 'alternatives': 11291, 'multiple': 2978} 165.306 936.81
+rollout {'tasks': 3840, 'expanded': 78929, 'different': 3389, 'alternatives': 12106, 'multiple': 3194} 176.745 1004.948
+rollout {'tasks': 4096, 'expanded': 84205, 'different': 3616, 'alternatives': 12912, 'multiple': 3406} 189.375 1091.815
+rollout {'tasks': 4352, 'expanded': 89513, 'different': 3848, 'alternatives': 13750, 'multiple': 3628} 201.036 1165.018
+rollout {'tasks': 4608, 'expanded': 94764, 'different': 4077, 'alternatives': 14571, 'multiple': 3845} 213.428 1229.957
+rollout {'tasks': 4864, 'expanded': 100067, 'different': 4307, 'alternatives': 15383, 'multiple': 4061} 226.069 1299.546
+rollout {'tasks': 5120, 'expanded': 105293, 'different': 4527, 'alternatives': 16170, 'multiple': 4273} 237.952 1382.735
+rollout {'tasks': 5376, 'expanded': 110658, 'different': 4756, 'alternatives': 16991, 'multiple': 4492} 249.872 1452.032
+rollout {'tasks': 5632, 'expanded': 116034, 'different': 4976, 'alternatives': 17790, 'multiple': 4705} 262.166 1549.942
+rollout {'tasks': 5888, 'expanded': 121317, 'different': 5204, 'alternatives': 18607, 'multiple': 4920} 273.559 1622.568
+rollout {'tasks': 6144, 'expanded': 126649, 'different': 5428, 'alternatives': 19400, 'multiple': 5132} 284.934 1679.115
+rollout {'tasks': 6400, 'expanded': 132015, 'different': 5659, 'alternatives': 20229, 'multiple': 5356} 296.624 1751.236
+rollout {'tasks': 6656, 'expanded': 137356, 'different': 5892, 'alternatives': 21035, 'multiple': 5567} 308.885 1804.947
+rollout {'tasks': 6912, 'expanded': 142591, 'different': 6126, 'alternatives': 21871, 'multiple': 5784} 320.043 1870.037
+rollout {'tasks': 7168, 'expanded': 147946, 'different': 6355, 'alternatives': 22686, 'multiple': 5999} 331.599 1933.746
+rollout {'tasks': 7424, 'expanded': 153080, 'different': 6580, 'alternatives': 23477, 'multiple': 6211} 342.815 1998.425
+rollout {'tasks': 7680, 'expanded': 158416, 'different': 6807, 'alternatives': 24277, 'multiple': 6422} 354.583 2059.577
+rollout {'tasks': 7936, 'expanded': 163730, 'different': 7032, 'alternatives': 25094, 'multiple': 6636} 366.791 2133.13
+rollout {'tasks': 8192, 'expanded': 169161, 'different': 7258, 'alternatives': 25896, 'multiple': 6850} 379.92 2228.916
+graphs 7258 32931 prepare [114.60675, 708.69385]
+graphs mapped 96
+graphs mapped 1056
+graphs mapped 2016
+graphs mapped 2976
+graphs mapped 3936
+graphs mapped 4896
+graphs mapped 5856
+graphs mapped 6816
+graphs mapped 7776
+graphs mapped 8736
+graphs mapped 9696
+graphs mapped 10656
+graphs mapped 11616
+graphs mapped 12576
+graphs mapped 13536
+graphs mapped 14496
+graphs mapped 15456
+graphs mapped 16416
+graphs mapped 17376
+graphs mapped 18336
+graphs mapped 19296
+graphs mapped 20256
+graphs mapped 21216
+graphs mapped 22176
+graphs mapped 23136
+graphs mapped 24096
+graphs mapped 25056
+graphs mapped 26016
+graphs mapped 26976
+graphs mapped 27936
+graphs mapped 28896
+graphs mapped 29856
+graphs mapped 30816
+graphs mapped 31776
+graphs mapped 32736
+complete {'meta': {'settings': {'start': 0, 'stop': 560, 'count': 8192, 'batch': 96, 'group': 256, 'limit': 7, 'beam': 6, 'keep': 4, 'contraction': 1}, 'initial': 'ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e', 'program': '56f7c0f562de452f589531a1528c1633d2ef8c39ae09710ade5d251f6cb591a7', 'features': 'd7a8d5012a22a4d9545d2868f27c2453969391760d2388695a5ca4c3dc9f9d2a', 'corpus': 'ad6426ac83d45d1a409a74be0b0d5e7251f32afc536356fa0e8742cbce0a1d45', 'library': '8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1', 'flow': '13ec2a8f1f197cdfd32dc1ae8064b46f8cbae8c3e2b23331543389657e8ede26', 'fit': '2440a3949906e214bf2cd7aa9964402c797da4f3c91c33e122897a30818aee28', 'families': Counter({'priority': 2523, 'test': 1574, 'table': 1043, 'logic': 967, 'arith': 875, 'align': 871, 'router': 275, 'prefix': 64})}, 'search': {'tasks': 8192, 'expanded': 169161, 'different': 7258, 'alternatives': 25896, 'multiple': 6850, 'cpu': 379.91968, 'wall': 2228.91564}, 'implementation': {'usable': 7258, 'improvable': 785, 'worse': 774, 'decisive': 1475, 'competing': 1174, 'unique_maps': 32931, 'prepare': [114.60675, 708.69385], 'steps': 344, 'cpu': 514.27855, 'wall': 2424.90263}, 'labels': 'a2205688933726da2c283bfe89229924fe05efe28448aa05c1276cf46973f40b', 'current_cpu': 1011.9107, 'current_wall': 5379.116, 'peak_kib': 368116}

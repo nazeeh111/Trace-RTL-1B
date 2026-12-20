@@ -18,8 +18,13 @@ def h(path):
 def encode(obj):return json.dumps(obj,sort_keys=True,separators=(',',':'),allow_nan=False).encode()
 def manifest():
     files=[REPO/'flow.py',REPO/'parity/route.tcl',F/'agent/results.jsonl',F/'Makefile',SCHEDULE]
+    # The conditional transformer verifies every shard against the sealed
+    # safetensors index before inference. A source checkout may have only
+    # the index and can still run the other programs.
+    shards={F/'weights'/name for name in ('switch-1b','switch-32','switch-1')}
     files.extend(p for p in F.rglob('*') if p.is_file() and p.suffix in {
-        '.py','.cpp','.tcl','.safetensors','.h','.sh'} and 'results' not in p.relative_to(F).parts)
+        '.py','.cpp','.tcl','.safetensors','.h','.sh'} and 'results' not in p.relative_to(F).parts
+                 and not (p.parent in shards and p.match('experts-[0-9][0-9][0-9][0-9].safetensors')))
     inventory={str(p.relative_to(REPO)):h(p) for p in sorted(files)}
     recipe=dict(implementation='abc',references=list(MAPS),contract=CONTRACT,library=LIB_SHA,
                 max_proposals=ATTEMPTS,proposal_cpu=PROPOSAL_CPU,feedback='verified or failure',
@@ -27,9 +32,9 @@ def manifest():
     for name,entries in recipe['plans'].items():
         if not name.replace('-','').isalnum() or not 1<=len(entries)<=ATTEMPTS:raise ValueError('invalid plan')
         for cfg in entries:
-            for role in ('guard','pair','price','word','judge'):
+            for role in ('guard','pair','price','word','judge','predictor','value','factor','order'):
                 key=cfg.get(role,'none').split(':')[-1]
-                if key in ('none','fold','entropy','random','analytic','uniform','virtual','unit','typed','contract','nodes'):continue
+                if key in ('none','fold','entropy','random','analytic','uniform','virtual','unit','typed','contract','nodes','blend','greedy','equal','lookahead','swap','size','support','natural','influence'):continue
                 if 'forge/weights/'+key+'.safetensors' not in inventory:raise ValueError('missing weights '+key)
     return dict(identity=digest(encode(recipe)),recipe=recipe)
 

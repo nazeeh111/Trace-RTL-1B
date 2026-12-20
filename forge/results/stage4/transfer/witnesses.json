@@ -1,0 +1,45 @@
+{
+  "cpu": 143.84897500000005,
+  "labels": "5f69c5ae801a245abdd5f55de751d077c85f9137ff16cc506c4d82b5bfbc5991",
+  "meta": {
+    "cfg": {
+      "beam": 3,
+      "count": 8192,
+      "fraction": 0.35,
+      "group": 256,
+      "limit": 7,
+      "start": 0,
+      "stop": 560,
+      "witnesses": 6
+    },
+    "families": {
+      "align": 871,
+      "arith": 875,
+      "logic": 967,
+      "prefix": 64,
+      "priority": 2523,
+      "router": 275,
+      "table": 1043,
+      "test": 1574
+    },
+    "features": "d7a8d5012a22a4d9545d2868f27c2453969391760d2388695a5ca4c3dc9f9d2a",
+    "fit": "2440a3949906e214bf2cd7aa9964402c797da4f3c91c33e122897a30818aee28",
+    "policy": "ece9cb0b232c644247f3bbe27d2c145bbf251418c46f2aafbed376718884e45e",
+    "program": "f5167f055792c72a0d2aba2913cbb3d97abd1f776ef5aacf1e48a3c648e09d02"
+  },
+  "process_cpu": 145.276599743,
+  "process_wall": 827.3325045510428,
+  "rss_kib": 316416,
+  "stats": {
+    "distinct_refutations": 5728,
+    "exhaustive_errors": 28332,
+    "expanded": 62016,
+    "has_error": 3881,
+    "has_full": 2459,
+    "n": 8192,
+    "observed": 592704,
+    "revealed": 19082,
+    "same": 5
+  },
+  "wall": 817.2481300000003
+}
