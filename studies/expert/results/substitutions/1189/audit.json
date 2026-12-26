@@ -1,0 +1,675 @@
+{
+  "bootstrap": 10000,
+  "checksum": "00df5a10ed0f5045c31ce1f11a32b73c1bcf637191fc94dae77b4315037a449b",
+  "config": {
+    "arms": {
+      "cells": [
+        "recurrent",
+        "91cdee06ded8d25d2e4d08d452eb3040fd7729185228cd13b5f9a54a6d57ccc9"
+      ],
+      "cellserrors": [
+        "recurrent",
+        "86c14b361f05eae6c809e175dce63d0b84d38a120deb45b231875042159dc41e"
+      ],
+      "cellspermuted": [
+        "recurrent",
+        "65a97cd0ee28bcb522695be98abfa2f43daafdb8d8ec6e756f50de03176cec01"
+      ],
+      "errors": [
+        "recurrent",
+        "f8f47b138934183a3e9f31974d4f0186d7ff0ea1759c09358d699eb0449866e1"
+      ],
+      "permuted": [
+        "recurrent",
+        "8a24ee31501942d3bcd55cf1337582212c363e53fb9a654e1f8f83b9d603cc8f"
+      ],
+      "splice": [
+        "recurrent",
+        "6b013225a538b13cba8ba858d60fbac0832700fc304574be9f4898c0e2900a3a"
+      ],
+      "witness": [
+        "recurrent",
+        "29a5dcf8663c3a77de164c2b3abdffd7f4745d8bcd18614224b2336534194380"
+      ]
+    },
+    "checksum": "d11e0de732e04f578c2551e1698eace141dd45c3e9248ea63e8c4f098a7af960",
+    "data": "e77b0f526fdd5d9adef1cb99dd92063d53d0ebd7b05e8653fc74ec16b76a1d14",
+    "n": 3072,
+    "repeats": 1,
+    "seed": 328,
+    "steps": {
+      "direct": {
+        "cap": 32768,
+        "fan": 1,
+        "iterate": false,
+        "micros": 0
+      },
+      "retry": {
+        "cap": 32768,
+        "fan": 6,
+        "iterate": false,
+        "micros": 0
+      },
+      "time500": {
+        "cap": 32768,
+        "fan": 6,
+        "iterate": false,
+        "micros": 500
+      }
+    }
+  },
+  "groups": 118,
+  "reference": "witness",
+  "rows": {
+    "direct-0-cells": {
+      "accepted": 2680,
+      "calls": 14900,
+      "cheaper": 1230,
+      "costlier": 439,
+      "cut": 0,
+      "delta95": [
+        [
+          0.0076664975105323625,
+          0.003503083904601402
+        ],
+        [
+          0.027489242148718132,
+          0.007213798618611177
+        ]
+      ],
+      "gates": 12473,
+      "longer": 151,
+      "nanoseconds": 469884558,
+      "returned_units": 56725,
+      "saved_fraction": 0.09085838951495169,
+      "saved_units": 5539,
+      "seconds": 0.469884558,
+      "shorter": 739,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 205384,
+      "trials": 3072
+    },
+    "direct-0-cellserrors": {
+      "accepted": 2664,
+      "calls": 14896,
+      "cheaper": 1225,
+      "costlier": 428,
+      "cut": 0,
+      "delta95": [
+        [
+          0.0023614724144872335,
+          0.0031518340697538594
+        ],
+        [
+          0.022083335707957903,
+          0.006459278183513963
+        ]
+      ],
+      "gates": 12372,
+      "longer": 157,
+      "nanoseconds": 544697270,
+      "returned_units": 56772,
+      "saved_fraction": 0.09028427078719879,
+      "saved_units": 5504,
+      "seconds": 0.54469727,
+      "shorter": 725,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 206798,
+      "trials": 3072
+    },
+    "direct-0-cellspermuted": {
+      "accepted": 2679,
+      "calls": 14917,
+      "cheaper": 1259,
+      "costlier": 438,
+      "cut": 0,
+      "delta95": [
+        [
+          0.007618204804045512,
+          0.004445276618177799
+        ],
+        [
+          0.026785714285714284,
+          0.008302030772334082
+        ]
+      ],
+      "gates": 12484,
+      "longer": 165,
+      "nanoseconds": 471014173,
+      "returned_units": 56702,
+      "saved_fraction": 0.09182618965602087,
+      "saved_units": 5598,
+      "seconds": 0.471014173,
+      "shorter": 737,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 207071,
+      "trials": 3072
+    },
+    "direct-0-errors": {
+      "accepted": 2583,
+      "calls": 14746,
+      "cheaper": 1173,
+      "costlier": 413,
+      "cut": 0,
+      "delta95": [
+        [
+          -0.02284770668343585,
+          -0.0007931037138279506
+        ],
+        [
+          -0.005597561690045084,
+          0.00261249383580775
+        ]
+      ],
+      "gates": 11857,
+      "longer": 84,
+      "nanoseconds": 514720065,
+      "returned_units": 56827,
+      "saved_fraction": 0.08647868379180815,
+      "saved_units": 5272,
+      "seconds": 0.514720065,
+      "shorter": 710,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 218762,
+      "trials": 3072
+    },
+    "direct-0-permuted": {
+      "accepted": 2477,
+      "calls": 14722,
+      "cheaper": 1117,
+      "costlier": 421,
+      "cut": 0,
+      "delta95": [
+        [
+          -0.06425559400102511,
+          -0.004232173658225575
+        ],
+        [
+          -0.03382741917075937,
+          0.0001622344351411628
+        ]
+      ],
+      "gates": 11260,
+      "longer": 105,
+      "nanoseconds": 477134683,
+      "returned_units": 56981,
+      "saved_fraction": 0.0836737037219297,
+      "saved_units": 5101,
+      "seconds": 0.477134683,
+      "shorter": 691,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 227579,
+      "trials": 3072
+    },
+    "direct-0-splice": {
+      "accepted": 2471,
+      "calls": 14804,
+      "cheaper": 1117,
+      "costlier": 433,
+      "cut": 0,
+      "delta95": [
+        [
+          -0.06440228052829698,
+          -0.006033558665403264
+        ],
+        [
+          -0.036976661425059454,
+          -0.0009435183511422547
+        ]
+      ],
+      "gates": 11278,
+      "longer": 95,
+      "nanoseconds": 503196919,
+      "returned_units": 57173,
+      "saved_fraction": 0.08208257467644309,
+      "saved_units": 5004,
+      "seconds": 0.503196919,
+      "shorter": 669,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 228541,
+      "trials": 3072
+    },
+    "direct-0-witness": {
+      "accepted": 2626,
+      "calls": 14883,
+      "cheaper": 1151,
+      "costlier": 447,
+      "cut": 0,
+      "delta95": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "gates": 12160,
+      "longer": 77,
+      "nanoseconds": 486007870,
+      "returned_units": 56903,
+      "saved_fraction": 0.085543690435182,
+      "saved_units": 5215,
+      "seconds": 0.48600787,
+      "shorter": 713,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 211281,
+      "trials": 3072
+    },
+    "retry-0-cells": {
+      "accepted": 2930,
+      "calls": 151912,
+      "cheaper": 1291,
+      "costlier": 562,
+      "cut": 139,
+      "delta95": [
+        [
+          0.00031755357433590234,
+          0.004170739694927718
+        ],
+        [
+          0.005908837560384701,
+          0.0074314982373564886
+        ]
+      ],
+      "gates": 14221,
+      "longer": 242,
+      "nanoseconds": 4879808500,
+      "returned_units": 57266,
+      "saved_fraction": 0.0943195052736906,
+      "saved_units": 5750,
+      "seconds": 4.8798085,
+      "shorter": 793,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 5281164,
+      "trials": 3072
+    },
+    "retry-0-cellserrors": {
+      "accepted": 2929,
+      "calls": 157655,
+      "cheaper": 1294,
+      "costlier": 556,
+      "cut": 140,
+      "delta95": [
+        [
+          -0.00027531376151511855,
+          0.004213972234435587
+        ],
+        [
+          0.0055935580888968085,
+          0.00721779548141053
+        ]
+      ],
+      "gates": 14223,
+      "longer": 247,
+      "nanoseconds": 5016749946,
+      "returned_units": 57275,
+      "saved_fraction": 0.09422108492036153,
+      "saved_units": 5744,
+      "seconds": 5.016749946,
+      "shorter": 788,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 5454249,
+      "trials": 3072
+    },
+    "retry-0-cellspermuted": {
+      "accepted": 2931,
+      "calls": 152954,
+      "cheaper": 1320,
+      "costlier": 562,
+      "cut": 137,
+      "delta95": [
+        [
+          0.00033921015011873027,
+          0.004648921737420474
+        ],
+        [
+          0.006353290623085902,
+          0.008255003567052808
+        ]
+      ],
+      "gates": 14244,
+      "longer": 254,
+      "nanoseconds": 5049018953,
+      "returned_units": 57285,
+      "saved_fraction": 0.09495923757032955,
+      "saved_units": 5789,
+      "seconds": 5.049018953,
+      "shorter": 793,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 5368780,
+      "trials": 3072
+    },
+    "retry-0-errors": {
+      "accepted": 2927,
+      "calls": 152090,
+      "cheaper": 1243,
+      "costlier": 621,
+      "cut": 142,
+      "delta95": [
+        [
+          0.0003099718041685301,
+          0.0003001757490290435
+        ],
+        [
+          0.004158004158004158,
+          0.00305571929748332
+        ]
+      ],
+      "gates": 14262,
+      "longer": 252,
+      "nanoseconds": 5061986565,
+      "returned_units": 57843,
+      "saved_fraction": 0.09020225382609123,
+      "saved_units": 5499,
+      "seconds": 5.061986565,
+      "shorter": 768,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 5372669,
+      "trials": 3072
+    },
+    "retry-0-permuted": {
+      "accepted": 2927,
+      "calls": 159893,
+      "cheaper": 1202,
+      "costlier": 721,
+      "cut": 140,
+      "delta95": [
+        [
+          -0.00035677016971612046,
+          -0.001843132694732444
+        ],
+        [
+          0.004641217327650129,
+          0.0013627183861025013
+        ]
+      ],
+      "gates": 14410,
+      "longer": 347,
+      "nanoseconds": 5274667997,
+      "returned_units": 58606,
+      "saved_fraction": 0.08838147728950346,
+      "saved_units": 5388,
+      "seconds": 5.274667997,
+      "shorter": 765,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 5615914,
+      "trials": 3072
+    },
+    "retry-0-splice": {
+      "accepted": 2921,
+      "calls": 158976,
+      "cheaper": 1196,
+      "costlier": 734,
+      "cut": 146,
+      "delta95": [
+        [
+          -0.001693134036453458,
+          -0.004361739001514041
+        ],
+        [
+          0.00199293860345101,
+          1.746055905551965e-05
+        ]
+      ],
+      "gates": 14427,
+      "longer": 351,
+      "nanoseconds": 5173349476,
+      "returned_units": 58733,
+      "saved_fraction": 0.08644587700736513,
+      "saved_units": 5270,
+      "seconds": 5.173349476,
+      "shorter": 741,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 5635309,
+      "trials": 3072
+    },
+    "retry-0-witness": {
+      "accepted": 2921,
+      "calls": 156679,
+      "cheaper": 1205,
+      "costlier": 634,
+      "cut": 147,
+      "delta95": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "gates": 14224,
+      "longer": 235,
+      "nanoseconds": 5007532889,
+      "returned_units": 57919,
+      "saved_fraction": 0.08854551121171858,
+      "saved_units": 5398,
+      "seconds": 5.007532889,
+      "shorter": 760,
+      "source_units": 60963,
+      "timeout": 0,
+      "transitions": 5503169,
+      "trials": 3072
+    },
+    "time500-0-cells": {
+      "accepted": 2794,
+      "calls": 17549,
+      "cheaper": 1238,
+      "costlier": 517,
+      "cut": 278,
+      "delta95": [
+        [
+          -0.0038936071937000155,
+          0.003440813007548163
+        ],
+        [
+          0.009728346307764478,
+          0.007152436688533854
+        ]
+      ],
+      "gates": 13296,
+      "longer": 228,
+      "nanoseconds": 571635270,
+      "returned_units": 57261,
+      "saved_fraction": 0.09125207092826797,
+      "saved_units": 5563,
+      "seconds": 0.57163527,
+      "shorter": 746,
+      "source_units": 60963,
+      "timeout": 278,
+      "transitions": 282224,
+      "trials": 3072
+    },
+    "time500-0-cellserrors": {
+      "accepted": 2793,
+      "calls": 17819,
+      "cheaper": 1245,
+      "costlier": 507,
+      "cut": 279,
+      "delta95": [
+        [
+          -0.0038126039151522855,
+          0.0036449882760555843
+        ],
+        [
+          0.008972187892730457,
+          0.007078536270701515
+        ]
+      ],
+      "gates": 13287,
+      "longer": 227,
+      "nanoseconds": 550756730,
+      "returned_units": 57226,
+      "saved_fraction": 0.0913012811049325,
+      "saved_units": 5566,
+      "seconds": 0.55075673,
+      "shorter": 737,
+      "source_units": 60963,
+      "timeout": 279,
+      "transitions": 291687,
+      "trials": 3072
+    },
+    "time500-0-cellspermuted": {
+      "accepted": 2806,
+      "calls": 17605,
+      "cheaper": 1274,
+      "costlier": 516,
+      "cut": 266,
+      "delta95": [
+        [
+          0.00037152355339267046,
+          0.00457486595089682
+        ],
+        [
+          0.013203663952541765,
+          0.008556218077449254
+        ]
+      ],
+      "gates": 13388,
+      "longer": 239,
+      "nanoseconds": 550088991,
+      "returned_units": 57217,
+      "saved_fraction": 0.09248232534488132,
+      "saved_units": 5638,
+      "seconds": 0.550088991,
+      "shorter": 746,
+      "source_units": 60963,
+      "timeout": 266,
+      "transitions": 286495,
+      "trials": 3072
+    },
+    "time500-0-errors": {
+      "accepted": 2775,
+      "calls": 18122,
+      "cheaper": 1189,
+      "costlier": 572,
+      "cut": 297,
+      "delta95": [
+        [
+          -0.01004665114632548,
+          -0.0002396770337329742
+        ],
+        [
+          0.00351981513978645,
+          0.0028974324084368825
+        ]
+      ],
+      "gates": 13214,
+      "longer": 227,
+      "nanoseconds": 572328614,
+      "returned_units": 57779,
+      "saved_fraction": 0.08726604661844069,
+      "saved_units": 5320,
+      "seconds": 0.572328614,
+      "shorter": 721,
+      "source_units": 60963,
+      "timeout": 297,
+      "transitions": 310722,
+      "trials": 3072
+    },
+    "time500-0-permuted": {
+      "accepted": 2688,
+      "calls": 18943,
+      "cheaper": 1140,
+      "costlier": 604,
+      "cut": 384,
+      "delta95": [
+        [
+          -0.044968194165649976,
+          -0.0028289388890108966
+        ],
+        [
+          -0.019307525615781276,
+          0.0009439913282252024
+        ]
+      ],
+      "gates": 12773,
+      "longer": 277,
+      "nanoseconds": 613517148,
+      "returned_units": 58048,
+      "saved_fraction": 0.08515000902186572,
+      "saved_units": 5191,
+      "seconds": 0.613517148,
+      "shorter": 712,
+      "source_units": 60963,
+      "timeout": 384,
+      "transitions": 335573,
+      "trials": 3072
+    },
+    "time500-0-splice": {
+      "accepted": 2713,
+      "calls": 18337,
+      "cheaper": 1142,
+      "costlier": 640,
+      "cut": 359,
+      "delta95": [
+        [
+          -0.03319291522066595,
+          -0.00496259815387609
+        ],
+        [
+          -0.014003036342540609,
+          -0.00017961750793981377
+        ]
+      ],
+      "gates": 13009,
+      "longer": 290,
+      "nanoseconds": 600598556,
+      "returned_units": 58488,
+      "saved_fraction": 0.08342765283860702,
+      "saved_units": 5086,
+      "seconds": 0.600598556,
+      "shorter": 694,
+      "source_units": 60963,
+      "timeout": 359,
+      "transitions": 324380,
+      "trials": 3072
+    },
+    "time500-0-witness": {
+      "accepted": 2785,
+      "calls": 18053,
+      "cheaper": 1161,
+      "costlier": 587,
+      "cut": 287,
+      "delta95": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "gates": 13293,
+      "longer": 209,
+      "nanoseconds": 566616806,
+      "returned_units": 57797,
+      "saved_fraction": 0.08597017863294129,
+      "saved_units": 5241,
+      "seconds": 0.566616806,
+      "shorter": 722,
+      "source_units": 60963,
+      "timeout": 287,
+      "transitions": 299533,
+      "trials": 3072
+    }
+  },
+  "seed": 829
+}

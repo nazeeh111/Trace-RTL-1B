@@ -4,6 +4,8 @@ This experiment continues the [released sparse operand Transformer](../../forge/
 
 See [complete-program synthesis](DEPTH.md) for the seven-gate solver, cofactor policy, controlled trials and trained weights.
 
+[Counterexample trials](FEEDBACK.md) compare seven objectives across three seeds and include independent replay on 3,072 generated problems.
+
 ## Problem
 
 Two observably coupled circuit signals have one allowed set of two-bit outputs per input row. An instruction combines two live signals with a signed AND or XOR. The system may then reuse the result. The generated program is a proposal. Only independent whole-design verification and implementation can authorize a replacement.
