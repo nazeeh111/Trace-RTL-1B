@@ -90,3 +90,20 @@ In the primary placement protocol the default OpenC906 rounding block failed wit
 python3 studies/buffered.py "$d/cpu" "$d/cpu-results" "$platform" "$d/buffered" \
   --nangate45-2ns --only aq_fadd_double_round --arms trace
 ```
+
+## Follow-up experiments
+
+These experiments use separate destinations. None can replace a primary observation.
+
+* [Physical comparison](physical_pair.py) applies native OpenROAD repair on the buffer-adjusted common die without a forced cell replacement. Run each method through two fresh audits. A previously computed layout can be reused only with the same proof-bound netlist bytes, tool configuration, input, dimensions and repeat index.
+* [Scalar support check](repair.py) preflights a relation with more than eight divisors. On sampled rows a projected input pattern can require both output values. The frozen solver can encounter an impossible contraction in that case. The follow-up skips such a local request, retains the original proof gates and uses its own program IDs. [Regression tests](check_repair.py) compare against an independently enumerated relation.
+* [Pass transfer](pass_transfer.py) tests the architecture and pass suffix of a successful constrained-agent proposal separately and together on the synthetic tuning subset. No evidence from those rows is an independent test of the agent.
+
+```sh
+python3 studies/check_repair.py
+python3 studies/repair.py "$d/cpu" "$d/cpu/cases.json" "$d/support" \
+  --nangate45-2ns --store-rtl --compact "$compact" \
+  --arms checked-trace checked-fixed checked-int8 checked-compact --only aq_fdsu_denorm_shift
+python3 studies/physical_pair.py "$d/cpu" "$d/cpu-results" "$platform" "$d/native" \
+  --nangate45-2ns --only aq_fadd_double_round --arms trace int8 fixed compact off
+```
