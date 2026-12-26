@@ -1,0 +1,330 @@
+{
+  "accepted": true,
+  "algorithm": "531782b0a107bbd68beeb4fd0acb6b0fcc48e497ad21dff5ffd9fc1403c722a6",
+  "benchmark": false,
+  "best": {
+    "accepted": true,
+    "area": 223.706,
+    "gain": 0.39626705,
+    "result": "bbf972f2ab8c84e49c864f7e1a77e690a400373529242ad3b7eb1da5bd5c22f0",
+    "selected": 1,
+    "slack": 1.048957
+  },
+  "best_of_eight": true,
+  "comparator": "choices",
+  "contract": "nangate45-2ns-binary-combinational",
+  "cpu": 116.936209615,
+  "evidence": {
+    "accepted": true,
+    "check": {
+      "all_outputs_defined": true,
+      "candidate": "bbf972f2ab8c84e49c864f7e1a77e690a400373529242ad3b7eb1da5bd5c22f0",
+      "canonical": false,
+      "cpu": 7.96,
+      "eligible": true,
+      "front_cpu": 1.2784,
+      "interface": [
+        [
+          "a",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "opcode",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 370.538,
+        "cec": true,
+        "cec_cpu": 1.1264,
+        "constants": {},
+        "met": true,
+        "sha": "9fee73614c165890713cce49167c8426bc205d7b52f20950ad7d443e97ce1d13",
+        "slack": 1.107793,
+        "sta_cpu": 0.67,
+        "synth_cpu": 1.1719
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 223.706,
+        "cec": true,
+        "cec_cpu": 0.7036,
+        "constants": {},
+        "met": true,
+        "sha": "dd8f33accc129659af6b3df9cc45d94ee509c7772556ec44848575a0f25834f8",
+        "slack": 1.048957,
+        "sta_cpu": 0.6334,
+        "synth_cpu": 1.6871
+      },
+      "sat": true,
+      "sat_cpu": 0.689,
+      "source": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "spec": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "timing_rescue": false,
+      "top": "word_ops",
+      "verified": true,
+      "wall": 43.076
+    },
+    "independent": {
+      "all_outputs_defined": true,
+      "candidate": "bbf972f2ab8c84e49c864f7e1a77e690a400373529242ad3b7eb1da5bd5c22f0",
+      "canonical": false,
+      "cpu": 10.587,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 1.7692,
+      "front_cpu": 1.092,
+      "interface": [
+        [
+          "a",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "opcode",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 370.538,
+        "cec": true,
+        "cec_cpu": 1.181,
+        "constants": {},
+        "met": true,
+        "sha": "9fee73614c165890713cce49167c8426bc205d7b52f20950ad7d443e97ce1d13",
+        "slack": 1.107793,
+        "sta_cpu": 0.6696,
+        "synth_cpu": 1.2388
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 223.706,
+        "cec": true,
+        "cec_cpu": 0.9036,
+        "constants": {},
+        "met": true,
+        "sha": "dd8f33accc129659af6b3df9cc45d94ee509c7772556ec44848575a0f25834f8",
+        "slack": 1.048957,
+        "sta_cpu": 0.7847,
+        "synth_cpu": 1.7914
+      },
+      "sat": true,
+      "sat_cpu": 0.7662,
+      "sim_cpu": 0.39,
+      "simulation": {
+        "count": 4096,
+        "digest": "c45b0d37663c3a47e5367d075f5f93944e6328a4ca489ef42146cd09416dc5e7",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "spec": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "timing_rescue": false,
+      "top": "word_ops",
+      "verified": true,
+      "wall": 46.8
+    },
+    "mapped_fraction": 0.3962670495333812,
+    "reason": "verified improvement"
+  },
+  "first": {
+    "accepted": true,
+    "area": 223.706,
+    "gain": 0.39626705,
+    "result": "bbf972f2ab8c84e49c864f7e1a77e690a400373529242ad3b7eb1da5bd5c22f0",
+    "selected": 1,
+    "slack": 1.048957
+  },
+  "frozen": "b9b0dbe07ad45f52e44e7f645b7282865f6135150057b9f9bf3770cdce5c809f",
+  "frozen_scope": "upstream verifier and compiler",
+  "gain_vs_comparator": 0.37332339791356184,
+  "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "load_cpu": 0.04898907000000019,
+  "models": {
+    "frontier": {
+      "assets": {},
+      "policy": "contract"
+    }
+  },
+  "peak_kib": {
+    "largest_child": 236388,
+    "self": 236388
+  },
+  "plan": [
+    {
+      "algorithm": "531782b0a107bbd68beeb4fd0acb6b0fcc48e497ad21dff5ffd9fc1403c722a6",
+      "beam": 8,
+      "borrow": 3,
+      "contraction": 1,
+      "cross": "preferred",
+      "cross_beam": 3,
+      "cross_limit": 7,
+      "cross_sites": 32,
+      "frontier": {
+        "assets": {},
+        "policy": "contract"
+      },
+      "guard": "fold",
+      "int8": false,
+      "method": "assemble",
+      "price": "typed",
+      "relax": true,
+      "unique": true,
+      "windows": false,
+      "word": "analytic"
+    }
+  ],
+  "program": "frontier",
+  "proposal_cpu": 4.016295,
+  "reason": "verified improvement",
+  "references": {
+    "abc": {
+      "area": 370.538,
+      "reason": null,
+      "request": "46d9e8a1488b06ea4f54aa0e4483a53466a3a1ef8a5ee7d2e371ea99b274ee32",
+      "slack": 1.107793,
+      "valid": true
+    },
+    "area": {
+      "area": 370.538,
+      "reason": null,
+      "request": "6fefcfc2f4942abc184d8398f5c1698f696d95b2b63660736613c47e047569f8",
+      "slack": 1.107793,
+      "valid": true
+    },
+    "choices": {
+      "area": 356.972,
+      "reason": null,
+      "request": "92130e8ab9ee0d315b1043e7291506bb829c208065f982aac4c76bae9da2f00e",
+      "slack": 0.8836,
+      "valid": true
+    },
+    "explore": {
+      "area": 418.684,
+      "reason": null,
+      "request": "493c628688be43dc283884db0d409d5a7309d66ab3af2ae4e2b51696bab4d0e0",
+      "slack": 1.110702,
+      "valid": true
+    },
+    "fast": {
+      "area": 457.52,
+      "reason": null,
+      "request": "e16c97cdddb9e82776bf7860f1c7dd7f94c19a06feff43a4316baf6372ff8ff9",
+      "slack": 1.263851,
+      "valid": true
+    },
+    "map": {
+      "area": 429.324,
+      "reason": null,
+      "request": "7f4d9397d517f1eb66f09e1b2b8a191e93264ad141d7309dfdaa17593eb23347",
+      "slack": 1.195497,
+      "valid": true
+    },
+    "relaxed": {
+      "area": 369.208,
+      "reason": null,
+      "request": "c1440e9da86fc335b30f3d6340de9f7548adef2bf70b3ba518ae66d8d1c1759a",
+      "slack": 0.953668,
+      "valid": true
+    },
+    "twice": {
+      "area": 361.228,
+      "reason": null,
+      "request": "60ccbffb04070ae0e299bf7c06723c5b9a1f217e205d8c17334629c99c951990",
+      "slack": 1.127486,
+      "valid": true
+    }
+  },
+  "requested_attempts": 1,
+  "require_route": false,
+  "result": "bbf972f2ab8c84e49c864f7e1a77e690a400373529242ad3b7eb1da5bd5c22f0",
+  "source": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+  "tools": {
+    "gpu_seconds": 0,
+    "native": {
+      "forge/choice/libdemand.so": "8b8db31459dcb7f6c99e3d35995623016da32deffa932cee378e8115a539a800",
+      "forge/choice/libdividend.so": "2dded2d6a663f078491dc69a8219dbc2e8aeac4e309713abe76eebf7b0fcd498",
+      "forge/factor/oracle.so": "6e277c80d4b3d79f1e0358ba0b0a05f15f236a3532dc7c4ea9657f80e0b897e6",
+      "forge/libdiagram.so": "33c57213c17f50106906c711430e49418a625d069111a5a3e96eba5a946871ef",
+      "forge/lift/front.so": "427d9271ef6357d95db45def9292ef966112cd11e3b32744d9e6e5f7868e9dd8",
+      "forge/order/libcoordinates.so": "0a6a80a87d3ecc8154092529a2c9011ec9a72dc7015810a9e4a818a21b06688b",
+      "forge/order/orders.so": "ac780afbebeeba5834c5c09268152bd06e7893d9c5c9fbd26ee29900f65773d3",
+      "forge/phase/cover.so": "0461a8273143a5071d0ec1e127775929dc405c38e9fd5b5719a7a7bfe00e0f6c",
+      "forge/recover/libcofactor.so": "af1b7cc8cd4592eced6e9a563755813bab03cd3e471f1f7c2c51c6194f0f00e4",
+      "forge/recover/libtutor.so": "9a33a41033c71807b098916ee6c3968e7c912d5f67312d72c309dd332a2e341b",
+      "forge/recover/sample.so": "6a9661add498c8d7bda2d1d100ccb5a3388b8652cab86648d6cbc28a3ce7bf3d",
+      "forge/relation/contract.so": "c7240ab96859ae9ef6d3f4214286e40e55fe015c88967a0257999d527a771f02",
+      "forge/relation/libmismatch.so": "1ab52d58df01000c7ecc38eb29473c88c63079520589c375b53bdb3f2122fe67",
+      "forge/relation/suffix.so": "3670e0e6bc3e2dff24d6e2513ca7420e97cbba3d4b0e4efcca63370320b4ed2d",
+      "forge/relation/terminal.so": "7984f891a8f21fc86f915f2d656605a28608fdec14d96c1256d7a9b7665fa398"
+    },
+    "packages": {
+      "numpy": "2.5.5",
+      "python-sat": "1.8.dev24",
+      "safetensors": "0.6.2",
+      "torch": "2.9.1+cpu"
+    },
+    "programs": {
+      "eqy": "053836aba8f2e064ca45225aa123aacc008a71a94cded7bedf2a1885fd4a215c",
+      "iverilog": "a6071e4b4a68feafca0c8ee0e6aa275eee9a43a108c62801cfd1eca6eab6d8a3",
+      "openroad": "93fe61454a52b927602fd6c798c4402214c19e80e7d614636345f0f427ea2f46",
+      "vvp": "a10bd7d4a0850308ac8c2c98115b6a3084f9be978307610f2a521190c28f4023",
+      "yosys": "88c0a12bb814a1a8716b1ae10b482e35d3005ed558e1f5f626b3dc983ea3abd0",
+      "yosys-abc": "001a99fb8648794076dd238e42f3bd8c5112a4b8bd89660883325a7e0d006043"
+    },
+    "python": "3.12.3",
+    "threads": 1
+  },
+  "top": "word_ops",
+  "verification_cpu": 19.8919,
+  "wall": 590.4978068310302
+}

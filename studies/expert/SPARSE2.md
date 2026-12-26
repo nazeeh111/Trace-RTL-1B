@@ -68,3 +68,10 @@ python3 "$r/fast_policy.py" "$d/relation1200.sqlite" \
 ```
 
 For parallel execution give each worker a disjoint subset using `--lanes 4 --lane i` with integers 0 through 3. Follow with a single `--merge` call using the same other flags. Worker timings vary. The [per-shard log](results/sparse2/ledger.json.gz) preserves the training records. The [auditor](sparse_audit.py) checks coverage against the separate parser, verifies all shard hashes for both generations with `--tensors`, compares the routing tensors, reconstructs every path and counts changed values. [Cached inference](fast_policy.py) can be checked against reference logits in both traversal orders, including cache evictions.
+
+## Does the routing matter on the arithmetic example?
+
+The [INT8 proposal](results/word_ops/quantized.json) for `word_ops` under the command above uses a single external attempt. Standard ABC reports 370.538 µm² with +1.107793 ns slack. The strongest of the eight mapping references reports 356.972 µm². The new circuit measures 218.918 µm² with +1.038218 ns slack, a 38.67% decrease from the stronger comparator. Proposal generation took 18.059 CPU seconds of a 133.499 second run. The [independent replay](results/word_ops/replay.json) returns the same result hash. These are development measurements before placement and routing.
+
+Repeat with `conditional`, `permuted` or `disabled` in place of `quantized`, or pass just `--policy contract` for the analytic policy. Use a fresh output location each time. The [ordinary scores](results/word_ops/conditional.json) and [permuted paths](results/word_ops/permuted.json) emit the same RTL bytes as INT8. [Disabling the paths](results/word_ops/disabled.json) and [analytic scoring](results/word_ops/contract.json) each give 223.706 µm² and +1.048957 ns slack. The experiment shows sensitivity to the gate policy. It does not establish an advantage from the learned assignment of experts.
+

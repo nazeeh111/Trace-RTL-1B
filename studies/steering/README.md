@@ -1,5 +1,7 @@
 # Learning to build a steering network
 
+See [new construction experiments and matched controls](CONSTRUCTION.md) for learned control permutations, hidden logic with exact correction, nonmonotone search and the combined word and gate optimizer.
+
 The action is a change of coordinates followed by elimination of a group of selector bits across an entire vector. This can build new multiplexing networks. A reversible change in the addressing logic can expose repeated or complemented subexpressions in later layers. We emit the address logic too and charge it in the implementation. See [the constructors](routing.py), [the analytic solver](oracle.py) and [the planner](planning.py).
 
 ## Use on local RTL

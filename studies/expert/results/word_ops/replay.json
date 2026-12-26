@@ -1,0 +1,171 @@
+{
+  "accepted": true,
+  "cpu": 91.2974,
+  "evidence": {
+    "accepted": true,
+    "check": {
+      "all_outputs_defined": true,
+      "candidate": "b2b65afca6463c140434972d73f86dc8629a855000733ad111ab1a0ecac4d83a",
+      "canonical": false,
+      "cpu": 7.86,
+      "eligible": true,
+      "front_cpu": 1.1243,
+      "interface": [
+        [
+          "a",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "opcode",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 370.538,
+        "cec": true,
+        "cec_cpu": 1.2096,
+        "constants": {},
+        "met": true,
+        "sha": "9fee73614c165890713cce49167c8426bc205d7b52f20950ad7d443e97ce1d13",
+        "slack": 1.107793,
+        "sta_cpu": 0.5957,
+        "synth_cpu": 1.1772
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 218.918,
+        "cec": true,
+        "cec_cpu": 0.7744,
+        "constants": {},
+        "met": true,
+        "sha": "26229a24d17c68fe10179b1ace1f30e7f6f8e003a668f4a172987610c51c39f6",
+        "slack": 1.038218,
+        "sta_cpu": 0.624,
+        "synth_cpu": 1.7012
+      },
+      "sat": true,
+      "sat_cpu": 0.6534,
+      "source": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "spec": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "timing_rescue": false,
+      "top": "word_ops",
+      "verified": true,
+      "wall": 37.347
+    },
+    "independent": {
+      "all_outputs_defined": true,
+      "candidate": "b2b65afca6463c140434972d73f86dc8629a855000733ad111ab1a0ecac4d83a",
+      "canonical": false,
+      "cpu": 10.147,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 1.805,
+      "front_cpu": 1.1238,
+      "interface": [
+        [
+          "a",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "opcode",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 370.538,
+        "cec": true,
+        "cec_cpu": 1.2513,
+        "constants": {},
+        "met": true,
+        "sha": "9fee73614c165890713cce49167c8426bc205d7b52f20950ad7d443e97ce1d13",
+        "slack": 1.107793,
+        "sta_cpu": 0.7493,
+        "synth_cpu": 1.1729
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 218.918,
+        "cec": true,
+        "cec_cpu": 0.752,
+        "constants": {},
+        "met": true,
+        "sha": "26229a24d17c68fe10179b1ace1f30e7f6f8e003a668f4a172987610c51c39f6",
+        "slack": 1.038218,
+        "sta_cpu": 0.5931,
+        "synth_cpu": 1.6585
+      },
+      "sat": true,
+      "sat_cpu": 0.6511,
+      "sim_cpu": 0.3867,
+      "simulation": {
+        "count": 4096,
+        "digest": "c45b0d37663c3a47e5367d075f5f93944e6328a4ca489ef42146cd09416dc5e7",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "spec": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "timing_rescue": false,
+      "top": "word_ops",
+      "verified": true,
+      "wall": 53.689
+    },
+    "mapped_fraction": 0.4091888011486001,
+    "reason": "verified improvement"
+  },
+  "reason": "verified replay",
+  "result": "b2b65afca6463c140434972d73f86dc8629a855000733ad111ab1a0ecac4d83a",
+  "source": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+  "top": "word_ops",
+  "wall": 455.9135
+}

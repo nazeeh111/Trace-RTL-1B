@@ -6,7 +6,7 @@ export MKL_NUM_THREADS := 1
 export OMP_NUM_THREADS := 1
 
 .PHONY: all primary check check-training check-cover check-expert check-delivery
-all: primary cover/reprice.so cover/_paths.so cover/_crossover.so cover/_demand.so expert/_charge.so expert/_fibers.so expert/_twin.so expert/_phase.so expert/_lifetime.so expert/_portfolio.so expert/_cofactor.so expert/_racer_native.so expert/_author.so expert/_frontier_native.so expert/_dominance.so steering/_steer.so steering/_factors.so steering/_extract.so steering/_assign.so
+all: primary cover/reprice.so cover/_paths.so cover/_crossover.so cover/_demand.so expert/_charge.so expert/_fibers.so expert/_twin.so expert/_phase.so expert/_lifetime.so expert/_portfolio.so expert/_cofactor.so expert/_racer_native.so expert/_author.so expert/_frontier_native.so expert/_dominance.so steering/_steer.so steering/_factors.so steering/_extract.so steering/_assign.so steering/_links.so steering/_inventory.so steering/_swap_eval.so steering/_analog.so
 
 primary:
 	$(MAKE) -C ../forge all
