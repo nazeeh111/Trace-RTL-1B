@@ -1,6 +1,12 @@
 # Model card for Trace-RTL-1B
 
-## Trace-RTL-1B sparse model
+## Trace-RTL-1B V2
+
+The [V2 weights and instructions](studies/expert/SPARSE2.md) continue the scratch model with a support-conditioned shared Transformer and longer-horizon program supervision. Of 1,000,509,889 learned parameters, each decision uses 471,489 shared and 822,400 path-specific values. [Individual training records](studies/expert/results/sparse2/ledger.json.gz) cover all 1,216 experts. The final representation uses 38 shards of signed 8-bit residuals and the matching base. The learned action score estimates the usefulness of a gate inside a local program. An analytic fallback handles inputs beyond 12 live wires or 256 rows. Report its use separately. The optimizer must verify the full result.
+
+Improved development action selection is insufficient evidence for a post-route advantage. V2 uses synthetic tasks, a fixed router and a restricted binary cost grammar. It inherits V1's generalization risks. Never rely on these models for sequential equivalence, clock or reset changes, hold checks, multi-corner timing, fabrication sign-off or proprietary library calibration. Both generations are separate from the pretrained language-model adaptation.
+
+## Trace-RTL-1B V1
 
 The [sparse model](forge/SPARSE.md) generates AND and XOR instructions to satisfy a two-output relation over binary signals. A supervised router selects one path across the four Transformer blocks. There are 1,216 paths, 464,721 shared parameters and 822,400 learned parameters per path. The total is 1,000,503,121 neural parameters. Inference activates 1,287,121 per state. It is a circuit policy and has no natural language interface. We trained the [base](forge/weights/wide-scratch-327.safetensors) from scratch and specialized its feed-forward layers on synthetic training problems. [Training logs](forge/results/stage4/training/switch-1b.json) cover all experts.
 
@@ -28,7 +34,7 @@ The parity model, parity/models/full-11-q8.npz, is a 4,225-parameter neural scor
 
 Training uses seeded synthetic matrices. Benchmark sources are evaluation-only. The primary model was fixed before the independent evaluation. The main evidence for better performance than strong nonlearned search on those additional circuits comes from two configurations of the same A2O syndrome block. More parameters and more data did not show an advantage in the tested larger configuration. The published exports include all seeds, ablations and the larger run. See parity/README.md and paper/sharing.tex for assumptions, costs, failures and reproduction. The graph decomposition models in decomposition/ are separate experimental candidate generators. Use only the checked workflow for accepting replacements.
 
-The repository name is an aspirational size target. No billion-parameter model, pretrained adaptation, routed chip or tapeout is represented by these weights. Original code and weights are MIT licensed. Upstream evaluation materials retain their own licenses.
+The parity weights are a separate compact experiment. No tapeout or silicon measurement is claimed for any model. Original code and weights are MIT licensed. Upstream evaluation materials retain their own licenses.
 
 ## Earlier experiments
 

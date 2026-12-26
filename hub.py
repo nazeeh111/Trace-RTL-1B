@@ -1,7 +1,8 @@
 """Stage a clean snapshot of trained research exports without local caches."""
 import argparse,hashlib,subprocess,sys
+import importlib.util
 from pathlib import Path
-def stage(out,experts=None):
+def stage(out,experts=None,second=None):
     root=Path(__file__).resolve().parent
     out.mkdir(parents=True,exist_ok=False)
     names=subprocess.check_output(['git','ls-tree','--name-only','-r','-z','HEAD'],cwd=root).decode().strip('\0').split('\0')
@@ -26,7 +27,6 @@ tags:
     dst=out/'forge/weights'
     if (dst/'switch-1b.safetensors').is_file():
         if experts is None:raise ValueError('provide --experts with the verified shard directory')
-        import importlib.util
         spec=importlib.util.spec_from_file_location('verified_shards',root/'forge/weights/fetch.py')
         module=importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
@@ -34,10 +34,19 @@ tags:
         # an integrity-checking inference process.
         module.install(dst,local=experts)
     elif experts is not None:raise ValueError('missing committed model index')
+    dst=out/'studies/expert/results/sparse2'
+    if (dst/'policy.safetensors').is_file():
+        if second is None:raise ValueError('provide --second with the verified V2 shard directory')
+        spec=importlib.util.spec_from_file_location('second_shards',root/'studies/expert/fetch_v2.py')
+        module=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        module.install(dst,local=second)
+    elif second is not None:raise ValueError('missing committed V2 index')
     files=sorted(p for p in out.rglob('*') if p.is_file())
     (out/'SHA256SUMS').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+str(p.relative_to(out))+'\n' for p in files))
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('out',type=Path)
     p.add_argument('--experts',type=Path)
+    p.add_argument('--second',type=Path)
     stage(**vars(p.parse_args()))

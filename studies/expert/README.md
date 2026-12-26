@@ -1,5 +1,8 @@
 # Learning support and implementation cost in local gate synthesis
 
+[Install and audit Trace-RTL-1B V2](SPARSE2.md) for support-conditioned sparse inference and its full training recipe.
+
+
 This experiment continues the [released sparse operand Transformer](../../forge/SPARSE.md). The development protocols here are separate from the [frozen CPU evaluation](../../forge/evaluation/PROTOCOL.md). Never substitute a new checkpoint into that evaluation. The conditional model has 1,000,503,121 neural parameters, with 1,287,121 active for a decision. The support decoder is a separate compact network. A fit on an expert slice, a training prefix, or a subset of circuit parents is a pilot.
 
 See [complete-program synthesis](DEPTH.md) for the seven-gate solver, cofactor policy, controlled trials and trained weights.

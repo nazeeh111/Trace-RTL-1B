@@ -1,8 +1,10 @@
 # Trace-RTL-1B
 
-[Run locally](forge/README.md) · [Trained weights](https://huggingface.co/nazeeh111/Trace-RTL-1B/tree/main/forge/weights) · [Training](forge/TRAINING.md) · [Experiments](forge/RESULTS.md) · [Evidence](forge/results) · [Model card](MODEL.md)
+[Run locally](forge/README.md) · [Trained weights](https://huggingface.co/nazeeh111/Trace-RTL-1B/tree/main/studies/expert/results/sparse2) · [Training](studies/expert/SPARSE2.md#reconstruct-and-audit) · [Experiments](forge/RESULTS.md) · [Evidence](forge/results) · [Model card](MODEL.md)
 
-**[Trace-RTL-1B](forge/SPARSE.md) is a sparse Transformer that writes local Boolean programs.** It has 1,000,503,121 neural parameters in total and uses 1,287,121 per decision. A learned tree routes each state to one of 1,216 trained paths through four feed-forward blocks. The shared Transformer was pretrained from scratch on synthetic logic. [Install the verified shards](forge/SPARSE.md#local-inference) for offline use.
+**[Trace-RTL-1B V2](studies/expert/SPARSE2.md) is a sparse Transformer that writes local Boolean programs.** It has 1,000,509,889 neural parameters in total and uses 1,293,889 per decision. A learned tree routes each state to one of 1,216 trained paths through four feed-forward blocks. The shared Transformer was pretrained from scratch on synthetic logic. [Install V2](studies/expert/SPARSE2.md#use) for offline use. The [original V1](forge/SPARSE.md) remains available for reproducing the frozen comparisons.
+
+V2 learns which gates make future outputs possible from fewer wires. We continued all paths on 477,876 fitting states. With the same updated shared network, cheapest-action hits at 2,507 development starting states rose from 2,213 to 2,252. These are local supervision targets. They do not measure savings on unseen RTL.
 
 This research release targets combinational RTL. The optimizer can keep a rewrite only after whole-module verification and implementation checks. The compact model remains the default while we test how much the sparse paths contribute. Neither a dense 1B pretraining run nor an advantage on unseen CPUs has been established. The separate rank-12 adaptation of a pretrained TinyLlama 1.1B backbone underperformed the compact decoder.
 
