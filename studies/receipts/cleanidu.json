@@ -1,0 +1,534 @@
+{
+  "best": {
+    "accepted": true,
+    "area": 493.962,
+    "gain": 0.14265928,
+    "result": "4769f7974e012e885616729f64c63972a644b09fed2b058756dcc5ecee85afb9",
+    "selected": 1,
+    "slack": 0.946201
+  },
+  "checkout": "f611554e5f4742bb7017857887c7da3c617da5aa",
+  "comparator": "choices",
+  "contract": "nangate45-2ns-binary-combinational",
+  "controls": {
+    "compact": {
+      "best": {
+        "accepted": true,
+        "area": 488.642,
+        "gain": 0.15189289,
+        "result": "abe99ef3ae732f5ca11759ce6885fffd24e45d71e68e36277679d023088cba67",
+        "selected": 1,
+        "slack": 1.043934
+      },
+      "first": {
+        "accepted": true,
+        "area": 488.642,
+        "gain": 0.15189289,
+        "result": "abe99ef3ae732f5ca11759ce6885fffd24e45d71e68e36277679d023088cba67",
+        "selected": 1,
+        "slack": 1.043934
+      },
+      "proof": {
+        "candidate": "abe99ef3ae732f5ca11759ce6885fffd24e45d71e68e36277679d023088cba67",
+        "check_cpu": 20.081,
+        "defined": true,
+        "eqy": true,
+        "independent_cpu": 30.865,
+        "interface": "87535c0f1a45965ca7ac661649d80196b13399a9800585117fa51dc8e27805c2",
+        "original": {
+          "area": 576.156,
+          "cec": true,
+          "cec_cpu": 1.9122,
+          "met": true,
+          "sha": "17adc22bcde1c8c2ff56a501fb04207412d585777a35def80a11136cf5092cfa",
+          "slack": 0.8139,
+          "sta_cpu": 0.6465,
+          "synth_cpu": 3.5416
+        },
+        "result": {
+          "area": 488.642,
+          "cec": true,
+          "cec_cpu": 1.4656,
+          "met": true,
+          "sha": "659c00406d0dc314b54271345d1c56336e8b4c59150a110f41a23a9dcf067e22",
+          "slack": 1.043934,
+          "sta_cpu": 0.5991,
+          "synth_cpu": 3.0253
+        },
+        "sat": true,
+        "simulation": {
+          "count": 4096,
+          "digest": "d60bbd43d8facb60c3bae0d30653217d72f9a6c265841e1e548bc91d7568dc9d",
+          "exhaustive": false,
+          "seed": 67421
+        },
+        "source": "9b4b7547cdf555cca6a5e51bd04c308f6d246cd0bb071f011a31b7b1b4e2354a",
+        "spec": "e82abb82e8237718c0071599519bbd6a1fce218bc0f239c3bb457a4acdca1212"
+      }
+    },
+    "fixed": {
+      "best": {
+        "accepted": true,
+        "area": 469.49,
+        "gain": 0.185133887,
+        "result": "fc5ab5cabe7583b28d5cb7532f0041b0c5f2ab8a0564b978843f54febb60a40c",
+        "selected": 2,
+        "slack": 0.948885
+      },
+      "first": {
+        "accepted": true,
+        "area": 476.406,
+        "gain": 0.173130194,
+        "result": "35cf1f2f1347292ee0395a917783fe2ce81d2b702a18eb7b24483818ede7cd57",
+        "selected": 1,
+        "slack": 0.835025
+      },
+      "proof": {
+        "candidate": "fc5ab5cabe7583b28d5cb7532f0041b0c5f2ab8a0564b978843f54febb60a40c",
+        "check_cpu": 19.592,
+        "defined": true,
+        "eqy": true,
+        "independent_cpu": 31.034,
+        "interface": "87535c0f1a45965ca7ac661649d80196b13399a9800585117fa51dc8e27805c2",
+        "original": {
+          "area": 576.156,
+          "cec": true,
+          "cec_cpu": 1.8422,
+          "met": true,
+          "sha": "17adc22bcde1c8c2ff56a501fb04207412d585777a35def80a11136cf5092cfa",
+          "slack": 0.8139,
+          "sta_cpu": 0.6537,
+          "synth_cpu": 3.4597
+        },
+        "result": {
+          "area": 469.49,
+          "cec": true,
+          "cec_cpu": 1.4034,
+          "met": true,
+          "sha": "0fed4a7ef311eadf99844126c506693b423bea7e7d7009713e610a59a1fb50dd",
+          "slack": 0.948885,
+          "sta_cpu": 0.5763,
+          "synth_cpu": 3.0238
+        },
+        "sat": true,
+        "simulation": {
+          "count": 4096,
+          "digest": "d60bbd43d8facb60c3bae0d30653217d72f9a6c265841e1e548bc91d7568dc9d",
+          "exhaustive": false,
+          "seed": 67421
+        },
+        "source": "9b4b7547cdf555cca6a5e51bd04c308f6d246cd0bb071f011a31b7b1b4e2354a",
+        "spec": "e82abb82e8237718c0071599519bbd6a1fce218bc0f239c3bb457a4acdca1212"
+      }
+    },
+    "int8": {
+      "best": {
+        "accepted": true,
+        "area": 493.962,
+        "gain": 0.14265928,
+        "result": "4769f7974e012e885616729f64c63972a644b09fed2b058756dcc5ecee85afb9",
+        "selected": 1,
+        "slack": 0.946201
+      },
+      "first": {
+        "accepted": true,
+        "area": 493.962,
+        "gain": 0.14265928,
+        "result": "4769f7974e012e885616729f64c63972a644b09fed2b058756dcc5ecee85afb9",
+        "selected": 1,
+        "slack": 0.946201
+      },
+      "proof": {
+        "candidate": "4769f7974e012e885616729f64c63972a644b09fed2b058756dcc5ecee85afb9",
+        "check_cpu": 19.222,
+        "defined": true,
+        "eqy": true,
+        "independent_cpu": 31.756,
+        "interface": "87535c0f1a45965ca7ac661649d80196b13399a9800585117fa51dc8e27805c2",
+        "original": {
+          "area": 576.156,
+          "cec": true,
+          "cec_cpu": 2.0567,
+          "met": true,
+          "sha": "17adc22bcde1c8c2ff56a501fb04207412d585777a35def80a11136cf5092cfa",
+          "slack": 0.8139,
+          "sta_cpu": 0.8503,
+          "synth_cpu": 4.221
+        },
+        "result": {
+          "area": 493.962,
+          "cec": true,
+          "cec_cpu": 1.2819,
+          "met": true,
+          "sha": "b048ff35939d777a1cdd5462427b4e81158521511adb54fcf4b30d5a683b727c",
+          "slack": 0.946201,
+          "sta_cpu": 0.6125,
+          "synth_cpu": 3.0729
+        },
+        "sat": true,
+        "simulation": {
+          "count": 4096,
+          "digest": "d60bbd43d8facb60c3bae0d30653217d72f9a6c265841e1e548bc91d7568dc9d",
+          "exhaustive": false,
+          "seed": 67421
+        },
+        "source": "9b4b7547cdf555cca6a5e51bd04c308f6d246cd0bb071f011a31b7b1b4e2354a",
+        "spec": "e82abb82e8237718c0071599519bbd6a1fce218bc0f239c3bb457a4acdca1212"
+      }
+    },
+    "off": {
+      "best": {
+        "accepted": true,
+        "area": 477.204,
+        "gain": 0.171745152,
+        "result": "6545cccd1d6c051169afc9382da43e3fcb2727f019389b9d9e32e24890363670",
+        "selected": 1,
+        "slack": 0.821284
+      },
+      "first": {
+        "accepted": true,
+        "area": 477.204,
+        "gain": 0.171745152,
+        "result": "6545cccd1d6c051169afc9382da43e3fcb2727f019389b9d9e32e24890363670",
+        "selected": 1,
+        "slack": 0.821284
+      },
+      "proof": {
+        "candidate": "6545cccd1d6c051169afc9382da43e3fcb2727f019389b9d9e32e24890363670",
+        "check_cpu": 20.221,
+        "defined": true,
+        "eqy": true,
+        "independent_cpu": 32.028,
+        "interface": "87535c0f1a45965ca7ac661649d80196b13399a9800585117fa51dc8e27805c2",
+        "original": {
+          "area": 576.156,
+          "cec": true,
+          "cec_cpu": 1.908,
+          "met": true,
+          "sha": "17adc22bcde1c8c2ff56a501fb04207412d585777a35def80a11136cf5092cfa",
+          "slack": 0.8139,
+          "sta_cpu": 0.6437,
+          "synth_cpu": 3.6018
+        },
+        "result": {
+          "area": 477.204,
+          "cec": true,
+          "cec_cpu": 1.4229,
+          "met": true,
+          "sha": "d42ac9fa21bd8f9c637bc2f8df5d6ec14d8ab97ed4706982ac04f788fc4aab0a",
+          "slack": 0.821284,
+          "sta_cpu": 0.631,
+          "synth_cpu": 2.9778
+        },
+        "sat": true,
+        "simulation": {
+          "count": 4096,
+          "digest": "d60bbd43d8facb60c3bae0d30653217d72f9a6c265841e1e548bc91d7568dc9d",
+          "exhaustive": false,
+          "seed": 67421
+        },
+        "source": "9b4b7547cdf555cca6a5e51bd04c308f6d246cd0bb071f011a31b7b1b4e2354a",
+        "spec": "e82abb82e8237718c0071599519bbd6a1fce218bc0f239c3bb457a4acdca1212"
+      }
+    },
+    "shuffle": {
+      "best": {
+        "accepted": true,
+        "area": 474.012,
+        "gain": 0.177285319,
+        "result": "a7f2911029bcb8e3b8d186f7979285ae17b19c8771c87dc438dced2f6d4ffadd",
+        "selected": 1,
+        "slack": 0.886807
+      },
+      "first": {
+        "accepted": true,
+        "area": 474.012,
+        "gain": 0.177285319,
+        "result": "a7f2911029bcb8e3b8d186f7979285ae17b19c8771c87dc438dced2f6d4ffadd",
+        "selected": 1,
+        "slack": 0.886807
+      },
+      "proof": {
+        "candidate": "a7f2911029bcb8e3b8d186f7979285ae17b19c8771c87dc438dced2f6d4ffadd",
+        "check_cpu": 19.47,
+        "defined": true,
+        "eqy": true,
+        "independent_cpu": 30.517,
+        "interface": "87535c0f1a45965ca7ac661649d80196b13399a9800585117fa51dc8e27805c2",
+        "original": {
+          "area": 576.156,
+          "cec": true,
+          "cec_cpu": 1.8635,
+          "met": true,
+          "sha": "17adc22bcde1c8c2ff56a501fb04207412d585777a35def80a11136cf5092cfa",
+          "slack": 0.8139,
+          "sta_cpu": 0.6241,
+          "synth_cpu": 3.043
+        },
+        "result": {
+          "area": 474.012,
+          "cec": true,
+          "cec_cpu": 1.3692,
+          "met": true,
+          "sha": "3ffa1718d8e2a1b514fef741998efc4008b90fae8a2426d8db334407a63ab4ca",
+          "slack": 0.886807,
+          "sta_cpu": 0.6086,
+          "synth_cpu": 3.0546
+        },
+        "sat": true,
+        "simulation": {
+          "count": 4096,
+          "digest": "d60bbd43d8facb60c3bae0d30653217d72f9a6c265841e1e548bc91d7568dc9d",
+          "exhaustive": false,
+          "seed": 67421
+        },
+        "source": "9b4b7547cdf555cca6a5e51bd04c308f6d246cd0bb071f011a31b7b1b4e2354a",
+        "spec": "e82abb82e8237718c0071599519bbd6a1fce218bc0f239c3bb457a4acdca1212"
+      }
+    },
+    "trace": {
+      "best": {
+        "accepted": true,
+        "area": 479.066,
+        "gain": 0.168513389,
+        "result": "2675d531cc88556d1742af64c0dbfebbf69807fcc469a517728859473b2bf4e3",
+        "selected": 1,
+        "slack": 0.91288
+      },
+      "first": {
+        "accepted": true,
+        "area": 479.066,
+        "gain": 0.168513389,
+        "result": "2675d531cc88556d1742af64c0dbfebbf69807fcc469a517728859473b2bf4e3",
+        "selected": 1,
+        "slack": 0.91288
+      },
+      "proof": {
+        "candidate": "2675d531cc88556d1742af64c0dbfebbf69807fcc469a517728859473b2bf4e3",
+        "check_cpu": 21.629,
+        "defined": true,
+        "eqy": true,
+        "independent_cpu": 31.528,
+        "interface": "87535c0f1a45965ca7ac661649d80196b13399a9800585117fa51dc8e27805c2",
+        "original": {
+          "area": 576.156,
+          "cec": true,
+          "cec_cpu": 1.935,
+          "met": true,
+          "sha": "17adc22bcde1c8c2ff56a501fb04207412d585777a35def80a11136cf5092cfa",
+          "slack": 0.8139,
+          "sta_cpu": 0.5838,
+          "synth_cpu": 3.3582
+        },
+        "result": {
+          "area": 479.066,
+          "cec": true,
+          "cec_cpu": 1.405,
+          "met": true,
+          "sha": "91f6ac01f9c110a2f91f914d4afa19c7ed8dd9a33134e7b7f4b0d23dace29c1a",
+          "slack": 0.91288,
+          "sta_cpu": 0.6585,
+          "synth_cpu": 3.3925
+        },
+        "sat": true,
+        "simulation": {
+          "count": 4096,
+          "digest": "d60bbd43d8facb60c3bae0d30653217d72f9a6c265841e1e548bc91d7568dc9d",
+          "exhaustive": false,
+          "seed": 67421
+        },
+        "source": "9b4b7547cdf555cca6a5e51bd04c308f6d246cd0bb071f011a31b7b1b4e2354a",
+        "spec": "e82abb82e8237718c0071599519bbd6a1fce218bc0f239c3bb457a4acdca1212"
+      }
+    }
+  },
+  "design": "scr1_pipe_idu",
+  "first": {
+    "accepted": true,
+    "area": 493.962,
+    "gain": 0.14265928,
+    "result": "4769f7974e012e885616729f64c63972a644b09fed2b058756dcc5ecee85afb9",
+    "selected": 1,
+    "slack": 0.946201
+  },
+  "frozen": "b9b0dbe07ad45f52e44e7f645b7282865f6135150057b9f9bf3770cdce5c809f",
+  "gain": 0.10721153846153841,
+  "independently_replayed": true,
+  "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "program": "int8",
+  "references": {
+    "abc": {
+      "area": 576.156,
+      "reason": null,
+      "request": "206e4551225db7409f8b8dc2ec5e318a39abc7b0729b93dc1af4bca9eaa01716",
+      "slack": 0.8139,
+      "valid": true
+    },
+    "area": {
+      "area": 576.156,
+      "reason": null,
+      "request": "a720a3b0e78f367b776f18a78fb378ee5cec8040323fbf4ea886574a900c33ad",
+      "slack": 0.8139,
+      "valid": true
+    },
+    "choices": {
+      "area": 553.28,
+      "reason": null,
+      "request": "ca352ea146391db8fc45f1ffc4fe1055c74c4b02864a1c8d7c8cf58789524f75",
+      "slack": 0.2725,
+      "valid": true
+    },
+    "explore": {
+      "area": 609.14,
+      "reason": null,
+      "request": "e8838b50a5dab0fe81c2b80f07ba71b369c4a0cac9a37abfbfae214411854f5b",
+      "slack": 0.310857,
+      "valid": true
+    },
+    "fast": {
+      "area": 1062.67,
+      "reason": null,
+      "request": "081d6aa164320004cddcb6fca2b5f475c6e0d6a026865186aae4a2940ddd9294",
+      "slack": 0.741326,
+      "valid": true
+    },
+    "map": {
+      "area": 686.812,
+      "reason": null,
+      "request": "f4e545908a329d19e73a1baeb517e74e14116bd782d27f9880f631efd0ed57d8",
+      "slack": 0.864267,
+      "valid": true
+    },
+    "relaxed": {
+      "area": 558.068,
+      "reason": null,
+      "request": "f43a704f5931873ffe15a0e3220472aa4b8b6f91502ed937c94e92fab68614f3",
+      "slack": 0.478094,
+      "valid": true
+    },
+    "twice": {
+      "area": 554.876,
+      "reason": null,
+      "request": "5ecfe528bf1a2385813709ee9780ef0ffc4700d689ed85885322b016f5cf535e",
+      "slack": 0.783654,
+      "valid": true
+    }
+  },
+  "replay": {
+    "candidate": "4769f7974e012e885616729f64c63972a644b09fed2b058756dcc5ecee85afb9",
+    "check_cpu": 18.826,
+    "cpu": 242.0144,
+    "defined": true,
+    "eqy": true,
+    "independent_cpu": 28.246,
+    "interface": "87535c0f1a45965ca7ac661649d80196b13399a9800585117fa51dc8e27805c2",
+    "original": {
+      "area": 576.156,
+      "cec": true,
+      "cec_cpu": 1.7437,
+      "met": true,
+      "sha": "17adc22bcde1c8c2ff56a501fb04207412d585777a35def80a11136cf5092cfa",
+      "slack": 0.8139,
+      "sta_cpu": 0.5735,
+      "synth_cpu": 3.0662
+    },
+    "result": {
+      "area": 493.962,
+      "cec": true,
+      "cec_cpu": 1.4433,
+      "met": true,
+      "sha": "b048ff35939d777a1cdd5462427b4e81158521511adb54fcf4b30d5a683b727c",
+      "slack": 0.946201,
+      "sta_cpu": 0.6341,
+      "synth_cpu": 2.8584
+    },
+    "sat": true,
+    "simulation": {
+      "count": 4096,
+      "digest": "d60bbd43d8facb60c3bae0d30653217d72f9a6c265841e1e548bc91d7568dc9d",
+      "exhaustive": false,
+      "seed": 67421
+    },
+    "source": "9b4b7547cdf555cca6a5e51bd04c308f6d246cd0bb071f011a31b7b1b4e2354a",
+    "spec": "e82abb82e8237718c0071599519bbd6a1fce218bc0f239c3bb457a4acdca1212",
+    "wall": 662.7543
+  },
+  "result": "4769f7974e012e885616729f64c63972a644b09fed2b058756dcc5ecee85afb9",
+  "run": {
+    "candidate": "4769f7974e012e885616729f64c63972a644b09fed2b058756dcc5ecee85afb9",
+    "check_cpu": 18.026,
+    "cpu": 528.263,
+    "defined": true,
+    "eqy": true,
+    "independent_cpu": 29.752,
+    "interface": "87535c0f1a45965ca7ac661649d80196b13399a9800585117fa51dc8e27805c2",
+    "original": {
+      "area": 576.156,
+      "cec": true,
+      "cec_cpu": 1.7881,
+      "met": true,
+      "sha": "17adc22bcde1c8c2ff56a501fb04207412d585777a35def80a11136cf5092cfa",
+      "slack": 0.8139,
+      "sta_cpu": 0.6477,
+      "synth_cpu": 3.2035
+    },
+    "result": {
+      "area": 493.962,
+      "cec": true,
+      "cec_cpu": 1.3343,
+      "met": true,
+      "sha": "b048ff35939d777a1cdd5462427b4e81158521511adb54fcf4b30d5a683b727c",
+      "slack": 0.946201,
+      "sta_cpu": 0.6261,
+      "synth_cpu": 2.7472
+    },
+    "sat": true,
+    "simulation": {
+      "count": 4096,
+      "digest": "d60bbd43d8facb60c3bae0d30653217d72f9a6c265841e1e548bc91d7568dc9d",
+      "exhaustive": false,
+      "seed": 67421
+    },
+    "source": "9b4b7547cdf555cca6a5e51bd04c308f6d246cd0bb071f011a31b7b1b4e2354a",
+    "spec": "e82abb82e8237718c0071599519bbd6a1fce218bc0f239c3bb457a4acdca1212",
+    "wall": 1486.2148
+  },
+  "source": "9b4b7547cdf555cca6a5e51bd04c308f6d246cd0bb071f011a31b7b1b4e2354a",
+  "toolchain": {
+    "gpu_seconds": 0,
+    "native": {
+      "forge/choice/libdemand.so": "8b8db31459dcb7f6c99e3d35995623016da32deffa932cee378e8115a539a800",
+      "forge/choice/libdividend.so": "2dded2d6a663f078491dc69a8219dbc2e8aeac4e309713abe76eebf7b0fcd498",
+      "forge/factor/oracle.so": "6e277c80d4b3d79f1e0358ba0b0a05f15f236a3532dc7c4ea9657f80e0b897e6",
+      "forge/libdiagram.so": "33c57213c17f50106906c711430e49418a625d069111a5a3e96eba5a946871ef",
+      "forge/lift/front.so": "427d9271ef6357d95db45def9292ef966112cd11e3b32744d9e6e5f7868e9dd8",
+      "forge/order/libcoordinates.so": "0a6a80a87d3ecc8154092529a2c9011ec9a72dc7015810a9e4a818a21b06688b",
+      "forge/order/orders.so": "ac780afbebeeba5834c5c09268152bd06e7893d9c5c9fbd26ee29900f65773d3",
+      "forge/phase/cover.so": "0461a8273143a5071d0ec1e127775929dc405c38e9fd5b5719a7a7bfe00e0f6c",
+      "forge/recover/libcofactor.so": "af1b7cc8cd4592eced6e9a563755813bab03cd3e471f1f7c2c51c6194f0f00e4",
+      "forge/recover/libtutor.so": "9a33a41033c71807b098916ee6c3968e7c912d5f67312d72c309dd332a2e341b",
+      "forge/recover/sample.so": "6a9661add498c8d7bda2d1d100ccb5a3388b8652cab86648d6cbc28a3ce7bf3d",
+      "forge/relation/contract.so": "c7240ab96859ae9ef6d3f4214286e40e55fe015c88967a0257999d527a771f02",
+      "forge/relation/libmismatch.so": "1ab52d58df01000c7ecc38eb29473c88c63079520589c375b53bdb3f2122fe67",
+      "forge/relation/suffix.so": "3670e0e6bc3e2dff24d6e2513ca7420e97cbba3d4b0e4efcca63370320b4ed2d",
+      "forge/relation/terminal.so": "7984f891a8f21fc86f915f2d656605a28608fdec14d96c1256d7a9b7665fa398"
+    },
+    "packages": {
+      "numpy": "2.5.5",
+      "python-sat": "1.8.dev24",
+      "safetensors": "0.6.2",
+      "torch": "2.9.1+cpu"
+    },
+    "programs": {
+      "eqy": "053836aba8f2e064ca45225aa123aacc008a71a94cded7bedf2a1885fd4a215c",
+      "iverilog": "a6071e4b4a68feafca0c8ee0e6aa275eee9a43a108c62801cfd1eca6eab6d8a3",
+      "openroad": "93fe61454a52b927602fd6c798c4402214c19e80e7d614636345f0f427ea2f46",
+      "vvp": "a10bd7d4a0850308ac8c2c98115b6a3084f9be978307610f2a521190c28f4023",
+      "yosys": "88c0a12bb814a1a8716b1ae10b482e35d3005ed558e1f5f626b3dc983ea3abd0",
+      "yosys-abc": "001a99fb8648794076dd238e42f3bd8c5112a4b8bd89660883325a7e0d006043"
+    },
+    "python": "3.12.3",
+    "threads": 1
+  },
+  "top": "scr1_pipe_idu"
+}

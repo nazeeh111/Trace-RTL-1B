@@ -33,6 +33,37 @@ Use CPython 3.11 on Linux in a separate process. Run `python3 studies/check_boun
 
 The optional `cells` arm on `aq_idu_id_decd` entered recursive search in `closure` and never returned to its budget check. We interrupted the process and a duplicate resume. The [cost ledger](overruns.json) records the lifetime readings, their overlap with 19 completed arms and a lower bound on unreceipted CPU use. The first interrupted worker alone accumulated over 143 CPU hours **outside** those completed receipts. Neither process emitted a candidate for this arm. A diagnostic replay of the same slot hit the internal timer at 180.84 CPU seconds. Both subsequent slots were unavailable. This arm returns the input, with zero savings. Include the separate overhead in computing the cost of the study.
 
+## Clean checkout replays
+
+These are **two selected checks**, separate from the aggregate. Both used the exact [registered checkout](https://github.com/nazeeh111/Trace-RTL-1B/tree/f611554e5f4742bb7017857887c7da3c617da5aa), with a clean Git status on entry and exit. A second invocation started from the original and the delivered RTL, with no neural proposal step. It repeated formal checks and implementation, then compared output bytes. The returned hashes also matched the frozen panel.
+
+| Design and method | Default | Best valid of eight | Returned | Worst slack | Saving against best |
+|---|---:|---:|---:|---:|---:|
+| [SCR1 instruction decoder, INT8](receipts/cleanidu.json), mapped | 576.156 | 553.280 | 493.962 | +0.946201 | 10.72% |
+| [OpenC906 floating-point comparison, trace](receipts/cleancmp.json), mapped | 136.990 | 136.724 | 136.458 | +0.954664 | 0.19% |
+| Same comparator, extracted after routing | 354.844 | 352.982 | 351.120 | +1.310734 | 0.53% |
+
+Areas are in µm² and slack in ns under the fixed 2 ns contract. The routed reference was selected by mapped area. Results include the cost of inserted cells. This test does not rank all eight by routed area. On SCR1 the fixed search returned 469.490 µm² and the compact policy 488.642 µm². On the comparator both removing and permuting the sparse experts matched the full policy’s mapped area. These checks establish independent reproducibility. They do not establish a causal contribution from expert routing or consistent superiority over other searches.
+
+After the [rebuild](#reproduction), use fresh directories at the recorded commit. Rebuild native libraries and fetch the pinned shards as described above.
+
+```sh
+id=aq_fadd_double_cmp_max
+python3 forge/evaluation/local.py "$d/cpu/designs/$id.v" "$id" "$d/cmp" --program trace \
+  --benchmark --nangate45-2ns --best-of-eight --route "$platform"
+python3 forge/evaluation/local.py "$d/cpu/designs/$id.v" "$id" "$d/cmp-replay" --replay "$d/cmp" \
+  --benchmark --nangate45-2ns --route "$platform"
+cmp "$d/cmp/result.v" "$d/cmp-replay/result.v"
+id=scr1_pipe_idu
+python3 forge/evaluation/local.py "$d/cpu/designs/$id.v" "$id" "$d/idu" --program int8 \
+  --benchmark --nangate45-2ns --best-of-eight
+python3 forge/evaluation/local.py "$d/cpu/designs/$id.v" "$id" "$d/idu-replay" --replay "$d/idu" \
+  --benchmark --nangate45-2ns
+cmp "$d/idu/result.v" "$d/idu-replay/result.v"
+```
+
+Use [replays.py](replays.py) in a checkout containing that utility to cross-check the two reports against the panel and export the above compact records. Pass the first directory, replay directory, panel directory, output JSON and `--revision` with the full SHA of the run. Measured durations vary. Public receipts omit RTL and raw tool outputs.
+
 ## Previously screened public benchmarks
 
 The original 40 RTL-OPT and 86 Yosys inputs have separate denominators. Obtain the RTL-OPT `benchmark` directory at `25e4bbe052f02fde7f34eb8c3e37a7656e7dce20` and Yosys `tests/simple` at the Yosys 0.33 release. Set `rtlopt` and `simple` to these paths.
