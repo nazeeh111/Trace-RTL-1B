@@ -6,7 +6,7 @@ export MKL_NUM_THREADS := 1
 export OMP_NUM_THREADS := 1
 
 .PHONY: all primary check check-training check-cover check-expert check-delivery
-all: primary cover/reprice.so cover/_paths.so cover/_crossover.so cover/_demand.so expert/_charge.so expert/_fibers.so
+all: primary cover/reprice.so cover/_paths.so cover/_crossover.so cover/_demand.so expert/_charge.so expert/_fibers.so expert/_twin.so expert/_phase.so expert/_lifetime.so expert/_portfolio.so expert/_cofactor.so expert/_racer_native.so expert/_author.so
 
 primary:
 	$(MAKE) -C ../forge all
@@ -20,7 +20,21 @@ cover/_%.so: cover/%.cpp
 expert/_charge.so: expert/charge.cpp ../forge/relation/suffix.cpp
 	$(CXX) $(FLAGS) $< -o $@.part && mv $@.part $@
 
-expert/_fibers.so: expert/fibers.cpp
+expert/_twin.so: expert/twin.cpp ../forge/relation/suffix.cpp
+	$(CXX) $(FLAGS) $< -o $@.part && mv $@.part $@
+
+cover/_rapid.so: cover/rapid.cpp
+	$(CXX) $(FLAGS) -ffp-contract=off $(RAPID_ARCH) $< -o $@.part && mv $@.part $@
+
+expert/_lifetime.so: expert/phase.cpp
+expert/_portfolio.so: expert/lifetime.cpp expert/phase.cpp
+
+expert/_author.so: expert/cofactor.cpp expert/racer_native.cpp expert/portfolio.cpp expert/lifetime.cpp expert/phase.cpp
+
+expert/_cofactor.so expert/_racer_native.so expert/_author.so: expert/_%.so: expert/%.cpp
+	$(CXX) $(FLAGS) -ffp-contract=off $(RAPID_ARCH) $< -o $@.part && mv $@.part $@
+
+expert/_%.so: expert/%.cpp
 	$(CXX) $(FLAGS) $< -o $@.part && mv $@.part $@
 
 check-cover: all
@@ -31,6 +45,14 @@ check-cover: all
 check-expert: all
 	$(PYTHON) expert/cell_labels.py
 	$(PYTHON) expert/fibers.py
+	$(PYTHON) expert/twins.py
+	$(PYTHON) expert/phase.py
+	$(PYTHON) expert/check_lifetime.py
+	$(PYTHON) expert/portfolio.py
+	$(PYTHON) expert/cofactor.py
+	$(PYTHON) expert/racer_run.py --test
+	$(PYTHON) expert/author.py
+	$(PYTHON) expert/depth_trial.py
 	$(PYTHON) expert/check_spectrum.py
 	$(PYTHON) expert/trial_report.py
 
@@ -40,9 +62,10 @@ check-delivery: all
 
 check: check-cover check-expert check-delivery
 
-check-training: all
+check-training: all cover/_rapid.so
 	test -f "$(LESSONS)"
 	$(PYTHON) cover/demand.py "$(LESSONS)" --size 64
 	$(PYTHON) cover/paths.py "$(LESSONS)" --test 96
 	$(PYTHON) cover/check_pins.py "$(LESSONS)"
 	$(PYTHON) cover/crossover.py "$(LESSONS)" --test
+	$(PYTHON) cover/sprint.py "$(LESSONS)"
