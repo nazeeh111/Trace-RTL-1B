@@ -71,6 +71,8 @@ Use [replays.py](replays.py) in a checkout containing that utility to cross-chec
 
 ## Previously screened public benchmarks
 
+[The full mapped comparison](PUBLIC.md) covers 34 frozen methods. The early compact model led on the raw RTL-OPT list. The small number of supported designs makes this an inconclusive comparison of the learned methods.
+
 The original 40 RTL-OPT and 86 Yosys inputs have separate denominators. Obtain the RTL-OPT `benchmark` directory at `25e4bbe052f02fde7f34eb8c3e37a7656e7dce20` and Yosys `tests/simple` at the Yosys 0.33 release. Set `rtlopt` and `simple` to these paths.
 
 ```sh

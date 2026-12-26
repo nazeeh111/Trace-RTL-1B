@@ -1,0 +1,50 @@
+# Frozen public benchmark results
+
+The strongest measured RTL-OPT result among 34 registered search methods came from the **compact early operand Transformer**. The 1B conditional system beat several baselines on this screen, but the differences from the unchanged trunk and shuffled experts were small. The experiment gives no persuasive evidence that routing improves implementation area.
+
+[Protocol](../forge/evaluation/PROTOCOL.md) · [Commitment](../forge/evaluation/freeze.json) · [Input reconstruction](README.md#previously-screened-public-benchmarks) · [Compressed receipts](receipts/public-mapped.json.gz) · [Verifier](scorecards.py)
+
+## RTL-OPT
+
+Use the original public source list and default interface. All 40 designs stay in the denominator. **Seven qualified** for this combinational flow. Among 33 rejected instances, 15 failed the process safety check, 11 had a process form outside the supported wildcard subset, six used unsupported syntax or assumptions and one failed the process port check. Rejections count as zero improvement. There is no claim about untouched input distributions, new repositories or the full RTL-OPT task. This project previously screened these sources. The separately registered default elaborations cannot replace failures on this list.
+
+Each program has three ordered generation opportunities and up to 180 CPU seconds per eligible design. First and search columns give the mean mapped area reduction in percent relative to default synthesis, after the first and up to three attempts respectively. The signed comparison with the best of eight synthesis flows uses their best timing-valid area as its denominator on each design. The W/L/T column counts wins, losses and ties against that reference on the seven eligible designs. It shows losses even when an optimizer legitimately beats default synthesis. A deployment requiring a verified portfolio improvement must retain the original on those losses and ties.
+
+| Program | First % | Search % | vs eight % | W/L/T | Min slack ns | Generation CPU s | Verification CPU s |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Sparse Trace | 2.422 | 2.828 | 0.537 | 4/2/1 | 0.758 | 91.8 | 173.0 |
+| Sparse INT8 | 1.687 | 2.985 | 0.719 | 4/2/1 | 0.757 | 185.5 | 177.2 |
+| Unchanged trunk | 2.080 | 2.799 | 0.504 | 4/2/1 | 0.759 | 57.9 | 161.3 |
+| Experts disabled | 2.080 | 2.799 | 0.504 | 4/2/1 | 0.759 | 56.8 | 168.2 |
+| Experts shuffled | 2.239 | 2.814 | 0.529 | 4/2/1 | 0.758 | 96.4 | 167.9 |
+| Compact coverage | 2.113 | 3.172 | 0.953 | 4/2/1 | 0.754 | 49.0 | 170.5 |
+| Compact early operand | 2.422 | 3.272 | 1.068 | 4/2/1 | 0.757 | 48.2 | 167.9 |
+| Fixed decisions | 2.190 | 2.611 | 0.251 | 4/3/0 | 0.757 | 34.9 | 191.6 |
+| General Qwen3.5-2B editor | 0.382 | 0.382 | −2.345 | 1/6/0 | 1.126 | 650.7 | 76.7 |
+| Qwen2.5-Coder-1.5B constrained | 0.701 | 0.701 | −1.883 | 0/7/0 | 1.127 | 474.5 | 46.2 |
+| Qwen3.5-2B constrained | 1.054 | 1.311 | −1.241 | 2/5/0 | 1.127 | 551.5 | 121.5 |
+
+The eight-flow synthesis portfolio alone averaged 2.277% against default ABC and cost 297.8 CPU seconds. The candidate systems share its technology, virtual 2 ns constraint and validation flow. The comparison between generation methods uses a common ceiling, so actual costs differ. Verification time in the table charges each proposal for its proof even when another arm supplied a reusable identical receipt. Minimum slack includes retained valid originals. Method totals in the machine-readable output also include the actual incremental verification charge, status counts, solution hashes and first-attempt details. There was no GPU use.
+
+Sparse INT8 wins twice and loses once head-to-head against the early operand checkpoint. Those three area differences have different magnitudes. A single repository with seven eligible designs cannot resolve generalization, and choosing the largest of 34 means on this screen is descriptive. The measurements use mapped cell area and setup timing. They establish neither post-route gains nor hardware performance.
+
+## Yosys simple
+
+One of 86 designs qualified. Default area was 18.620 µm² and both sparse policies returned 18.088 µm², matching the best synthesis reference. The corresponding mean over all 86 inputs is 0.0332% against default, with zero gain against the portfolio. The limited source coverage dominates this result.
+
+## Audit and reconstruction
+
+Run from the repository root with Python and NumPy. Verification loads the existing evaluator using a read-only in-memory collection. Six negative tests change formal flags, source bindings, definedness or implementation evidence and require rejection.
+
+```sh
+python3 studies/scorecards.py public --test --output public-results.json
+```
+
+For a full replay first reconstruct the [pinned benchmark cases](README.md#previously-screened-public-benchmarks) and run the frozen panel. Use a disposable checkout to rebuild the bundled receipt file.
+
+```sh
+python3 studies/scorecards.py public --build "$d/public-results" "$d/public/cases.json" \
+  --test --output "$d/replay.json"
+```
+
+The archive contains 5,297 data records across both source lists. The export omits design text, model completions and solver work directories, and replaces interfaces and constant maps with content hashes. Before writing, the verifier compares the complete recomputed report against evaluation of the unredacted local receipts. It checks the frozen recipe, program order, timing, independent proof metadata, cap and output choice. Receipt validation cannot replace running the proof tools again. Tool time and proposal availability under the CPU ceiling can vary on replay. The original seven sessions recorded 7,215.3 CPU seconds of execution plus 52.9 seconds of setup. These are summed process costs for both panels.

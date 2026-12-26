@@ -18,6 +18,8 @@ Training on proved alternatives increased recovery from 297 to 313 of 512 synthe
 
 Use the [new CLI and Python API](forge/README.md) with the explicit Nangate45 2 ns contract. Unsupported semantics, missing constraints, incomplete proofs and inconclusive improvements retain the original bytes. The evidence includes Yosys SAT, independent EQY, mapped equivalence, Icarus simulation and OpenROAD timing. Routing is optional and reported separately.
 
+The [frozen RTL-OPT comparison](studies/PUBLIC.md) includes all 40 designs and admits seven. Mean mapped savings against default synthesis were 2.83% for sparse Trace, 2.98% for INT8 and 3.27% for the early compact model. Each beat the eight-flow synthesis reference on four designs, lost on two and tied on one. The other 33 designs retain their original RTL.
+
 ## Previous CPU releases
 
 [CPU optimizer](cover/README.md) · [Paper](paper/cpu.pdf) · [LaTeX](paper/cpu.tex) · [Demo](cover/walkthrough.mp4) · [Weights](https://huggingface.co/nazeeh111/Trace-RTL-1B/tree/main/cover) · [Clean checks](cover/clean.json)
