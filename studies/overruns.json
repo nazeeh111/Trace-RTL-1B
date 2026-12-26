@@ -1,0 +1,41 @@
+{
+  "scope": "additional costs outside completed evaluation receipts",
+  "frozen": "b9b0dbe07ad45f52e44e7f645b7282865f6135150057b9f9bf3770cdce5c809f",
+  "design": "aq_idu_id_decd",
+  "source": "300443af412a393e4f8c029427def729882b70f8ed1e9ddca0f2893cd2c60a33",
+  "method": "cells",
+  "proposal": 1,
+  "stalled_in": "forge/choice/bundles.py closure.dfs",
+  "interrupted_utc": "2026-12-26T13:58:10Z",
+  "credit": 0,
+  "accepted": false,
+  "gpu_seconds": 0,
+  "observations": [
+    {
+      "run": "first",
+      "self_cpu_at_interrupt_s": 518262.02,
+      "self_and_waited_children_cpu_earlier_floor_s": 525054,
+      "last_prior_receipt_utc": "2026-12-20T14:14:39Z",
+      "prior_completed_arms": 19,
+      "prior_proposal_cpu_in_receipts_s": 1778.359106,
+      "prior_actual_verification_cpu_in_receipts_s": 6552.1076,
+      "note": "Process lifetime also includes startup and these prior completed arms. Do not add the entire lifetime to the ordinary receipt totals."
+    },
+    {
+      "run": "duplicate_resume",
+      "self_cpu_at_interrupt_s": 316.87,
+      "note": "Read the same prior checkpoints. No returned proposal. Children and exact setup time unknown."
+    }
+  ],
+  "unreceipted_process_cpu_floor_s": 516723.533294,
+  "floor_calculation": "525054 - 1778.359106 - 6552.1076. Excludes the duplicate and bounded replay, includes setup. Exact lost proposal CPU is unknown.",
+  "reproduction": {
+    "command": "studies/bounded.py",
+    "proposal_cpu_s": 180.838744,
+    "proposal_wall_s": 467.518343,
+    "request": "5282b54899b80740f9e5c6bd47e46ada598431802f85751ec978a444a514793b",
+    "subsequent_slots_unavailable": 2,
+    "credit": 0,
+    "in_completed_receipts": true
+  }
+}

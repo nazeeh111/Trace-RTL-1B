@@ -16,9 +16,9 @@ Follow the [setup](../forge/README.md) and [training notes](../forge/TRAINING.md
 make -C forge
 python3 forge/evaluation/lock.py
 python3 studies/register.py "$d/cpu"
-python3 forge/evaluation/match.py "$d/cpu" "$d/cpu/cases.json" "$d/cpu-results" \
+python3 studies/bounded.py "$d/cpu" "$d/cpu/cases.json" "$d/cpu-results" \
   --nangate45-2ns --store-rtl --references-only
-python3 forge/evaluation/match.py "$d/cpu" "$d/cpu/cases.json" "$d/cpu-results" \
+python3 studies/bounded.py "$d/cpu" "$d/cpu/cases.json" "$d/cpu-results" \
   --nangate45-2ns --store-rtl --existing --compact "$compact"
 python3 forge/evaluation/measure.py "$d/cpu-results" "$d/cpu/cases.json" "$d/cpu-summary.json"
 python3 forge/evaluation/route_panel.py "$d/cpu" "$d/cpu/cases.json" "$d/cpu-results" \
@@ -27,19 +27,25 @@ python3 forge/evaluation/route_panel.py "$d/cpu" "$d/cpu/cases.json" "$d/cpu-res
 
 An invocation can cover a subset of cases or programs with `--only` or `--arms`. Resume with the same files and environment. Use disjoint case or case/program assignments for parallel jobs. Exact reuse of verification work is possible within a process on the same design. Separate workers may spend more CPU. Record incurred and standalone costs. No official results come from edited weights, adjusted timing constraints, cherry-picked source variants or attempts after the three slots.
 
+### Search interruption and cost correction
+
+Use CPython 3.11 on Linux in a separate process. Run `python3 studies/check_bounds.py` before a long evaluation. The wrapper calls the frozen evaluator with its original recipes and weights. It adds a CPU timer inside each proposal. The existing boundary check includes child CPU time and rejects late results. The timer interrupts Python code, including recursive backtracking, when it regains control. Child processes and long native calls can delay interruption. Record overshoots. Each worker must own a disjoint set of cases and programs. The [preemptible local command](safe_local.py) accepts the same arguments as [the frozen CLI](../forge/evaluation/local.py).
+
+The optional `cells` arm on `aq_idu_id_decd` entered recursive search in `closure` and never returned to its budget check. We interrupted the process and a duplicate resume. The [cost ledger](overruns.json) records the lifetime readings, their overlap with 19 completed arms and a lower bound on unreceipted CPU use. The first interrupted worker alone accumulated over 143 CPU hours **outside** those completed receipts. Neither process emitted a candidate for this arm. A diagnostic replay of the same slot hit the internal timer at 180.84 CPU seconds. Both subsequent slots were unavailable. This arm returns the input, with zero savings. Include the separate overhead in computing the cost of the study.
+
 ## Previously screened public benchmarks
 
 The original 40 RTL-OPT and 86 Yosys inputs have separate denominators. Obtain the RTL-OPT `benchmark` directory at `25e4bbe052f02fde7f34eb8c3e37a7656e7dce20` and Yosys `tests/simple` at the Yosys 0.33 release. Set `rtlopt` and `simple` to these paths.
 
 ```sh
 python3 forge/evaluation/public_inputs.py "$rtlopt" "$simple" "$d/public"
-python3 forge/evaluation/match.py "$d/public" "$d/public/cases.json" "$d/public-results" \
+python3 studies/bounded.py "$d/public" "$d/public/cases.json" "$d/public-results" \
   --nangate45-2ns --store-rtl --references-only
-python3 forge/evaluation/match.py "$d/public" "$d/public/cases.json" "$d/public-results" \
+python3 studies/bounded.py "$d/public" "$d/public/cases.json" "$d/public-results" \
   --nangate45-2ns --store-rtl --existing --compact "$compact"
 python3 forge/evaluation/defaults.py "$d/public" "$d/public-results" "$d/parameters"
 python3 studies/parameters.py "$d/public" "$d/parameters"
-python3 forge/evaluation/match.py "$d/parameters" "$d/parameters/registered.json" \
+python3 studies/bounded.py "$d/parameters" "$d/parameters/registered.json" \
   "$d/parameter-results" --nangate45-2ns --compact "$compact" --store-rtl
 ```
 
