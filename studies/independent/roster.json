@@ -1,0 +1,303 @@
+[
+  {
+    "bytes": 7554,
+    "commit": "9b995cc298ecc60d4d6832f54cc4c9cc8dfa86e9",
+    "file": "hw/vlog/amber23/a23_alu.v",
+    "group": "CPU",
+    "project": "freecores/amber"
+  },
+  {
+    "bytes": 16319,
+    "commit": "9b995cc298ecc60d4d6832f54cc4c9cc8dfa86e9",
+    "file": "hw/vlog/amber23/a23_barrel_shift.v",
+    "group": "CPU",
+    "project": "freecores/amber"
+  },
+  {
+    "bytes": 2080,
+    "commit": "8215fdac83bf8415aeda87709f4fe104ddea8651",
+    "file": "rtl/core/rvx_core_alu.v",
+    "group": "CPU",
+    "project": "rafaelcalcada/rvx"
+  },
+  {
+    "bytes": 1617,
+    "commit": "8215fdac83bf8415aeda87709f4fe104ddea8651",
+    "file": "rtl/core/rvx_core_branch.v",
+    "group": "CPU",
+    "project": "rafaelcalcada/rvx"
+  },
+  {
+    "bytes": 12922,
+    "commit": "8215fdac83bf8415aeda87709f4fe104ddea8651",
+    "file": "rtl/core/rvx_core_decoder.v",
+    "group": "CPU",
+    "project": "rafaelcalcada/rvx"
+  },
+  {
+    "bytes": 8005,
+    "commit": "8215fdac83bf8415aeda87709f4fe104ddea8651",
+    "file": "rtl/core/rvx_core_decompressor.v",
+    "group": "CPU",
+    "project": "rafaelcalcada/rvx"
+  },
+  {
+    "bytes": 35431,
+    "commit": "b353438ff469c030c89f6804f3b24a2852880e8b",
+    "file": "rtl/cv32e40p_alu.sv",
+    "group": "CPU",
+    "project": "openhwfoundation/cv32e40p"
+  },
+  {
+    "bytes": 19234,
+    "commit": "b353438ff469c030c89f6804f3b24a2852880e8b",
+    "file": "rtl/cv32e40p_compressed_decoder.sv",
+    "group": "CPU",
+    "project": "openhwfoundation/cv32e40p"
+  },
+  {
+    "bytes": 131140,
+    "commit": "b353438ff469c030c89f6804f3b24a2852880e8b",
+    "file": "rtl/cv32e40p_decoder.sv",
+    "group": "CPU",
+    "project": "openhwfoundation/cv32e40p"
+  },
+  {
+    "bytes": 2622,
+    "commit": "b353438ff469c030c89f6804f3b24a2852880e8b",
+    "file": "rtl/cv32e40p_popcnt.sv",
+    "group": "CPU",
+    "project": "openhwfoundation/cv32e40p"
+  },
+  {
+    "bytes": 1735,
+    "commit": "125fb2b3f5426e7309271018e97c86eb97eaf456",
+    "file": "core/execution_units/barrel_shifter.sv",
+    "group": "CPU",
+    "project": "openhwfoundation/cva5"
+  },
+  {
+    "bytes": 3232,
+    "commit": "125fb2b3f5426e7309271018e97c86eb97eaf456",
+    "file": "core/execution_units/branch_comparator.sv",
+    "group": "CPU",
+    "project": "openhwfoundation/cva5"
+  },
+  {
+    "bytes": 2115,
+    "commit": "125fb2b3f5426e7309271018e97c86eb97eaf456",
+    "file": "core/execution_units/load_store_unit/amo_alu.sv",
+    "group": "CPU",
+    "project": "openhwfoundation/cva5"
+  },
+  {
+    "bytes": 2877,
+    "commit": "125fb2b3f5426e7309271018e97c86eb97eaf456",
+    "file": "core/common_components/clz.sv",
+    "group": "CPU",
+    "project": "openhwfoundation/cva5"
+  },
+  {
+    "bytes": 3936,
+    "commit": "55b7220ab456e75359ac0184128920410b11ed3e",
+    "file": "hardware/core/reciprocal_rom.sv",
+    "group": "CPU",
+    "project": "jbush001/NyuziProcessor"
+  },
+  {
+    "bytes": 2604,
+    "commit": "55b7220ab456e75359ac0184128920410b11ed3e",
+    "file": "hardware/core/rr_arbiter.sv",
+    "group": "CPU",
+    "project": "jbush001/NyuziProcessor"
+  },
+  {
+    "bytes": 2939,
+    "commit": "e02e0ad8d9871d0ac3ba032151d9049141a2ea27",
+    "file": "src/fpnew_classifier.sv",
+    "group": "Floating point",
+    "project": "openhwfoundation/cvfpu"
+  },
+  {
+    "bytes": 3724,
+    "commit": "e02e0ad8d9871d0ac3ba032151d9049141a2ea27",
+    "file": "src/fpnew_rounding.sv",
+    "group": "Floating point",
+    "project": "openhwfoundation/cvfpu"
+  },
+  {
+    "bytes": 2152,
+    "commit": "2965a5b9e6d6cc7d314cf322debd04c81b34ce21",
+    "file": "rtl/verilog/float/fp_cmp.sv",
+    "group": "Floating point",
+    "project": "taneroksuz/fpu"
+  },
+  {
+    "bytes": 3122,
+    "commit": "2965a5b9e6d6cc7d314cf322debd04c81b34ce21",
+    "file": "rtl/verilog/float/fp_ext.sv",
+    "group": "Floating point",
+    "project": "taneroksuz/fpu"
+  },
+  {
+    "bytes": 15351,
+    "commit": "2965a5b9e6d6cc7d314cf322debd04c81b34ce21",
+    "file": "rtl/verilog/float/fp_cvt.sv",
+    "group": "Floating point",
+    "project": "taneroksuz/fpu"
+  },
+  {
+    "bytes": 4652,
+    "commit": "2965a5b9e6d6cc7d314cf322debd04c81b34ce21",
+    "file": "rtl/verilog/float/fp_rnd.sv",
+    "group": "Floating point",
+    "project": "taneroksuz/fpu"
+  },
+  {
+    "bytes": 3027,
+    "commit": "2965a5b9e6d6cc7d314cf322debd04c81b34ce21",
+    "file": "rtl/verilog/float/fp_max.sv",
+    "group": "Floating point",
+    "project": "taneroksuz/fpu"
+  },
+  {
+    "bytes": 47572,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "arithmetic/adder.v",
+    "group": "EPFL arithmetic",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 143323,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "arithmetic/bar.v",
+    "group": "EPFL arithmetic",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 2559832,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "arithmetic/div.v",
+    "group": "EPFL arithmetic",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 10270795,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "arithmetic/hyp.v",
+    "group": "EPFL arithmetic",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 1378107,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "arithmetic/log2.v",
+    "group": "EPFL arithmetic",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 139049,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "arithmetic/max.v",
+    "group": "EPFL arithmetic",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 1174395,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "arithmetic/multiplier.v",
+    "group": "EPFL arithmetic",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 215141,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "arithmetic/sin.v",
+    "group": "EPFL arithmetic",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 1105086,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "arithmetic/sqrt.v",
+    "group": "EPFL arithmetic",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 794007,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "arithmetic/square.v",
+    "group": "EPFL arithmetic",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 495135,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "random_control/arbiter.v",
+    "group": "EPFL random_control",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 31073,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "random_control/cavlc.v",
+    "group": "EPFL random_control",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 8024,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "random_control/ctrl.v",
+    "group": "EPFL random_control",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 20954,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "random_control/dec.v",
+    "group": "EPFL random_control",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 55645,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "random_control/i2c.v",
+    "group": "EPFL random_control",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 10029,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "random_control/int2float.v",
+    "group": "EPFL random_control",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 2101654,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "random_control/mem_ctrl.v",
+    "group": "EPFL random_control",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 40708,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "random_control/priority.v",
+    "group": "EPFL random_control",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 13899,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "random_control/router.v",
+    "group": "EPFL random_control",
+    "project": "lsils/benchmarks"
+  },
+  {
+    "bytes": 610149,
+    "commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+    "file": "random_control/voter.v",
+    "group": "EPFL random_control",
+    "project": "lsils/benchmarks"
+  }
+]
