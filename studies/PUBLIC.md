@@ -28,6 +28,29 @@ The eight-flow synthesis portfolio alone averaged 2.277% against default ABC and
 
 Sparse INT8 wins twice and loses once head-to-head against the early operand checkpoint. Those three area differences have different magnitudes. A single repository with seven eligible designs cannot resolve generalization, and choosing the largest of 34 means on this screen is descriptive. The measurements use mapped cell area and setup timing. They establish neither post-route gains nor hardware performance.
 
+## Additional RTL-OPT default configurations
+
+We evaluated [11 additional configurations](parameter-cases.json) after proving the [fixed default elaborations](elaboration.json). This is a separate analysis of the same repository. Nine of the 11 had a valid standard reference. RTL-OPT 019 missed timing and the reference for 026 timed out. Both contribute zero improvement. Apply the same area, proof, timing and search definitions as above.
+
+| Program | First % | Search % | vs eight % | W/L/T | Min slack ns | Generation CPU s | Verification CPU s |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Sparse Trace | 8.879 | 9.546 | -2.426 | 3/6/0 | 0.618 | 105.6 | 231.4 |
+| Sparse INT8 | 9.229 | 9.471 | -2.445 | 3/6/0 | 0.618 | 187.4 | 231.0 |
+| Unchanged trunk | 9.107 | 9.409 | -2.613 | 3/6/0 | 0.618 | 74.3 | 232.9 |
+| Experts disabled | 9.107 | 9.409 | -2.613 | 3/6/0 | 0.618 | 77.4 | 232.9 |
+| Experts shuffled | 9.199 | 9.546 | -2.426 | 3/6/0 | 0.618 | 105.5 | 228.3 |
+| Compact coverage | 8.739 | 8.935 | -3.113 | 2/7/0 | 0.618 | 66.1 | 229.9 |
+| Sparse with neural cells | 9.153 | 10.131 | -1.755 | 3/5/1 | 0.619 | 138.4 | 253.8 |
+| Fixed cell control | 9.351 | 9.351 | -2.634 | 3/6/0 | 0.618 | 84.4 | 198.7 |
+| Fixed decisions | 9.260 | 9.260 | -2.758 | 3/6/0 | 0.618 | 51.1 | 200.0 |
+| General Qwen3.5-2B editor | 6.578 | 6.578 | -6.232 | 1/8/0 | 0.618 | 932.1 | 144.1 |
+| Qwen2.5-Coder-1.5B constrained | 7.674 | 7.674 | -4.738 | 1/8/0 | 0.618 | 667.8 | 72.7 |
+| Qwen3.5-2B constrained | 8.117 | 8.437 | -3.772 | 2/6/1 | 0.618 | 758.5 | 233.0 |
+
+The eight synthesis flows averaged 11.961% savings against default at 1602.3 CPU seconds. The strongest of the 34 proposed methods on this panel was the neural cell variant. It won three comparisons with the portfolio and trailed by 1.755 percentage points on the signed metric. The standard sparse method matched the shuffled routing mean. A deployment that kept only the standard sparse wins over all eight flows would achieve a mean further reduction of 1.791%, at the additional cost of computing both. These are mapped estimates. The trial did not isolate a robust routing benefit.
+
+The [compressed receipts](receipts/parameters-mapped.json.gz) contain 1,395 records from four sessions. The sessions logged 8,614.67 CPU seconds, with zero GPU use. The independent accounting dry run verifies all 34 arms, restores unresolved trials to the source and rejects six tampered records. Regenerate with the [default-configuration recipe](README.md#previously-screened-public-benchmarks) and compare to the recorded runs with the verifier below.
+
 ## Yosys simple
 
 One of 86 designs qualified. Default area was 18.620 µm² and both sparse policies returned 18.088 µm², matching the best synthesis reference. The corresponding mean over all 86 inputs is 0.0332% against default, with zero gain against the portfolio. The limited source coverage dominates this result.
@@ -38,6 +61,7 @@ Run from the repository root with Python and NumPy. Verification loads the exist
 
 ```sh
 python3 studies/scorecards.py public --test --output public-results.json
+python3 studies/scorecards.py parameters --test --output default-results.json
 ```
 
 For a full replay first reconstruct the [pinned benchmark cases](README.md#previously-screened-public-benchmarks) and run the frozen panel. Use a disposable checkout to rebuild the bundled receipt file.
