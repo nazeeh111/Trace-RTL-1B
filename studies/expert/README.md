@@ -5,6 +5,8 @@ This experiment continues the [released sparse operand Transformer](../../forge/
 See [complete-program synthesis](DEPTH.md) for the seven-gate solver, cofactor policy, controlled trials and trained weights.
 
 [Counterexample trials](FEEDBACK.md) compare seven objectives across three seeds and include independent replay on 3,072 generated problems.
+See [last-use prediction](RETENTION.md) for paired ablations, independent program replay and limits on transfer across processor blocks.
+
 
 ## Problem
 

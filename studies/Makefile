@@ -6,7 +6,7 @@ export MKL_NUM_THREADS := 1
 export OMP_NUM_THREADS := 1
 
 .PHONY: all primary check check-training check-cover check-expert check-delivery
-all: primary cover/reprice.so cover/_paths.so cover/_crossover.so cover/_demand.so expert/_charge.so expert/_fibers.so expert/_twin.so expert/_phase.so expert/_lifetime.so expert/_portfolio.so expert/_cofactor.so expert/_racer_native.so expert/_author.so
+all: primary cover/reprice.so cover/_paths.so cover/_crossover.so cover/_demand.so expert/_charge.so expert/_fibers.so expert/_twin.so expert/_phase.so expert/_lifetime.so expert/_portfolio.so expert/_cofactor.so expert/_racer_native.so expert/_author.so expert/_frontier_native.so expert/_dominance.so steering/_steer.so steering/_factors.so steering/_extract.so steering/_assign.so
 
 primary:
 	$(MAKE) -C ../forge all
@@ -27,11 +27,16 @@ cover/_rapid.so: cover/rapid.cpp
 	$(CXX) $(FLAGS) -ffp-contract=off $(RAPID_ARCH) $< -o $@.part && mv $@.part $@
 
 expert/_lifetime.so: expert/phase.cpp
+expert/_dominance.so: expert/lifetime.cpp expert/phase.cpp
+steering/_%.so: steering/%.cpp
+	$(CXX) $(FLAGS) -ffp-contract=off -o $@.part $< && mv $@.part $@
 expert/_portfolio.so: expert/lifetime.cpp expert/phase.cpp
+
+expert/_frontier_native.so: expert/cofactor.cpp
 
 expert/_author.so: expert/cofactor.cpp expert/racer_native.cpp expert/portfolio.cpp expert/lifetime.cpp expert/phase.cpp
 
-expert/_cofactor.so expert/_racer_native.so expert/_author.so: expert/_%.so: expert/%.cpp
+expert/_cofactor.so expert/_racer_native.so expert/_author.so expert/_frontier_native.so: expert/_%.so: expert/%.cpp
 	$(CXX) $(FLAGS) -ffp-contract=off $(RAPID_ARCH) $< -o $@.part && mv $@.part $@
 
 expert/_%.so: expert/%.cpp
