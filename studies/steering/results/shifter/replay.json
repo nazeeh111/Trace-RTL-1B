@@ -1,0 +1,155 @@
+{
+  "accepted": true,
+  "cpu": 395.6382,
+  "evidence": {
+    "accepted": true,
+    "check": {
+      "all_outputs_defined": true,
+      "candidate": "37af4000099be962302af91205656c813a2dccbcd90c644795ac781f39cb2f6a",
+      "canonical": true,
+      "cpu": 24.327,
+      "eligible": true,
+      "front_cpu": 4.9775,
+      "interface": [
+        [
+          "data_in",
+          "input",
+          54,
+          0,
+          0,
+          0
+        ],
+        [
+          "data_out",
+          "output",
+          54,
+          0,
+          0,
+          0
+        ],
+        [
+          "shift_cnt",
+          "input",
+          6,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 1404.214,
+        "cec": true,
+        "cec_cpu": 5.3827,
+        "constants": {},
+        "met": true,
+        "sha": "ba604a820e828b9a1094825af327a8843d454cc105e342507292e2c385cfe7a3",
+        "slack": 0.868747,
+        "sta_cpu": 0.7946,
+        "synth_cpu": 3.3698
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 504.602,
+        "cec": true,
+        "cec_cpu": 1.5675,
+        "constants": {},
+        "met": true,
+        "sha": "a40e3c9c98c0805f17e96e881404a0ccb739d833819dc81452a3f0b83422f717",
+        "slack": 1.300776,
+        "sta_cpu": 0.7406,
+        "synth_cpu": 2.4821
+      },
+      "sat": true,
+      "sat_cpu": 5.0118,
+      "source": "0bb86f41cb656f2b17d027d56d949529a0868edc0dc08a96b92077fd469f189c",
+      "spec": "c2b022e58e9d4dcb8fb97d7b64f45c4708aaef293e7efdf41799beab9bef743b",
+      "timing_rescue": false,
+      "top": "aq_fadd_shift_sub_h_double",
+      "verified": true,
+      "wall": 131.705
+    },
+    "independent": {
+      "all_outputs_defined": true,
+      "candidate": "37af4000099be962302af91205656c813a2dccbcd90c644795ac781f39cb2f6a",
+      "canonical": true,
+      "cpu": 41.92,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 12.0202,
+      "front_cpu": 5.5972,
+      "interface": [
+        [
+          "data_in",
+          "input",
+          54,
+          0,
+          0,
+          0
+        ],
+        [
+          "data_out",
+          "output",
+          54,
+          0,
+          0,
+          0
+        ],
+        [
+          "shift_cnt",
+          "input",
+          6,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 1404.214,
+        "cec": true,
+        "cec_cpu": 5.6578,
+        "constants": {},
+        "met": true,
+        "sha": "ba604a820e828b9a1094825af327a8843d454cc105e342507292e2c385cfe7a3",
+        "slack": 0.868747,
+        "sta_cpu": 0.9429,
+        "synth_cpu": 4.304
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 504.602,
+        "cec": true,
+        "cec_cpu": 1.6192,
+        "constants": {},
+        "met": true,
+        "sha": "a40e3c9c98c0805f17e96e881404a0ccb739d833819dc81452a3f0b83422f717",
+        "slack": 1.300776,
+        "sta_cpu": 0.6232,
+        "synth_cpu": 2.468
+      },
+      "sat": true,
+      "sat_cpu": 4.8199,
+      "sim_cpu": 3.8607,
+      "simulation": {
+        "count": 4096,
+        "digest": "41d234d186e123f95cbe10fe89c681ea99fdb34111235eff6f4c92960e7a3670",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "0bb86f41cb656f2b17d027d56d949529a0868edc0dc08a96b92077fd469f189c",
+      "spec": "c2b022e58e9d4dcb8fb97d7b64f45c4708aaef293e7efdf41799beab9bef743b",
+      "timing_rescue": false,
+      "top": "aq_fadd_shift_sub_h_double",
+      "verified": true,
+      "wall": 296.024
+    },
+    "mapped_fraction": 0.6406516385679106,
+    "reason": "verified improvement"
+  },
+  "reason": "verified replay",
+  "result": "37af4000099be962302af91205656c813a2dccbcd90c644795ac781f39cb2f6a",
+  "source": "0bb86f41cb656f2b17d027d56d949529a0868edc0dc08a96b92077fd469f189c",
+  "top": "aq_fadd_shift_sub_h_double",
+  "wall": 2845.7401
+}
