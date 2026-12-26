@@ -1,0 +1,318 @@
+{
+  "accepted": true,
+  "benchmark": false,
+  "best_of_eight": false,
+  "candidate": "1147803652ecc816b753b926f31897792a1549aa72cfb3697527ab31ad8f1259",
+  "comparator": "abc",
+  "contract": "nangate45-2ns-binary-combinational",
+  "cpu": 23.204132,
+  "evidence": {
+    "accepted": true,
+    "check": {
+      "all_outputs_defined": true,
+      "candidate": "1147803652ecc816b753b926f31897792a1549aa72cfb3697527ab31ad8f1259",
+      "canonical": false,
+      "cpu": 4.855,
+      "eligible": true,
+      "front_cpu": 0.4867,
+      "interface": [
+        [
+          "a",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "c",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "d",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "e",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "f",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "s",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "y",
+          "output",
+          10,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 81.928,
+        "cec": true,
+        "cec_cpu": 0.4563,
+        "constants": {},
+        "met": true,
+        "sha": "4264b84ca8c746a6ee2e3585f71f227a88c5fbeaa5aea1d82cf4fcb0bc10d353",
+        "slack": 1.422317,
+        "sta_cpu": 0.6397,
+        "synth_cpu": 0.9776
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 81.662,
+        "cec": true,
+        "cec_cpu": 0.4714,
+        "constants": {},
+        "met": true,
+        "sha": "0c1d2b07182699b4890b53be9e91079f6f34bd5d4faa1bd21651482c235392ae",
+        "slack": 1.338205,
+        "sta_cpu": 0.5501,
+        "synth_cpu": 1.0426
+      },
+      "sat": true,
+      "sat_cpu": 0.2304,
+      "source": "999b932263900c83ce95b1c8dd7c3779297aef150ce7915577bc464406f8a863",
+      "spec": "999b932263900c83ce95b1c8dd7c3779297aef150ce7915577bc464406f8a863",
+      "timing_rescue": false,
+      "top": "top",
+      "verified": true,
+      "wall": 25.242
+    },
+    "independent": {
+      "all_outputs_defined": true,
+      "candidate": "1147803652ecc816b753b926f31897792a1549aa72cfb3697527ab31ad8f1259",
+      "canonical": false,
+      "cpu": 5.498,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 0.8939,
+      "front_cpu": 0.4095,
+      "interface": [
+        [
+          "a",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "c",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "d",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "e",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "f",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "s",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "y",
+          "output",
+          10,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 81.928,
+        "cec": true,
+        "cec_cpu": 0.4202,
+        "constants": {},
+        "met": true,
+        "sha": "4264b84ca8c746a6ee2e3585f71f227a88c5fbeaa5aea1d82cf4fcb0bc10d353",
+        "slack": 1.422317,
+        "sta_cpu": 0.5416,
+        "synth_cpu": 0.7653
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 81.662,
+        "cec": true,
+        "cec_cpu": 0.4628,
+        "constants": {},
+        "met": true,
+        "sha": "0c1d2b07182699b4890b53be9e91079f6f34bd5d4faa1bd21651482c235392ae",
+        "slack": 1.338205,
+        "sta_cpu": 0.5798,
+        "synth_cpu": 0.9741
+      },
+      "sat": true,
+      "sat_cpu": 0.2564,
+      "sim_cpu": 0.193,
+      "simulation": {
+        "count": 4390,
+        "digest": "91845eb9115b67d0d18400c406aa89f63d69ba3dca05a23353dfba3ce4643581",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "999b932263900c83ce95b1c8dd7c3779297aef150ce7915577bc464406f8a863",
+      "spec": "999b932263900c83ce95b1c8dd7c3779297aef150ce7915577bc464406f8a863",
+      "timing_rescue": false,
+      "top": "top",
+      "verified": true,
+      "wall": 21.474
+    },
+    "mapped_fraction": 0.0032467532467531646,
+    "reason": "verified improvement"
+  },
+  "generation": {
+    "actions": 2084,
+    "classes": 195,
+    "generation_cpu": 0.06149299999999869,
+    "merge": {
+      "aligned_outputs": 30,
+      "classes": 130,
+      "components": 130,
+      "cyclic": 0,
+      "excluded_outputs": 0,
+      "flexible": 0,
+      "lost": 0,
+      "max_cycle": 1,
+      "moves": 2084,
+      "nodes": 130,
+      "options": 130,
+      "sources": [
+        [
+          "source-0",
+          10,
+          10
+        ],
+        [
+          "source-1",
+          10,
+          10
+        ],
+        [
+          "source-2",
+          10,
+          10
+        ]
+      ]
+    },
+    "model": "36cbf8679e2bd2ef627fd0af766d3c3db90cb01a29cff5be77c745936b679ac9",
+    "policy": "flow",
+    "precision": "int8",
+    "predicted_area": 71.82,
+    "predicted_scope": "internal cell program before resynthesis",
+    "preparation_cpu": 7.676629000000002,
+    "search": {
+      "budget": null,
+      "cpu": 0.05877699999999919,
+      "discarded": [],
+      "selected": 1,
+      "spent": 0.05875899999999845,
+      "started": 8,
+      "steps": 8,
+      "trajectory": [
+        [
+          1,
+          270
+        ]
+      ]
+    },
+    "setup_cpu": 0.047425000000000495,
+    "styles": [
+      "abc",
+      "choices",
+      "twice"
+    ]
+  },
+  "gpu_seconds": 0,
+  "kind": "cover-rtl-v1",
+  "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "measured_area": 81.662,
+  "peak_kib": 245196,
+  "reason": "independently verified",
+  "references": {
+    "abc": {
+      "area": 81.928,
+      "cpu": 4.9757,
+      "slack": 1.422317,
+      "valid": true
+    }
+  },
+  "result": "1147803652ecc816b753b926f31897792a1549aa72cfb3697527ab31ad8f1259",
+  "route": false,
+  "saving": 0.0032467532467531646,
+  "slack": 1.338205,
+  "source": "999b932263900c83ce95b1c8dd7c3779297aef150ce7915577bc464406f8a863",
+  "top": "top",
+  "wall": 102.88248681183904
+}

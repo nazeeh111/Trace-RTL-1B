@@ -2,6 +2,11 @@
 
 [The original protocol](../forge/evaluation/PROTOCOL.md) and its 34 optimization programs were frozen at [e3c507f](https://github.com/nazeeh111/Trace-RTL-1B/commit/e3c507f26bf5caa2f89cd7bee7bed9944582cf9b) before the developer opened this collection. The collector had already finished sourcing the modules, recording exclusions and proving the normalized instances. The compiler, weights and scoring rules are unchanged. The [normalized source registry](../forge/evaluation/normalized.json) identifies evaluation inputs by exact bytes and top name.
 
+## Separate development studies
+
+* [Standard-cell program generation](cover/README.md) includes the local INT8 optimizer, independent replay, training data reconstruction and matched search comparisons.
+* [Learning from joint supports and priced continuations](expert/README.md) evaluates alternatives to imitation on the existing synthetic data. The original CPU measurements retain their sealed models.
+
 ## Which designs are new?
 
 The [primary set](cpu-cases.json) contains 25 combinational blocks from eight previously unused CPU repositories. They range from 329 to 9,566 AND nodes in an and-inverter graph. The source roles include decoding, arithmetic, shifting, memory and control. Several come from the same project. Use repositories as clusters. The per-instance family labels group related operations and were assigned by role on opening the collection. They do not guarantee that, for example, addition was absent in training.

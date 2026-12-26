@@ -1,0 +1,284 @@
+{
+  "actions": 24143136,
+  "best_epoch": 11,
+  "config": {
+    "arch": {
+      "h": 32,
+      "model": "no-cost",
+      "steps": 3
+    },
+    "augment": true,
+    "cap": 12000,
+    "data": "03f6faf946a8d01d6e57118b490dddbde13beabd83ce19ae57d16b8fd5c03913",
+    "dev_cases": 94,
+    "epochs": 12,
+    "lr": 0.0025,
+    "ratio": 3.0,
+    "seed": 379,
+    "software": {
+      "actions.py": "39908b793e72425c0029bd47c2c582ada19413dd365f651db15683249498ce7b",
+      "cost.py": "e2add922dbae5fc6429091ef20af7c4cf1cf4d80818343945165545a6b964e91",
+      "fit.py": "15930a772a3a1fed66abb80dab4c95acceae57dd46b8956d924dd06b980289d0",
+      "generative.py": "5b7984b8d90e45339a3f6fe19fe45a0c6addf29252693ce2c01cddc167c0f00f",
+      "lessons.py": "a7b245bc3481dbe92c95506829c88ce6a1db6f516d34c07d678129501895c90d",
+      "reprice.cpp": "4a0fb191c33917d8b4e9e723ecbf58e07977eaba6854227ea8a6542ea7964277"
+    },
+    "stop": 1200,
+    "teacher": {
+      "algorithm": {
+        "actions.py": "39908b793e72425c0029bd47c2c582ada19413dd365f651db15683249498ce7b",
+        "cost.py": "e2add922dbae5fc6429091ef20af7c4cf1cf4d80818343945165545a6b964e91",
+        "lessons.py": "a7b245bc3481dbe92c95506829c88ce6a1db6f516d34c07d678129501895c90d",
+        "reprice.cpp": "4a0fb191c33917d8b4e9e723ecbf58e07977eaba6854227ea8a6542ea7964277"
+      },
+      "cap": 40,
+      "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+      "max_seed": 1200,
+      "seed": 16384,
+      "source": "labels-v0",
+      "walks": 64,
+      "width": 4
+    },
+    "train_cases": 671
+  },
+  "cpu": 470.26660300000003,
+  "elapsed_wall": 2271.3397408940364,
+  "gpu_seconds": 0,
+  "history": [
+    {
+      "changed": 0.467467006314192,
+      "dev": {
+        "after_sweep": 51652,
+        "analytic": 52519,
+        "losses": 16,
+        "prediction": 53157,
+        "seed": 53234,
+        "teacher": 50875,
+        "wins": 49
+      },
+      "epoch": 1,
+      "fit_cpu": 37.162106,
+      "hit": 0.5431287768953439,
+      "loss": 1.387633375346367,
+      "lr": 0.0025,
+      "occupancy": 0.5432303668242957,
+      "tune_cpu": 3.181929999999994
+    },
+    {
+      "changed": 0.5941778946215358,
+      "dev": {
+        "after_sweep": 51398,
+        "analytic": 52519,
+        "losses": 17,
+        "prediction": 54034,
+        "seed": 53234,
+        "teacher": 50875,
+        "wins": 59
+      },
+      "epoch": 2,
+      "fit_cpu": 39.38393,
+      "hit": 0.6085372268767401,
+      "loss": 1.112166093035442,
+      "lr": 0.002462518408917975,
+      "occupancy": 0.4855543183117378,
+      "tune_cpu": 2.3285060000000044
+    },
+    {
+      "changed": 0.6159211159211159,
+      "dev": {
+        "after_sweep": 51402,
+        "analytic": 52519,
+        "losses": 16,
+        "prediction": 53913,
+        "seed": 53234,
+        "teacher": 50875,
+        "wins": 59
+      },
+      "epoch": 3,
+      "fit_cpu": 36.311375999999996,
+      "hit": 0.6354421934540229,
+      "loss": 1.0291528291109076,
+      "lr": 0.002352627944162883,
+      "occupancy": 0.456835258520391,
+      "tune_cpu": 2.821673000000004
+    },
+    {
+      "changed": 0.6505740841990159,
+      "dev": {
+        "after_sweep": 51186,
+        "analytic": 52519,
+        "losses": 14,
+        "prediction": 53347,
+        "seed": 53234,
+        "teacher": 50875,
+        "wins": 64
+      },
+      "epoch": 4,
+      "fit_cpu": 41.76185100000001,
+      "hit": 0.6519290232355243,
+      "loss": 0.9649411947420328,
+      "lr": 0.0021778174593052022,
+      "occupancy": 0.4301991604342319,
+      "tune_cpu": 3.245080999999999
+    },
+    {
+      "changed": 0.633751406537311,
+      "dev": {
+        "after_sweep": 51304,
+        "analytic": 52519,
+        "losses": 13,
+        "prediction": 52797,
+        "seed": 53234,
+        "teacher": 50875,
+        "wins": 66
+      },
+      "epoch": 5,
+      "fit_cpu": 39.04515599999999,
+      "hit": 0.6508256245108479,
+      "loss": 0.9734736322199257,
+      "lr": 0.0019500000000000003,
+      "occupancy": 0.4403378755143545,
+      "tune_cpu": 2.263823000000002
+    },
+    {
+      "changed": 0.6633285776997366,
+      "dev": {
+        "after_sweep": 51422,
+        "analytic": 52519,
+        "losses": 13,
+        "prediction": 53151,
+        "seed": 53234,
+        "teacher": 50875,
+        "wins": 64
+      },
+      "epoch": 6,
+      "fit_cpu": 35.00729300000003,
+      "hit": 0.6595245121309709,
+      "loss": 0.9259144108469893,
+      "lr": 0.0016847009496127729,
+      "occupancy": 0.40970704613662345,
+      "tune_cpu": 2.2442900000000066
+    },
+    {
+      "changed": 0.682888153757826,
+      "dev": {
+        "after_sweep": 51341,
+        "analytic": 52519,
+        "losses": 14,
+        "prediction": 53517,
+        "seed": 53234,
+        "teacher": 50875,
+        "wins": 67
+      },
+      "epoch": 7,
+      "fit_cpu": 31.90434000000002,
+      "hit": 0.666581131881808,
+      "loss": 0.8945371129829895,
+      "lr": 0.0014000000000000002,
+      "occupancy": 0.40212764646032173,
+      "tune_cpu": 2.2433389999999918
+    },
+    {
+      "changed": 0.6755223880597014,
+      "dev": {
+        "after_sweep": 51257,
+        "analytic": 52519,
+        "losses": 12,
+        "prediction": 53259,
+        "seed": 53234,
+        "teacher": 50875,
+        "wins": 65
+      },
+      "epoch": 8,
+      "fit_cpu": 35.51295499999998,
+      "hit": 0.6726241644320704,
+      "loss": 0.8737784820852927,
+      "lr": 0.0011152990503872273,
+      "occupancy": 0.3820618564642749,
+      "tune_cpu": 2.362963000000036
+    },
+    {
+      "changed": 0.6880473564709698,
+      "dev": {
+        "after_sweep": 51402,
+        "analytic": 52519,
+        "losses": 10,
+        "prediction": 52962,
+        "seed": 53234,
+        "teacher": 50875,
+        "wins": 65
+      },
+      "epoch": 9,
+      "fit_cpu": 33.81998100000004,
+      "hit": 0.6789238013369087,
+      "loss": 0.8510426591082317,
+      "lr": 0.0008500000000000002,
+      "occupancy": 0.3738979060475419,
+      "tune_cpu": 2.482800999999995
+    },
+    {
+      "changed": 0.6913876242558121,
+      "dev": {
+        "after_sweep": 51383,
+        "analytic": 52519,
+        "losses": 13,
+        "prediction": 53132,
+        "seed": 53234,
+        "teacher": 50875,
+        "wins": 65
+      },
+      "epoch": 10,
+      "fit_cpu": 35.009274000000005,
+      "hit": 0.679719274836094,
+      "loss": 0.8488711755252579,
+      "lr": 0.0006221825406947978,
+      "occupancy": 0.3802469123914404,
+      "tune_cpu": 2.29562999999996
+    },
+    {
+      "changed": 0.7038808713042538,
+      "dev": {
+        "after_sweep": 51154,
+        "analytic": 52519,
+        "losses": 8,
+        "prediction": 52886,
+        "seed": 53234,
+        "teacher": 50875,
+        "wins": 65
+      },
+      "epoch": 11,
+      "fit_cpu": 34.83714600000002,
+      "hit": 0.6918310003720763,
+      "loss": 0.8103824762197641,
+      "lr": 0.0004473720558371175,
+      "occupancy": 0.35790274693415713,
+      "tune_cpu": 2.3499350000000163
+    },
+    {
+      "changed": 0.7023879183036585,
+      "dev": {
+        "after_sweep": 51388,
+        "analytic": 52519,
+        "losses": 12,
+        "prediction": 52937,
+        "seed": 53234,
+        "teacher": 50875,
+        "wins": 63
+      },
+      "epoch": 12,
+      "fit_cpu": 35.67384699999997,
+      "hit": 0.686095893047305,
+      "loss": 0.8207138433689024,
+      "lr": 0.00033748159108202495,
+      "occupancy": 0.3610760944645579,
+      "tune_cpu": 2.4661370000000034
+    }
+  ],
+  "params": 32552,
+  "peak_kib": 562928,
+  "weights": {
+    "best": "7281e7db6c8de70f000c3331ca7d0017ccc087caf3eb15d7fe8ff85c3289b790",
+    "final": "453e5d66cb78f28f364bdde370e7e2729369d68884501f275021bf22dc460cd4",
+    "initial": "908c94f13e9a22838dcb53abfaa0b91bd4b1c52d5e25516606439d2b307d497d"
+  }
+}
