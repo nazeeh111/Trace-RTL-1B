@@ -55,6 +55,37 @@ The [compressed receipts](receipts/parameters-mapped.json.gz) contain 1,395 reco
 
 One of 86 designs qualified. Default area was 18.620 µm² and both sparse policies returned 18.088 µm², matching the best synthesis reference. The corresponding mean over all 86 inputs is 0.0332% against default, with zero gain against the portfolio. The limited source coverage dominates this result.
 
+## Repeated OpenROAD measurements
+
+We followed the final mapped selection of nine frozen methods through placement, detailed routing, extraction and timing. The comparator uses the smallest timing-valid mapped result of eight, fixed before routing. A win requires a mapped gain and two successful implementation runs against **both** this comparator and default ABC. No other candidate can replace one that failed. Unverified trials receive zero. The same die, 2 ns timing contract, Nangate45 library, repair settings and tools apply to both sides. These are design-tool measurements. No fabrication or power measurements took place.
+
+The table reports means over all 40 raw RTL-OPT designs. Route attempts were triggered by verified mapped improvements against default ABC. The ABC column requires a repeatable routed win against default. The strict column additionally requires the portfolio checks. Fallback explains why these numbers cannot be subtracted directly from the signed mapped comparison. The model names refer to the original frozen protocol. The later V2 continuation was outside this experiment.
+
+| Method | Routed candidates | Strict wins | ABC % | Strict % |
+| --- | ---: | ---: | ---: | ---: |
+| Sparse Trace | 6 | 3 | 2.053 | 0.8115 |
+| Sparse INT8 | 6 | 3 | 2.170 | 0.919 |
+| Fixed decisions | 6 | 4 | 1.958 | 0.784 |
+| Compact coverage model | 6 | 3 | 2.303 | 1.097 |
+| Experts disabled | 6 | 3 | 2.031 | 0.788 |
+| Experts shuffled | 6 | 3 | 2.039 | 0.800 |
+| General Qwen3.5-2B editor | 2 | 1 | 0.296 | 0.237 |
+| Qwen2.5-Coder-1.5B constrained | 3 | 0 | 0.494 | 0.000 |
+| Qwen3.5-2B constrained | 4 | 2 | 0.975 | 0.383 |
+
+All four of the first methods tie at 139.650 µm² on `rtlopt-001`, against 173.698 µm². On `rtlopt-012` the compact model reaches 24.206 µm² with +1.507899 ns slack. Sparse Trace reaches 27.398 µm² with +1.563511 ns against 27.930 µm². These two comparisons explain why a large percentage on a single design is weak evidence for expert specialization. On Yosys simple all nine methods receive zero strict credit over 86 inputs.
+
+Across both groups the follow-up spent 2,255.61 CPU seconds including 1,596.57 seconds in 90 distinct layout executions and zero GPU seconds. Sharing requires identical proof-bound mapped inputs. The two independent reruns always have distinct execution indices. [The result table](receipts/public-routed.json) links back to [proof and route receipts](receipts/public-routed.json.gz). The [checker](audits/layout_panel.py) recomputes decisions from these and the original mapped receipts. It rejects changed selection indices, missing EQY, altered timing, shared execution indices and inconsistent cost accounting.
+
+Use the [public reconstruction commands](README.md#previously-screened-public-benchmarks) first. Give `platform` the pinned OpenROAD platform directory. For receipt verification alone only the final command is needed.
+
+```sh
+python3 forge/evaluation/route_panel.py "$d/public" "$d/public/cases.json" \
+  "$d/public-results" "$platform" "$d/public-routes" --nangate45-2ns \
+  --arms trace int8 fixed compact off shuffle editor q25 q35
+python3 studies/audits/layout_panel.py public --test
+```
+
 ## Audit and reconstruction
 
 Run from the repository root with Python and NumPy. Verification loads the existing evaluator using a read-only in-memory collection. Six negative tests change formal flags, source bindings, definedness or implementation evidence and require rejection.
