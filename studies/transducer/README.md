@@ -33,3 +33,31 @@ bash studies/transducer/reproduce.sh scratch/state-codes
 
 [The transfer protocol](transfer.json) fixes the generator, weights, proposal and measurement code, budget and seed. The primary comparison is one-pass future prices against one-pass classical incremental accounting. The 32-slot search is a separate comparison using the earlier decoder. The controls include random initialization, immediate-cost training, shuffled supervision and INT8 inference. Their CPU times can differ at the same proposal limit. None of these specialized networks is the sparse billion-parameter checkpoint.
 
+
+## Frozen transfer results
+
+The [registered commit](https://github.com/nazeeh111/Trace-RTL-1B/commit/c27f08dca25290431fcd8922247ed83fb0402903) preceded evaluation of the 100 transfer functions. The [receipts](results/transfer.json.gz) cover 1,104 distinct graphs counted within parent. Every parent passed decision-diagram verification. All mapping calls returned, with timing misses below. The run took 547.74 CPU seconds, including 342.01 for shared mapping and timing. No GPU time was used.
+
+| Generator | On time / 100 | Paired | Mean saving | Wins / losses / ties | Mean slack change, ns | Proposal CPU s |
+|---|---:|---:|---:|---:|---:|---:|
+| Incremental classical reference | 98 | 98 | 0 | 0 / 0 / 98 | 0 | 3.54 |
+| **Registered continuation model** | 97 | 97 | **0.93%** | 36 / 25 / 36 | +0.0162 | 4.78 |
+| INT8 | 97 | 97 | 0.05% | 34 / 28 / 35 | +0.0166 | 5.32 |
+| Random initialization | 91 | 91 | −8.84% | 24 / 43 / 24 | −0.0388 | 4.35 |
+| Immediate cost | 96 | 96 | −2.27% | 38 / 35 / 23 | +0.0158 | 4.46 |
+| Smaller continuation model | 97 | 97 | 0.91% | 36 / 17 / 44 | −0.0037 | 3.83 |
+| Shuffled supervision | 96 | 96 | −5.04% | 34 / 40 / 22 | −0.0215 | 4.08 |
+| Additive continuation prices | 99 | 98 | 1.65% | 38 / 22 / 38 | +0.0153 | 3.87 |
+
+Each row uses the intersection of its timing-clean cases with the reference. The primary paired median was zero. The descriptive two-sided sign test gives $p=0.200$ if the 61 non-ties are independent. With only three generator families this assumption is uncertain. The family means were +1.524% on 40 choice cases, +0.703% on 37 relation cases and +0.172% on 20 status cases. Nineteen status cases tied. The larger model beat its initialization by 7.53% on 91 clean pairs and immediate-cost training by 1.95% on 96. The additive continuation arm is secondary.
+
+The earlier decoder with 32 slots gave +2.82% for the continuation model against the earlier analytical search on 92 clean pairs, with 36 wins, 14 losses and 42 ties. Both met timing on 94 cases individually. Proposal CPU was 18.96 versus 17.52 seconds. **Against the improved one-pass classical constructor, that neural search lost 14.50%** on 93 comparable cases. A wider search does not compensate for the decoder difference.
+
+Only 69 original synthetic implementations met timing. To retain the denominator, also score each generator relative to the unoptimized synthetic source, assigning zero when either failed timing or the candidate was larger. Across all 100, the registered model saved 41.102% by that diagnostic and the incremental reference 40.803%. Most of this improvement is available without learning. This baseline is a deliberately simple encoding. None of these percentages compares with the strongest mapped or routed processor implementation. The experiment does not enable automatic replacement.
+
+Run the following for the paired statistics and full reconstruction of these graphs.
+
+```bash
+python3 studies/transducer/summary.py
+python3 studies/transducer/release.py --graphs --panels transfer45
+```
