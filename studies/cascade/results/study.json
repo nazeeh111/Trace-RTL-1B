@@ -1,0 +1,909 @@
+{
+  "cost": {
+    "attempted": 138,
+    "cpu": 171.42679084000017,
+    "errors": 0,
+    "graphs": 1805,
+    "mapping": 288.28729388400023,
+    "wall": 3907.439047477441
+  },
+  "ledger": "67f6c559b58d81d3c9181e6577ccb4f2a5fbf1eb133084fe520ef675fc10b65c",
+  "pairs": {
+    "future,path": {
+      "difference": 0.0008874406471905791,
+      "families": {
+        "decide": 0.0001267342421484551,
+        "edit": -0.0008507072091845253,
+        "mask": 0.0037432740888102686
+      },
+      "losses": 11,
+      "signflip": 0.75,
+      "ties": 118,
+      "wins": 9
+    },
+    "future,shuffled": {
+      "difference": 0.0016270560809106304,
+      "families": {
+        "decide": 0.000604094851512145,
+        "edit": 0.0012688573262718643,
+        "mask": 0.0032055246340960608
+      },
+      "losses": 3,
+      "signflip": 0.25,
+      "ties": 129,
+      "wins": 6
+    },
+    "mapped.joint,cold.joint": {
+      "difference": -0.004089084576347862,
+      "families": {
+        "decide": -0.0016845626139487164,
+        "edit": -0.00930014745925156,
+        "mask": -0.0008816092386283712
+      },
+      "losses": 31,
+      "signflip": 0.25,
+      "ties": 91,
+      "wins": 16
+    },
+    "mapped.joint,fixed.joint": {
+      "difference": -0.0011003498569762311,
+      "families": {
+        "decide": -0.001001215638722024,
+        "edit": -0.0035031539024696474,
+        "mask": 0.0015324156598685791
+      },
+      "losses": 22,
+      "signflip": 0.75,
+      "ties": 97,
+      "wins": 19
+    },
+    "mapped.joint,mip": {
+      "difference": 0.0008099846623308683,
+      "families": {
+        "decide": 0.0006974197025693801,
+        "edit": -0.004250767361710439,
+        "mask": 0.006722346929534064
+      },
+      "losses": 21,
+      "signflip": 0.75,
+      "ties": 96,
+      "wins": 21
+    },
+    "mapped.joint,proxy.joint": {
+      "difference": -0.00363723124635986,
+      "families": {
+        "decide": -0.005078734797625867,
+        "edit": -0.006668663687538688,
+        "mask": 0.0014746956021485236
+      },
+      "losses": 29,
+      "signflip": 0.5,
+      "ties": 94,
+      "wins": 15
+    }
+  },
+  "results": {
+    "cold.greedy": {
+      "area": 3007.3960000000006,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.33964520199985,
+      "evaluations": 33684,
+      "fallback": 0.036722169695922194,
+      "gains": 5.0676594180372625,
+      "losses": 62,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": 0.008231378550152463,
+      "returned": 2915.892000000002,
+      "signed": 1.1359302399210398,
+      "starts": 0,
+      "strict": 0,
+      "wins": 55
+    },
+    "cold.joint": {
+      "area": 3010.0560000000005,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.39805053999992,
+      "evaluations": 104991,
+      "fallback": 0.0392163388681579,
+      "gains": 5.411854763805791,
+      "losses": 63,
+      "macro": 24,
+      "n": 138,
+      "pairs": 20,
+      "raw_mean": 0.008788823061708636,
+      "returned": 2910.572000000002,
+      "signed": 1.2128575825157917,
+      "starts": 1248,
+      "strict": 10,
+      "wins": 57
+    },
+    "cold.pair": {
+      "area": 3010.0560000000005,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.395927374000184,
+      "evaluations": 102399,
+      "fallback": 0.0392163388681579,
+      "gains": 5.411854763805791,
+      "losses": 63,
+      "macro": 0,
+      "n": 138,
+      "pairs": 20,
+      "raw_mean": 0.008788823061708636,
+      "returned": 2910.572000000002,
+      "signed": 1.2128575825157917,
+      "starts": 1240,
+      "strict": 10,
+      "wins": 57
+    },
+    "cold.repeated": {
+      "area": 3007.3960000000006,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.331487130000047,
+      "evaluations": 35089,
+      "fallback": 0.036722169695922194,
+      "gains": 5.0676594180372625,
+      "losses": 62,
+      "macro": 24,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": 0.008231378550152463,
+      "returned": 2915.892000000002,
+      "signed": 1.1359302399210398,
+      "starts": 0,
+      "strict": 0,
+      "wins": 55
+    },
+    "cold.reprice": {
+      "area": 3075.7580000000003,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.286485056999753,
+      "evaluations": 352,
+      "fallback": 0.03294035911598815,
+      "gains": 4.545769558006365,
+      "losses": 76,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.008083297493412045,
+      "returned": 2929.7240000000015,
+      "signed": -1.1154950540908621,
+      "starts": 0,
+      "strict": 0,
+      "wins": 45
+    },
+    "cold.tree": {
+      "area": 3106.3480000000004,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.280963539999933,
+      "evaluations": 138,
+      "fallback": 0.030632542028446064,
+      "gains": 4.227290799925557,
+      "losses": 75,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.016657419726232164,
+      "returned": 2939.8320000000017,
+      "signed": -2.298723922220039,
+      "starts": 0,
+      "strict": 0,
+      "wins": 42
+    },
+    "discounted": {
+      "area": 3070.1720000000005,
+      "baseline": 3020.9620000000014,
+      "cpu": 13.453474500999903,
+      "evaluations": 138,
+      "fallback": 0.03438083009149153,
+      "gains": 4.744554552625831,
+      "losses": 77,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.006712752916945931,
+      "returned": 2929.458000000002,
+      "signed": -0.9263599025385385,
+      "starts": 0,
+      "strict": 0,
+      "wins": 47
+    },
+    "dp": {
+      "area": 3085.068000000001,
+      "baseline": 3020.9620000000014,
+      "cpu": 13.549521234000071,
+      "evaluations": 138,
+      "fallback": 0.03464489540388223,
+      "gains": 4.780995565735747,
+      "losses": 76,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.010133098256540983,
+      "returned": 2928.9260000000017,
+      "signed": -1.3983675594026557,
+      "starts": 0,
+      "strict": 0,
+      "wins": 44
+    },
+    "fixed.greedy": {
+      "area": 3062.99,
+      "baseline": 3020.9620000000014,
+      "cpu": 13.64421607399968,
+      "evaluations": 33986,
+      "fallback": 0.03391270352499412,
+      "gains": 4.6799530864491885,
+      "losses": 74,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.00982291156282921,
+      "returned": 2923.074000000001,
+      "signed": -1.3555617956704311,
+      "starts": 0,
+      "strict": 0,
+      "wins": 48
+    },
+    "fixed.joint": {
+      "area": 3065.118000000001,
+      "baseline": 3020.9620000000014,
+      "cpu": 13.731668539999852,
+      "evaluations": 101724,
+      "fallback": 0.036227604148786285,
+      "gains": 4.999409372532507,
+      "losses": 73,
+      "macro": 29,
+      "n": 138,
+      "pairs": 20,
+      "raw_mean": -0.007261533794963803,
+      "returned": 2921.7440000000015,
+      "signed": -1.0020916637050048,
+      "starts": 1241,
+      "strict": 3,
+      "wins": 47
+    },
+    "fixed.pair": {
+      "area": 3056.0740000000005,
+      "baseline": 3020.9620000000014,
+      "cpu": 13.72289517500035,
+      "evaluations": 102475,
+      "fallback": 0.03678589578469862,
+      "gains": 5.07645361828841,
+      "losses": 73,
+      "macro": 0,
+      "n": 138,
+      "pairs": 21,
+      "raw_mean": -0.005837300183526048,
+      "returned": 2918.818000000001,
+      "signed": -0.8055474253265946,
+      "starts": 1249,
+      "strict": 3,
+      "wins": 49
+    },
+    "fixed.repeated": {
+      "area": 3070.9700000000003,
+      "baseline": 3020.9620000000014,
+      "cpu": 13.681568289000387,
+      "evaluations": 33963,
+      "fallback": 0.03335441188908179,
+      "gains": 4.602908840693287,
+      "losses": 74,
+      "macro": 29,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.011064846386553905,
+      "returned": 2926.0000000000014,
+      "signed": -1.5269488013444388,
+      "starts": 0,
+      "strict": 0,
+      "wins": 46
+    },
+    "fixed.reprice": {
+      "area": 3067.246,
+      "baseline": 3020.9620000000014,
+      "cpu": 13.59851316100015,
+      "evaluations": 345,
+      "fallback": 0.034271036503437075,
+      "gains": 4.729403037474317,
+      "losses": 76,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.006165646778038829,
+      "returned": 2929.724000000002,
+      "signed": -0.8508592553693584,
+      "starts": 0,
+      "strict": 0,
+      "wins": 47
+    },
+    "fixed.tree": {
+      "area": 3084.536000000001,
+      "baseline": 3020.9620000000014,
+      "cpu": 13.615955629999931,
+      "evaluations": 138,
+      "fallback": 0.03464489540388223,
+      "gains": 4.780995565735747,
+      "losses": 76,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.010030312769851703,
+      "returned": 2928.9260000000017,
+      "signed": -1.384183162239535,
+      "starts": 0,
+      "strict": 0,
+      "wins": 44
+    },
+    "future": {
+      "area": 3059.7980000000007,
+      "baseline": 3020.9620000000014,
+      "cpu": 15.865769277000133,
+      "evaluations": 138,
+      "fallback": 0.037581641988861623,
+      "gains": 5.186266594462904,
+      "losses": 76,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.00592048226014699,
+      "returned": 2914.828000000002,
+      "signed": -0.8170265519002846,
+      "starts": 0,
+      "strict": 0,
+      "wins": 41
+    },
+    "local": {
+      "area": 3074.96,
+      "baseline": 3020.9620000000014,
+      "cpu": 13.587839233999986,
+      "evaluations": 41577,
+      "fallback": 0.03324052312093318,
+      "gains": 4.587192190688779,
+      "losses": 75,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.012609983990810402,
+      "returned": 2926.5320000000015,
+      "signed": -1.7401777907318354,
+      "starts": 0,
+      "strict": 0,
+      "wins": 47
+    },
+    "lookahead": {
+      "area": 3069.374,
+      "baseline": 3020.9620000000014,
+      "cpu": 15.790173440000387,
+      "evaluations": 291217,
+      "fallback": 0.035851185185447026,
+      "gains": 4.94746355559169,
+      "losses": 73,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.008932477503626161,
+      "returned": 2923.074000000001,
+      "signed": -1.2326818955004102,
+      "starts": 0,
+      "strict": 0,
+      "wins": 49
+    },
+    "mapped.greedy": {
+      "area": 3139.8639999999996,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.65521793800006,
+      "evaluations": 41905,
+      "fallback": 0.03533740208120186,
+      "gains": 4.876561487205857,
+      "losses": 79,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.025037428388114433,
+      "returned": 2924.138000000002,
+      "signed": -3.4551651175597917,
+      "starts": 0,
+      "strict": 0,
+      "wins": 40
+    },
+    "mapped.joint": {
+      "area": 3150.5039999999995,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.723165820000117,
+      "evaluations": 110353,
+      "fallback": 0.035127254291810045,
+      "gains": 4.847561092269786,
+      "losses": 80,
+      "macro": 14,
+      "n": 138,
+      "pairs": 32,
+      "raw_mean": -0.026703907727548923,
+      "returned": 2927.5960000000023,
+      "signed": -3.6851392664017513,
+      "starts": 1325,
+      "strict": 8,
+      "wins": 39
+    },
+    "mapped.pair": {
+      "area": 3147.843999999999,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.721659894000165,
+      "evaluations": 108200,
+      "fallback": 0.035127254291810045,
+      "gains": 4.847561092269786,
+      "losses": 80,
+      "macro": 0,
+      "n": 138,
+      "pairs": 32,
+      "raw_mean": -0.02587091009148223,
+      "returned": 2927.5960000000023,
+      "signed": -3.5701855926245476,
+      "starts": 1325,
+      "strict": 8,
+      "wins": 39
+    },
+    "mapped.repeated": {
+      "area": 3141.46,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.663562352000357,
+      "evaluations": 44470,
+      "fallback": 0.035070664284456064,
+      "gains": 4.839751671254937,
+      "losses": 79,
+      "macro": 14,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.02532947359507813,
+      "returned": 2925.734000000002,
+      "signed": -3.495467356120782,
+      "starts": 0,
+      "strict": 0,
+      "wins": 40
+    },
+    "mapped.reprice": {
+      "area": 3127.6279999999992,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.592085069000122,
+      "evaluations": 332,
+      "fallback": 0.023347278670285947,
+      "gains": 3.221924456499461,
+      "losses": 82,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.027895610877010365,
+      "returned": 2959.250000000002,
+      "signed": -3.8495943010274303,
+      "starts": 0,
+      "strict": 0,
+      "wins": 38
+    },
+    "mapped.tree": {
+      "area": 3128.1600000000008,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.646858433000423,
+      "evaluations": 138,
+      "fallback": 0.023371265581393533,
+      "gains": 3.2252346502323075,
+      "losses": 82,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.02739610526160198,
+      "returned": 2960.048000000002,
+      "signed": -3.7806625261010733,
+      "starts": 0,
+      "strict": 0,
+      "wins": 37
+    },
+    "mip": {
+      "area": 3066.7139999999986,
+      "baseline": 3020.9620000000014,
+      "cpu": 149.25056368500046,
+      "evaluations": 0,
+      "fallback": 0.034317269629479175,
+      "gains": 4.735783208868126,
+      "losses": 75,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.009348975709062124,
+      "returned": 2926.532,
+      "signed": -1.290158647850573,
+      "starts": 0,
+      "strict": 0,
+      "wins": 47
+    },
+    "path": {
+      "area": 3065.383999999999,
+      "baseline": 3020.9620000000014,
+      "cpu": 15.645632722999842,
+      "evaluations": 138,
+      "fallback": 0.03669420134167104,
+      "gains": 5.063799785150604,
+      "losses": 78,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.009313756654962027,
+      "returned": 2916.6900000000014,
+      "signed": -1.2852984183847598,
+      "starts": 0,
+      "strict": 0,
+      "wins": 42
+    },
+    "proxy.greedy": {
+      "area": 3018.0359999999996,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.343804617000297,
+      "evaluations": 29124,
+      "fallback": 0.0393577494237334,
+      "gains": 5.431369420475209,
+      "losses": 65,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": 0.006487860952924888,
+      "returned": 2911.1040000000016,
+      "signed": 0.8953248115036345,
+      "starts": 0,
+      "strict": 0,
+      "wins": 55
+    },
+    "proxy.joint": {
+      "area": 3021.7599999999998,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.393472083999814,
+      "evaluations": 94757,
+      "fallback": 0.038764485538169906,
+      "gains": 5.349499004267447,
+      "losses": 67,
+      "macro": 23,
+      "n": 138,
+      "pairs": 14,
+      "raw_mean": 0.005515978558540541,
+      "returned": 2914.030000000001,
+      "signed": 0.7612050410785945,
+      "starts": 1201,
+      "strict": 10,
+      "wins": 53
+    },
+    "proxy.pair": {
+      "area": 3021.7599999999998,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.391965767000183,
+      "evaluations": 94368,
+      "fallback": 0.038764485538169906,
+      "gains": 5.349499004267447,
+      "losses": 67,
+      "macro": 0,
+      "n": 138,
+      "pairs": 14,
+      "raw_mean": 0.005515978558540541,
+      "returned": 2914.030000000001,
+      "signed": 0.7612050410785945,
+      "starts": 1201,
+      "strict": 10,
+      "wins": 53
+    },
+    "proxy.repeated": {
+      "area": 3018.0359999999996,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.32096602100016,
+      "evaluations": 29469,
+      "fallback": 0.0393577494237334,
+      "gains": 5.431369420475209,
+      "losses": 65,
+      "macro": 23,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": 0.006487860952924888,
+      "returned": 2911.1040000000016,
+      "signed": 0.8953248115036345,
+      "starts": 0,
+      "strict": 0,
+      "wins": 55
+    },
+    "proxy.reprice": {
+      "area": 3080.546,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.282818393999571,
+      "evaluations": 328,
+      "fallback": 0.03146805567434332,
+      "gains": 4.342591683059378,
+      "losses": 79,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.010755360963606977,
+      "returned": 2936.3740000000016,
+      "signed": -1.484239812977763,
+      "starts": 0,
+      "strict": 0,
+      "wins": 42
+    },
+    "proxy.tree": {
+      "area": 3106.081999999999,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.30743230999976,
+      "evaluations": 138,
+      "fallback": 0.03145998593127172,
+      "gains": 4.341478058515498,
+      "losses": 82,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.01815568581403264,
+      "returned": 2937.704000000001,
+      "signed": -2.5054846423365045,
+      "starts": 0,
+      "strict": 0,
+      "wins": 40
+    },
+    "q8.greedy": {
+      "area": 3147.311999999998,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.743321190999609,
+      "evaluations": 39946,
+      "fallback": 0.0341253852263365,
+      "gains": 4.709303161234437,
+      "losses": 80,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.02769547046967061,
+      "returned": 2928.3940000000016,
+      "signed": -3.8219749248145445,
+      "starts": 0,
+      "strict": 0,
+      "wins": 41
+    },
+    "q8.joint": {
+      "area": 3151.5679999999998,
+      "baseline": 3020.9620000000014,
+      "cpu": 15.10937395799986,
+      "evaluations": 111458,
+      "fallback": 0.0339421370907673,
+      "gains": 4.684014918525888,
+      "losses": 80,
+      "macro": 14,
+      "n": 138,
+      "pairs": 39,
+      "raw_mean": -0.028313053902552072,
+      "returned": 2929.724000000002,
+      "signed": -3.907201438552186,
+      "starts": 1380,
+      "strict": 15,
+      "wins": 39
+    },
+    "q8.pair": {
+      "area": 3148.6419999999994,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.80229081699979,
+      "evaluations": 109000,
+      "fallback": 0.0339421370907673,
+      "gains": 4.684014918525888,
+      "losses": 80,
+      "macro": 0,
+      "n": 138,
+      "pairs": 38,
+      "raw_mean": -0.027419162343698865,
+      "returned": 2929.724000000002,
+      "signed": -3.7838444034304435,
+      "starts": 1373,
+      "strict": 15,
+      "wins": 39
+    },
+    "q8.repeated": {
+      "area": 3147.5779999999986,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.743628668000015,
+      "evaluations": 42358,
+      "fallback": 0.0341253852263365,
+      "gains": 4.709303161234437,
+      "losses": 80,
+      "macro": 14,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.027781671802675025,
+      "returned": 2928.3940000000016,
+      "signed": -3.8338707087691533,
+      "starts": 0,
+      "strict": 0,
+      "wins": 41
+    },
+    "q8.reprice": {
+      "area": 3115.9239999999986,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.67911277499952,
+      "evaluations": 344,
+      "fallback": 0.026925836371417412,
+      "gains": 3.715765419255603,
+      "losses": 81,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.02436652205961613,
+      "returned": 2949.940000000002,
+      "signed": -3.362580044227026,
+      "starts": 0,
+      "strict": 0,
+      "wins": 40
+    },
+    "q8.tree": {
+      "area": 3112.2000000000003,
+      "baseline": 3020.9620000000014,
+      "cpu": 14.706436262999938,
+      "evaluations": 138,
+      "fallback": 0.027574310522267647,
+      "gains": 3.8052548520729355,
+      "losses": 80,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.02214189871747784,
+      "returned": 2949.1420000000026,
+      "signed": -3.055582023011942,
+      "starts": 0,
+      "strict": 0,
+      "wins": 40
+    },
+    "shortest": {
+      "area": 3213.0140000000015,
+      "baseline": 3020.9620000000014,
+      "cpu": 13.501407371999655,
+      "evaluations": 138,
+      "fallback": 0.02899316246738854,
+      "gains": 4.001056420499618,
+      "losses": 84,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.03947671423658315,
+      "returned": 2943.0240000000026,
+      "signed": -5.447786564648475,
+      "starts": 0,
+      "strict": 0,
+      "wins": 36
+    },
+    "shuffled": {
+      "area": 3065.384,
+      "baseline": 3020.9620000000014,
+      "cpu": 15.58959138600008,
+      "evaluations": 138,
+      "fallback": 0.03595458590795099,
+      "gains": 4.961732855297236,
+      "losses": 75,
+      "macro": 0,
+      "n": 138,
+      "pairs": 0,
+      "raw_mean": -0.008352573214295425,
+      "returned": 2918.818000000002,
+      "signed": -1.1526551035727688,
+      "starts": 0,
+      "strict": 0,
+      "wins": 42
+    }
+  },
+  "roles": {
+    "cold.greedy": [
+      "cold.greedy"
+    ],
+    "cold.joint": [
+      "cold.joint"
+    ],
+    "cold.pair": [
+      "cold.pair"
+    ],
+    "cold.repeated": [
+      "cold.repeated"
+    ],
+    "cold.reprice": [
+      "cold.reprice"
+    ],
+    "cold.tree": [
+      "cold.tree"
+    ],
+    "discounted": [
+      "discounted"
+    ],
+    "dp": [
+      "dp"
+    ],
+    "fixed.greedy": [
+      "fixed.greedy"
+    ],
+    "fixed.joint": [
+      "fixed.joint"
+    ],
+    "fixed.pair": [
+      "fixed.pair"
+    ],
+    "fixed.repeated": [
+      "fixed.repeated"
+    ],
+    "fixed.reprice": [
+      "fixed.reprice"
+    ],
+    "fixed.tree": [
+      "fixed.tree"
+    ],
+    "future": [
+      "future"
+    ],
+    "local": [
+      "local"
+    ],
+    "lookahead": [
+      "lookahead"
+    ],
+    "mapped.greedy": [
+      "mapped.greedy"
+    ],
+    "mapped.joint": [
+      "mapped.joint"
+    ],
+    "mapped.pair": [
+      "mapped.pair"
+    ],
+    "mapped.repeated": [
+      "mapped.repeated"
+    ],
+    "mapped.reprice": [
+      "mapped.reprice"
+    ],
+    "mapped.tree": [
+      "mapped.tree"
+    ],
+    "mip": [
+      "mip"
+    ],
+    "path": [
+      "path"
+    ],
+    "proxy.greedy": [
+      "proxy.greedy"
+    ],
+    "proxy.joint": [
+      "proxy.joint"
+    ],
+    "proxy.pair": [
+      "proxy.pair"
+    ],
+    "proxy.repeated": [
+      "proxy.repeated"
+    ],
+    "proxy.reprice": [
+      "proxy.reprice"
+    ],
+    "proxy.tree": [
+      "proxy.tree"
+    ],
+    "q8.greedy": [
+      "q8.greedy"
+    ],
+    "q8.joint": [
+      "q8.joint"
+    ],
+    "q8.pair": [
+      "q8.pair"
+    ],
+    "q8.repeated": [
+      "q8.repeated"
+    ],
+    "q8.reprice": [
+      "q8.reprice"
+    ],
+    "q8.tree": [
+      "q8.tree"
+    ],
+    "shortest": [
+      "shortest"
+    ],
+    "shuffled": [
+      "shuffled"
+    ]
+  },
+  "rows": 138
+}

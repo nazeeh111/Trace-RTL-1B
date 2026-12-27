@@ -4,6 +4,7 @@
 
 ## Separate development studies
 
+* [Paired synthesis interventions](cascade/README.md) tests when two individually expensive edits save area together and when the effect disappears after routing.
 * [Standard-cell program generation](cover/README.md) includes the local INT8 optimizer, independent replay, training data reconstruction and matched search comparisons.
 * [Learning from joint supports and priced continuations](expert/README.md) evaluates alternatives to imitation on the existing synthetic data. The original CPU measurements retain their sealed models.
 

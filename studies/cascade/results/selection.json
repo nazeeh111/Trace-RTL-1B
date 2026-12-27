@@ -1,0 +1,2172 @@
+{
+  "original": {
+    "abc": [
+      {
+        "digest": "ea977d86259b3956265b323201f596786e54908096dcc1d899651bb2fd45de27",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.894297882000004,
+          "mapping": {
+            "area": 37.506,
+            "cec": true,
+            "cec_cpu": 0.3814,
+            "constants": {},
+            "met": true,
+            "sha": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+            "slack": 1.478448,
+            "sta_cpu": 0.5514,
+            "synth_cpu": 1.1156
+          },
+          "physical": {
+            "area": 55.062,
+            "cec": true,
+            "cpu": 10.438,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "b57f82b5f7334fe833f6d92ce890dbcec53627cba0dbccef1406d3220f42f39e",
+            "input": "original",
+            "mapped": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+            "meets": true,
+            "placement_slack": [
+              1.42663,
+              1.42573
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 55,
+            "routed.def": "9e285a7491f5fdec529d3c3c69bcca6ecd81a077ab3a30d09cb2736ed017a795",
+            "routed.spef": "0edd635ad1f7f94a94f0bfebb3a5b28ba785217f9947ebf65b21cfcc2a85de60",
+            "routed.v": "a3c11d9225f440f272feda71437aa1f7685fc5589d702946c4324555f7c2bdb1",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.426371,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 87.153
+          },
+          "wall": 104.8127374118194
+        },
+        "style": "abc",
+        "trial": 0
+      },
+      {
+        "digest": "5794008fb84614ac356bde1429ad032b652b591c680ee9fefa5c770dff9c9b41",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.778131608999999,
+          "mapping": {
+            "area": 37.506,
+            "cec": true,
+            "cec_cpu": 0.4718,
+            "constants": {},
+            "met": true,
+            "sha": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+            "slack": 1.478448,
+            "sta_cpu": 0.5501,
+            "synth_cpu": 1.0761
+          },
+          "physical": {
+            "area": 55.062,
+            "cec": true,
+            "cpu": 10.251,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "b57f82b5f7334fe833f6d92ce890dbcec53627cba0dbccef1406d3220f42f39e",
+            "input": "original",
+            "mapped": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+            "meets": true,
+            "placement_slack": [
+              1.42663,
+              1.42573
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 55,
+            "routed.def": "9e285a7491f5fdec529d3c3c69bcca6ecd81a077ab3a30d09cb2736ed017a795",
+            "routed.spef": "045e48be7fc7ae88ce9f910099ccf564f798cb0b09dd936c4e548d9e64dcf1bb",
+            "routed.v": "a3c11d9225f440f272feda71437aa1f7685fc5589d702946c4324555f7c2bdb1",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.426371,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 94.145
+          },
+          "wall": 120.77931699901819
+        },
+        "style": "abc",
+        "trial": 1
+      }
+    ],
+    "area": [
+      {
+        "digest": "7fdf318bc9303dfbb610d733065c959204935ee9fe5d12bce286c3280412931a",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.105205227000006,
+          "mapping": {
+            "area": 37.506,
+            "cec": true,
+            "cec_cpu": 0.4453,
+            "constants": {},
+            "met": true,
+            "sha": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+            "slack": 1.478448,
+            "sta_cpu": 0.5353,
+            "synth_cpu": 0.9454
+          },
+          "physical": {
+            "area": 55.062,
+            "cec": true,
+            "cpu": 9.761,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "b57f82b5f7334fe833f6d92ce890dbcec53627cba0dbccef1406d3220f42f39e",
+            "input": "original",
+            "mapped": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+            "meets": true,
+            "placement_slack": [
+              1.42663,
+              1.42573
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 55,
+            "routed.def": "9e285a7491f5fdec529d3c3c69bcca6ecd81a077ab3a30d09cb2736ed017a795",
+            "routed.spef": "cd6a3856d910738405c7b3d3af7aa0524629bfd36fcaac44123a859b01ded613",
+            "routed.v": "a3c11d9225f440f272feda71437aa1f7685fc5589d702946c4324555f7c2bdb1",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.426371,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 94.108
+          },
+          "wall": 114.61355385696515
+        },
+        "style": "area",
+        "trial": 0
+      },
+      {
+        "digest": "4b14bdc97172aceaf143052e55132997bc659a94abbc4d9f309697541d164908",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.573193408999991,
+          "mapping": {
+            "area": 37.506,
+            "cec": true,
+            "cec_cpu": 0.4177,
+            "constants": {},
+            "met": true,
+            "sha": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+            "slack": 1.478448,
+            "sta_cpu": 0.5465,
+            "synth_cpu": 0.9825
+          },
+          "physical": {
+            "area": 55.062,
+            "cec": true,
+            "cpu": 10.207,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "b57f82b5f7334fe833f6d92ce890dbcec53627cba0dbccef1406d3220f42f39e",
+            "input": "original",
+            "mapped": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+            "meets": true,
+            "placement_slack": [
+              1.42663,
+              1.42573
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 55,
+            "routed.def": "9e285a7491f5fdec529d3c3c69bcca6ecd81a077ab3a30d09cb2736ed017a795",
+            "routed.spef": "9d55b543625f43419235f129447b9091e0e6abc87eedbe5b22ce30e0a7e76a5c",
+            "routed.v": "a3c11d9225f440f272feda71437aa1f7685fc5589d702946c4324555f7c2bdb1",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.426371,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 111.171
+          },
+          "wall": 132.23291782988235
+        },
+        "style": "area",
+        "trial": 1
+      }
+    ],
+    "choices": [
+      {
+        "digest": "9bb4c8d8cd20f180e5c4de4b547ede380696bebdab4dab1a5e2a7c55c01d9ba6",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.157655074000004,
+          "mapping": {
+            "area": 39.368,
+            "cec": true,
+            "cec_cpu": 0.4343,
+            "constants": {},
+            "met": true,
+            "sha": "c4e305547467baddf83426040d6d670d18a4e8f21d1d9a4e58038cbd76065991",
+            "slack": 1.359164,
+            "sta_cpu": 0.5791,
+            "synth_cpu": 0.982
+          },
+          "physical": {
+            "area": 56.924,
+            "cec": true,
+            "cpu": 9.747,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "85b3aab3ca600cfa51f5c6609adcbde8c4a0dc9be382ef1dc0f0cb5df1a9ce00",
+            "input": "original",
+            "mapped": "c4e305547467baddf83426040d6d670d18a4e8f21d1d9a4e58038cbd76065991",
+            "meets": true,
+            "placement_slack": [
+              1.328419,
+              1.327317
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 57,
+            "routed.def": "c87d77f5cf5a5056b5f3a9d9bcfe6b7752051bd28a7bd7a9d593e726563a2d93",
+            "routed.spef": "916a7b057650b6b2696a9efa252ab3b40a94d4d85655bc1a95633be7c33673dd",
+            "routed.v": "1b3350fc2d0f464dc5d25f2e3b082757bccb198d0c3147df69b17d6958565948",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.329676,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 107.8
+          },
+          "wall": 131.02008132799529
+        },
+        "style": "choices",
+        "trial": 0
+      },
+      {
+        "digest": "5e8322943b98bbc58d30009cd3a97cc931d7cf456db291b17d2c540af73ee3a0",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.122316533999992,
+          "mapping": {
+            "area": 39.368,
+            "cec": true,
+            "cec_cpu": 0.4321,
+            "constants": {},
+            "met": true,
+            "sha": "c4e305547467baddf83426040d6d670d18a4e8f21d1d9a4e58038cbd76065991",
+            "slack": 1.359164,
+            "sta_cpu": 0.6106,
+            "synth_cpu": 0.9622
+          },
+          "physical": {
+            "area": 56.924,
+            "cec": true,
+            "cpu": 9.68,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "85b3aab3ca600cfa51f5c6609adcbde8c4a0dc9be382ef1dc0f0cb5df1a9ce00",
+            "input": "original",
+            "mapped": "c4e305547467baddf83426040d6d670d18a4e8f21d1d9a4e58038cbd76065991",
+            "meets": true,
+            "placement_slack": [
+              1.328419,
+              1.327317
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 57,
+            "routed.def": "c87d77f5cf5a5056b5f3a9d9bcfe6b7752051bd28a7bd7a9d593e726563a2d93",
+            "routed.spef": "a3055f329c7dcf1bb7e88a299efcb2adae7c7479e1612296ecc1abfc9a73684b",
+            "routed.v": "1b3350fc2d0f464dc5d25f2e3b082757bccb198d0c3147df69b17d6958565948",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.329676,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 88.128
+          },
+          "wall": 114.33943262812681
+        },
+        "style": "choices",
+        "trial": 1
+      }
+    ],
+    "explore": [
+      {
+        "digest": "ce2999474be3c038d786bf0b1b646103230bb16ad9290d931202683f9968fb44",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.640620373000004,
+          "mapping": {
+            "area": 40.432,
+            "cec": true,
+            "cec_cpu": 0.4534,
+            "constants": {},
+            "met": true,
+            "sha": "7d76e527e470ea712c85fcb59ac51cab66ded365ee622f88f198b71e1d1c3c58",
+            "slack": 1.531972,
+            "sta_cpu": 0.6436,
+            "synth_cpu": 1.0361
+          },
+          "physical": {
+            "area": 57.988,
+            "cec": true,
+            "cpu": 10.11,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "8688e6f8574a03f762583f06cf9cebd6ab8c1343df1426ba2e18079fa6e01035",
+            "input": "original",
+            "mapped": "7d76e527e470ea712c85fcb59ac51cab66ded365ee622f88f198b71e1d1c3c58",
+            "meets": true,
+            "placement_slack": [
+              1.48598,
+              1.483211
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 58,
+            "routed.def": "9b30ccb5ba20a566e26c0e545c8f370ed6ce7c39dfecb68ecbee07f808923856",
+            "routed.spef": "b0ee1a2cc1255b6a52a447dd7b0c26e055c84838a52111c061eb1b82264f0753",
+            "routed.v": "6d7feec8dfbde78eb188a46e292e940e77d30d8ded38147c974d721550e35e32",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.485651,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 113.401
+          },
+          "wall": 143.20493086287752
+        },
+        "style": "explore",
+        "trial": 0
+      },
+      {
+        "digest": "555f69d5226fb603f2718bbb71b1bbb0fc97f59334141fd7f8a065567d12cc5f",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.123432689999987,
+          "mapping": {
+            "area": 40.432,
+            "cec": true,
+            "cec_cpu": 0.4257,
+            "constants": {},
+            "met": true,
+            "sha": "7d76e527e470ea712c85fcb59ac51cab66ded365ee622f88f198b71e1d1c3c58",
+            "slack": 1.531972,
+            "sta_cpu": 0.6031,
+            "synth_cpu": 1.1256
+          },
+          "physical": {
+            "area": 57.988,
+            "cec": true,
+            "cpu": 9.494,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "8688e6f8574a03f762583f06cf9cebd6ab8c1343df1426ba2e18079fa6e01035",
+            "input": "original",
+            "mapped": "7d76e527e470ea712c85fcb59ac51cab66ded365ee622f88f198b71e1d1c3c58",
+            "meets": true,
+            "placement_slack": [
+              1.48598,
+              1.483211
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 58,
+            "routed.def": "9b30ccb5ba20a566e26c0e545c8f370ed6ce7c39dfecb68ecbee07f808923856",
+            "routed.spef": "60db9e17e76c858246c5cd93852772112fbccf9aaabe6ffc03e9ef316df50f49",
+            "routed.v": "6d7feec8dfbde78eb188a46e292e940e77d30d8ded38147c974d721550e35e32",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.485651,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 101.556
+          },
+          "wall": 129.29806461301632
+        },
+        "style": "explore",
+        "trial": 1
+      }
+    ],
+    "fast": [
+      {
+        "digest": "68d7f79bbe0513a0784474bebc35b0846b3111b9dab26bce804915ac71645816",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 11.578139004000036,
+          "mapping": {
+            "area": 52.668,
+            "cec": true,
+            "cec_cpu": 0.408,
+            "constants": {},
+            "met": true,
+            "sha": "1c42c5c8980f4f5170a3f99ccba79d85d72d48dfeb0ae9291626b170690c942b",
+            "slack": 1.510015,
+            "sta_cpu": 0.5717,
+            "synth_cpu": 1.0189
+          },
+          "physical": {
+            "area": 70.224,
+            "cec": true,
+            "cpu": 9.101,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "fe8eea6d57c39f14bff4b3cb5464d54cd8bd6ce507c838f81ab0cff0e0ec3875",
+            "input": "original",
+            "mapped": "1c42c5c8980f4f5170a3f99ccba79d85d72d48dfeb0ae9291626b170690c942b",
+            "meets": true,
+            "placement_slack": [
+              1.449293,
+              1.447653
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 70,
+            "routed.def": "ae0d6c7ce38c7c1a94a4c724c7772e0d055d32c97323caf064276c7d7731a9a6",
+            "routed.spef": "686120f1732cfdab085542743ddc52997aab3e65e86f2c155e59aa591e9a0881",
+            "routed.v": "83485da1bab473de22b13fdf355c51d36d449916d05b7aeea535d91b60ae7bf8",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.448597,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 93.691
+          },
+          "wall": 123.84523736708798
+        },
+        "style": "fast",
+        "trial": 0
+      },
+      {
+        "digest": "acfe49fe4500c7abd351d70c82c9c439d3659f4da9b86f99b0b6111251e44468",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 11.911578010999989,
+          "mapping": {
+            "area": 52.668,
+            "cec": true,
+            "cec_cpu": 0.4192,
+            "constants": {},
+            "met": true,
+            "sha": "1c42c5c8980f4f5170a3f99ccba79d85d72d48dfeb0ae9291626b170690c942b",
+            "slack": 1.510015,
+            "sta_cpu": 0.5656,
+            "synth_cpu": 0.9832
+          },
+          "physical": {
+            "area": 70.224,
+            "cec": true,
+            "cpu": 9.507,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "fe8eea6d57c39f14bff4b3cb5464d54cd8bd6ce507c838f81ab0cff0e0ec3875",
+            "input": "original",
+            "mapped": "1c42c5c8980f4f5170a3f99ccba79d85d72d48dfeb0ae9291626b170690c942b",
+            "meets": true,
+            "placement_slack": [
+              1.449293,
+              1.447653
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 70,
+            "routed.def": "ae0d6c7ce38c7c1a94a4c724c7772e0d055d32c97323caf064276c7d7731a9a6",
+            "routed.spef": "5fe3173ce598cc1ffcdae7296e7f73157e9b13fd73ca04dea086d47b0b2cae95",
+            "routed.v": "83485da1bab473de22b13fdf355c51d36d449916d05b7aeea535d91b60ae7bf8",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.448597,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 124.517
+          },
+          "wall": 150.51784299500287
+        },
+        "style": "fast",
+        "trial": 1
+      }
+    ],
+    "map": [
+      {
+        "digest": "fbed6be4fe19e39cf7fa1f3a3eb3217a14340696f1a0ebc04b0757486b1b6c17",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.48145332300001,
+          "mapping": {
+            "area": 53.466,
+            "cec": true,
+            "cec_cpu": 0.4107,
+            "constants": {},
+            "met": true,
+            "sha": "090380f97497df1790d5d269ffb2a632e39ea9a5e11a09fb7cd3620918ce5c82",
+            "slack": 1.560043,
+            "sta_cpu": 0.5516,
+            "synth_cpu": 0.9931
+          },
+          "physical": {
+            "area": 71.022,
+            "cec": true,
+            "cpu": 10.098,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "be0de88e55edae10a8683d47aeebf6a189b2bd76327521e55b9a67da178f7232",
+            "input": "original",
+            "mapped": "090380f97497df1790d5d269ffb2a632e39ea9a5e11a09fb7cd3620918ce5c82",
+            "meets": true,
+            "placement_slack": [
+              1.492315,
+              1.489931
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 71,
+            "routed.def": "a90fad56001dfd373b3b6a2b196558bdd0b3c764f0fd90b8841b9b84dd1ef1b5",
+            "routed.spef": "15b126f9def7a374bee1a1a0394ef2dfcf9f92cee14756b949832c5adf54142f",
+            "routed.v": "313ae983c456fe879f1674de18494e658dc19a427250d085caec435a8b9c5b9e",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.491645,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 108.547
+          },
+          "wall": 131.55934150097892
+        },
+        "style": "map",
+        "trial": 0
+      },
+      {
+        "digest": "b6376df503efffd9d01fdcd74aee2c63aa4689ddcb53865d7bf453dedabcd4b6",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.83925421699999,
+          "mapping": {
+            "area": 53.466,
+            "cec": true,
+            "cec_cpu": 0.4102,
+            "constants": {},
+            "met": true,
+            "sha": "090380f97497df1790d5d269ffb2a632e39ea9a5e11a09fb7cd3620918ce5c82",
+            "slack": 1.560043,
+            "sta_cpu": 0.6677,
+            "synth_cpu": 1.0625
+          },
+          "physical": {
+            "area": 71.022,
+            "cec": true,
+            "cpu": 10.229,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "be0de88e55edae10a8683d47aeebf6a189b2bd76327521e55b9a67da178f7232",
+            "input": "original",
+            "mapped": "090380f97497df1790d5d269ffb2a632e39ea9a5e11a09fb7cd3620918ce5c82",
+            "meets": true,
+            "placement_slack": [
+              1.492315,
+              1.489931
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 71,
+            "routed.def": "a90fad56001dfd373b3b6a2b196558bdd0b3c764f0fd90b8841b9b84dd1ef1b5",
+            "routed.spef": "53894ca1d53069df02544a67bc939f8f067167bc498def3353aa6b387921c554",
+            "routed.v": "313ae983c456fe879f1674de18494e658dc19a427250d085caec435a8b9c5b9e",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.491645,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 88.692
+          },
+          "wall": 118.79303323104978
+        },
+        "style": "map",
+        "trial": 1
+      }
+    ],
+    "relaxed": [
+      {
+        "digest": "3b47f33266de3ec349d42826af168c7846e811b5ac6105fe186866148476262b",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.409624797,
+          "mapping": {
+            "area": 35.91,
+            "cec": true,
+            "cec_cpu": 0.4509,
+            "constants": {},
+            "met": true,
+            "sha": "ca9a0ea042aafc54b0854cf9fce464f80acd53868986c5b69ff321b8ce394824",
+            "slack": 1.45438,
+            "sta_cpu": 0.6684,
+            "synth_cpu": 1.0691
+          },
+          "physical": {
+            "area": 53.466,
+            "cec": true,
+            "cpu": 9.766,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "943bc23040352d3f371431dc8e2280c3a64e0ff70524b185b928921939637d59",
+            "input": "original",
+            "mapped": "ca9a0ea042aafc54b0854cf9fce464f80acd53868986c5b69ff321b8ce394824",
+            "meets": true,
+            "placement_slack": [
+              1.391736,
+              1.391159
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 53,
+            "routed.def": "8642edc77da442b88f6309f405a8dd8d4ac2217548d6753459a582be188de39f",
+            "routed.spef": "4afae4e420a7b7c4311dfd2abe7fcd8ebaf283c3960b3fced3c03db2862766ad",
+            "routed.v": "81aea222d58ce231df000b70c7f121325fb1063763b4696834dbe07929d85e6b",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.393284,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 87.825
+          },
+          "wall": 113.96666464000009
+        },
+        "style": "relaxed",
+        "trial": 0
+      },
+      {
+        "digest": "363461a46df04efbc2eff8ab884e0d5013e681fe49e36ddfaa90458adc747e04",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.652804669999998,
+          "mapping": {
+            "area": 35.91,
+            "cec": true,
+            "cec_cpu": 0.4128,
+            "constants": {},
+            "met": true,
+            "sha": "ca9a0ea042aafc54b0854cf9fce464f80acd53868986c5b69ff321b8ce394824",
+            "slack": 1.45438,
+            "sta_cpu": 0.5713,
+            "synth_cpu": 1.043
+          },
+          "physical": {
+            "area": 53.466,
+            "cec": true,
+            "cpu": 10.139,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "943bc23040352d3f371431dc8e2280c3a64e0ff70524b185b928921939637d59",
+            "input": "original",
+            "mapped": "ca9a0ea042aafc54b0854cf9fce464f80acd53868986c5b69ff321b8ce394824",
+            "meets": true,
+            "placement_slack": [
+              1.391736,
+              1.391159
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 53,
+            "routed.def": "8642edc77da442b88f6309f405a8dd8d4ac2217548d6753459a582be188de39f",
+            "routed.spef": "69a496e709e142b5504cce13c10bec20f03de958edaceba9a52391594b1dc598",
+            "routed.v": "81aea222d58ce231df000b70c7f121325fb1063763b4696834dbe07929d85e6b",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.393284,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 116.748
+          },
+          "wall": 137.58136015199125
+        },
+        "style": "relaxed",
+        "trial": 1
+      }
+    ],
+    "twice": [
+      {
+        "digest": "003f6d48dae81270abbe86d1ef26a94f4faa5b2c04200518e7b60fcb4da77d60",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 14.060407659000006,
+          "mapping": {
+            "area": 37.772,
+            "cec": true,
+            "cec_cpu": 0.3832,
+            "constants": {},
+            "met": true,
+            "sha": "c6b4d86d236014c9ada1672f076dd0d5b4de8a05f330bfd092de76d2a44f6e6e",
+            "slack": 1.554356,
+            "sta_cpu": 0.6142,
+            "synth_cpu": 1.4764
+          },
+          "physical": {
+            "area": 55.328,
+            "cec": true,
+            "cpu": 11.206,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "91feb78573ef0dcfb146de586639bd469ea92b8aa941077ff2c2df1c184aaf62",
+            "input": "original",
+            "mapped": "c6b4d86d236014c9ada1672f076dd0d5b4de8a05f330bfd092de76d2a44f6e6e",
+            "meets": true,
+            "placement_slack": [
+              1.500723,
+              1.499165
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 55,
+            "routed.def": "fcc5a65f7e9807b1daaba79355936a68e9626363d8af6625afadd40274fb843c",
+            "routed.spef": "140f3d6f845b9c2d94350bd4b14ac379a11d57dd8b76718c123debe61923e946",
+            "routed.v": "a6b9379b3c5d3d387fd8ac3a7618f7327fd42755b4a91dbee5cce9fb07582a43",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.501737,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 128.112
+          },
+          "wall": 151.0772702160757
+        },
+        "style": "twice",
+        "trial": 0
+      },
+      {
+        "digest": "e416c3692ed7d39acc32bf42dc42b3efa28b78daab31a268888ee4e9503557b5",
+        "protocol": "3ce04f1bd881107548001baad0a3ce2ac9535305261adf043ec9508dcfcb47ca",
+        "record": {
+          "cpu": 12.604916938000002,
+          "mapping": {
+            "area": 37.772,
+            "cec": true,
+            "cec_cpu": 0.416,
+            "constants": {},
+            "met": true,
+            "sha": "c6b4d86d236014c9ada1672f076dd0d5b4de8a05f330bfd092de76d2a44f6e6e",
+            "slack": 1.554356,
+            "sta_cpu": 0.5579,
+            "synth_cpu": 1.5406
+          },
+          "physical": {
+            "area": 55.328,
+            "cec": true,
+            "cpu": 9.673,
+            "density": 0.4,
+            "electrical_violations": 0,
+            "extraction": "91feb78573ef0dcfb146de586639bd469ea92b8aa941077ff2c2df1c184aaf62",
+            "input": "original",
+            "mapped": "c6b4d86d236014c9ada1672f076dd0d5b4de8a05f330bfd092de76d2a44f6e6e",
+            "meets": true,
+            "placement_slack": [
+              1.500723,
+              1.499165
+            ],
+            "reload_buffers": true,
+            "repair": true,
+            "reported_area": 55,
+            "routed.def": "fcc5a65f7e9807b1daaba79355936a68e9626363d8af6625afadd40274fb843c",
+            "routed.spef": "5ee3b252b758fb23a9d3e5b51f4ee0dbfa0200d995dd730890d2991e31dc42ac",
+            "routed.v": "a6b9379b3c5d3d387fd8ac3a7618f7327fd42755b4a91dbee5cce9fb07582a43",
+            "side": 40,
+            "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+            "slack": 1.501737,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "targeted": "guarded",
+            "tie_pins": 0,
+            "top": "top",
+            "verified": true,
+            "violations": 0,
+            "wall": 96.459
+          },
+          "wall": 118.90085371397436
+        },
+        "style": "twice",
+        "trial": 1
+      }
+    ]
+  },
+  "witness": {
+    "before": {
+      "distinct": 4,
+      "graphs": [
+        "62dac191fcebb9b94c48d28a6c624f0d703ad1fb15fe95216bc9235084d67c1c",
+        "0eecb77c8024587b824f236d68fe605bc9a2579bc0603471a8edc52b25d93695",
+        "d6c37468083d4f584e3352332663d4398616e2ae07596e8acd970d73b10b34a0",
+        "86d63470bbd1e1c41c1be3867dd70abe98d8c2f6ac3b1e3d385d0d3efa803678"
+      ],
+      "mapped": [
+        40.964,
+        41.23,
+        41.23,
+        40.432
+      ],
+      "proxy": [
+        147,
+        150,
+        147,
+        150
+      ]
+    },
+    "cached": true,
+    "comparison": {
+      "direct": {
+        "beneficial": true,
+        "beyond": true,
+        "both": -0.5319999999999965,
+        "both_orders": true,
+        "delayed": true,
+        "first": 0.26599999999999824,
+        "gain": 0.01298701298701288,
+        "interaction": -1.063999999999993,
+        "reversible": false,
+        "second": 0.26599999999999824,
+        "strict": true,
+        "weak": true
+      },
+      "estimate": {
+        "beneficial": false,
+        "beyond": false,
+        "both": 3,
+        "both_orders": false,
+        "delayed": false,
+        "first": 3,
+        "gain": -0.020408163265306145,
+        "interaction": 0,
+        "reversible": false,
+        "second": 0,
+        "strict": false,
+        "weak": false
+      },
+      "mapped": {
+        "beneficial": true,
+        "beyond": false,
+        "both": -2.128,
+        "both_orders": false,
+        "delayed": false,
+        "first": -1.3299999999999983,
+        "gain": 0.0496894409937888,
+        "interaction": 1.5959999999999965,
+        "reversible": false,
+        "second": -2.3939999999999984,
+        "strict": false,
+        "weak": false
+      },
+      "routed": {
+        "beneficial": true,
+        "beyond": false,
+        "both": -2.128,
+        "both_orders": false,
+        "delayed": false,
+        "first": -1.3299999999999983,
+        "gain": 0.03524229074889873,
+        "interaction": 1.5959999999999965,
+        "reversible": false,
+        "second": -2.3939999999999984,
+        "strict": false,
+        "weak": false
+      },
+      "vias": {
+        "beneficial": true,
+        "beyond": false,
+        "both": -8.0,
+        "both_orders": false,
+        "delayed": false,
+        "first": -20.0,
+        "gain": 0.021798365122615793,
+        "interaction": 41.0,
+        "reversible": false,
+        "second": -29.0,
+        "strict": false,
+        "weak": false
+      },
+      "wires": {
+        "beneficial": false,
+        "beyond": false,
+        "both": 1.0,
+        "both_orders": false,
+        "delayed": false,
+        "first": -1.0,
+        "gain": -0.0024875621890547706,
+        "interaction": 5.0,
+        "reversible": false,
+        "second": -3.0,
+        "strict": false,
+        "weak": false
+      }
+    },
+    "cpu": 41.027733796,
+    "designs": {
+      "local": {
+        "layouts": [
+          {
+            "candidate": "68953a232d7fcf1bdda59ec893512fedda596d001bdb896c0f34881aa8670cc4",
+            "cpu": 15.089525120000001,
+            "evidence": {
+              "binary": "db1ada677f3c15fecf37ee84243423156e53b42e11c13c3a63b0ab701bb39ebb",
+              "candidate_mappedcec": "9298df3cd176d5988ee47f8b6b54f948d00cc8950302beae85b225fc5ff80703",
+              "candidatecec": "d80912a00abb2391fbb672e4d108311ce2dbc941d50044a9f42b81246830d91b"
+            },
+            "graph": "62dac191fcebb9b94c48d28a6c624f0d703ad1fb15fe95216bc9235084d67c1c",
+            "hpwl": 743650.0,
+            "physical": {
+              "area": 60.382,
+              "cec": true,
+              "cpu": 11.746,
+              "density": 0.4,
+              "electrical_violations": 0,
+              "extraction": "395a9f72acdbc042538c10597f9cfe98f9c98bebbf93a343581b8e472d2ee1f8",
+              "input": "candidate",
+              "mapped": "29e235da536ce310872844d03c4dc4033dd2a6b4613c47df6810a077dc883c20",
+              "meets": true,
+              "placement_slack": [
+                1.462222,
+                1.462188
+              ],
+              "reload_buffers": true,
+              "repair": true,
+              "reported_area": 60,
+              "routed.def": "f7dba1744fd5055c76c8dfced466e03fcffbab5690160b9d19c6c75c6904dc11",
+              "routed.spef": "1eb3f69692e6e35573f32943413039a7cbf912c4893cf2b6ce0dd22faf7fff12",
+              "routed.v": "6c2ea7a4b016c870f8bfa1fec13a80930f8c571da97a80aac5ed6d7bbb641922",
+              "side": 40,
+              "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+              "slack": 1.465143,
+              "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+              "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+              "targeted": "guarded",
+              "tie_pins": 0,
+              "top": "top",
+              "verified": true,
+              "violations": 0,
+              "wall": 95.824
+            },
+            "proof": "abc",
+            "result_impl": {
+              "area": 42.826,
+              "cec": true,
+              "cec_cpu": 0.5889,
+              "constants": {},
+              "met": true,
+              "sha": "29e235da536ce310872844d03c4dc4033dd2a6b4613c47df6810a077dc883c20",
+              "slack": 1.526411,
+              "sta_cpu": 0.7106,
+              "synth_cpu": 1.1009
+            },
+            "route_log": "13bd1093667ac80ce46499b146caa9bd56c5d15ec3fa4b17f5fda4f36c82a8a5",
+            "side": 40,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "top": "top",
+            "verified": true,
+            "vias": 367.0,
+            "wall": 117.30319012585096,
+            "wire_um": 402.0
+          },
+          {
+            "candidate": "68953a232d7fcf1bdda59ec893512fedda596d001bdb896c0f34881aa8670cc4",
+            "cpu": 13.776847871,
+            "evidence": {
+              "binary": "bfb6736c70a2c7acdbb09b24d7534d84c94f4987b647c77f633075e537512e88",
+              "candidate_mappedcec": "9298df3cd176d5988ee47f8b6b54f948d00cc8950302beae85b225fc5ff80703",
+              "candidatecec": "f3e16881eb2526627da7144b36f663c27a82b069ac3a9b1575978e6409fd9d93"
+            },
+            "graph": "62dac191fcebb9b94c48d28a6c624f0d703ad1fb15fe95216bc9235084d67c1c",
+            "hpwl": 743650.0,
+            "physical": {
+              "area": 60.382,
+              "cec": true,
+              "cpu": 10.317,
+              "density": 0.4,
+              "electrical_violations": 0,
+              "extraction": "395a9f72acdbc042538c10597f9cfe98f9c98bebbf93a343581b8e472d2ee1f8",
+              "input": "candidate",
+              "mapped": "29e235da536ce310872844d03c4dc4033dd2a6b4613c47df6810a077dc883c20",
+              "meets": true,
+              "placement_slack": [
+                1.462222,
+                1.462188
+              ],
+              "reload_buffers": true,
+              "repair": true,
+              "reported_area": 60,
+              "routed.def": "f7dba1744fd5055c76c8dfced466e03fcffbab5690160b9d19c6c75c6904dc11",
+              "routed.spef": "a428b25d022d4652c63de24b479f1bc6f5e34392ee96ec010a8289eeea621cea",
+              "routed.v": "6c2ea7a4b016c870f8bfa1fec13a80930f8c571da97a80aac5ed6d7bbb641922",
+              "side": 40,
+              "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+              "slack": 1.465143,
+              "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+              "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+              "targeted": "guarded",
+              "tie_pins": 0,
+              "top": "top",
+              "verified": true,
+              "violations": 0,
+              "wall": 98.384
+            },
+            "proof": "abc",
+            "result_impl": {
+              "area": 42.826,
+              "cec": true,
+              "cec_cpu": 0.4746,
+              "constants": {},
+              "met": true,
+              "sha": "29e235da536ce310872844d03c4dc4033dd2a6b4613c47df6810a077dc883c20",
+              "slack": 1.526411,
+              "sta_cpu": 0.7502,
+              "synth_cpu": 1.3055
+            },
+            "route_log": "73a420e8763a5598c324343c30754b584d17207b587140f8363c013287bd1e0c",
+            "side": 40,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "top": "top",
+            "verified": true,
+            "vias": 367.0,
+            "wall": 116.72260142606683,
+            "wire_um": 402.0
+          }
+        ],
+        "program": {
+          "actions": 36,
+          "aig": 57,
+          "delay": 10,
+          "depth": 18,
+          "digest": "62dac191fcebb9b94c48d28a6c624f0d703ad1fb15fe95216bc9235084d67c1c",
+          "edits": [
+            [
+              4,
+              5
+            ],
+            [
+              16,
+              30
+            ],
+            [
+              21,
+              50
+            ],
+            [
+              60,
+              165
+            ],
+            [
+              61,
+              173
+            ],
+            [
+              62,
+              179
+            ],
+            [
+              80,
+              248
+            ],
+            [
+              81,
+              253
+            ]
+          ],
+          "price": 147,
+          "shared": 12
+        },
+        "proof": {
+          "all_outputs_defined": true,
+          "candidate": "68953a232d7fcf1bdda59ec893512fedda596d001bdb896c0f34881aa8670cc4",
+          "canonical": false,
+          "cpu": 4.71,
+          "eligible": false,
+          "eqy": true,
+          "eqy_cpu": 0.9471504480000013,
+          "eqy_protocol": "2ee1cc9a0f3a981897cb124cca63a93894e8f4ea72db6e08a4ed637f0f3653db",
+          "front_cpu": 0.5415,
+          "interface": [
+            [
+              "x",
+              "input",
+              18,
+              0,
+              0,
+              0
+            ],
+            [
+              "y",
+              "output",
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mapping": "abc",
+          "original_impl": {
+            "area": 37.506,
+            "cec": true,
+            "cec_cpu": 0.4247,
+            "constants": {},
+            "met": true,
+            "sha": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+            "slack": 1.478448,
+            "sta_cpu": 0.6221,
+            "synth_cpu": 1.0015
+          },
+          "proof": "direct",
+          "result_impl": {
+            "area": 42.826,
+            "cec": true,
+            "cec_cpu": 0.3913,
+            "constants": {},
+            "met": true,
+            "sha": "29e235da536ce310872844d03c4dc4033dd2a6b4613c47df6810a077dc883c20",
+            "slack": 1.526411,
+            "sta_cpu": 0.5575,
+            "synth_cpu": 0.8766
+          },
+          "sat": true,
+          "sat_cpu": 0.2944,
+          "sim_cpu": 0.22011745099999924,
+          "simulation": {
+            "count": 4096,
+            "digest": "c4cfd82765b125a019093fd3a92b3f5274f76c4746b18f8619971a40f4259e7f",
+            "exhaustive": false,
+            "seed": 67421
+          },
+          "source": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+          "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+          "timing_rescue": false,
+          "top": "top",
+          "total_with_ports": 5.8787881749999995,
+          "verified": true,
+          "wall": 24.421
+        }
+      },
+      "rise1": {
+        "layouts": [
+          {
+            "candidate": "779b0c2f43de20bd19a9929ffc33c081261e6dca8228876d55f152788d11f6fb",
+            "cpu": 12.284331598999998,
+            "evidence": {
+              "binary": "9a47db0e6043a1f0fcad94439beb8a595139686a69bf1a390ee0d0691ecbd1f8",
+              "candidate_mappedcec": "9776493a27588c97e0d50f9ee9f5d05d1dccc64b8bbb9e4935d408f2c1e14600",
+              "candidatecec": "f3e16881eb2526627da7144b36f663c27a82b069ac3a9b1575978e6409fd9d93"
+            },
+            "graph": "0eecb77c8024587b824f236d68fe605bc9a2579bc0603471a8edc52b25d93695",
+            "hpwl": 731081.0,
+            "physical": {
+              "area": 59.052,
+              "cec": true,
+              "cpu": 9.494,
+              "density": 0.4,
+              "electrical_violations": 0,
+              "extraction": "14b8d57f629888b6e52d33f9f4c5768e238cc307063d78024ea6b476345d3d99",
+              "input": "candidate",
+              "mapped": "9c58c50aa62ea16c9b6d4b2fc37938bb04fc524002e777f131b73c03556fc7c4",
+              "meets": true,
+              "placement_slack": [
+                1.498628,
+                1.49746
+              ],
+              "reload_buffers": true,
+              "repair": true,
+              "reported_area": 59,
+              "routed.def": "ade39ca9a45173059bf375498bfc24d243813bd48268ee8d93b6fddd885e9ed0",
+              "routed.spef": "cda71049faff43efc6c352002e228319262a9c27ba8c1545f493302940a1e574",
+              "routed.v": "bd90f39276cd759fa4afcd51ee18a27fb15e758e934e2af21f04439643de0e23",
+              "side": 40,
+              "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+              "slack": 1.500199,
+              "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+              "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+              "targeted": "guarded",
+              "tie_pins": 0,
+              "top": "top",
+              "verified": true,
+              "violations": 0,
+              "wall": 88.102
+            },
+            "proof": "abc",
+            "result_impl": {
+              "area": 41.496,
+              "cec": true,
+              "cec_cpu": 0.4399,
+              "constants": {},
+              "met": true,
+              "sha": "9c58c50aa62ea16c9b6d4b2fc37938bb04fc524002e777f131b73c03556fc7c4",
+              "slack": 1.546782,
+              "sta_cpu": 0.6341,
+              "synth_cpu": 0.9099
+            },
+            "route_log": "b93bdb3289878c4e42864b2884d978be33bd608a5bb78edb650313fa0c9b0645",
+            "side": 40,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "top": "top",
+            "verified": true,
+            "vias": 347.0,
+            "wall": 115.91398472315632,
+            "wire_um": 401.0
+          },
+          {
+            "candidate": "779b0c2f43de20bd19a9929ffc33c081261e6dca8228876d55f152788d11f6fb",
+            "cpu": 12.282415447000005,
+            "evidence": {
+              "binary": "d122b708740021c79488ef88825dd58f434ff98d0fc9583f0792257aa2143e15",
+              "candidate_mappedcec": "9776493a27588c97e0d50f9ee9f5d05d1dccc64b8bbb9e4935d408f2c1e14600",
+              "candidatecec": "bd52c6dcab9f0c35900c2e9cc11602d7af6088c468105b4b64f16a6805568134"
+            },
+            "graph": "0eecb77c8024587b824f236d68fe605bc9a2579bc0603471a8edc52b25d93695",
+            "hpwl": 731081.0,
+            "physical": {
+              "area": 59.052,
+              "cec": true,
+              "cpu": 9.69,
+              "density": 0.4,
+              "electrical_violations": 0,
+              "extraction": "14b8d57f629888b6e52d33f9f4c5768e238cc307063d78024ea6b476345d3d99",
+              "input": "candidate",
+              "mapped": "9c58c50aa62ea16c9b6d4b2fc37938bb04fc524002e777f131b73c03556fc7c4",
+              "meets": true,
+              "placement_slack": [
+                1.498628,
+                1.49746
+              ],
+              "reload_buffers": true,
+              "repair": true,
+              "reported_area": 59,
+              "routed.def": "ade39ca9a45173059bf375498bfc24d243813bd48268ee8d93b6fddd885e9ed0",
+              "routed.spef": "e3a3e31d886ef07a787810c853f035cfcff0fea2dc4332c940892fb5199db1ea",
+              "routed.v": "bd90f39276cd759fa4afcd51ee18a27fb15e758e934e2af21f04439643de0e23",
+              "side": 40,
+              "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+              "slack": 1.500199,
+              "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+              "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+              "targeted": "guarded",
+              "tie_pins": 0,
+              "top": "top",
+              "verified": true,
+              "violations": 0,
+              "wall": 82.397
+            },
+            "proof": "abc",
+            "result_impl": {
+              "area": 41.496,
+              "cec": true,
+              "cec_cpu": 0.4195,
+              "constants": {},
+              "met": true,
+              "sha": "9c58c50aa62ea16c9b6d4b2fc37938bb04fc524002e777f131b73c03556fc7c4",
+              "slack": 1.546782,
+              "sta_cpu": 0.6486,
+              "synth_cpu": 0.8416
+            },
+            "route_log": "b3b2d7338de1820eef361b36308165d291d2e5f4f14eb1c6252caf4d7643af2a",
+            "side": 40,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "top": "top",
+            "verified": true,
+            "vias": 347.0,
+            "wall": 110.22840621205978,
+            "wire_um": 401.0
+          }
+        ],
+        "program": {
+          "actions": 37,
+          "aig": 58,
+          "delay": 10,
+          "depth": 17,
+          "digest": "0eecb77c8024587b824f236d68fe605bc9a2579bc0603471a8edc52b25d93695",
+          "edits": [
+            [
+              16,
+              30
+            ],
+            [
+              21,
+              50
+            ],
+            [
+              60,
+              165
+            ],
+            [
+              61,
+              173
+            ],
+            [
+              62,
+              179
+            ],
+            [
+              80,
+              248
+            ],
+            [
+              81,
+              253
+            ]
+          ],
+          "price": 150,
+          "shared": 11
+        },
+        "proof": {
+          "all_outputs_defined": true,
+          "candidate": "779b0c2f43de20bd19a9929ffc33c081261e6dca8228876d55f152788d11f6fb",
+          "canonical": false,
+          "cpu": 4.948,
+          "eligible": false,
+          "eqy": true,
+          "eqy_cpu": 0.987733040000002,
+          "eqy_protocol": "2ee1cc9a0f3a981897cb124cca63a93894e8f4ea72db6e08a4ed637f0f3653db",
+          "front_cpu": 0.5833,
+          "interface": [
+            [
+              "x",
+              "input",
+              18,
+              0,
+              0,
+              0
+            ],
+            [
+              "y",
+              "output",
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mapping": "abc",
+          "original_impl": {
+            "area": 37.506,
+            "cec": true,
+            "cec_cpu": 0.4075,
+            "constants": {},
+            "met": true,
+            "sha": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+            "slack": 1.478448,
+            "sta_cpu": 0.5883,
+            "synth_cpu": 1.042
+          },
+          "proof": "direct",
+          "result_impl": {
+            "area": 41.496,
+            "cec": true,
+            "cec_cpu": 0.4892,
+            "constants": {},
+            "met": true,
+            "sha": "9c58c50aa62ea16c9b6d4b2fc37938bb04fc524002e777f131b73c03556fc7c4",
+            "slack": 1.546782,
+            "sta_cpu": 0.6809,
+            "synth_cpu": 0.8434
+          },
+          "sat": true,
+          "sat_cpu": 0.313,
+          "sim_cpu": 0.23591194799999826,
+          "simulation": {
+            "count": 4096,
+            "digest": "c4cfd82765b125a019093fd3a92b3f5274f76c4746b18f8619971a40f4259e7f",
+            "exhaustive": false,
+            "seed": 67421
+          },
+          "source": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+          "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+          "timing_rescue": false,
+          "top": "top",
+          "total_with_ports": 6.17261873,
+          "verified": true,
+          "wall": 43.75
+        }
+      },
+      "rise12": {
+        "layouts": [
+          {
+            "candidate": "f750886d81a26f57bb58f96699ae2e7356116f3c6653b163837eb305c015acd7",
+            "cpu": 13.18725172900001,
+            "evidence": {
+              "binary": "891bae67ca8a55f1a3c84ea606437928d0a21272fdb6312021c061283c64bc9f",
+              "candidate_mappedcec": "9776493a27588c97e0d50f9ee9f5d05d1dccc64b8bbb9e4935d408f2c1e14600",
+              "candidatecec": "bd52c6dcab9f0c35900c2e9cc11602d7af6088c468105b4b64f16a6805568134"
+            },
+            "graph": "86d63470bbd1e1c41c1be3867dd70abe98d8c2f6ac3b1e3d385d0d3efa803678",
+            "hpwl": 717381.0,
+            "physical": {
+              "area": 58.254,
+              "cec": true,
+              "cpu": 10.548,
+              "density": 0.4,
+              "electrical_violations": 0,
+              "extraction": "42b05d6e300b024b72e3fbc60d2b69d133819b61c768b39f1166fd8d42e49575",
+              "input": "candidate",
+              "mapped": "3772686292daf5806ea5083fd3cfa4300866af95fb43c63a2a440c78d40a2a54",
+              "meets": true,
+              "placement_slack": [
+                1.426574,
+                1.425473
+              ],
+              "reload_buffers": true,
+              "repair": true,
+              "reported_area": 58,
+              "routed.def": "00a69bec0af8fff4feeb6777a84f452668969acc5a788d0857591a31fee0b021",
+              "routed.spef": "85bbb0912183660df2b765655c70b3d25a5993e903c0bae2a8597c967db8f208",
+              "routed.v": "c430f830177706d8561b6d7d4d676474777563a3323df6b9c5cdb9a2fc209526",
+              "side": 40,
+              "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+              "slack": 1.426814,
+              "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+              "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+              "targeted": "guarded",
+              "tie_pins": 0,
+              "top": "top",
+              "verified": true,
+              "violations": 0,
+              "wall": 112.127
+            },
+            "proof": "abc",
+            "result_impl": {
+              "area": 40.698,
+              "cec": true,
+              "cec_cpu": 0.404,
+              "constants": {},
+              "met": true,
+              "sha": "3772686292daf5806ea5083fd3cfa4300866af95fb43c63a2a440c78d40a2a54",
+              "slack": 1.490042,
+              "sta_cpu": 0.6009,
+              "synth_cpu": 0.9101
+            },
+            "route_log": "b2f8595d828049fd7b4a55ee0a33d428126ddee050db033cd1d109b2fe24273e",
+            "side": 40,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "top": "top",
+            "verified": true,
+            "vias": 359.0,
+            "wall": 130.19225737196393,
+            "wire_um": 403.0
+          },
+          {
+            "candidate": "f750886d81a26f57bb58f96699ae2e7356116f3c6653b163837eb305c015acd7",
+            "cpu": 13.124336333000002,
+            "evidence": {
+              "binary": "c880b2480609dbdf5aac2d2718883f2c85fc6ebffc19bf4b5cbfafb7d8bb2674",
+              "candidate_mappedcec": "9298df3cd176d5988ee47f8b6b54f948d00cc8950302beae85b225fc5ff80703",
+              "candidatecec": "f3e16881eb2526627da7144b36f663c27a82b069ac3a9b1575978e6409fd9d93"
+            },
+            "graph": "86d63470bbd1e1c41c1be3867dd70abe98d8c2f6ac3b1e3d385d0d3efa803678",
+            "hpwl": 717381.0,
+            "physical": {
+              "area": 58.254,
+              "cec": true,
+              "cpu": 10.424,
+              "density": 0.4,
+              "electrical_violations": 0,
+              "extraction": "42b05d6e300b024b72e3fbc60d2b69d133819b61c768b39f1166fd8d42e49575",
+              "input": "candidate",
+              "mapped": "3772686292daf5806ea5083fd3cfa4300866af95fb43c63a2a440c78d40a2a54",
+              "meets": true,
+              "placement_slack": [
+                1.426574,
+                1.425473
+              ],
+              "reload_buffers": true,
+              "repair": true,
+              "reported_area": 58,
+              "routed.def": "00a69bec0af8fff4feeb6777a84f452668969acc5a788d0857591a31fee0b021",
+              "routed.spef": "bf51102dbf11b1e193853f43c314579e362daca75e6be7e48d75cb5716ba305f",
+              "routed.v": "c430f830177706d8561b6d7d4d676474777563a3323df6b9c5cdb9a2fc209526",
+              "side": 40,
+              "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+              "slack": 1.426814,
+              "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+              "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+              "targeted": "guarded",
+              "tie_pins": 0,
+              "top": "top",
+              "verified": true,
+              "violations": 0,
+              "wall": 80.487
+            },
+            "proof": "abc",
+            "result_impl": {
+              "area": 40.698,
+              "cec": true,
+              "cec_cpu": 0.4433,
+              "constants": {},
+              "met": true,
+              "sha": "3772686292daf5806ea5083fd3cfa4300866af95fb43c63a2a440c78d40a2a54",
+              "slack": 1.490042,
+              "sta_cpu": 0.5714,
+              "synth_cpu": 0.8952
+            },
+            "route_log": "3f3fac9197d98158396b25d5f800792f2c995b04f4263c4aa6cca132823794fd",
+            "side": 40,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "top": "top",
+            "verified": true,
+            "vias": 359.0,
+            "wall": 101.24086553999223,
+            "wire_um": 403.0
+          }
+        ],
+        "program": {
+          "actions": 37,
+          "aig": 58,
+          "delay": 10,
+          "depth": 17,
+          "digest": "86d63470bbd1e1c41c1be3867dd70abe98d8c2f6ac3b1e3d385d0d3efa803678",
+          "edits": [
+            [
+              16,
+              30
+            ],
+            [
+              21,
+              50
+            ],
+            [
+              60,
+              165
+            ],
+            [
+              61,
+              174
+            ],
+            [
+              62,
+              179
+            ],
+            [
+              80,
+              248
+            ],
+            [
+              81,
+              253
+            ]
+          ],
+          "price": 150,
+          "shared": 11
+        },
+        "proof": {
+          "all_outputs_defined": true,
+          "candidate": "f750886d81a26f57bb58f96699ae2e7356116f3c6653b163837eb305c015acd7",
+          "canonical": false,
+          "cpu": 5.053,
+          "eligible": false,
+          "eqy": true,
+          "eqy_cpu": 1.0207067999999992,
+          "eqy_protocol": "2ee1cc9a0f3a981897cb124cca63a93894e8f4ea72db6e08a4ed637f0f3653db",
+          "front_cpu": 0.5993,
+          "interface": [
+            [
+              "x",
+              "input",
+              18,
+              0,
+              0,
+              0
+            ],
+            [
+              "y",
+              "output",
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mapping": "abc",
+          "original_impl": {
+            "area": 37.506,
+            "cec": true,
+            "cec_cpu": 0.4245,
+            "constants": {},
+            "met": true,
+            "sha": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+            "slack": 1.478448,
+            "sta_cpu": 0.5656,
+            "synth_cpu": 1.0601
+          },
+          "proof": "direct",
+          "result_impl": {
+            "area": 40.698,
+            "cec": true,
+            "cec_cpu": 0.4781,
+            "constants": {},
+            "met": true,
+            "sha": "3772686292daf5806ea5083fd3cfa4300866af95fb43c63a2a440c78d40a2a54",
+            "slack": 1.490042,
+            "sta_cpu": 0.6613,
+            "synth_cpu": 0.8984
+          },
+          "sat": true,
+          "sat_cpu": 0.3661,
+          "sim_cpu": 0.22956976299999354,
+          "simulation": {
+            "count": 4096,
+            "digest": "c4cfd82765b125a019093fd3a92b3f5274f76c4746b18f8619971a40f4259e7f",
+            "exhaustive": false,
+            "seed": 67421
+          },
+          "source": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+          "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+          "timing_rescue": false,
+          "top": "top",
+          "total_with_ports": 6.3043529409999906,
+          "verified": true,
+          "wall": 25.571
+        }
+      },
+      "rise2": {
+        "layouts": [
+          {
+            "candidate": "2f518a9014c5b8fe0d0eefff1593247ffbf8ba3448bdacbb1efd609de910427b",
+            "cpu": 12.624675731999993,
+            "evidence": {
+              "binary": "ba7c4f772c354952e0aded2ae811db53cc29f50d9d67288282d8ce3747ab3c12",
+              "candidate_mappedcec": "9298df3cd176d5988ee47f8b6b54f948d00cc8950302beae85b225fc5ff80703",
+              "candidatecec": "f3e16881eb2526627da7144b36f663c27a82b069ac3a9b1575978e6409fd9d93"
+            },
+            "graph": "d6c37468083d4f584e3352332663d4398616e2ae07596e8acd970d73b10b34a0",
+            "hpwl": 734605.0,
+            "physical": {
+              "area": 57.988,
+              "cec": true,
+              "cpu": 9.919,
+              "density": 0.4,
+              "electrical_violations": 0,
+              "extraction": "02e1a4ec05c9d41c2e728d95e614cdbc5e26b039d4091462ba87fb73059d01a6",
+              "input": "candidate",
+              "mapped": "71f8892489206eb31e12fd4aab0bc5fec823d23c1a7f7c2e12262f713fc6bcf5",
+              "meets": true,
+              "placement_slack": [
+                1.402406,
+                1.401742
+              ],
+              "reload_buffers": true,
+              "repair": true,
+              "reported_area": 58,
+              "routed.def": "2207cfacbd08bf18987fb65b8b48fe0ae2372bcc760ce53b610640b3d21ff2dd",
+              "routed.spef": "0ec9ed652cc5329f2be5074b05c72d21b1ed15e835a93a1ab065e57bf73073aa",
+              "routed.v": "7469b7234f5f0d3ccde187aa2b2e936160e03206169bc6417aaee79e9db1d1dd",
+              "side": 40,
+              "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+              "slack": 1.401942,
+              "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+              "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+              "targeted": "guarded",
+              "tie_pins": 0,
+              "top": "top",
+              "verified": true,
+              "violations": 0,
+              "wall": 63.108
+            },
+            "proof": "abc",
+            "result_impl": {
+              "area": 40.432,
+              "cec": true,
+              "cec_cpu": 0.4403,
+              "constants": {},
+              "met": true,
+              "sha": "71f8892489206eb31e12fd4aab0bc5fec823d23c1a7f7c2e12262f713fc6bcf5",
+              "slack": 1.454544,
+              "sta_cpu": 0.5451,
+              "synth_cpu": 0.9277
+            },
+            "route_log": "2a769184ea15e0c3d8001be49d8e557f1c083f982cd09ba3e1b1d91b3cddc0eb",
+            "side": 40,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "top": "top",
+            "verified": true,
+            "vias": 338.0,
+            "wall": 80.42819407908246,
+            "wire_um": 399.0
+          },
+          {
+            "candidate": "2f518a9014c5b8fe0d0eefff1593247ffbf8ba3448bdacbb1efd609de910427b",
+            "cpu": 12.366883451999996,
+            "evidence": {
+              "binary": "4efe6542f1bfd0d5cbed3bd5b7402e189a8662373124e26d25428455f08d54ba",
+              "candidate_mappedcec": "9298df3cd176d5988ee47f8b6b54f948d00cc8950302beae85b225fc5ff80703",
+              "candidatecec": "f3e16881eb2526627da7144b36f663c27a82b069ac3a9b1575978e6409fd9d93"
+            },
+            "graph": "d6c37468083d4f584e3352332663d4398616e2ae07596e8acd970d73b10b34a0",
+            "hpwl": 734605.0,
+            "physical": {
+              "area": 57.988,
+              "cec": true,
+              "cpu": 9.785,
+              "density": 0.4,
+              "electrical_violations": 0,
+              "extraction": "02e1a4ec05c9d41c2e728d95e614cdbc5e26b039d4091462ba87fb73059d01a6",
+              "input": "candidate",
+              "mapped": "71f8892489206eb31e12fd4aab0bc5fec823d23c1a7f7c2e12262f713fc6bcf5",
+              "meets": true,
+              "placement_slack": [
+                1.402406,
+                1.401742
+              ],
+              "reload_buffers": true,
+              "repair": true,
+              "reported_area": 58,
+              "routed.def": "2207cfacbd08bf18987fb65b8b48fe0ae2372bcc760ce53b610640b3d21ff2dd",
+              "routed.spef": "cf7e2b647c83d0b6b4314da4b445ef577ffb2d3f60288473b4f7336f659cd3f0",
+              "routed.v": "7469b7234f5f0d3ccde187aa2b2e936160e03206169bc6417aaee79e9db1d1dd",
+              "side": 40,
+              "sizing_sha": "b93e11bc0624f3f510d2cf18cde676b82ef514182fb0d8c10732ee230a1a1033",
+              "slack": 1.401942,
+              "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+              "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+              "targeted": "guarded",
+              "tie_pins": 0,
+              "top": "top",
+              "verified": true,
+              "violations": 0,
+              "wall": 70.824
+            },
+            "proof": "abc",
+            "result_impl": {
+              "area": 40.432,
+              "cec": true,
+              "cec_cpu": 0.4628,
+              "constants": {},
+              "met": true,
+              "sha": "71f8892489206eb31e12fd4aab0bc5fec823d23c1a7f7c2e12262f713fc6bcf5",
+              "slack": 1.454544,
+              "sta_cpu": 0.592,
+              "synth_cpu": 0.8408
+            },
+            "route_log": "117542d01a02cea318a724feb137a7def5c30aef8c040c4955763bec67685c00",
+            "side": 40,
+            "source": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+            "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+            "top": "top",
+            "verified": true,
+            "vias": 338.0,
+            "wall": 91.97422601189464,
+            "wire_um": 399.0
+          }
+        ],
+        "program": {
+          "actions": 36,
+          "aig": 57,
+          "delay": 10,
+          "depth": 18,
+          "digest": "d6c37468083d4f584e3352332663d4398616e2ae07596e8acd970d73b10b34a0",
+          "edits": [
+            [
+              4,
+              5
+            ],
+            [
+              16,
+              30
+            ],
+            [
+              21,
+              50
+            ],
+            [
+              60,
+              165
+            ],
+            [
+              61,
+              174
+            ],
+            [
+              62,
+              179
+            ],
+            [
+              80,
+              248
+            ],
+            [
+              81,
+              253
+            ]
+          ],
+          "price": 147,
+          "shared": 12
+        },
+        "proof": {
+          "all_outputs_defined": true,
+          "candidate": "2f518a9014c5b8fe0d0eefff1593247ffbf8ba3448bdacbb1efd609de910427b",
+          "canonical": false,
+          "cpu": 4.999,
+          "eligible": false,
+          "eqy": true,
+          "eqy_cpu": 0.9901863939999984,
+          "eqy_protocol": "2ee1cc9a0f3a981897cb124cca63a93894e8f4ea72db6e08a4ed637f0f3653db",
+          "front_cpu": 0.6316,
+          "interface": [
+            [
+              "x",
+              "input",
+              18,
+              0,
+              0,
+              0
+            ],
+            [
+              "y",
+              "output",
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mapping": "abc",
+          "original_impl": {
+            "area": 37.506,
+            "cec": true,
+            "cec_cpu": 0.4176,
+            "constants": {},
+            "met": true,
+            "sha": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+            "slack": 1.478448,
+            "sta_cpu": 0.6776,
+            "synth_cpu": 1.0548
+          },
+          "proof": "direct",
+          "result_impl": {
+            "area": 40.432,
+            "cec": true,
+            "cec_cpu": 0.3984,
+            "constants": {},
+            "met": true,
+            "sha": "71f8892489206eb31e12fd4aab0bc5fec823d23c1a7f7c2e12262f713fc6bcf5",
+            "slack": 1.454544,
+            "sta_cpu": 0.5778,
+            "synth_cpu": 0.9296
+          },
+          "sat": true,
+          "sat_cpu": 0.3116,
+          "sim_cpu": 0.23795740100000273,
+          "simulation": {
+            "count": 4096,
+            "digest": "c4cfd82765b125a019093fd3a92b3f5274f76c4746b18f8619971a40f4259e7f",
+            "exhaustive": false,
+            "seed": 67421
+          },
+          "source": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+          "spec": "3ec50a09b2310fd3aecc0caaba0d373b1334929dc95514c93fb08e11c5a91e8e",
+          "timing_rescue": false,
+          "top": "top",
+          "total_with_ports": 6.228209004,
+          "verified": true,
+          "wall": 33.476
+        }
+      }
+    },
+    "gpu_seconds": 0,
+    "index": 99,
+    "intervention": {
+      "first": 32,
+      "manifest": "25c21806f2991afd7de3f4d0fd97908ecf6d8b132fd1d9500499b2aea6fc7d98",
+      "second": 512,
+      "technology": "b5d1396e3a5d19bf47301f4dfc94dd82019d5b2fdd58c22607060fa6890e162e",
+      "version": "f4441ee3fb9e0c1a1728e4acecf2866042f84ee36d5da0f55da2b74e29c1d5a7"
+    },
+    "original": {
+      "abc": {
+        "area": 37.506,
+        "cec": true,
+        "cec_cpu": 0.4247,
+        "constants": {},
+        "met": true,
+        "sha": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+        "slack": 1.478448,
+        "sta_cpu": 0.6221,
+        "synth_cpu": 1.0015
+      },
+      "area": {
+        "area": 37.506,
+        "cec": true,
+        "cec_cpu": 0.504,
+        "constants": {},
+        "met": true,
+        "sha": "a52b0632e5e1f2383b1c11418a5f6be6b65c8c72e344c9c121a0f333faf09e8f",
+        "slack": 1.478448,
+        "sta_cpu": 0.5797,
+        "synth_cpu": 1.014
+      },
+      "choices": {
+        "area": 39.368,
+        "cec": true,
+        "cec_cpu": 0.4746,
+        "constants": {},
+        "met": true,
+        "sha": "c4e305547467baddf83426040d6d670d18a4e8f21d1d9a4e58038cbd76065991",
+        "slack": 1.359164,
+        "sta_cpu": 0.6653,
+        "synth_cpu": 1.1887
+      },
+      "explore": {
+        "area": 40.432,
+        "cec": true,
+        "cec_cpu": 0.5329,
+        "constants": {},
+        "met": true,
+        "sha": "7d76e527e470ea712c85fcb59ac51cab66ded365ee622f88f198b71e1d1c3c58",
+        "slack": 1.531972,
+        "sta_cpu": 0.6454,
+        "synth_cpu": 1.1096
+      },
+      "fast": {
+        "area": 52.668,
+        "cec": true,
+        "cec_cpu": 0.5343,
+        "constants": {},
+        "met": true,
+        "sha": "1c42c5c8980f4f5170a3f99ccba79d85d72d48dfeb0ae9291626b170690c942b",
+        "slack": 1.510015,
+        "sta_cpu": 0.6478,
+        "synth_cpu": 1.3581
+      },
+      "map": {
+        "area": 53.466,
+        "cec": true,
+        "cec_cpu": 0.4845,
+        "constants": {},
+        "met": true,
+        "sha": "090380f97497df1790d5d269ffb2a632e39ea9a5e11a09fb7cd3620918ce5c82",
+        "slack": 1.560043,
+        "sta_cpu": 0.682,
+        "synth_cpu": 1.0651
+      },
+      "relaxed": {
+        "area": 35.91,
+        "cec": true,
+        "cec_cpu": 0.4481,
+        "constants": {},
+        "met": true,
+        "sha": "ca9a0ea042aafc54b0854cf9fce464f80acd53868986c5b69ff321b8ce394824",
+        "slack": 1.45438,
+        "sta_cpu": 0.6052,
+        "synth_cpu": 1.0292
+      },
+      "twice": {
+        "area": 37.772,
+        "cec": true,
+        "cec_cpu": 0.4682,
+        "constants": {},
+        "met": true,
+        "sha": "c6b4d86d236014c9ada1672f076dd0d5b4de8a05f330bfd092de76d2a44f6e6e",
+        "slack": 1.554356,
+        "sta_cpu": 0.6286,
+        "synth_cpu": 1.7617
+      }
+    },
+    "parent": {
+      "digest": "c7ff6d04c3a196cd7400a1a9844ca10646639c23b663a506c3f5210270a22306",
+      "family": "edit",
+      "hash": "427d74f2a7336e03e0105648de256fec846a7f4599afe7e08dc14922c319bb63",
+      "n": 18,
+      "outputs": 4,
+      "seed": 34
+    },
+    "part": "selection",
+    "selected": {
+      "flat": [
+        4,
+        6,
+        61,
+        174,
+        147,
+        147,
+        147,
+        10,
+        10
+      ],
+      "rise": [
+        4,
+        4,
+        61,
+        174,
+        150,
+        147,
+        150,
+        10,
+        10
+      ]
+    },
+    "steps": {
+      "chart": "56956c0ad5e92899568d3658e02abf799544b09dfbdb92d4e8dc197156b1c212",
+      "prices": [
+        [
+          171,
+          10,
+          147,
+          10,
+          765
+        ],
+        [
+          171,
+          10,
+          147,
+          10,
+          765
+        ],
+        [
+          215,
+          5,
+          172,
+          7,
+          726
+        ]
+      ],
+      "stats": {
+        "arcs": 388,
+        "bdd": 1807,
+        "nodes": 120,
+        "roots": 4
+      },
+      "steps": [
+        9,
+        9,
+        10
+      ]
+    },
+    "technology": {
+      "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+      "platform": {
+        "make_tracks.tcl": "8f8fbff8d8e0dfd232307058f6766973742e36f8f27bd1c717ea001e142cba99",
+        "rcx_patterns.rules": "2f65fafbe2c704b378563c53a680b93cef080c2799997019d43df7d1e5a563e9",
+        "setRC.tcl": "521df813bf4da9d7400df33e3f680c9a328cc720830dbfca1188083741503fa5"
+      },
+      "tools": [
+        "Yosys 0.33 (git sha1 2584903a060)",
+        "v2.0-17598-ga008522d8",
+        "2.6.0"
+      ],
+      "version": "f631e5463bde2202712872950e55fdc46e63fa2ba5e657ecce4cb9e872ccca11"
+    },
+    "values": {
+      "direct": [
+        40.964,
+        41.23,
+        41.23,
+        40.432
+      ],
+      "estimate": [
+        147,
+        150,
+        147,
+        150
+      ],
+      "mapped": [
+        42.826,
+        41.496,
+        40.432,
+        40.698
+      ],
+      "routed": [
+        60.382,
+        59.052,
+        57.988,
+        58.254
+      ],
+      "vias": [
+        367.0,
+        347.0,
+        338.0,
+        359.0
+      ],
+      "wires": [
+        402.0,
+        401.0,
+        399.0,
+        403.0
+      ]
+    },
+    "version": "b8213eb8a63f5d84f80b68a62ed4179ab5807df30b7b5eeab4a9138bfdfe74bc",
+    "wall": 259.61377952992916
+  }
+}
