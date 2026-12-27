@@ -21,36 +21,41 @@ from measure import accepted,impl
 ARMS=('trace','int8','fixed','compact','off','shuffle','editor','q25','q35')
 
 
+def packed_route(root,key,arm,layouts):
+    item=read(root/key/(arm+'.json'))
+    entry=keep(item,'choice comparator cpu default design execution gpu_seconds method new_route_cpu '
+                    'portfolio reason request route_cpu saving verified wall')
+    if 'verification' in item:
+        raw=item['verification']
+        check=dict(accepted=raw['accepted'])
+        for k in ('check','independent'):
+            if k in raw:check[k]=proof(raw[k])
+        entry['verification']=check
+    if 'reference' in item:
+        r=item['reference']
+        record=keep(r,'area contract cpu library mapping request slack source top valid verified wall')
+        if r['verified']:record.update({k:proof(r[k]) for k in ('first','second')})
+        entry['reference']=record
+    routes=entry['routes']={}
+    for name,visits in item['routes'].items():
+        routes[name]=[]
+        for visit in visits:
+            h=visit['key']
+            row=visit['record']
+            sealed=read(root/key/'implementations'/(h+'.json'))
+            require(sealed==dict(key=h,digest=hashed(row),data=row),'incorrect checkpoint')
+            require(layouts.setdefault(h,sealed)==sealed,'receipt conflict')
+            routes[name].append(h)
+    return entry
+
+
 def pack(root,cases,arms):
     bundle=dict(cases=read(cases),runs={},layouts={})
     for case in bundle['cases']:
         key=case['id']
         bundle['runs'][key]={}
         for arm in arms:
-            item=read(root/key/(arm+'.json'))
-            entry=keep(item,'choice comparator cpu default design execution gpu_seconds method new_route_cpu '
-                            'portfolio reason request route_cpu saving verified wall')
-            if 'verification' in item:
-                raw=item['verification']
-                check=dict(accepted=raw['accepted'])
-                for k in ('check','independent'):
-                    if k in raw:check[k]=proof(raw[k])
-                entry['verification']=check
-            if 'reference' in item:
-                r=item['reference']
-                record=keep(r,'area contract cpu library mapping request slack source top valid verified wall')
-                if r['verified']:record.update({k:proof(r[k]) for k in ('first','second')})
-                entry['reference']=record
-            routes=entry['routes']={}
-            for name,visits in item['routes'].items():
-                routes[name]=[]
-                for visit in visits:
-                    h=visit['key']
-                    row=visit['record']
-                    sealed=read(root/key/'implementations'/(h+'.json'))
-                    require(sealed==dict(key=h,digest=hashed(row),data=row),'incorrect checkpoint')
-                    require(bundle['layouts'].setdefault(h,sealed)==sealed,'receipt conflict')
-                    routes[name].append(h)
+            entry=packed_route(root,key,arm,bundle['layouts'])
             bundle['runs'][key][arm]=entry
     data=encode(bundle)
     require(not any(k in data for k in (b'/home/',b'/tmp/',b'ghp_',b'github_pat_',b'BEGIN PRIVATE',

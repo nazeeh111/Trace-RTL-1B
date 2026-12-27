@@ -1,5 +1,7 @@
 # Additional evaluation roster
 
+[Read the independent CPU results and audit the routed evidence](RESULTS.md)
+
 This [candidate list](roster.json) is an evaluation-only partition. We chose it from public repository metadata and file names before reading the candidate RTL, measuring implementations or running any optimizer on it. We selected by circuit role, availability of Verilog or SystemVerilog, and project diversity. This is a convenience sample. We did not draw a random sample of industrial designs. No data from the listed repositories may train, tune, calibrate or select the tested methods. We cannot audit the pretraining overlap of third-party baselines.
 
 * CPU covers 16 units from five additional repositories. These span arithmetic, control, decoding and shifting, including vector-processor logic.
