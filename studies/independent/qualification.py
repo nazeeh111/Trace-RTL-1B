@@ -179,14 +179,44 @@ write_verilog -noattr shell.v
     # Do not concretize an undriven or unknown bit, even in an internal
     # signal. If the shell is unusable, retain the source.
     prove(root,top,begin,interface)
-    yosys(root,'fingerprint',f'''read_verilog -noautowire shell.v
+    script=f'''read_verilog -noautowire shell.v
 hierarchy -check -top {top}
 synth -top {top} -noabc
 aigmap
 clean
 check -assert
 write_aiger -ascii -symbols logic.aag
+'''
+    backend='logic'
+    try:
+        yosys(root,'fingerprint',script)
+    except ValueError:
+        # A bounded vector lookup can lower to an internal unknown for
+        # unreachable indices. Only retry AIG serialization. Never use
+        # the alternate logic for optimization or as a behavioral spec.
+        failure=(root/'fingerprint.txt').read_bytes()
+        if b"ERROR: Design contains 'x' or 'z' bits." not in failure:raise
+        backend='mapped'
+        alternate=script.replace(' -noabc','')+'write_verilog -noattr signature.v\n'
+        yosys(root,'mapped_signature',alternate)
+        result=yosys(root,'signature_proof',begin+f'''
+rename {top} orig
+design -stash original
+read_verilog -noautowire signature.v
+hierarchy -check -top {top}
+proc -norom
+check -assert
+write_json signature.json
+rename {top} candidate
+design -copy-from original orig
+miter -equiv -flatten orig candidate both
+prep -top both
+check -assert
+sat -enable_undef -set-def-inputs -verify -prove trigger 0
 ''')
+        require(result.count(b'SAT proof finished - no model found: SUCCESS!')==1,
+                'mapped signature not equivalent')
+        require(screen(read(root/'signature.json')['modules'][top])==interface,'signature ports')
     aig=(root/'logic.aag').read_text()
     head=aig.splitlines()[0].split()
     require(head[0]=='aag' and len(head)==6 and head[3]=='0','sequential or invalid AIG')
@@ -194,7 +224,7 @@ write_aiger -ascii -symbols logic.aag
     require([sum(x[2] for x in interface if x[1]==direction) for direction in ('input','output')]==[i,o],
             'port count')
     return dict(top=top,interface=interface,sha256=sha((root/'shell.v').read_bytes()),input_bits=i,
-                output_bits=o,aig_and=ands,signature=fingerprint(aig),defined=True,sat=True)
+                output_bits=o,aig_and=ands,signature=fingerprint(aig),fingerprint_flow=backend,defined=True,sat=True)
 
 
 def test():

@@ -64,7 +64,11 @@ def front(sv,work,inputs,info,item,config):
     if config.get('sv',item['file'].endswith('.sv')):
         cmd=[str(sv),'-DSYNTHESIS','--top='+top,*['-I'+p for p in includes],*files]
         try:
-            proc=subprocess.run(cmd,cwd=work,capture_output=True,timeout=1800,preexec_fn=bounds)
+            # This GHC build otherwise starts one runtime thread per host
+            # core and exhausts the process address-space budget at startup.
+            env=dict(os.environ,GHCRTS='-N1 -M1024m')
+            proc=subprocess.run(cmd,cwd=work,capture_output=True,timeout=1800,
+                                env=env,preexec_fn=bounds)
         except subprocess.TimeoutExpired as exc:raise ValueError('translation wall limit') from exc
         (work/'sv2v.txt').write_bytes(proc.stderr)
         require(proc.returncode==0 and proc.stdout,'translation failed')

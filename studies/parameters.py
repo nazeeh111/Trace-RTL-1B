@@ -42,6 +42,9 @@ if __name__=='__main__':
         selected=read(path)
         require(all(row in items for row in selected),'incomplete replay')
         expected=canonical+[dict(top=r['top'],sha256=r['sha256']) for r in selected]
+        extra=HERE/'independent'/'cases.json'
+        if extra.is_file():
+            expected+=[dict(top=r['top'],sha256=r['sha256']) for r in read(extra)]
         require(read(registry)==expected,'unexpected registry')
         save(folder/'registered.json',selected)
     else:

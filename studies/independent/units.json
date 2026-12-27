@@ -1,0 +1,192 @@
+{
+  "extra01_a23_alu": {
+    "top": "a23_alu"
+  },
+  "extra02_a23_barrel_shift": {
+    "include": [
+      "hw/vlog/amber23"
+    ],
+    "support": [
+      "hw/vlog/amber23/a23_localparams.v"
+    ],
+    "top": "a23_barrel_shift"
+  },
+  "extra03_rvx_core_alu": {
+    "include": [
+      "rtl"
+    ],
+    "support": [
+      "rtl/rvx_constants.vh"
+    ],
+    "top": "rvx_core_alu"
+  },
+  "extra04_rvx_core_branch": {
+    "include": [
+      "rtl"
+    ],
+    "support": [
+      "rtl/rvx_constants.vh"
+    ],
+    "top": "rvx_core_branch"
+  },
+  "extra05_rvx_core_decoder": {
+    "include": [
+      "rtl"
+    ],
+    "support": [
+      "rtl/rvx_constants.vh"
+    ],
+    "top": "rvx_core_decoder"
+  },
+  "extra06_rvx_core_decompressor": {
+    "include": [
+      "rtl"
+    ],
+    "support": [
+      "rtl/rvx_constants.vh"
+    ],
+    "top": "rvx_core_decompressor"
+  },
+  "extra07_cv32e40p_alu": {
+    "exclude": "clock and reset connected to the divider",
+    "top": "cv32e40p_alu"
+  },
+  "extra08_cv32e40p_compressed_decoder": {
+    "top": "cv32e40p_compressed_decoder",
+    "units": [
+      "rtl/include/cv32e40p_pkg.sv"
+    ]
+  },
+  "extra09_cv32e40p_decoder": {
+    "top": "cv32e40p_decoder",
+    "units": [
+      "rtl/include/cv32e40p_apu_core_pkg.sv",
+      "rtl/include/cv32e40p_fpu_pkg.sv",
+      "rtl/include/cv32e40p_pkg.sv"
+    ]
+  },
+  "extra10_cv32e40p_popcnt": {
+    "top": "cv32e40p_popcnt"
+  },
+  "extra11_barrel_shifter": {
+    "top": "barrel_shifter",
+    "units": [
+      "core/types_and_interfaces/cva5_config.sv",
+      "core/types_and_interfaces/riscv_types.sv",
+      "core/types_and_interfaces/csr_types.sv",
+      "core/types_and_interfaces/cva5_types.sv"
+    ]
+  },
+  "extra12_branch_comparator": {
+    "top": "branch_comparator",
+    "units": [
+      "core/types_and_interfaces/cva5_config.sv",
+      "core/types_and_interfaces/riscv_types.sv",
+      "core/types_and_interfaces/csr_types.sv",
+      "core/types_and_interfaces/cva5_types.sv"
+    ]
+  },
+  "extra13_amo_alu": {
+    "top": "amo_alu",
+    "units": [
+      "core/types_and_interfaces/cva5_config.sv",
+      "core/types_and_interfaces/riscv_types.sv"
+    ]
+  },
+  "extra14_clz": {
+    "top": "clz"
+  },
+  "extra15_reciprocal_rom": {
+    "top": "reciprocal_rom"
+  },
+  "extra16_rr_arbiter": {
+    "exclude": "sequential arbiter with asynchronous reset",
+    "top": "rr_arbiter"
+  },
+  "extra17_fpnew_classifier": {
+    "top": "fpnew_classifier",
+    "units": [
+      "src/fpnew_pkg.sv"
+    ]
+  },
+  "extra18_fpnew_rounding": {
+    "top": "fpnew_rounding",
+    "units": [
+      "src/fpnew_pkg.sv"
+    ]
+  },
+  "extra19_fp_cmp": {
+    "top": "fp_cmp",
+    "units": [
+      "rtl/verilog/float/fp_wire.sv"
+    ]
+  },
+  "extra20_fp_ext": {
+    "top": "fp_ext",
+    "units": [
+      "rtl/verilog/float/fp_wire.sv",
+      "rtl/verilog/lzc/lzc_wire.sv"
+    ]
+  },
+  "extra21_fp_cvt": {
+    "top": "fp_cvt",
+    "units": [
+      "rtl/verilog/float/fp_wire.sv",
+      "rtl/verilog/lzc/lzc_wire.sv"
+    ]
+  },
+  "extra22_fp_rnd": {
+    "top": "fp_rnd",
+    "units": [
+      "rtl/verilog/float/fp_wire.sv"
+    ]
+  },
+  "extra23_fp_max": {
+    "top": "fp_max",
+    "units": [
+      "rtl/verilog/float/fp_wire.sv"
+    ]
+  },
+  "extra24_adder": {
+    "top": "top"
+  },
+  "extra25_bar": {
+    "top": "top"
+  },
+  "extra29_max": {
+    "top": "top"
+  },
+  "extra31_sin": {
+    "top": "top"
+  },
+  "extra33_square": {
+    "top": "top"
+  },
+  "extra34_arbiter": {
+    "top": "top"
+  },
+  "extra35_cavlc": {
+    "top": "top"
+  },
+  "extra36_ctrl": {
+    "top": "top"
+  },
+  "extra37_dec": {
+    "top": "dec"
+  },
+  "extra38_i2c": {
+    "top": "i2c"
+  },
+  "extra39_int2float": {
+    "top": "top"
+  },
+  "extra41_priority": {
+    "top": "top"
+  },
+  "extra42_router": {
+    "top": "top"
+  },
+  "extra43_voter": {
+    "top": "top"
+  }
+}

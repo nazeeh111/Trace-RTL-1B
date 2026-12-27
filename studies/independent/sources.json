@@ -1,0 +1,108 @@
+{
+  "freecores/amber": {
+    "files": {
+      "hw/vlog/amber23/a23_alu.v": "3c9da274f949a85c148205ec4c6b49c0f9f61fd6822e575ab09c0a8aba052826",
+      "hw/vlog/amber23/a23_barrel_shift.v": "618a21e52674e7d9061e69e35ea51934c4618a39938353eb61ef0818a4ae6e3a",
+      "hw/vlog/amber23/a23_localparams.v": "1627136c07754606863708e01f08b34923af483e17b0981a825723376fe287bf"
+    },
+    "license": "LGPL-2.1-or-later",
+    "review": "File headers on both chosen units and the local parameters retain copyright and disclaimer requirements. Leave all originals and derived RTL local."
+  },
+  "jbush001/NyuziProcessor": {
+    "files": {
+      "LICENSE": "5df2a0d87d6c562f0ea11c688ac52532aa28d744cabc7994ff0537f64b3b3320",
+      "hardware/core/reciprocal_rom.sv": "ab9e655477b62150bc330913f6f7a8b48e4070b66aed1cc9042a3e4d17f37929",
+      "hardware/core/rr_arbiter.sv": "34acb4034103afa811671eee97ebe8440740cd5e3f575a7fb65fe0443a85f93b"
+    },
+    "license": "Apache-2.0",
+    "review": "LICENSE and the original source headers. The arbiter contains a clocked process."
+  },
+  "lsils/benchmarks": {
+    "files": {
+      "LICENSE": "83e4dd21429a91fb7cea67a476032a9641425e5355df2e0f589a738b6ec9fd2c",
+      "arithmetic/adder.v": "f72c822735b73eddb017c4ed2483c91afda3facda61a00776e7580062c184deb",
+      "arithmetic/bar.v": "4e791833d89833dc8cd6ebe81eb63b4cfa64df8dbb231bd9ace09d0159d2bc11",
+      "arithmetic/max.v": "67066e0f3bacb7f38f00d88f982495fc1cad88b6b3a940cd832afd3da13f480e",
+      "arithmetic/sin.v": "1acea65cda75e391e96453068980f30125af5640103e12195211df0263cfa263",
+      "arithmetic/square.v": "e8d461564853213725dce0606af96119e6ed01fee01bb079644be88edba71cac",
+      "random_control/arbiter.v": "8154309e62fd8fd2a6cc1369ffc24a4426b9fa050e5047e5f1d148a057ac6975",
+      "random_control/cavlc.v": "c4296d85a3b7c9f119c2692c2bcd1a791727bc6521cb4828ef4682b286211f93",
+      "random_control/ctrl.v": "260bec9f6e3e9afac87aa31fc99624d36a115a09371c874eebdff4e4754eccae",
+      "random_control/dec.v": "88dada3c1291b404ac3e9ba622dd53892c02120ae359a83df782ee9d0751bdf0",
+      "random_control/i2c.v": "4bf3c3de5441e8f90aa485d9cd7e7f62cd60f06a17959249c4a69abdafbefce9",
+      "random_control/int2float.v": "0e150d1dba8628b42f44206f74a4d45138da50e7e4f4c384b4530ff5f1ec5151",
+      "random_control/priority.v": "2b29f270d3f6db4cbf6307cb29d1a1192c82dd9ea08d9a8c7f8d02ef469b32f5",
+      "random_control/router.v": "a1f59949ea3077a2e04a75a5c7379a5936e6290703be642ae38b09b11871fa35",
+      "random_control/voter.v": "c756193f03a87ee4911d86ddb2a78f4d5a422cf5c891fa07363feccc0d0ee1b9"
+    },
+    "license": "MIT",
+    "review": "Repository LICENSE. Reviewed eligible original Verilog files for conflicting notices. Oversized candidates stay excluded using file sizes only."
+  },
+  "openhwfoundation/cv32e40p": {
+    "files": {
+      "LICENSE": "6527a46225891b976fa94f634f6ee0cd22e1c7129d6f11c5c98c997627625fc7",
+      "rtl/cv32e40p_alu.sv": "6eca8d4c2e299adcc498417220478360cc22898ba9037cdad6a1b81e80373c7b",
+      "rtl/cv32e40p_compressed_decoder.sv": "db90df2f8737aff29d73b3d242dd33aeb6750ae69ae7eb8e118b531180945d7f",
+      "rtl/cv32e40p_decoder.sv": "6e12f673e05380e34a35c38d8ee8b6878935d96b6f2dfda72c67f8a6e92a6e4e",
+      "rtl/cv32e40p_popcnt.sv": "7a2dbeded21929832b40fc8d068b35b7281c75a63c426feed207127d4da08e4e",
+      "rtl/include/cv32e40p_apu_core_pkg.sv": "33d7c06b0fef3ae2c8814b040abe3cdaa23065cf12643de20e8275f44f97abe1",
+      "rtl/include/cv32e40p_fpu_pkg.sv": "ae738f408ba2ade41bfcf0488c8f611a2c39b26915191890dac907b8a7a518e5",
+      "rtl/include/cv32e40p_pkg.sv": "3fee39d262ef44bff6ee00b591fe08830e5e35cdd1b9e5eb9eb06da6f6525805"
+    },
+    "license": "SHL-0.51 AND SHL-2.0",
+    "review": "SHL 0.51 in the RTL and common packages. The Silicon Labs FPU package included by the decoder specifies Solderpad 2.0. The ALU clock and reset are explicitly connected at its divider instance."
+  },
+  "openhwfoundation/cva5": {
+    "files": {
+      "LICENSE": "7469dea44c718c4e87b30bbc4cbfceeba0cd287f49af0d0d52dbd9040829b1c8",
+      "core/common_components/clz.sv": "1d4ed75852fa345fc6e2a0452bce93ada479d3eecdedbf8da8716142087cd880",
+      "core/execution_units/barrel_shifter.sv": "d0e68713bc2ff3228dbb1b1cbec60b9c969402a9ddbaf733bc63b17e87dbf82e",
+      "core/execution_units/branch_comparator.sv": "2d5ff730a9556447b0f3e9e52286697571e1eeac06375c5dfb6541f52505c48d",
+      "core/execution_units/load_store_unit/amo_alu.sv": "20c81bfbf4d704ce267e33f3036feca72b4e21525e310eb01b258de40d9e82e0",
+      "core/types_and_interfaces/csr_types.sv": "694dafeb5832ad38914652f8591040c25276f2552ed3352e364d3a323e0822fc",
+      "core/types_and_interfaces/cva5_config.sv": "dfae482cf6348575467c5a9ebf3cb271ebf7573d76056aa0cd636b453d3caa22",
+      "core/types_and_interfaces/cva5_types.sv": "c6a17ecaad8a91f7d971f0f219bc3ca40e3da717cb605c9889bdd83070f03295",
+      "core/types_and_interfaces/riscv_types.sv": "de1a359a9fbd324ebf8ba7dde3057f8b4a08eee177f427a5397e602114a472a4"
+    },
+    "license": "Apache-2.0",
+    "review": "LICENSE and the source and package headers."
+  },
+  "openhwfoundation/cvfpu": {
+    "files": {
+      "LICENSE.apache": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "LICENSE.solderpad": "93b73d82e2a9049adbee0a6c4c3327fdcaa5acdb2217e669e196bb3c60c2b0e1",
+      "README.license.md": "08479718c2a0aa27f369ab64fd496596435841a67020f652ce7ea86a52762f00",
+      "src/fpnew_classifier.sv": "cfff43772aea7d918cb0ab3c2e0e996ea34b8740d8edb43f359582ce9978546f",
+      "src/fpnew_pkg.sv": "64e62e4f66ee3f92918bcb7deb0ed50f0dc1d482c79bab337c9a844f284ef45c",
+      "src/fpnew_rounding.sv": "67d0a15d9e418159eea18a4b521e5d30a563f251e058049041cb2a0cbb0327bd"
+    },
+    "license": "SHL-0.51",
+    "review": "README.license.md, LICENSE.solderpad and the source headers of the two units and package. No vendor divider is used."
+  },
+  "rafaelcalcada/rvx": {
+    "files": {
+      "LICENSE.md": "5e1f290a69087ebd558b8d8e109092a03b8fd9c5bfef559c47e04db28341d333",
+      "rtl/core/rvx_core_alu.v": "7067a0bd414bca6af19c2e8db6b007d606d5d1d040f95a7311e54f1439480d0e",
+      "rtl/core/rvx_core_branch.v": "2a461619d5831a42c129b4e168e1884a16bda461b52eb27ff2ad67723050af2d",
+      "rtl/core/rvx_core_decoder.v": "55186e9d9df20464cdad80b07986849095e05ae35771863853f688b784d81739",
+      "rtl/core/rvx_core_decompressor.v": "f58015056e79b60e7de88fb21e70b1a6f2578463478876375432022c6785b107",
+      "rtl/rvx_constants.vh": "b24ffedf3863668c112cfdc802c5e58c5f808f8895854acb82d8ab0b630e155a"
+    },
+    "license": "MIT",
+    "review": "SPDX notices on the four units. The common constants header uses the repository license in LICENSE.md."
+  },
+  "taneroksuz/fpu": {
+    "files": {
+      "LICENSE": "f762cb19417cd37a24dd782f49c966c2133fc9756545f8ba4543ec7b88d47ac1",
+      "rtl/verilog/float/fp_cmp.sv": "5c269d81c5884c9e1ba9e7ba8f06c9a7b5dc2f1c2b0ed55475433e11a0c3ccf0",
+      "rtl/verilog/float/fp_cvt.sv": "b656996fa87e0185adf240adcf0f10746cd5f09526e3c5d571c69f64020590fd",
+      "rtl/verilog/float/fp_ext.sv": "ecd50c34abf4483646380b413f25733b353ab2c3122b9aa84a4631394dee63ec",
+      "rtl/verilog/float/fp_max.sv": "9c819c76edbd7b54b05023d854c955a2b3624bf0b236c0e4fe77832e532b6098",
+      "rtl/verilog/float/fp_rnd.sv": "27ef1d06bb81d0f8c22096b45644e4fd1cd34efa16048c88901f884d8716962b",
+      "rtl/verilog/float/fp_wire.sv": "8515a9dfa3e250233c43dd973de39a30d0ad2b3d0b2ba0625bec4cb6d3eca56a",
+      "rtl/verilog/lzc/lzc_wire.sv": "4981c5adc36230c5d5dc581a87ca45389b0281aff97fda46cf99903e292952f6"
+    },
+    "license": "MIT",
+    "review": "Project LICENSE covers the chosen units and wire packages. No conflicting header was found."
+  }
+}

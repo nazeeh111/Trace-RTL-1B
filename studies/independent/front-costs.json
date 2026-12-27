@@ -1,0 +1,303 @@
+[
+  {
+    "aig": "7857f19f55ffa288bbb868e2e31d16880314901a6fea6df01eca58c37b6e8967",
+    "cpu": 3.1696229430000002,
+    "defined": "261209d96797f0dfd6fa11ac424f2537b7bae39c3df56b7e52bf69dca6114cd8",
+    "id": "extra01_a23_alu",
+    "miter": "cc15ca2cddd8afd2c5739c2a5875a3fef82e0b07ef4f6e96b237e7a3ad7ac07e",
+    "wall": 27.505982985021546
+  },
+  {
+    "aig": "05244196dc104ae1f6e8efa8861b44044b79de753cede788241a8eccaa9a8cee",
+    "cpu": 16.710079045,
+    "defined": "94b38e11c549440ab3ba3f54b30ac689a81fd2b4db2385727d50ad12ce9b05fd",
+    "id": "extra02_a23_barrel_shift",
+    "miter": "9c1597a3b850c317dd5e750b4a3bca3740ca40874f7623d1313893f62de2f4a0",
+    "wall": 128.6720309869852
+  },
+  {
+    "aig": "0409ab06712ef5956eb82ee04f6b9795383e9fa01bb5d4a59d93f4e3b2037624",
+    "cpu": 4.897937961999999,
+    "defined": "d5a20ebcb50832d62db1852886bc5667e27d873ca850a05266f8f1a513dc83cc",
+    "id": "extra03_rvx_core_alu",
+    "miter": "8a40d75e4e59bfa2a83df8239a78150ad124a539eb2286af6f4a88f1c0323f99",
+    "wall": 40.27764310198836
+  },
+  {
+    "aig": "652d90dfc5489012f2b76b04ce6472356208f5c957d841a25efc36d627859fb0",
+    "cpu": 1.1084904820000006,
+    "defined": "10b9185c27796789b14cc216669029ceb8ee2cdcf64d74f9129df02b56c582bd",
+    "id": "extra04_rvx_core_branch",
+    "miter": "c8ca106c9f15c66a5a87b3f6cfd913730d8c3ca87cd56eaacfda76be0f1a25d0",
+    "wall": 7.082429385976866
+  },
+  {
+    "aig": "cd4f0d933987be36d8bdde66443a6a6cea6421f132fb4ff5262433629fa8ae84",
+    "cpu": 11.073350956999999,
+    "defined": "7b7220351904d9427c3b350186036f915fb0f60c6dca378f18a544bb7a8a34e6",
+    "id": "extra05_rvx_core_decoder",
+    "miter": "7a2408e5696e1d92ae70963b87ab8d9459e216aa4688fd565d882fa93493093b",
+    "signature_proof": "9122dde089a7b1db83077641a78dfd1e16c89576a43aebf3231bdb1c67ef116e",
+    "wall": 66.19547949987464
+  },
+  {
+    "aig": "a2c94b6db8a477cf811f047e4ee35989ca8e978fb536bb255c01102aea3fd721",
+    "cpu": 16.163522523999998,
+    "defined": "465ad1ff290d088e6affc6e63ef397e63cd50684d1c486e357806a8b37bb1f70",
+    "id": "extra06_rvx_core_decompressor",
+    "miter": "e20ba3238aec6aca9f37683b8ca76a86e9660a60cc160c0af75d5ed18ea02b66",
+    "wall": 105.50558187207207
+  },
+  {
+    "cpu": 2.6680000001277904e-05,
+    "id": "extra07_cv32e40p_alu",
+    "reason": "clock and reset connected to the divider",
+    "wall": 1.309509389102459e-05
+  },
+  {
+    "aig": "90f3260ed79fd6f48bbb361f7503b6fc9bcc57549c3e43a7559e3b7520979ffb",
+    "cpu": 6.740303261000001,
+    "defined": "5ad1931c2b9e9a367fee85ca6040aa2da4c82a23c22350261901ce40841fec7e",
+    "id": "extra08_cv32e40p_compressed_decoder",
+    "miter": "8c70895ea6c367b11c81eb8976a8e4d5939db6041570ed688ca5ac34f453fdfe",
+    "wall": 44.99968977412209
+  },
+  {
+    "aig": "08f05dab8cb4c53c12f4544e43c02bccb7a16d991051eb1650dfbcb43f808aaf",
+    "cpu": 56.667414548,
+    "defined": "33f0bb2afadb7a7a2b668404847c048c98e9543c13fedb9522ad59dd65dddf01",
+    "id": "extra09_cv32e40p_decoder",
+    "miter": "5600bd8cddbad3520bc7859b278bba18cff3965646dd3ba9faff1636f9a2d7bd",
+    "wall": 355.4569291078951
+  },
+  {
+    "aig": "1b2bbad0cd31d325b2f8b9627588df6d47040d935b4ede0e1a8c588ae11724cd",
+    "cpu": 1.0532817770000023,
+    "defined": "8a96b9f3e2a2d42810a709d0169e625d24865abcd41e474f321f1d8054f53b82",
+    "id": "extra10_cv32e40p_popcnt",
+    "miter": "ac703033637aae09598d151fb3ebcbaba51c77c097efbc29ec19c97a781eef1b",
+    "wall": 4.802780754864216
+  },
+  {
+    "aig": "719a88aa930528fb348ed31fe78d202b553d2dda38fd282b4de657bd84712d79",
+    "cpu": 1.7007339319999915,
+    "defined": "2f272420573f3ca2ce1e8fede68b077b044914f0eb640bf4c15be207cac742cf",
+    "id": "extra11_barrel_shifter",
+    "miter": "a69a3a9d0d95aad61b10977cefdc3234574b0c1a5d2e26ba4415e44e404fea24",
+    "wall": 9.346298991004005
+  },
+  {
+    "aig": "c22ca20835775f75f68b5eaba3fda513bd3b71c82b6d6d00ad8612e0a90275e8",
+    "cpu": 3.056847114000007,
+    "defined": "6f9cef3268b3518dd6f9e28b2d89f022e5d993074e18d0dda101eb64c5584af1",
+    "id": "extra12_branch_comparator",
+    "miter": "d38edde176bfd15f38d15dc7fc34e1f77264535c559afb5790e9530d4e916a9f",
+    "wall": 12.761234431993216
+  },
+  {
+    "cpu": 0.3034588400000011,
+    "id": "extra13_amo_alu",
+    "reason": "undefined behavior",
+    "wall": 1.4739342748653144
+  },
+  {
+    "aig": "a13028154aee0355d5887952759aa4f5aa3984e706078bb5be694a49ed44cd98",
+    "cpu": 2.173633275999997,
+    "defined": "ee2b3ff377bb663f9070d933a49afcea8243f2ac169a92f4a7d43f75d2798e85",
+    "id": "extra14_clz",
+    "miter": "b5dd26d0c17362a6b38cbcb5011b15dbf2ba20b34cbf39ab4f8959dbad928731",
+    "wall": 14.502761776093394
+  },
+  {
+    "aig": "b79ce3c6e3c386afe6a13f1ce30fb8e081477bf904d1c76b02f6bbc5f5750afa",
+    "cpu": 1.8482043829999952,
+    "defined": "338cffbf0f8bdc69a6d64e3edd89af962f9fe6ad479bb1680f646504fa5a45e2",
+    "id": "extra15_reciprocal_rom",
+    "miter": "c914e8638cb67531cd3feea4cbe8ee7787b8546349fe18a464a5ea87dcdc136a",
+    "wall": 9.776114740874618
+  },
+  {
+    "cpu": 2.265199999840206e-05,
+    "id": "extra16_rr_arbiter",
+    "reason": "sequential arbiter with asynchronous reset",
+    "wall": 1.0920921340584755e-05
+  },
+  {
+    "aig": "49b29c7ffcd1f38f8e0f55e41b5d097af57094dcc2f4434d0ba0bf02d9a179ee",
+    "cpu": 1.115658216,
+    "defined": "3b73adfb690712900ca806bb72d859dfbaafbb5a72eaa44054f9d8c771dcc7a3",
+    "id": "extra17_fpnew_classifier",
+    "miter": "e1da7c6da8378762c811b1eb181873ab909e033103a1b03fd91e28ee060bff98",
+    "wall": 9.110932557145134
+  },
+  {
+    "aig": "8bef2589b707c05a6941b48e35ef9da6340b0f67a7ee459ba6da634c43d3109f",
+    "cpu": 1.130188162,
+    "defined": "ad7b80d956b649cd1a8a3347c27a7fd5b6e6f0c4ee81469aded1a796398abaa4",
+    "id": "extra18_fpnew_rounding",
+    "miter": "b03890dadf645d788bdc8f6a1100ed28d249fbf3cb247d7d4edac407fc75c160",
+    "wall": 10.401696617016569
+  },
+  {
+    "aig": "196af5946833abc978dcfc7630dc4da731be1acf3b033f4cb6aebbc4cb790abd",
+    "cpu": 3.009870813,
+    "defined": "38de960bbb5d960807931aa1417b2e090eb192b5f79a918f2aa1df39bde061f9",
+    "id": "extra19_fp_cmp",
+    "miter": "d1dec02ddfd347c7825e91a6820f32401d7e39183e5ceddba89af6110cd88bb6",
+    "wall": 23.336881909985095
+  },
+  {
+    "aig": "0a2e89efee1a1730f9a64bad8adcf9dd7e230bf71aa5af70c1cfc05d40185044",
+    "cpu": 6.167711804999999,
+    "defined": "b0d97321d2f2c1aee688022f502259ac37d1090bc0ff10860b132eaf9555555c",
+    "id": "extra20_fp_ext",
+    "miter": "6a374457831b020e784e6689e25bdfea802428597c571a3fb36cd931243212aa",
+    "wall": 65.50838236697018
+  },
+  {
+    "aig": "0a50c9a0728a42c23095754eed7aee164f921fa9624450a4cb3c4c71c1b4da95",
+    "cpu": 20.181322682,
+    "defined": "c0f0283b7eff6ddee8234d4824bba0fb39c9dd8f2962aadd4e107637c6b8e552",
+    "id": "extra21_fp_cvt",
+    "miter": "1727f18fbacfb6ca210b31b94aa6145cdfcdd5f2a7b188d4a3553f285633a11d",
+    "wall": 150.53509090398438
+  },
+  {
+    "aig": "1058d5bdef78362933f8416f769f163886eed2ac22ae3cf90e521f3b9921753f",
+    "cpu": 17.756567448,
+    "defined": "360df63614f24f148fbf242f521dfe501d23a7bcbe5e107ee1119a132325c7b8",
+    "id": "extra22_fp_rnd",
+    "miter": "25b678adb3cdbf64b448a6953e7e6bd5ccaff39089284b335a1b289d08e8dfa6",
+    "wall": 161.3557269498706
+  },
+  {
+    "aig": "23cf11a00cb9d910b131d01bdedcfe352ee63aa6e030eda9cf8009e99b82f98d",
+    "cpu": 20.504376828999995,
+    "defined": "4faf29cac87aad8dee4670933a40b6298e30ef6d1f616d7416c917ef91b28b5f",
+    "id": "extra23_fp_max",
+    "miter": "8bece7224069176ce66c9a7aa65e1dbde0cfa47a1836dda2517b921d7e1dbb79",
+    "wall": 211.4481236198917
+  },
+  {
+    "cpu": 1.6574621799999998,
+    "id": "extra24_adder",
+    "reason": "unsupported interface",
+    "wall": 14.864257169188932
+  },
+  {
+    "cpu": 4.628971849000001,
+    "id": "extra25_bar",
+    "reason": "unsupported interface",
+    "wall": 68.74028474302031
+  },
+  {
+    "cpu": 1.966700000011201e-05,
+    "id": "extra26_div",
+    "reason": "source size",
+    "wall": 8.737202733755112e-06
+  },
+  {
+    "cpu": 1.931700000046277e-05,
+    "id": "extra27_hyp",
+    "reason": "source size",
+    "wall": 6.8231020122766495e-06
+  },
+  {
+    "cpu": 1.41670000006755e-05,
+    "id": "extra28_log2",
+    "reason": "source size",
+    "wall": 4.7390349209308624e-06
+  },
+  {
+    "cpu": 4.657367477000001,
+    "id": "extra29_max",
+    "reason": "unsupported interface",
+    "wall": 39.101556974928826
+  },
+  {
+    "cpu": 3.877299999999195e-05,
+    "id": "extra30_multiplier",
+    "reason": "source size",
+    "wall": 2.4425797164440155e-05
+  },
+  {
+    "cpu": 8.265598502999998,
+    "id": "extra31_sin",
+    "reason": "unsupported interface",
+    "wall": 53.20950599992648
+  },
+  {
+    "cpu": 2.3324000000712886e-05,
+    "id": "extra32_sqrt",
+    "reason": "source size",
+    "wall": 1.0138843208551407e-05
+  },
+  {
+    "cpu": 36.657028065999995,
+    "id": "extra33_square",
+    "reason": "unsupported interface",
+    "wall": 404.0877790329978
+  },
+  {
+    "cpu": 20.487103628999996,
+    "id": "extra34_arbiter",
+    "reason": "unsupported interface",
+    "wall": 238.7743937659543
+  },
+  {
+    "cpu": 0.9077927530000061,
+    "id": "extra35_cavlc",
+    "reason": "unsupported interface",
+    "wall": 7.707007712917402
+  },
+  {
+    "cpu": 0.21264367999999578,
+    "id": "extra36_ctrl",
+    "reason": "unsupported interface",
+    "wall": 2.7605477501638234
+  },
+  {
+    "cpu": 0.21442851600000168,
+    "id": "extra37_dec",
+    "reason": "unsupported interface",
+    "wall": 1.0622306689620018
+  },
+  {
+    "aig": "8a1c285b60a0a8ed32b4c7dce9199f57e67f91bdfc7a89cadce11dfb2f28ec0b",
+    "cpu": 24.802059352,
+    "defined": "72daf00a679e9c52f76b3701d97b0f91f5b6e8b39e0a98edd709dbbf62b0a3e7",
+    "id": "extra38_i2c",
+    "miter": "0158e266ad08cec06f898c99af9284bc8aa4884c22c5bcb02d1e3ad3312ea60f",
+    "wall": 247.02863615588285
+  },
+  {
+    "cpu": 0.2941030839999996,
+    "id": "extra39_int2float",
+    "reason": "unsupported interface",
+    "wall": 2.6630336390808225
+  },
+  {
+    "cpu": 2.663899999788555e-05,
+    "id": "extra40_mem_ctrl",
+    "reason": "source size",
+    "wall": 1.4047138392925262e-05
+  },
+  {
+    "cpu": 1.430360149000002,
+    "id": "extra41_priority",
+    "reason": "unsupported interface",
+    "wall": 22.762004594085738
+  },
+  {
+    "cpu": 0.2882653929999961,
+    "id": "extra42_router",
+    "reason": "unsupported interface",
+    "wall": 2.220887488918379
+  },
+  {
+    "cpu": 31.887168931000005,
+    "id": "extra43_voter",
+    "reason": "unsupported interface",
+    "wall": 347.01531127793714
+  }
+]

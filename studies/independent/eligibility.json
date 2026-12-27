@@ -1,0 +1,4584 @@
+[
+  {
+    "proof": {
+      "aig_and": 1513,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 75,
+      "interface": [
+        [
+          "i_a_in",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_b_in",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_barrel_shift_carry",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_status_bits_carry",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_function",
+          "input",
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          "o_out",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "o_flags",
+          "output",
+          4,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 36,
+      "sat": true,
+      "sha256": "28d87c5169a420739178a6e0c96cd6fb365add08334f4d2e12bcc96705c09b12",
+      "signature": {
+        "sim": "1c923e1e536c1d452a5b7370361649773ba19313818d805a728b78394cf01f42",
+        "tree": "36c25ddf00735020f80a73e7af7ab041a77ec65c0a8e2e96f0705d46b8b46870"
+      },
+      "top": "a23_alu",
+      "translation": "3c9da274f949a85c148205ec4c6b49c0f9f61fd6822e575ab09c0a8aba052826"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra01_a23_alu",
+      "index": 0,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "d5857b735ab59b1a5e62f0a0f775589fcdd54dbcc69e7e12bcc84f49bdf6167d",
+      "roster": "f6b53819a58a4507dd0b1fb41d99b02e3a09b88dc0f77d6b71b030b293bafb8b"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 8809,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 44,
+      "interface": [
+        [
+          "i_in",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_carry_in",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_shift_amount",
+          "input",
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_shift_imm_zero",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_function",
+          "input",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "o_out",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "o_carry_out",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 33,
+      "sat": true,
+      "sha256": "8e0fd3a78afd30c2121d9000e39bb037b2197104f756d2d9c8bf13fcdb2d463a",
+      "signature": {
+        "sim": "30384048d656804336d3d1ec6d8feebb9347294502b3300cd6994f4c37997477",
+        "tree": "61f20191101c01f9edb490696419c7d7d1e8bed1cdda2e50f89062947277b546"
+      },
+      "top": "a23_barrel_shift",
+      "translation": "618a21e52674e7d9061e69e35ea51934c4618a39938353eb61ef0818a4ae6e3a"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra02_a23_barrel_shift",
+      "index": 1,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "273df1af2d5e2e632a63604efda0207e04143e1fd6a0694d6e46fe0748f0b3fa",
+      "roster": "177675b14a8dd6e95737851ef3cb5f3b70f6c5c4c93ff8ed313df2c44aa01b2b"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 2679,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 101,
+      "interface": [
+        [
+          "alu_2nd_operand_sel_s2",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_operation_code_s2",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "rs1_data_s2",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "rs2_data_s2",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "immediate_s2",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_output_s2",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 32,
+      "sat": true,
+      "sha256": "9709f61c1b6d77458e5ed06b0374a7fb56d9e6d60e7e27708e55a366f5430f2c",
+      "signature": {
+        "sim": "359e34eb77db09fb5a4a351d03a81ff29a930c1395d7f41432ec960b463afafa",
+        "tree": "0389974a8b4e4336de3658b338a9dc56392dbc643511548a79b81e403191ac39"
+      },
+      "top": "rvx_core_alu",
+      "translation": "7067a0bd414bca6af19c2e8db6b007d606d5d1d040f95a7311e54f1439480d0e"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra03_rvx_core_alu",
+      "index": 2,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "d2dc2e4c3ab213799c4a5d5ad5b02c4838c9589aa026b207eec482de4e54d05d",
+      "roster": "fd68eb7f83805fc592cd4300bb64571cff095c67d541456fa6859c23a05d63d9"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 259,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 69,
+      "interface": [
+        [
+          "branch_s1",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "funct3_s1",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "jump_s1",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "rs1_data_s1",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "rs2_data_s1",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "take_branch_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 1,
+      "sat": true,
+      "sha256": "34a0d114f8187b7b598a314e26111347340efd6162698351bffa6a6dde160648",
+      "signature": {
+        "sim": "369fc95e18c799526e869ba0b2cce4d18e16c9eaa5f8c1e864fa8086b22c8575",
+        "tree": "2ad1eb15aa621ec5be21f7bf1bd605abc22ef79e4fe621a9c35112f5d78e76be"
+      },
+      "top": "rvx_core_branch",
+      "translation": "2a461619d5831a42c129b4e168e1884a16bda461b52eb27ff2ad67723050af2d"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra04_rvx_core_branch",
+      "index": 3,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "08a369b757357e8954995b031dab9b2a1225d8060e3326e23942894b8b1fd446",
+      "roster": "b951d38e5b5c851fcdb367fcc52d20d8426d3263028a085ced1c815dd03e70c5"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 421,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "mapped",
+      "input_bits": 36,
+      "interface": [
+        [
+          "instruction_s1",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "machine_mode_s1",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "counter_enable_s1",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_operation_code_s1",
+          "output",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_2nd_operand_sel_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "branch_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "csr_operation_s1",
+          "output",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "csr_write_request_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "ebreak_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "ecall_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "immediate_type_s1",
+          "output",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "illegal_instruction_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "integer_file_write_request_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "jump_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "load_size_s1",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "load_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "load_unsigned_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "mret_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "store_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "target_address_sel_s1",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "writeback_mux_sel_s1",
+          "output",
+          3,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 28,
+      "sat": true,
+      "sha256": "f7cc5294d7f0d5fd5f72a1801033d36907228f03c1add4aade0faf3c4ca18928",
+      "signature": {
+        "sim": "a5b244aa53a77caf4d26dee9c23ccc6e624fdf4d9461dc749736843d1ee21839",
+        "tree": "44d5981ca969ea7a775e8eb87ce1fef9acecf7f9564446d361092774032b3470"
+      },
+      "top": "rvx_core_decoder",
+      "translation": "55186e9d9df20464cdad80b07986849095e05ae35771863853f688b784d81739"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra05_rvx_core_decoder",
+      "index": 4,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "9a3c114531180fa9085356097849489ea50ced155f74cb68e773e77832d838be",
+      "roster": "911f50f033dac96698c5eeeb0a12ab8db6ce4d9dab1d84b6a425957fc879d0f9"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 1366,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 32,
+      "interface": [
+        [
+          "instruction",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "decompressed",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 32,
+      "sat": true,
+      "sha256": "63428d5e49b62ac3348940f8ec07ea20584a542d913c3d539abe51ebdfc38f8f",
+      "signature": {
+        "sim": "aeae4d06d6565abc985d621b74826508c7463fa6286a0d8c8779663e8797511c",
+        "tree": "069583a49750b72b4ff557cd04bef2368af0ab33073e1079481c6ea4653c031f"
+      },
+      "top": "rvx_core_decompressor",
+      "translation": "f58015056e79b60e7de88fb21e70b1a6f2578463478876375432022c6785b107"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra06_rvx_core_decompressor",
+      "index": 5,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "6081daef7c4daac9108a30d08b1767874aaa3424848a7aa31d6502c05116b180",
+      "roster": "cc43896e72a8fd0349573f6cbc579edcf8a0d4304b346970172ffc56dd5aa17a"
+    }
+  },
+  {
+    "reason": "clock and reset connected to the divider",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra07_cv32e40p_alu",
+      "index": 6,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "2da3a25ad4bcde4e30b5c8e838cfe304e9dacd57b04985c3a1c0d09eae7ee3d9",
+      "roster": "c00ae0cb613e70eac53fcfa05cb8a16cd64a25686d6e9f4c87d9cb25dff0e58d"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 1179,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 32,
+      "interface": [
+        [
+          "instr_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "instr_o",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "is_compressed_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "illegal_instr_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 34,
+      "sat": true,
+      "sha256": "127a4653b612baef75eb0f63a1a4c4428992ff002f8643c6a66a8c31af9fdcda",
+      "signature": {
+        "sim": "7e8a912fc82aeea5a09a6559f6ef954e26b9447de303b6a174fddb798e95bb0b",
+        "tree": "9e7d5adf62a55636383719be0379b67cc9104d46d805e4b3e3caffec2cac6a94"
+      },
+      "top": "cv32e40p_compressed_decoder",
+      "translation": "59a97790818aeec0321da3c5a81bf92722eb1677abe1e5c344fad4dd13c23d69"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra08_cv32e40p_compressed_decoder",
+      "index": 7,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "b463072beee7e83eb109a84fde78c900879b187dfa0b22049d42a2130a429781",
+      "roster": "8b8c4e17d5045630bfd589b1e1c0214d98ffc3ba9ec724cc4f7a029f11f373bb"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 3127,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 74,
+      "interface": [
+        [
+          "deassert_we_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "illegal_insn_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "ebrk_insn_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "mret_insn_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "uret_insn_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "dret_insn_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "mret_dec_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "uret_dec_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "dret_dec_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "ecall_insn_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "wfi_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "fencei_insn_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "rega_used_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "regb_used_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "regc_used_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "reg_fp_a_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "reg_fp_b_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "reg_fp_c_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "reg_fp_d_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "bmask_a_mux_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "bmask_b_mux_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_bmask_a_mux_sel_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_bmask_b_mux_sel_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "instr_rdata_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "illegal_c_insn_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_en_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_operator_o",
+          "output",
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_op_a_mux_sel_o",
+          "output",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_op_b_mux_sel_o",
+          "output",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_op_c_mux_sel_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_vec_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_vec_mode_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "scalar_replication_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "scalar_replication_c_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "imm_a_mux_sel_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "imm_b_mux_sel_o",
+          "output",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "regc_mux_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "is_clpx_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "is_subrot_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "mult_operator_o",
+          "output",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "mult_int_en_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "mult_dot_en_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "mult_imm_mux_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "mult_sel_subword_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "mult_signed_mode_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "mult_dot_signed_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "fs_off_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "frm_i",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "fpu_dst_fmt_o",
+          "output",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "fpu_src_fmt_o",
+          "output",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "fpu_int_fmt_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "apu_en_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "apu_op_o",
+          "output",
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          "apu_lat_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "fp_rnd_mode_o",
+          "output",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "regfile_mem_we_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "regfile_alu_we_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "regfile_alu_we_dec_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "regfile_alu_waddr_sel_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "csr_access_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "csr_status_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "csr_op_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "current_priv_lvl_i",
+          "input",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "data_req_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "data_we_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "prepost_useincr_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "data_type_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "data_sign_extension_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "data_reg_offset_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "data_load_event_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "atop_o",
+          "output",
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          "hwlp_we_o",
+          "output",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "hwlp_target_mux_sel_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "hwlp_start_mux_sel_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "hwlp_cnt_mux_sel_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "debug_mode_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "debug_wfi_no_sleep_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "ctrl_transfer_insn_in_dec_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "ctrl_transfer_insn_in_id_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "ctrl_transfer_target_mux_sel_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "mcounteren_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 122,
+      "sat": true,
+      "sha256": "b677cbb543ba140fdc4af7b68e085eb11493242b3e992753786679d517722730",
+      "signature": {
+        "sim": "85555c2ee446777554c84d1582aa8a5057e8b395f3a5d7a0260ebfe940d8c320",
+        "tree": "4993ded34483e11ea9cde97d008f68326d197139b2305f16543390341825eeb2"
+      },
+      "top": "cv32e40p_decoder",
+      "translation": "acb82896cf2016de12a5eda19d7c81e3ce72b07bacd3b1ae8c71a22bf66ac4e7"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra09_cv32e40p_decoder",
+      "index": 8,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "0fc7058854f263b8f4f7515b5ed8e7d296bc59c0cfcba56dc6973f2fbd3b2011",
+      "roster": "eca48564c7204ec63a373e7988bd9f95808cf3781f6968f619fbc92bd5ea5b53"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 257,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 32,
+      "interface": [
+        [
+          "in_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "result_o",
+          "output",
+          6,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 6,
+      "sat": true,
+      "sha256": "48e99e80e50959ff3ea5ee654da006be9497f7b45c6120925919139652393f0c",
+      "signature": {
+        "sim": "74da549df631f49183bb7cd981eac7b48c8560ff1adfaaef2868449180235e26",
+        "tree": "96eb9c95a5ebc6a30721db1d5856ca0a7d2b48f0a1dd81690952892b0a239926"
+      },
+      "top": "cv32e40p_popcnt",
+      "translation": "4f6132fddeafe24732548b8e2026df8334e59f4310e03099e86c4cc4e79ab8f9"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra10_cv32e40p_popcnt",
+      "index": 9,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "d82e0ca533ad003b40abe53fede2ada7d3df039ecaba4774ad2fa1b2bbc5c131",
+      "roster": "c0133f7ce31c400cc4ac80b7d056cceb30b3ec501991714f87759a7dd0b7b1e4"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 978,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 39,
+      "interface": [
+        [
+          "shifter_input",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "shift_amount",
+          "input",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "arith",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "lshift",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "shifted_result",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 32,
+      "sat": true,
+      "sha256": "d55af0dadc01b022528803c2bcf06fed7f492856de31874461f5384ecdad20d0",
+      "signature": {
+        "sim": "dcccb54ddae6b5db6c5fb3c7ec2505df9d37c7ff72104c1f7a2cbd77d6728b01",
+        "tree": "ed06c8319c632c5b3576b8fe767aa2e8f23ef238b8f3b21c7cd380092a35c76a"
+      },
+      "top": "barrel_shifter",
+      "translation": "63b7538a295c4b20bbf0a1a88a6e5aaf51e1b6ba7ef90a346a738ed290a87939"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra11_barrel_shifter",
+      "index": 10,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "93670f653e363c6931e4e9bff023a319346bf0ef39cf054384157612b459b420",
+      "roster": "11f37f1d36809296edc6dc246c2d024c6a02b290edcd2243274ab7436ebe8620"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 449,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 68,
+      "interface": [
+        [
+          "less_than",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "a",
+          "input",
+          33,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          33,
+          0,
+          0,
+          0
+        ],
+        [
+          "xor_result",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 1,
+      "sat": true,
+      "sha256": "3a834651c587eadb886059fa0404862ddfb50228d335a8bcbfbc3a08485820f3",
+      "signature": {
+        "sim": "d3136ef42c99268e7ef1f4e1927514383d581c58e73333593eb660bd97eace8d",
+        "tree": "d65c75a7ce44e60ffcf8c0c33dc251a1785902b8859d51cd9564a5df1d3ffc15"
+      },
+      "top": "branch_comparator",
+      "translation": "e5ba5b9dc69f9261a6e15c65b0983d109ea136f7e38f04f62dd822ba2fa9a658"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra12_branch_comparator",
+      "index": 11,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "60d03002e04229295d72a336bcf5ed4c0252fddc63134508e935584d4f6f7252",
+      "roster": "2d0b22cd8a1c2701ef861ade521df07b2bacdf9486e46fccde23d511e4d690bf"
+    }
+  },
+  {
+    "reason": "undefined behavior",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra13_amo_alu",
+      "index": 12,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "09cf1ffc290438acbc05ccb697c68050fbe18ff5f91686657ffdb68b4923a367",
+      "roster": "a2ecd3e230697ef3249b5031bb19391ce2fcd5e1ba0d12d354cabcb4e8e0806d"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 125,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 32,
+      "interface": [
+        [
+          "clz_input",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "clz",
+          "output",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "zero",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 6,
+      "sat": true,
+      "sha256": "e87a47c7f89041fb8b09ba87bc71893a4e11f7fd8cd9bf3a73cc86ffeedd8a01",
+      "signature": {
+        "sim": "f313d5542bcdd3bf354679dbfc1587ed426438ae95aa81facfc26f5bc23e03d4",
+        "tree": "729ec285d42afe65ba75653625abfac9e2b589af4d93e3bc92cbad43151535ef"
+      },
+      "top": "clz",
+      "translation": "e6043f2321bebcf030f99c273e94f9330d02d43638bebf3816ba9eb42ab69ac3"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra14_clz",
+      "index": 13,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "c67832e8e53ef64c34aadca122564e08b4aa8ab914618e9d767e38a5ab444250",
+      "roster": "868610c11210f83ba9f1937f8dcf59d961aabce8b0fcfbcbb85173e0a8446d24"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 249,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 6,
+      "interface": [
+        [
+          "significand",
+          "input",
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          "reciprocal_estimate",
+          "output",
+          6,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 6,
+      "sat": true,
+      "sha256": "cd1917b07316c2ec35d0be90e48164fe561b3f07fa5a1d392bf31dd82834d7ac",
+      "signature": {
+        "sim": "58c19b343dddeaaeea636658a53c0f697113b7cf05b83f4be4ad88d56e73c2cd",
+        "tree": "13cf8ca22e847eeac1904fcfa342db9866eda8a868d23cc09151e63636eb1c97"
+      },
+      "top": "reciprocal_rom",
+      "translation": "8e5f66f9d96dfcb93fac09d45d6e018c22154fbf961b60b5177d338805aace08"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra15_reciprocal_rom",
+      "index": 14,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "88d4f02550c7984fbc6a74dde293114945acdc6a1e4058836a8d8b797b807380",
+      "roster": "c23c70587ccbaed6190ce5394bd4092e946f6722ebbb0c29d6bf0606dacdf291"
+    }
+  },
+  {
+    "reason": "sequential arbiter with asynchronous reset",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra16_rr_arbiter",
+      "index": 15,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "519ef3b8995b992bcb26675f38c9105dea8331fb0cc389711446a02e12877f16",
+      "roster": "af3042acbed32d52683ce2003bb1c13c9d1d7eba2304aaffa8f2ba08df6363f6"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 48,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 33,
+      "interface": [
+        [
+          "operands_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "is_boxed_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "info_o",
+          "output",
+          8,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 8,
+      "sat": true,
+      "sha256": "829b48a9df7c588248de095704009621b1ebab4860d9e0ec1286c2d37ae19f29",
+      "signature": {
+        "sim": "154a4982fe34b8e0ba04284fa5f7e894b9d5897d7bac586683d8f1e96de8ac21",
+        "tree": "b672c3c587be3f709da33af7c8d4bf7541904bc4f06c88e3932c6e937a8d0c65"
+      },
+      "top": "fpnew_classifier",
+      "translation": "7afd5b22ea4ddb742925d318cd5187f6b818382f66ca5c15041834f436df5b00"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra17_fpnew_classifier",
+      "index": 16,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "ad5e588719c378389f5532c505174f4c1a0de8f353ee988feeaeb1a27e4df950",
+      "roster": "5564d92c7be8f66baa87f21faff135f1ac4a95f9336c70f70ee3856753553ff1"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 53,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 9,
+      "interface": [
+        [
+          "abs_value_i",
+          "input",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "sign_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "round_sticky_bits_i",
+          "input",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "rnd_mode_i",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "effective_subtraction_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "abs_rounded_o",
+          "output",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "sign_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "exact_zero_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 4,
+      "sat": true,
+      "sha256": "f5f65693134659af5beb2c619926ae35a9b10af2927ac5833bbd515c50efdc93",
+      "signature": {
+        "sim": "f4933ee036a5230231a1286293dbc8a53dffdddf78c164183201e084a13f87d3",
+        "tree": "a62cffd2e2b8a1e23ad645466e9fb2411b65ce2098cd78e7ce4681db15bc6d60"
+      },
+      "top": "fpnew_rounding",
+      "translation": "65e054b42a0a0bae7ddc73b8a7a81bb39d1013b8e2bd832bddb9024c32cf77d2"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra18_fpnew_rounding",
+      "index": 17,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "d3f45046d3445e9eb9b119074f79281f9e28a0ffc9d1cc3dca35546133e38de7",
+      "roster": "d4e6006a7a76914f883960c026af228cf237d9e014242366d92084749cf21d16"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 766,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 153,
+      "interface": [
+        [
+          "fp_cmp_i",
+          "input",
+          153,
+          0,
+          0,
+          0
+        ],
+        [
+          "fp_cmp_o",
+          "output",
+          69,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 69,
+      "sat": true,
+      "sha256": "2694af361febd6cbc054e2294509860c535b94fe351811d59ad7e1f1f8e3544c",
+      "signature": {
+        "sim": "e06c6e339a2c6868cd6cae3cf90eda68cb8ea0b1975ad1f102089027ca9d5fbd",
+        "tree": "06561a0b4854da64937c4e630f0c9817ee207664f2087e1d2596f1207641a44d"
+      },
+      "top": "fp_cmp",
+      "translation": "dfdf83d83ff0832df805f6d931b83ebc246d66282e39a015223358a2efc556a2"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra19_fp_cmp",
+      "index": 18,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "a6735057d394832a51b1990c5e12201a7e6523db74447c7ed72cfa6fa300b548",
+      "roster": "419c5edc4311185441bdd2dbcbb001e56c4612de458b17f2184815a7eb40138d"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 2535,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 73,
+      "interface": [
+        [
+          "fp_ext_i",
+          "input",
+          66,
+          0,
+          0,
+          0
+        ],
+        [
+          "fp_ext_o",
+          "output",
+          75,
+          0,
+          0,
+          0
+        ],
+        [
+          "lzc_o",
+          "input",
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          "lzc_i",
+          "output",
+          64,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 139,
+      "sat": true,
+      "sha256": "8d767bde50b6cc8f9380686651a18f4a92b34f9a34f1904b0fc71216a7085fa4",
+      "signature": {
+        "sim": "7ce88c9cb06eaf5774448e8cfce83cfc7df9fe1490f682b2c7448f140e6b10e5",
+        "tree": "c8bde0f6da80b1b677ad36885f67c8665493d1ea8932e0165bb9b219f1737db3"
+      },
+      "top": "fp_ext",
+      "translation": "b0557d904eb3051dd94db52dd1051d47d03ec50234a8a7df812b734f5a266292"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra20_fp_ext",
+      "index": 19,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "4bda2072e68bb74d27b1592d6516f6bba3078570d6086daa9c37065518293f87",
+      "roster": "d901df1c5c0c8fc76ecff50d0a97c3f3e91c1f5327bc352f775eed532bd6b801"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 9214,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 274,
+      "interface": [
+        [
+          "fp_cvt_f2f_i",
+          "input",
+          80,
+          0,
+          0,
+          0
+        ],
+        [
+          "fp_cvt_f2f_o",
+          "output",
+          85,
+          0,
+          0,
+          0
+        ],
+        [
+          "fp_cvt_f2i_i",
+          "input",
+          98,
+          0,
+          0,
+          0
+        ],
+        [
+          "fp_cvt_f2i_o",
+          "output",
+          69,
+          0,
+          0,
+          0
+        ],
+        [
+          "fp_cvt_i2f_i",
+          "input",
+          89,
+          0,
+          0,
+          0
+        ],
+        [
+          "fp_cvt_i2f_o",
+          "output",
+          85,
+          0,
+          0,
+          0
+        ],
+        [
+          "lzc_o",
+          "input",
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          "lzc_i",
+          "output",
+          64,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 303,
+      "sat": true,
+      "sha256": "55e14ea56159d0fc11f595010e67780598a6313aa6b21138b0222379172c1b41",
+      "signature": {
+        "sim": "cc2e80c0a9de2b6814a8204eede438be3782fbb808493ea24e7db5730517253a",
+        "tree": "c40f46630af7b069d93efa7dcdec32056ca2a304f22090bc68f6056950dea031"
+      },
+      "top": "fp_cvt",
+      "translation": "cc7ed2a734dba59d664f71dbfad640ccbac5e46af436f919e9add20bc14990e9"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra21_fp_cvt",
+      "index": 20,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "820a7b56858310e054c4892ce194af10f10935888a34a8c53c44e5063737cf76",
+      "roster": "65df81c3f14c4bcb968e8f460cdb8d8972f3ba8e2a9c092f6d0ccf67d1800080"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 4108,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 85,
+      "interface": [
+        [
+          "fp_rnd_i",
+          "input",
+          85,
+          0,
+          0,
+          0
+        ],
+        [
+          "fp_rnd_o",
+          "output",
+          69,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 69,
+      "sat": true,
+      "sha256": "75e108f24c1d50e236045a7bdd19f4b463560aeea51966b4c51b64710773227a",
+      "signature": {
+        "sim": "beb8dbb19ce715b734447fe3da9f2eee50192855fa143afab91c75bd478257f7",
+        "tree": "07c4c1446ee4fe85d664ac141050c4779e1e9aa8c169d04b3cce0cfdf5188a1a"
+      },
+      "top": "fp_rnd",
+      "translation": "b60c53c22324964ee687b195edcf6f01bd863761fbbd6ec008d3a3c09bd1f496"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra22_fp_rnd",
+      "index": 21,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "37b55ffdb0b30ba45786c9cb966f69e21a69d295167f4a30c9d1ea2e1cd41ec0",
+      "roster": "23f9e642725f16eab2b1dd77025389d815d4459e192206082b9f51d86acf099a"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 4680,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 283,
+      "interface": [
+        [
+          "fp_max_i",
+          "input",
+          283,
+          0,
+          0,
+          0
+        ],
+        [
+          "fp_max_o",
+          "output",
+          69,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 69,
+      "sat": true,
+      "sha256": "17a1367ce25cdce9e1b149bbacc487d7aa953aed1daad9bf5d2f5f45c798d887",
+      "signature": {
+        "sim": "e2a0a50f5ffafe109c13fa70241cca1bdc76f5a55ac74c9cb7960cf374de32d3",
+        "tree": "69309ce944924d12d5983ac200b42c771cd3e95e753f9bd02e097e95850adde5"
+      },
+      "top": "fp_max",
+      "translation": "51fb21aa219d9a0c3014f7e4483bd0e0c963c53a082c73e4dc43bf1fade24b44"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra23_fp_max",
+      "index": 22,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "fe556085d5b2e67b30921c51da36449fc572fb636683858850fea252aae74070",
+      "roster": "f352ef16641e50e11f5f8b448ee0fe24f9a8a596cc68a8326892ac00c04deca7"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra24_adder",
+      "index": 23,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "e3b4478847d686c94bae93cdf2c42fa1a1561a31bfb5e44935868391e4bde427",
+      "roster": "f512a465d2491082140f1f899b7d2e9a30264bfd7ee461ae6299076e29428f34"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra25_bar",
+      "index": 24,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "4041d2b40efd1e6d2129d04646766cb10d1ef9130b9d04962d9606fbf0062ccf",
+      "roster": "905ce35d5c9e72290b466edf209129ae954919f69c27cd21d3ccc4b086da8632"
+    }
+  },
+  {
+    "reason": "source size",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra26_div",
+      "index": 25,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "34e28a9413014927376189e18e1d6768570aaf62c8df1e57cc5a86f631cee6a8",
+      "roster": "06015ea672ef620ce781e5950913b61d4518a294624aa147cd442a121378e158"
+    }
+  },
+  {
+    "reason": "source size",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra27_hyp",
+      "index": 26,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "34e28a9413014927376189e18e1d6768570aaf62c8df1e57cc5a86f631cee6a8",
+      "roster": "e57f32e53061681f1e1ec63b5587235361a8dcfe0180224ba79223491d82fa98"
+    }
+  },
+  {
+    "reason": "source size",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra28_log2",
+      "index": 27,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "34e28a9413014927376189e18e1d6768570aaf62c8df1e57cc5a86f631cee6a8",
+      "roster": "e7b12674a538dab15f18a64989d7a7ceb93b8bec62e5285e76456a47e5ea6800"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra29_max",
+      "index": 28,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "e29b50d55906af21090bff6b7af9c2f680ef90408e1dba3f27b4d91856eba74c",
+      "roster": "067a57952906f1ff25cd3428f3ef48da2ed94a26820f2794d07fdc5d53a533e6"
+    }
+  },
+  {
+    "reason": "source size",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra30_multiplier",
+      "index": 29,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "34e28a9413014927376189e18e1d6768570aaf62c8df1e57cc5a86f631cee6a8",
+      "roster": "a4d7075315c6b6ded60fb465211059914b0c8081d7a980831bc50330035777b4"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra31_sin",
+      "index": 30,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "b9ee6dfaa0b1f7161b49f7ae5583ac105a74ea1fd825d8ccf4e7bf663c54de4c",
+      "roster": "29856d764de6e79cd1cc5ce90ce185898a6eb37e17814c716f135514bf27b8d0"
+    }
+  },
+  {
+    "reason": "source size",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra32_sqrt",
+      "index": 31,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "34e28a9413014927376189e18e1d6768570aaf62c8df1e57cc5a86f631cee6a8",
+      "roster": "5a0c182d7053d0c2179244861fb55fc8f8cd69b949e129709d8dc1c67d6769c7"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra33_square",
+      "index": 32,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "a57f137950f4e4ec20b2e7b18ffcee6cc32aec7e622acdabb7a8b76950e5ee35",
+      "roster": "2f98f5d04d1999b5013bcdc46dde8e82884402c5f753103de6fd975d2cd39ade"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra34_arbiter",
+      "index": 33,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "3f53872341a17efd2abc56990c9031668300f12b9190633fe25fc92b6cc1d54e",
+      "roster": "5552c05fb42892dcc894057d0451cc53f86e37fc840107bf921a185397dc2de1"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra35_cavlc",
+      "index": 34,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "14a39f530b2d47bc5ee38b20474f0fac3ab368c04dba09ef2f6429cb6ae6a628",
+      "roster": "ff1111f386d0f163e2d8dca34294d7e1abc3c5a25e1e9be4f92b658aee1e4888"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra36_ctrl",
+      "index": 35,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "158b28a289f1aa8b97597a17621760189308d0253ebd985c042fa536cb2692ba",
+      "roster": "f9811aefdf018222f806dcda188cdf9017d6a9d4c7230ac6c40530c706722c08"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra37_dec",
+      "index": 36,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "777b2732458134f0d6ba32050e9669534136b2c867e4e18147fe7d875bedfe99",
+      "roster": "08dbf7679cf1cfbdc63e878d2d0e0ebfd66388348078ab0e57209d83eeb25d82"
+    }
+  },
+  {
+    "proof": {
+      "aig_and": 1342,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 147,
+      "interface": [
+        [
+          "pi000",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi001",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi002",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi003",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi004",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi005",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi006",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi007",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi008",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi009",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi010",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi011",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi012",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi013",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi014",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi015",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi016",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi017",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi018",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi019",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi020",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi021",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi022",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi023",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi024",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi025",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi026",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi027",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi028",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi029",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi030",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi031",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi032",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi033",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi034",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi035",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi036",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi037",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi038",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi039",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi040",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi041",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi042",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi043",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi044",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi045",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi046",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi047",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi048",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi049",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi050",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi051",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi052",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi053",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi054",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi055",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi056",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi057",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi058",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi059",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi060",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi061",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi062",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi063",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi064",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi065",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi066",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi067",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi068",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi069",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi070",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi071",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi072",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi073",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi074",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi075",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi076",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi077",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi078",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi079",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi080",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi081",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi082",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi083",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi084",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi085",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi086",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi087",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi088",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi089",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi090",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi091",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi092",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi093",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi094",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi095",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi096",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi097",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi098",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi099",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi100",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi101",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi102",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi103",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi104",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi105",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi106",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi107",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi108",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi109",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi110",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi111",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi112",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi113",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi114",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi115",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi116",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi117",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi118",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi119",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi120",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi121",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi122",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi123",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi124",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi125",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi126",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi127",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi128",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi129",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi130",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi131",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi132",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi133",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi134",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi135",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi136",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi137",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi138",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi139",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi140",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi141",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi142",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi143",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi144",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi145",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "pi146",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po000",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po001",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po002",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po003",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po004",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po005",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po006",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po007",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po008",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po009",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po010",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po011",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po012",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po013",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po014",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po015",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po016",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po017",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po018",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po019",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po020",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po021",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po022",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po023",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po024",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po025",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po026",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po027",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po028",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po029",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po030",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po031",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po032",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po033",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po034",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po035",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po036",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po037",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po038",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po039",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po040",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po041",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po042",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po043",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po044",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po045",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po046",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po047",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po048",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po049",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po050",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po051",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po052",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po053",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po054",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po055",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po056",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po057",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po058",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po059",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po060",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po061",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po062",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po063",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po064",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po065",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po066",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po067",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po068",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po069",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po070",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po071",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po072",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po073",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po074",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po075",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po076",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po077",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po078",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po079",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po080",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po081",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po082",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po083",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po084",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po085",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po086",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po087",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po088",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po089",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po090",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po091",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po092",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po093",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po094",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po095",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po096",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po097",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po098",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po099",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po100",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po101",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po102",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po103",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po104",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po105",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po106",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po107",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po108",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po109",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po110",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po111",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po112",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po113",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po114",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po115",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po116",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po117",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po118",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po119",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po120",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po121",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po122",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po123",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po124",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po125",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po126",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po127",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po128",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po129",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po130",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po131",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po132",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po133",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po134",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po135",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po136",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po137",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po138",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po139",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po140",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "po141",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 142,
+      "sat": true,
+      "sha256": "810de4bb0e79ac1fb80bee978a7bc9bf72a52b0b499c7623f901ef0360ba52c7",
+      "signature": {
+        "sim": "6b6adff6928e2aa20a24889ee1071e7c9714d122956f1a3b9cc91a9bd73276b6",
+        "tree": "676b1be94bbf9ae6a25b9a301ae58b547124548d2d0067dc316833c71a4f8021"
+      },
+      "top": "i2c",
+      "translation": "4bf3c3de5441e8f90aa485d9cd7e7f62cd60f06a17959249c4a69abdafbefce9"
+    },
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra38_i2c",
+      "index": 37,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "632ee8e3660998e67bad0a8008065dcc84ca98055edb445831a612a55289c6e6",
+      "roster": "071240d6463a9c7a10870fda5361f9c85b6b3993609206209d8cd2f53f52c9e5"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra39_int2float",
+      "index": 38,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "864bcb22500571eab3afb4381b1a908d0cd070bd9265c92cc8e1845a49ce593b",
+      "roster": "2c73e390b3403dc69120c13a41dd949c4b143f1dbdcf913e04dd70da8443dd4a"
+    }
+  },
+  {
+    "reason": "source size",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra40_mem_ctrl",
+      "index": 39,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "34e28a9413014927376189e18e1d6768570aaf62c8df1e57cc5a86f631cee6a8",
+      "roster": "9a0acff20d78f004a44483982138f4ab4be1aa6a680fae4dfbb2120f6fc7b900"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra41_priority",
+      "index": 40,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "dc3b6375a8af9285c5721e4ebbf218c9c3f532b465a96e27a8d6974d73debd76",
+      "roster": "37641d9cd02f933a471972e6194fcaa92db307837e1de011986cde0120852b56"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra42_router",
+      "index": 41,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "26866d977a84b5d33f27d33550885d04ad7f422311de4fad117bba9b14827e02",
+      "roster": "6e3dd2fc2e26ef88d27c99503ac3adfcce6e080d945fcfe9631c92afb4f431b6"
+    }
+  },
+  {
+    "reason": "unsupported interface",
+    "stamp": {
+      "frontend": "62ebdb46a894f214192692374db240007d34391b97ea39197183ce07a779a627",
+      "id": "extra43_voter",
+      "index": 42,
+      "plan": "3e6679c910c24a705fc5b4209de96d9a43803a03bd2e212a3454640d40796908",
+      "recipe": "37b84bf9ff2706f89eab43f2224360e1afc25060122e36c161be06c8c8eb33b8",
+      "roster": "9fab34d3c4c7dfd8139381e231b950ef5520d88939bc61b1a3944b1be48d84b6"
+    }
+  }
+]
