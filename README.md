@@ -6,6 +6,8 @@
 
 V2 learns which gates make future outputs possible from fewer wires. We continued all paths on 477,876 fitting states. With the same updated shared network, cheapest-action hits at 2,507 development starting states rose from 2,213 to 2,252. These are local supervision targets. They do not measure savings on unseen RTL.
 
+The [counterfactual decoder](studies/continuation/README.md) trains from 300,666 forced decisions and their consequences. Its [ledger](studies/continuation/results/branches.json.gz) includes failed continuations. In 1,210 states, every cheapest observed continuation began by keeping both operands and adding a live wire. The [new processor study](studies/independent/PROTOCOL.md) locks 50 comparisons before collecting RTL. A better local decision can still lose after mapping.
+
 In the [control-logic experiments](studies/steering/CONSTRUCTION.md) a neural network proposed 382 switch assignments absent from the sampled search pool. One selected circuit beat all four comparators on mapped area. Across the full development panel, the strongest analytic completion still led. On the [arithmetic example](studies/expert/results/word_ops), permuting expert assignments kept the same result. Its savings cannot be attributed to expert specialization.
 
 This research release targets combinational RTL. The optimizer can keep a rewrite only after whole-module verification and implementation checks. The compact model remains the default while we test how much the sparse paths contribute. Neither a dense 1B pretraining run nor an advantage on unseen CPUs has been established. The separate rank-12 adaptation of a pretrained TinyLlama 1.1B backbone underperformed the compact decoder.

@@ -46,3 +46,18 @@ python3 studies/independent/trace_local.py forge/examples/word_ops.v word_ops "$
 ```
 
 The API is `trace_local.optimize(source_bytes, top, directory, contract=CONTRACT)` with `studies/independent` on the Python import path. Use a dedicated process in its main thread. The output is Verilog bytes plus a report dictionary. The directory contains `result.v`, `report.json` and the verification evidence. Passing `--route` with the verified Nangate45 platform on both invocations adds the physical comparison. No such option means mapped area and static timing only. `plan8` uses INT8 sparse and reranking stages with floating point auxiliary models. Replay independently remaps and verifies an accepted result. Failure returns the input.
+
+## Check the recorded actions
+
+```sh
+d=studies/continuation/results
+python3 studies/audits/branch_check.py "$d/branches.json.gz" "$d/branches.json" --test
+```
+
+The [ledger](results/branches.json.gz) includes 298,534 completed programs and 2,132 censored continuations. The checker reads the pre-pruning operations, enforces last uses, recomputes the reachable program, evaluates all required outputs and charges each surviving circuit again. The negative tests change the decision, price, output or completion status, or attempt to reuse a retired operand. Training and calibration use disjoint sets of 557 and 61 parents. The ledger records synthetic relation values, masks and proposed programs. No external processor sources enter the ledger.
+
+* In 1,210 states every cheapest observed program **added** a live wire on the first instruction. This can happen only by retaining both operands. In 432 states every minimum-charge continuation used more surviving instructions than the shortest available program.
+* The best intervention in a menu was absent from the supervised action set in 2,666 states, counting a tie as present if any winning action was supervised. The shortest-path teaching signal and realizable policy behavior can differ.
+* Generating the bank took 316.75 process CPU seconds and creating the action records took 608.19. The extra regeneration pass used 217.45 CPU seconds. The [summary](results/branches.json) lists original per-partition counts. The online policy receives no teacher labels, witnesses or stored costs.
+
+On the bundled `word_ops` development example, the [first quantized planning attempt](results/first.json) maps to 223.706 µm² and +1.048957 ns slack, versus 370.538 µm² for default ABC and 356.972 µm² for the strongest eligible map. The [independent replay](results/replay.json) repeats the exact result. This is 37.33% below the stronger comparison. The [previous quantized policy](../expert/SPARSE2.md) got a smaller 218.918 µm² on this example. Evidence here covers mapping and setup timing. It cannot establish a routing gain or identify the contribution of any individual network.

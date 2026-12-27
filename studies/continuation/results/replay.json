@@ -1,0 +1,171 @@
+{
+  "accepted": true,
+  "cpu": 93.6314,
+  "evidence": {
+    "accepted": true,
+    "check": {
+      "all_outputs_defined": true,
+      "candidate": "bbf972f2ab8c84e49c864f7e1a77e690a400373529242ad3b7eb1da5bd5c22f0",
+      "canonical": false,
+      "cpu": 8.968,
+      "eligible": true,
+      "front_cpu": 1.1953,
+      "interface": [
+        [
+          "a",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "opcode",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 370.538,
+        "cec": true,
+        "cec_cpu": 1.2214,
+        "constants": {},
+        "met": true,
+        "sha": "9fee73614c165890713cce49167c8426bc205d7b52f20950ad7d443e97ce1d13",
+        "slack": 1.107793,
+        "sta_cpu": 0.6574,
+        "synth_cpu": 1.299
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 223.706,
+        "cec": true,
+        "cec_cpu": 0.8604,
+        "constants": {},
+        "met": true,
+        "sha": "dd8f33accc129659af6b3df9cc45d94ee509c7772556ec44848575a0f25834f8",
+        "slack": 1.048957,
+        "sta_cpu": 1.0161,
+        "synth_cpu": 1.8468
+      },
+      "sat": true,
+      "sat_cpu": 0.8709,
+      "source": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "spec": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "timing_rescue": false,
+      "top": "word_ops",
+      "verified": true,
+      "wall": 65.523
+    },
+    "independent": {
+      "all_outputs_defined": true,
+      "candidate": "bbf972f2ab8c84e49c864f7e1a77e690a400373529242ad3b7eb1da5bd5c22f0",
+      "canonical": false,
+      "cpu": 10.671,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 2.1548,
+      "front_cpu": 1.2887,
+      "interface": [
+        [
+          "a",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "opcode",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 370.538,
+        "cec": true,
+        "cec_cpu": 1.1098,
+        "constants": {},
+        "met": true,
+        "sha": "9fee73614c165890713cce49167c8426bc205d7b52f20950ad7d443e97ce1d13",
+        "slack": 1.107793,
+        "sta_cpu": 0.5951,
+        "synth_cpu": 1.2242
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 223.706,
+        "cec": true,
+        "cec_cpu": 0.861,
+        "constants": {},
+        "met": true,
+        "sha": "dd8f33accc129659af6b3df9cc45d94ee509c7772556ec44848575a0f25834f8",
+        "slack": 1.048957,
+        "sta_cpu": 0.6146,
+        "synth_cpu": 1.6696
+      },
+      "sat": true,
+      "sat_cpu": 0.7626,
+      "sim_cpu": 0.3874,
+      "simulation": {
+        "count": 4096,
+        "digest": "c45b0d37663c3a47e5367d075f5f93944e6328a4ca489ef42146cd09416dc5e7",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "spec": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+      "timing_rescue": false,
+      "top": "word_ops",
+      "verified": true,
+      "wall": 60.476
+    },
+    "mapped_fraction": 0.3962670495333812,
+    "reason": "verified improvement"
+  },
+  "reason": "verified replay",
+  "result": "bbf972f2ab8c84e49c864f7e1a77e690a400373529242ad3b7eb1da5bd5c22f0",
+  "source": "faabe29d6e8a5baf844c7c8c4b9c588d3257490ac5d73a8f135f13db6345615d",
+  "top": "word_ops",
+  "wall": 622.8299
+}
