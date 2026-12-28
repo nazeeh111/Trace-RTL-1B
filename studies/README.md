@@ -6,6 +6,8 @@
 
 ## Separate development studies
 
+[Conditional wire codes](lanes/README.md) compares 33 fits, delayed costs and classical search on controlled scans and Boolean trees.
+
 * [Learning to construct intermediate wires](transducer/README.md) measures how the result changes when classical search accounts for shared gates.
 
 * [Paired synthesis interventions](cascade/README.md) tests when two individually expensive edits save area together and when the effect disappears after routing.
