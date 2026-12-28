@@ -1,0 +1,1192 @@
+{
+  "cpu": 71.257052121,
+  "history": [
+    {
+      "epoch": 0,
+      "lr": 0.002,
+      "training": {
+        "cost": 3.8139756212429123,
+        "cpu": 2.5127054629999996,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.8911224770146373,
+        "cpu": 0.11964399000000014,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 0.0,
+            "edited": 0,
+            "exact": 201,
+            "local": 201,
+            "n": 358,
+            "observed": 358,
+            "oracle": 142.83061599731445,
+            "regret": 142.83061599731445,
+            "right": 0
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 0.0,
+            "edited": 0,
+            "exact": 2,
+            "local": 2,
+            "n": 37,
+            "observed": 37,
+            "oracle": 71.94580841064453,
+            "regret": 71.94580841064453,
+            "right": 0
+          }
+        }
+      }
+    },
+    {
+      "epoch": 1,
+      "lr": 0.001991958169691382,
+      "training": {
+        "cost": 3.4267152728947923,
+        "cpu": 2.254965392000001,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.561458896658274,
+        "cpu": 0.07819962099999955,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 59.148115158081055,
+            "edited": 92,
+            "exact": 189,
+            "local": 218,
+            "n": 358,
+            "observed": 296,
+            "oracle": 142.83061599731445,
+            "regret": 83.6825008392334,
+            "right": 14
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 53.46589756011963,
+            "edited": 37,
+            "exact": 10,
+            "local": 15,
+            "n": 37,
+            "observed": 22,
+            "oracle": 71.94580841064453,
+            "regret": 18.47991180419922,
+            "right": 10
+          }
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "lr": 0.001967970276711724,
+      "training": {
+        "cost": 3.206272646413098,
+        "cpu": 2.341740712,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.4080570849626426,
+        "cpu": 0.07276484999999866,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 53.23225116729736,
+            "edited": 56,
+            "exact": 204,
+            "local": 221,
+            "n": 358,
+            "observed": 327,
+            "oracle": 142.83061599731445,
+            "regret": 89.59835815429688,
+            "right": 13
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 48.34265327453613,
+            "edited": 37,
+            "exact": 11,
+            "local": 18,
+            "n": 37,
+            "observed": 22,
+            "oracle": 71.94580841064453,
+            "regret": 23.6031551361084,
+            "right": 11
+          }
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "lr": 0.0019284467605606094,
+      "training": {
+        "cost": 3.1319885924289554,
+        "cpu": 2.3096761469999976,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.380413055419922,
+        "cpu": 0.0809965780000006,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 60.06074333190918,
+            "edited": 59,
+            "exact": 199,
+            "local": 222,
+            "n": 358,
+            "observed": 323,
+            "oracle": 142.83061599731445,
+            "regret": 82.76986122131348,
+            "right": 10
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 51.50675964355469,
+            "edited": 37,
+            "exact": 9,
+            "local": 18,
+            "n": 37,
+            "observed": 22,
+            "oracle": 71.94580841064453,
+            "regret": 20.439048528671265,
+            "right": 9
+          }
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "lr": 0.0018740638795573723,
+      "training": {
+        "cost": 3.074430492729827,
+        "cpu": 2.320890557000002,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.3677597312287912,
+        "cpu": 0.09060408200000225,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 58.555192947387695,
+            "edited": 45,
+            "exact": 208,
+            "local": 215,
+            "n": 358,
+            "observed": 336,
+            "oracle": 142.83061599731445,
+            "regret": 84.27541732788086,
+            "right": 12
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 53.130741119384766,
+            "edited": 37,
+            "exact": 9,
+            "local": 14,
+            "n": 37,
+            "observed": 20,
+            "oracle": 71.94580841064453,
+            "regret": 18.81506872177124,
+            "right": 9
+          }
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "lr": 0.001805752139873761,
+      "training": {
+        "cost": 3.052963555805267,
+        "cpu": 2.477921212000002,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.397695416178783,
+        "cpu": 0.09378950900000049,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 56.53289604187012,
+            "edited": 55,
+            "exact": 200,
+            "local": 216,
+            "n": 358,
+            "observed": 323,
+            "oracle": 142.83061599731445,
+            "regret": 86.29770851135254,
+            "right": 11
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 49.30630874633789,
+            "edited": 36,
+            "exact": 7,
+            "local": 13,
+            "n": 37,
+            "observed": 17,
+            "oracle": 71.94580841064453,
+            "regret": 22.63949728012085,
+            "right": 7
+          }
+        }
+      }
+    },
+    {
+      "epoch": 6,
+      "lr": 0.0017246803743153545,
+      "training": {
+        "cost": 3.0104192270983914,
+        "cpu": 2.563636572,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.405628466739335,
+        "cpu": 0.09419552900000028,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 49.57515525817871,
+            "edited": 61,
+            "exact": 190,
+            "local": 213,
+            "n": 358,
+            "observed": 312,
+            "oracle": 142.83061599731445,
+            "regret": 93.25545120239258,
+            "right": 4
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 42.599557876586914,
+            "edited": 35,
+            "exact": 1,
+            "local": 10,
+            "n": 37,
+            "observed": 13,
+            "oracle": 71.94580841064453,
+            "regret": 29.346251964569092,
+            "right": 1
+          }
+        }
+      }
+    },
+    {
+      "epoch": 7,
+      "lr": 0.0016322357432681973,
+      "training": {
+        "cost": 2.959298303608451,
+        "cpu": 2.618572221000001,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.450488095842926,
+        "cpu": 0.08492404200000436,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 62.697585105895996,
+            "edited": 115,
+            "exact": 173,
+            "local": 223,
+            "n": 358,
+            "observed": 274,
+            "oracle": 142.83061599731445,
+            "regret": 80.13302421569824,
+            "right": 16
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 50.70068550109863,
+            "edited": 37,
+            "exact": 8,
+            "local": 16,
+            "n": 37,
+            "observed": 18,
+            "oracle": 71.94580841064453,
+            "regret": 21.245123863220215,
+            "right": 8
+          }
+        }
+      }
+    },
+    {
+      "epoch": 8,
+      "lr": 0.0015300000000000003,
+      "training": {
+        "cost": 2.905332777775875,
+        "cpu": 2.6069111130000024,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.377443437469738,
+        "cpu": 0.08370997800000168,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 51.934608459472656,
+            "edited": 59,
+            "exact": 197,
+            "local": 216,
+            "n": 358,
+            "observed": 320,
+            "oracle": 142.83061599731445,
+            "regret": 90.89599800109863,
+            "right": 9
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 44.09374809265137,
+            "edited": 32,
+            "exact": 4,
+            "local": 12,
+            "n": 37,
+            "observed": 18,
+            "oracle": 71.94580841064453,
+            "regret": 27.85205841064453,
+            "right": 4
+          }
+        }
+      }
+    },
+    {
+      "epoch": 9,
+      "lr": 0.0014197224264231845,
+      "training": {
+        "cost": 2.8526791472013304,
+        "cpu": 2.594734410000001,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.343937289115437,
+        "cpu": 0.11650422599999644,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 55.51982879638672,
+            "edited": 92,
+            "exact": 192,
+            "local": 222,
+            "n": 358,
+            "observed": 301,
+            "oracle": 142.83061599731445,
+            "regret": 87.31077766418457,
+            "right": 16
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 43.18104648590088,
+            "edited": 37,
+            "exact": 10,
+            "local": 15,
+            "n": 37,
+            "observed": 24,
+            "oracle": 71.94580841064453,
+            "regret": 28.76476001739502,
+            "right": 10
+          }
+        }
+      }
+    },
+    {
+      "epoch": 10,
+      "lr": 0.0013032899023963697,
+      "training": {
+        "cost": 2.7913817451113747,
+        "cpu": 2.5845872470000018,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.4288233192273356,
+        "cpu": 0.08111379700000043,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 51.523576736450195,
+            "edited": 88,
+            "exact": 189,
+            "local": 214,
+            "n": 358,
+            "observed": 300,
+            "oracle": 142.83061599731445,
+            "regret": 91.30703163146973,
+            "right": 9
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 41.86764907836914,
+            "edited": 37,
+            "exact": 3,
+            "local": 8,
+            "n": 37,
+            "observed": 18,
+            "oracle": 71.94580841064453,
+            "regret": 30.078160285949707,
+            "right": 3
+          }
+        }
+      }
+    },
+    {
+      "epoch": 11,
+      "lr": 0.0011826946206868482,
+      "training": {
+        "cost": 2.772188528324741,
+        "cpu": 2.3869385720000054,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.332709497579649,
+        "cpu": 0.08720127400000166,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 55.44916820526123,
+            "edited": 65,
+            "exact": 201,
+            "local": 221,
+            "n": 358,
+            "observed": 317,
+            "oracle": 142.83061599731445,
+            "regret": 87.38143539428711,
+            "right": 15
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 45.37456226348877,
+            "edited": 28,
+            "exact": 11,
+            "local": 15,
+            "n": 37,
+            "observed": 26,
+            "oracle": 71.94580841064453,
+            "regret": 26.571247100830078,
+            "right": 10
+          }
+        }
+      }
+    },
+    {
+      "epoch": 12,
+      "lr": 0.0010600000000000002,
+      "training": {
+        "cost": 2.687383769050477,
+        "cpu": 2.440518214000001,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.410888476078737,
+        "cpu": 0.07671089400000142,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 52.48962879180908,
+            "edited": 93,
+            "exact": 190,
+            "local": 222,
+            "n": 358,
+            "observed": 294,
+            "oracle": 142.83061599731445,
+            "regret": 90.34098052978516,
+            "right": 14
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 39.57791614532471,
+            "edited": 33,
+            "exact": 9,
+            "local": 15,
+            "n": 37,
+            "observed": 21,
+            "oracle": 71.94580841064453,
+            "regret": 32.36789608001709,
+            "right": 8
+          }
+        }
+      }
+    },
+    {
+      "epoch": 13,
+      "lr": 0.0009373053793131515,
+      "training": {
+        "cost": 2.6346810193829526,
+        "cpu": 2.3598728659999963,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.35869604915214,
+        "cpu": 0.08790091600000238,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 62.28634548187256,
+            "edited": 117,
+            "exact": 185,
+            "local": 227,
+            "n": 358,
+            "observed": 278,
+            "oracle": 142.83061599731445,
+            "regret": 80.54426765441895,
+            "right": 20
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 45.104228019714355,
+            "edited": 32,
+            "exact": 14,
+            "local": 16,
+            "n": 37,
+            "observed": 27,
+            "oracle": 71.94580841064453,
+            "regret": 26.841579914093018,
+            "right": 13
+          }
+        }
+      }
+    },
+    {
+      "epoch": 14,
+      "lr": 0.0008167100976036305,
+      "training": {
+        "cost": 2.6137009142748084,
+        "cpu": 2.507889689999999,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.3579424892723893,
+        "cpu": 0.09192182299999985,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 49.68679141998291,
+            "edited": 73,
+            "exact": 199,
+            "local": 222,
+            "n": 358,
+            "observed": 310,
+            "oracle": 142.83061599731445,
+            "regret": 93.14381408691406,
+            "right": 14
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 40.3192195892334,
+            "edited": 29,
+            "exact": 11,
+            "local": 14,
+            "n": 37,
+            "observed": 26,
+            "oracle": 71.94580841064453,
+            "regret": 31.62658929824829,
+            "right": 10
+          }
+        }
+      }
+    },
+    {
+      "epoch": 15,
+      "lr": 0.0007002775735768159,
+      "training": {
+        "cost": 2.549635015107066,
+        "cpu": 2.647049209000002,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.3095359269467144,
+        "cpu": 0.08496316099999746,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 50.373430252075195,
+            "edited": 88,
+            "exact": 186,
+            "local": 220,
+            "n": 358,
+            "observed": 297,
+            "oracle": 142.83061599731445,
+            "regret": 92.4571762084961,
+            "right": 9
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 42.1362190246582,
+            "edited": 31,
+            "exact": 6,
+            "local": 13,
+            "n": 37,
+            "observed": 23,
+            "oracle": 71.94580841064453,
+            "regret": 29.809587001800537,
+            "right": 5
+          }
+        }
+      }
+    },
+    {
+      "epoch": 16,
+      "lr": 0.0005900000000000002,
+      "training": {
+        "cost": 2.480894956999625,
+        "cpu": 2.446376172000001,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.35289872691618,
+        "cpu": 0.08365457100000384,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 54.10607719421387,
+            "edited": 100,
+            "exact": 191,
+            "local": 224,
+            "n": 358,
+            "observed": 297,
+            "oracle": 142.83061599731445,
+            "regret": 88.72453117370605,
+            "right": 18
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 42.19635486602783,
+            "edited": 35,
+            "exact": 13,
+            "local": 15,
+            "n": 37,
+            "observed": 27,
+            "oracle": 71.94580841064453,
+            "regret": 29.749455451965332,
+            "right": 13
+          }
+        }
+      }
+    },
+    {
+      "epoch": 17,
+      "lr": 0.0004877642567318025,
+      "training": {
+        "cost": 2.4235380750124147,
+        "cpu": 2.4948891979999956,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.3376749347708077,
+        "cpu": 0.09580635999999743,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 49.297099113464355,
+            "edited": 104,
+            "exact": 181,
+            "local": 221,
+            "n": 358,
+            "observed": 283,
+            "oracle": 142.83061599731445,
+            "regret": 93.53350830078125,
+            "right": 11
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 40.90971565246582,
+            "edited": 34,
+            "exact": 6,
+            "local": 12,
+            "n": 37,
+            "observed": 23,
+            "oracle": 71.94580841064453,
+            "regret": 31.036092281341553,
+            "right": 6
+          }
+        }
+      }
+    },
+    {
+      "epoch": 18,
+      "lr": 0.0003953196256846454,
+      "training": {
+        "cost": 2.3669086810953224,
+        "cpu": 2.5339884600000033,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.334034741257822,
+        "cpu": 0.08754446799999727,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 58.565823554992676,
+            "edited": 133,
+            "exact": 167,
+            "local": 226,
+            "n": 358,
+            "observed": 254,
+            "oracle": 142.83061599731445,
+            "regret": 84.2647876739502,
+            "right": 15
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 46.054429054260254,
+            "edited": 32,
+            "exact": 9,
+            "local": 16,
+            "n": 37,
+            "observed": 23,
+            "oracle": 71.94580841064453,
+            "regret": 25.891379833221436,
+            "right": 9
+          }
+        }
+      }
+    },
+    {
+      "epoch": 19,
+      "lr": 0.0003142478601262391,
+      "training": {
+        "cost": 2.3258420626322427,
+        "cpu": 2.498054540999995,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.360419258725044,
+        "cpu": 0.07704625399999543,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 49.83995342254639,
+            "edited": 103,
+            "exact": 183,
+            "local": 218,
+            "n": 358,
+            "observed": 291,
+            "oracle": 142.83061599731445,
+            "regret": 92.99065399169922,
+            "right": 13
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 40.73866271972656,
+            "edited": 33,
+            "exact": 7,
+            "local": 10,
+            "n": 37,
+            "observed": 25,
+            "oracle": 71.94580841064453,
+            "regret": 31.207143783569336,
+            "right": 7
+          }
+        }
+      }
+    },
+    {
+      "epoch": 20,
+      "lr": 0.00024593612044262764,
+      "training": {
+        "cost": 2.275800674140048,
+        "cpu": 2.426502487999997,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.3789185505339554,
+        "cpu": 0.08979012400000386,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 59.993767738342285,
+            "edited": 113,
+            "exact": 180,
+            "local": 226,
+            "n": 358,
+            "observed": 279,
+            "oracle": 142.83061599731445,
+            "regret": 82.83684349060059,
+            "right": 17
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 47.33619213104248,
+            "edited": 33,
+            "exact": 10,
+            "local": 15,
+            "n": 37,
+            "observed": 25,
+            "oracle": 71.94580841064453,
+            "regret": 24.60961389541626,
+            "right": 10
+          }
+        }
+      }
+    },
+    {
+      "epoch": 21,
+      "lr": 0.00019155323943939048,
+      "training": {
+        "cost": 2.2319332947806707,
+        "cpu": 2.3578401759999963,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.4442311292254058,
+        "cpu": 0.0786897949999883,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 47.968560218811035,
+            "edited": 114,
+            "exact": 172,
+            "local": 220,
+            "n": 358,
+            "observed": 274,
+            "oracle": 142.83061599731445,
+            "regret": 94.8620491027832,
+            "right": 11
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 41.045063972473145,
+            "edited": 33,
+            "exact": 5,
+            "local": 12,
+            "n": 37,
+            "observed": 21,
+            "oracle": 71.94580841064453,
+            "regret": 30.900742053985596,
+            "right": 5
+          }
+        }
+      }
+    },
+    {
+      "epoch": 22,
+      "lr": 0.00015202972328827585,
+      "training": {
+        "cost": 2.2022262262919594,
+        "cpu": 2.526417887000008,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.432151290957488,
+        "cpu": 0.0866158420000005,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 53.3502779006958,
+            "edited": 116,
+            "exact": 174,
+            "local": 221,
+            "n": 358,
+            "observed": 274,
+            "oracle": 142.83061599731445,
+            "regret": 89.48033142089844,
+            "right": 13
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 43.89239978790283,
+            "edited": 33,
+            "exact": 7,
+            "local": 13,
+            "n": 37,
+            "observed": 22,
+            "oracle": 71.94580841064453,
+            "regret": 28.053409576416016,
+            "right": 7
+          }
+        }
+      }
+    },
+    {
+      "epoch": 23,
+      "lr": 0.00012804183030861826,
+      "training": {
+        "cost": 2.1694104060564454,
+        "cpu": 2.400203779000009,
+        "details": {
+          "all": {},
+          "mapped": {},
+          "start": {}
+        }
+      },
+      "validation": {
+        "cost": 3.4305575999467735,
+        "cpu": 0.07784449899999402,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 51.64001274108887,
+            "edited": 125,
+            "exact": 169,
+            "local": 220,
+            "n": 358,
+            "observed": 267,
+            "oracle": 142.83061599731445,
+            "regret": 91.19059753417969,
+            "right": 13
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 44.50771427154541,
+            "edited": 34,
+            "exact": 7,
+            "local": 13,
+            "n": 37,
+            "observed": 23,
+            "oracle": 71.94580841064453,
+            "regret": 27.438096046447754,
+            "right": 7
+          }
+        }
+      }
+    }
+  ],
+  "info": {
+    "batch": 128,
+    "data": "355177c0afdafea553bf5bf5344aa27888c52e36e0f881baadd6826033493fc4",
+    "end": 384,
+    "epochs": 24,
+    "kind": "joint",
+    "layers": 2,
+    "lr": 0.002,
+    "method": "immediate",
+    "observed": 0,
+    "rank": 48,
+    "seed": 1823,
+    "source": "7174dc55c6e27f48845c2f3317025604df4eef4e0846c2e0c6b739d4a331b370",
+    "width": 80
+  },
+  "peak_kib": 350192,
+  "stats": {
+    "choices": 11856,
+    "delayed": 0,
+    "mapped": 0,
+    "params": 353270,
+    "parents": 347,
+    "positive": 1340,
+    "states": 3528,
+    "validation": 358
+  },
+  "validation": {
+    "initial": {
+      "hash": "2421a8be5bc164c1fa3a5b390f1357c3ece28b626e694a7fd7a65720be3a52fd",
+      "score": {
+        "cost": 4.70327606680673,
+        "cpu": 0.07181256299999461,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": -5.447147458791733,
+            "edited": 358,
+            "exact": 1,
+            "local": 205,
+            "n": 358,
+            "observed": 1,
+            "oracle": 142.83061599731445,
+            "regret": 148.27776336669922,
+            "right": 1
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": -0.3148540258407593,
+            "edited": 37,
+            "exact": 0,
+            "local": 2,
+            "n": 37,
+            "observed": 0,
+            "oracle": 71.94580841064453,
+            "regret": 72.26066207885742,
+            "right": 0
+          }
+        }
+      }
+    },
+    "int8": {
+      "hash": "539fe4a6650069d7a977462909bafec5c6d3c54af263aeb1cd0e528eb45ed964",
+      "score": {
+        "cost": 3.4322587764462944,
+        "cpu": 0.08863726300000963,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 52.561442375183105,
+            "edited": 129,
+            "exact": 168,
+            "local": 224,
+            "n": 358,
+            "observed": 262,
+            "oracle": 142.83061599731445,
+            "regret": 90.2691650390625,
+            "right": 13
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 45.153541564941406,
+            "edited": 34,
+            "exact": 7,
+            "local": 14,
+            "n": 37,
+            "observed": 21,
+            "oracle": 71.94580841064453,
+            "regret": 26.7922682762146,
+            "right": 7
+          }
+        }
+      }
+    },
+    "last": {
+      "hash": "0b650f7fe2a9eb2f1231734d8031ee9c57613ee4cee6962f820ac8614ab742d3",
+      "score": {
+        "cost": 3.4305575999467735,
+        "cpu": 0.07602886400000841,
+        "details": {
+          "all": {
+            "action": 157,
+            "benefit": 51.64001274108887,
+            "edited": 125,
+            "exact": 169,
+            "local": 220,
+            "n": 358,
+            "observed": 267,
+            "oracle": 142.83061599731445,
+            "regret": 91.19059753417969,
+            "right": 13
+          },
+          "mapped": {},
+          "start": {
+            "action": 35,
+            "benefit": 44.50771427154541,
+            "edited": 34,
+            "exact": 7,
+            "local": 13,
+            "n": 37,
+            "observed": 23,
+            "oracle": 71.94580841064453,
+            "regret": 27.438096046447754,
+            "right": 7
+          }
+        }
+      }
+    }
+  },
+  "wall": 436.2273578508757
+}

@@ -1,0 +1,1392 @@
+{
+  "artifacts": {
+    "initial": {
+      "checksum": "82b29415e43640582701816c34d6ab18a3f338a5815eefff672a4ff2dde3f1a9",
+      "validation": {
+        "cost": 0.05235617800000014,
+        "stats": {
+          "mapped": {
+            "area": 94.44641697406769,
+            "correct": 154,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.2980424165725708,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 54.186719596385956
+          },
+          "mapped.exchange": {
+            "area": 28.3147474527359,
+            "correct": 31,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.07368600368499756,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 14.336163461208344
+          },
+          "mapped.hidden": {
+            "area": 35.86194467544556,
+            "correct": 82,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.18470633029937744,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 24.229058742523193
+          },
+          "mapped.interval": {
+            "area": 30.26972484588623,
+            "correct": 41,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 15.621497392654419
+          },
+          "routed": {
+            "area": 11.127665281295776,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 7.405167460441589
+          },
+          "routed.exchange": {
+            "area": 11.127665281295776,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 7.405167460441589
+          }
+        },
+        "total": 0.6208033103209275
+      }
+    },
+    "int8": {
+      "checksum": "ff71c34d561e6ed9fff09a0f909251799e0602b6c5fba3e2d74c2347fdfdb15f",
+      "validation": {
+        "cost": 0.05971203800000069,
+        "stats": {
+          "mapped": {
+            "area": 10.46894896030426,
+            "correct": 148,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.638882040977478,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 26.480464339256287
+          },
+          "mapped.exchange": {
+            "area": 3.786325454711914,
+            "correct": 30,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.192535400390625,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 7.710935831069946
+          },
+          "mapped.hidden": {
+            "area": 3.6830642223358154,
+            "correct": 79,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.4008190631866455,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 7.512317419052124
+          },
+          "mapped.interval": {
+            "area": 2.9995592832565308,
+            "correct": 39,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.04552757740020752,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 11.257211089134216
+          },
+          "routed": {
+            "area": 2.5617629289627075,
+            "correct": 18,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.0491030216217041,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.5812978744506836
+          },
+          "routed.exchange": {
+            "area": 2.5617629289627075,
+            "correct": 18,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.0491030216217041,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.5812978744506836
+          }
+        },
+        "total": 0.22333170129702642
+      }
+    },
+    "last": {
+      "checksum": "4a4fdd84a67fbafe80d17aebb59ab4a96d4306673c1093bc490c8fce563be6ef",
+      "validation": {
+        "cost": 0.05253519200000056,
+        "stats": {
+          "mapped": {
+            "area": 10.023517549037933,
+            "correct": 152,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.6330045461654663,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 26.827350556850433
+          },
+          "mapped.exchange": {
+            "area": 3.7045180201530457,
+            "correct": 30,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.192535400390625,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 7.8280380964279175
+          },
+          "mapped.hidden": {
+            "area": 3.50202339887619,
+            "correct": 81,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.4008190631866455,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 7.475616455078125
+          },
+          "mapped.interval": {
+            "area": 2.8169761300086975,
+            "correct": 41,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 11.52369600534439
+          },
+          "routed": {
+            "area": 2.4540096521377563,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.8326372504234314
+          },
+          "routed.exchange": {
+            "area": 2.4540096521377563,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.8326372504234314
+          }
+        },
+        "total": 0.21766924628844628
+      }
+    }
+  },
+  "config": {
+    "batch": 16,
+    "code": "8df0d7ac426683e5414a533a40220899c4ffa36c4cba23d338509b3a35a97867",
+    "depth": 2,
+    "epochs": 14,
+    "lr": 0.004,
+    "method": "paired",
+    "seed": 1331,
+    "stamp": {
+      "manifest": "6f573875eb85b4f4c581dc97f888749dae57e0f770534212965bdf51b0c95327",
+      "routed": {
+        "train.exchange": 121,
+        "valid.exchange": 20
+      },
+      "sources": [
+        [
+          "exchange",
+          "80"
+        ],
+        [
+          "interval",
+          "80"
+        ],
+        [
+          "hidden",
+          "64"
+        ]
+      ]
+    },
+    "width": 32
+  },
+  "cpu": 12.620560326,
+  "epochs": [
+    {
+      "epoch": 0,
+      "test": {
+        "cost": 0.11201318900000068,
+        "stats": {
+          "mapped": {
+            "area": 17.978066504001617,
+            "correct": 156,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.256375789642334,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 38.40063387155533
+          },
+          "mapped.exchange": {
+            "area": 6.967506051063538,
+            "correct": 31,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.07368600368499756,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 10.471673727035522
+          },
+          "mapped.hidden": {
+            "area": 6.498656392097473,
+            "correct": 84,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.14303970336914062,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 6.648880839347839
+          },
+          "mapped.interval": {
+            "area": 4.511904060840607,
+            "correct": 41,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 21.280079305171967
+          },
+          "routed": {
+            "area": 3.1225541830062866,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 5.288499295711517
+          },
+          "routed.exchange": {
+            "area": 3.1225541830062866,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 5.288499295711517
+          }
+        },
+        "total": 0.2804599129236661
+      },
+      "train": {
+        "cost": 0.8620775939999996,
+        "stats": {},
+        "total": 0.3501934318831473
+      }
+    },
+    {
+      "epoch": 1,
+      "test": {
+        "cost": 0.08271728099999898,
+        "stats": {
+          "mapped": {
+            "area": 11.152408957481384,
+            "correct": 155,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.2980424165725708,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 28.67823576927185
+          },
+          "mapped.exchange": {
+            "area": 4.785677671432495,
+            "correct": 31,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.07368600368499756,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 8.32322072982788
+          },
+          "mapped.hidden": {
+            "area": 3.91629421710968,
+            "correct": 83,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.18470633029937744,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 10.829360723495483
+          },
+          "mapped.interval": {
+            "area": 2.450437068939209,
+            "correct": 41,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 9.525654315948486
+          },
+          "routed": {
+            "area": 2.39250111579895,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 3.168929100036621
+          },
+          "routed.exchange": {
+            "area": 2.39250111579895,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 3.168929100036621
+          }
+        },
+        "total": 0.245490163564682
+      },
+      "train": {
+        "cost": 0.9180577150000007,
+        "stats": {},
+        "total": 0.24238015470480678
+      }
+    },
+    {
+      "epoch": 2,
+      "test": {
+        "cost": 0.06485017099999979,
+        "stats": {
+          "mapped": {
+            "area": 10.62609601020813,
+            "correct": 156,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.2980424165725708,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 30.83765411376953
+          },
+          "mapped.exchange": {
+            "area": 4.589922487735748,
+            "correct": 31,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.07368600368499756,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 8.468762159347534
+          },
+          "mapped.hidden": {
+            "area": 3.6945800185203552,
+            "correct": 83,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.18470633029937744,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 6.483309388160706
+          },
+          "mapped.interval": {
+            "area": 2.3415935039520264,
+            "correct": 42,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 15.885582566261292
+          },
+          "routed": {
+            "area": 3.3663044571876526,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 4.138621389865875
+          },
+          "routed.exchange": {
+            "area": 3.3663044571876526,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 4.138621389865875
+          }
+        },
+        "total": 0.22847664126983055
+      },
+      "train": {
+        "cost": 0.7868729480000001,
+        "stats": {},
+        "total": 0.21933882119077625
+      }
+    },
+    {
+      "epoch": 3,
+      "test": {
+        "cost": 0.06219463600000008,
+        "stats": {
+          "mapped": {
+            "area": 9.64535653591156,
+            "correct": 157,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.2980424165725708,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 27.33312726020813
+          },
+          "mapped.exchange": {
+            "area": 4.216894567012787,
+            "correct": 31,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.07368600368499756,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 7.815370798110962
+          },
+          "mapped.hidden": {
+            "area": 3.259014666080475,
+            "correct": 84,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.18470633029937744,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 8.338128566741943
+          },
+          "mapped.interval": {
+            "area": 2.1694473028182983,
+            "correct": 42,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 11.179627895355225
+          },
+          "routed": {
+            "area": 2.3575876355171204,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 3.170426666736603
+          },
+          "routed.exchange": {
+            "area": 2.3575876355171204,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 3.170426666736603
+          }
+        },
+        "total": 0.23956083563657907
+      },
+      "train": {
+        "cost": 0.8073534530000002,
+        "stats": {},
+        "total": 0.22402003422530012
+      }
+    },
+    {
+      "epoch": 4,
+      "test": {
+        "cost": 0.05919261699999989,
+        "stats": {
+          "mapped": {
+            "area": 9.108952820301056,
+            "correct": 157,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.2980424165725708,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 29.083215355873108
+          },
+          "mapped.exchange": {
+            "area": 3.7614551782608032,
+            "correct": 31,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.07368600368499756,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 8.191490054130554
+          },
+          "mapped.hidden": {
+            "area": 3.168646991252899,
+            "correct": 84,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.18470633029937744,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 6.462619066238403
+          },
+          "mapped.interval": {
+            "area": 2.1788506507873535,
+            "correct": 42,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 14.42910623550415
+          },
+          "routed": {
+            "area": 2.4251717925071716,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 3.9873157739639282
+          },
+          "routed.exchange": {
+            "area": 2.4251717925071716,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 3.9873157739639282
+          }
+        },
+        "total": 0.2342267884657933
+      },
+      "train": {
+        "cost": 0.7361440180000001,
+        "stats": {},
+        "total": 0.22135787479805225
+      }
+    },
+    {
+      "epoch": 5,
+      "test": {
+        "cost": 0.06001584899999912,
+        "stats": {
+          "mapped": {
+            "area": 9.112539231777191,
+            "correct": 156,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.5340564250946045,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 29.799190878868103
+          },
+          "mapped.exchange": {
+            "area": 3.9473483562469482,
+            "correct": 31,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.07368600368499756,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 8.492750644683838
+          },
+          "mapped.hidden": {
+            "area": 3.0586745738983154,
+            "correct": 85,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.42072033882141113,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 6.319108605384827
+          },
+          "mapped.interval": {
+            "area": 2.1065163016319275,
+            "correct": 40,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 14.987331628799438
+          },
+          "routed": {
+            "area": 2.6268011927604675,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 4.310520708560944
+          },
+          "routed.exchange": {
+            "area": 2.6268011927604675,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 4.310520708560944
+          }
+        },
+        "total": 0.21663826933273903
+      },
+      "train": {
+        "cost": 0.8396088169999993,
+        "stats": {},
+        "total": 0.2136169642661557
+      }
+    },
+    {
+      "epoch": 6,
+      "test": {
+        "cost": 0.05779871400000047,
+        "stats": {
+          "mapped": {
+            "area": 9.250032842159271,
+            "correct": 157,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.5340564250946045,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 24.133695483207703
+          },
+          "mapped.exchange": {
+            "area": 3.997935712337494,
+            "correct": 31,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.07368600368499756,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 7.240037560462952
+          },
+          "mapped.hidden": {
+            "area": 3.08622670173645,
+            "correct": 84,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.42072033882141113,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 7.242578506469727
+          },
+          "mapped.interval": {
+            "area": 2.165870428085327,
+            "correct": 42,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 9.651079416275024
+          },
+          "routed": {
+            "area": 2.548604190349579,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.8684515953063965
+          },
+          "routed.exchange": {
+            "area": 2.548604190349579,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.8684515953063965
+          }
+        },
+        "total": 0.20944012243014115
+      },
+      "train": {
+        "cost": 0.7393415440000002,
+        "stats": {},
+        "total": 0.22027172795449845
+      }
+    },
+    {
+      "epoch": 7,
+      "test": {
+        "cost": 0.06699994499999917,
+        "stats": {
+          "mapped": {
+            "area": 10.229928255081177,
+            "correct": 158,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.5273394584655762,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 23.70672583580017
+          },
+          "mapped.exchange": {
+            "area": 3.752700388431549,
+            "correct": 31,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.07368600368499756,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 7.2959654331207275
+          },
+          "mapped.hidden": {
+            "area": 3.7718436121940613,
+            "correct": 84,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.42072033882141113,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 6.552384376525879
+          },
+          "mapped.interval": {
+            "area": 2.7053842544555664,
+            "correct": 43,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.03293311595916748,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 9.858376026153564
+          },
+          "routed": {
+            "area": 2.6334179639816284,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.7309913635253906
+          },
+          "routed.exchange": {
+            "area": 2.6334179639816284,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.7309913635253906
+          }
+        },
+        "total": 0.23522039904044226
+      },
+      "train": {
+        "cost": 0.8383906979999995,
+        "stats": {},
+        "total": 0.21467957284414407
+      }
+    },
+    {
+      "epoch": 8,
+      "test": {
+        "cost": 0.0632666620000002,
+        "stats": {
+          "mapped": {
+            "area": 10.307599902153015,
+            "correct": 158,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.5074381828308105,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 25.601154446601868
+          },
+          "mapped.exchange": {
+            "area": 3.9744800329208374,
+            "correct": 32,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.07368600368499756,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 7.778542637825012
+          },
+          "mapped.hidden": {
+            "area": 3.5390440821647644,
+            "correct": 83,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.4008190631866455,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 6.641924262046814
+          },
+          "mapped.interval": {
+            "area": 2.7940757870674133,
+            "correct": 43,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.03293311595916748,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 11.180687546730042
+          },
+          "routed": {
+            "area": 2.5811136960983276,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 4.780501306056976
+          },
+          "routed.exchange": {
+            "area": 2.5811136960983276,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 4.780501306056976
+          }
+        },
+        "total": 0.2289278621856983
+      },
+      "train": {
+        "cost": 0.7842523989999997,
+        "stats": {},
+        "total": 0.21716694759600091
+      }
+    },
+    {
+      "epoch": 9,
+      "test": {
+        "cost": 0.052186619000000434,
+        "stats": {
+          "mapped": {
+            "area": 10.464099645614624,
+            "correct": 154,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.626287579536438,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 21.848715722560883
+          },
+          "mapped.exchange": {
+            "area": 4.5365517139434814,
+            "correct": 30,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.192535400390625,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 6.578047752380371
+          },
+          "mapped.hidden": {
+            "area": 3.287337899208069,
+            "correct": 81,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.4008190631866455,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 7.137887716293335
+          },
+          "mapped.interval": {
+            "area": 2.6402100324630737,
+            "correct": 43,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.03293311595916748,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 8.132780253887177
+          },
+          "routed": {
+            "area": 2.5934044122695923,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.628221869468689
+          },
+          "routed.exchange": {
+            "area": 2.5934044122695923,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.628221869468689
+          }
+        },
+        "total": 0.20454267011238977
+      },
+      "train": {
+        "cost": 0.7610917420000014,
+        "stats": {},
+        "total": 0.20212607838288701
+      }
+    },
+    {
+      "epoch": 10,
+      "test": {
+        "cost": 0.04181941100000053,
+        "stats": {
+          "mapped": {
+            "area": 12.929049611091614,
+            "correct": 149,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.6330045461654663,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 22.19948649406433
+          },
+          "mapped.exchange": {
+            "area": 3.90441632270813,
+            "correct": 29,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.192535400390625,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 6.804890394210815
+          },
+          "mapped.hidden": {
+            "area": 4.889293670654297,
+            "correct": 80,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.4008190631866455,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 6.406636953353882
+          },
+          "mapped.interval": {
+            "area": 4.135339617729187,
+            "correct": 40,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 8.987959146499634
+          },
+          "routed": {
+            "area": 2.4415035247802734,
+            "correct": 18,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.4218350052833557
+          },
+          "routed.exchange": {
+            "area": 2.4415035247802734,
+            "correct": 18,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.4218350052833557
+          }
+        },
+        "total": 0.22917181253433228
+      },
+      "train": {
+        "cost": 0.7578121020000008,
+        "stats": {},
+        "total": 0.20974751554354273
+      }
+    },
+    {
+      "epoch": 11,
+      "test": {
+        "cost": 0.05491498900000025,
+        "stats": {
+          "mapped": {
+            "area": 9.686869084835052,
+            "correct": 151,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.6330045461654663,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 23.461326718330383
+          },
+          "mapped.exchange": {
+            "area": 4.129779279232025,
+            "correct": 30,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.192535400390625,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 7.0655951499938965
+          },
+          "mapped.hidden": {
+            "area": 3.1422953009605408,
+            "correct": 80,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.4008190631866455,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 6.578577041625977
+          },
+          "mapped.interval": {
+            "area": 2.4147945046424866,
+            "correct": 41,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 9.81715452671051
+          },
+          "routed": {
+            "area": 2.505256474018097,
+            "correct": 17,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.08523595333099365,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.3753488659858704
+          },
+          "routed.exchange": {
+            "area": 2.505256474018097,
+            "correct": 17,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.08523595333099365,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.3753488659858704
+          }
+        },
+        "total": 0.2052974494603964
+      },
+      "train": {
+        "cost": 0.7083257990000007,
+        "stats": {},
+        "total": 0.21882851542246462
+      }
+    },
+    {
+      "epoch": 12,
+      "test": {
+        "cost": 0.058873028000000716,
+        "stats": {
+          "mapped": {
+            "area": 11.72050666809082,
+            "correct": 151,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.6330045461654663,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 23.238869428634644
+          },
+          "mapped.exchange": {
+            "area": 4.968623101711273,
+            "correct": 30,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.192535400390625,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 7.001701831817627
+          },
+          "mapped.hidden": {
+            "area": 4.028349161148071,
+            "correct": 80,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.4008190631866455,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 6.566484808921814
+          },
+          "mapped.interval": {
+            "area": 2.723534405231476,
+            "correct": 41,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 9.670682787895203
+          },
+          "routed": {
+            "area": 2.9824018478393555,
+            "correct": 17,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.08523595333099365,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 4.41879540681839
+          },
+          "routed.exchange": {
+            "area": 2.9824018478393555,
+            "correct": 17,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.08523595333099365,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 4.41879540681839
+          }
+        },
+        "total": 0.2059433368536142
+      },
+      "train": {
+        "cost": 0.7258068909999995,
+        "stats": {},
+        "total": 0.19828328941807602
+      }
+    },
+    {
+      "epoch": 13,
+      "test": {
+        "cost": 0.07901326999999903,
+        "stats": {
+          "mapped": {
+            "area": 10.023517549037933,
+            "correct": 152,
+            "count": 128,
+            "misses": 2,
+            "pairs": 239,
+            "regret": 0.6330045461654663,
+            "rows": 26,
+            "size_regret": 0.2980424165725708,
+            "time": 26.827350556850433
+          },
+          "mapped.exchange": {
+            "area": 3.7045180201530457,
+            "correct": 30,
+            "count": 34,
+            "misses": 2,
+            "pairs": 48,
+            "regret": 0.192535400390625,
+            "rows": 9,
+            "size_regret": 0.07368600368499756,
+            "time": 7.8280380964279175
+          },
+          "mapped.hidden": {
+            "area": 3.50202339887619,
+            "correct": 81,
+            "count": 50,
+            "misses": 0,
+            "pairs": 131,
+            "regret": 0.4008190631866455,
+            "rows": 8,
+            "size_regret": 0.18470633029937744,
+            "time": 7.475616455078125
+          },
+          "mapped.interval": {
+            "area": 2.8169761300086975,
+            "correct": 41,
+            "count": 44,
+            "misses": 0,
+            "pairs": 60,
+            "regret": 0.0396500825881958,
+            "rows": 9,
+            "size_regret": 0.0396500825881958,
+            "time": 11.52369600534439
+          },
+          "routed": {
+            "area": 2.4540096521377563,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.8326372504234314
+          },
+          "routed.exchange": {
+            "area": 2.4540096521377563,
+            "correct": 19,
+            "count": 20,
+            "misses": 0,
+            "pairs": 30,
+            "regret": 0.010886549949645996,
+            "rows": 5,
+            "size_regret": 0.010886549949645996,
+            "time": 2.8326372504234314
+          }
+        },
+        "total": 0.21766924628844628
+      },
+      "train": {
+        "cost": 0.8851775289999999,
+        "stats": {},
+        "total": 0.19307825481048738
+      }
+    }
+  ],
+  "peak_kib": 373844,
+  "sizes": {
+    "gates": 421411,
+    "graphs": 928,
+    "parameters": 6000,
+    "train": 198,
+    "valid": 26
+  },
+  "wall": 92.11301205400378
+}

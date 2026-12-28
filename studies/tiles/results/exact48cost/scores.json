@@ -1,0 +1,405 @@
+{
+  "anchor": {
+    "better": 0,
+    "cpu": 1.1385865259999992,
+    "hard": 3998,
+    "loss": 6546.996162414551,
+    "n": 96,
+    "novel": 96,
+    "reference": 2645,
+    "slots": 721,
+    "soft": 6546.996154785156,
+    "worse": 95
+  },
+  "checks": {
+    "initial": {
+      "score": {
+        "better": 0,
+        "cpu": 0.5232928240000092,
+        "hard": 4556,
+        "loss": 6024.653949737549,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 6024.653854370117,
+        "worse": 96
+      },
+      "sha": "1227b40355e8e00c1a8b1e86b50b553b9125ae15b42da2819115f9cca790cf23"
+    },
+    "int8": {
+      "score": {
+        "better": 0,
+        "cpu": 0.5799868119999871,
+        "hard": 3083,
+        "loss": 3103.8038425445557,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3103.8038635253906,
+        "worse": 75
+      },
+      "sha": "faaa9181b42ab00a80f0184bdfc8e6bc0e9569065aabf003bbc67c7cf80e3f26"
+    },
+    "last": {
+      "score": {
+        "better": 0,
+        "cpu": 0.5298153869999851,
+        "hard": 3083,
+        "loss": 3102.978042602539,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3102.978042602539,
+        "worse": 75
+      },
+      "sha": "37c4e521f43fd38b9245477b35aacab62ee52c4a582aa7944c770a3dc75a4ca9"
+    }
+  },
+  "config": {
+    "batch": 24,
+    "code": "b63966c30f4089e4523b049c123bcaa80b96a7d78b4fb84e680b4321b134c860",
+    "depth": 3,
+    "epochs": 12,
+    "lesson": "cost",
+    "lr": 0.002,
+    "rounds": 2,
+    "seed": 1237,
+    "stamp": "61129586ef7965e376799e8fc890f0f0414904aceded519facd4ee85d2718402",
+    "train": 384,
+    "valid": 96,
+    "width": 96
+  },
+  "cpu": 136.80033477,
+  "log": [
+    {
+      "epoch": 0,
+      "training": {
+        "better": 1,
+        "cpu": 9.459936144,
+        "hard": 13359,
+        "loss": 18385.869598388672,
+        "n": 384,
+        "novel": 384,
+        "reference": 10600,
+        "slots": 3005,
+        "soft": 14092.064529418945,
+        "worse": 325
+      },
+      "validation": {
+        "better": 0,
+        "cpu": 0.5815511329999978,
+        "hard": 3233,
+        "loss": 3272.5624618530273,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3272.562526702881,
+        "worse": 84
+      }
+    },
+    {
+      "epoch": 1,
+      "training": {
+        "better": 1,
+        "cpu": 10.805436326999999,
+        "hard": 12757,
+        "loss": 16271.57392501831,
+        "n": 384,
+        "novel": 384,
+        "reference": 10600,
+        "slots": 3005,
+        "soft": 12854.155975341797,
+        "worse": 303
+      },
+      "validation": {
+        "better": 0,
+        "cpu": 0.5165544480000008,
+        "hard": 3150,
+        "loss": 3157.6593914031982,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3157.659381866455,
+        "worse": 80
+      }
+    },
+    {
+      "epoch": 2,
+      "training": {
+        "better": 1,
+        "cpu": 10.718409248,
+        "hard": 12460,
+        "loss": 15725.115177154541,
+        "n": 384,
+        "novel": 384,
+        "reference": 10600,
+        "slots": 3005,
+        "soft": 12499.165641784668,
+        "worse": 289
+      },
+      "validation": {
+        "better": 0,
+        "cpu": 0.7189611199999959,
+        "hard": 3091,
+        "loss": 3108.5627059936523,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3108.5626945495605,
+        "worse": 77
+      }
+    },
+    {
+      "epoch": 3,
+      "training": {
+        "better": 1,
+        "cpu": 10.259786000000005,
+        "hard": 12389,
+        "loss": 15639.038349151611,
+        "n": 384,
+        "novel": 384,
+        "reference": 10600,
+        "slots": 3005,
+        "soft": 12435.358177185059,
+        "worse": 289
+      },
+      "validation": {
+        "better": 0,
+        "cpu": 0.5147364919999973,
+        "hard": 3077,
+        "loss": 3103.1997661590576,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3103.199737548828,
+        "worse": 76
+      }
+    },
+    {
+      "epoch": 4,
+      "training": {
+        "better": 1,
+        "cpu": 9.452559677000004,
+        "hard": 12337,
+        "loss": 15556.103427886963,
+        "n": 384,
+        "novel": 384,
+        "reference": 10600,
+        "slots": 3005,
+        "soft": 12385.3196144104,
+        "worse": 286
+      },
+      "validation": {
+        "better": 0,
+        "cpu": 0.5426780350000016,
+        "hard": 3104,
+        "loss": 3133.034225463867,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3133.034225463867,
+        "worse": 75
+      }
+    },
+    {
+      "epoch": 5,
+      "training": {
+        "better": 1,
+        "cpu": 9.611238031999996,
+        "hard": 12366,
+        "loss": 15558.822624206543,
+        "n": 384,
+        "novel": 384,
+        "reference": 10600,
+        "slots": 3005,
+        "soft": 12399.825187683105,
+        "worse": 289
+      },
+      "validation": {
+        "better": 0,
+        "cpu": 0.5328875430000011,
+        "hard": 3093,
+        "loss": 3114.6627349853516,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3114.6627349853516,
+        "worse": 74
+      }
+    },
+    {
+      "epoch": 6,
+      "training": {
+        "better": 1,
+        "cpu": 10.520390175000003,
+        "hard": 12336,
+        "loss": 15508.680953979492,
+        "n": 384,
+        "novel": 384,
+        "reference": 10600,
+        "slots": 3005,
+        "soft": 12363.105087280273,
+        "worse": 282
+      },
+      "validation": {
+        "better": 0,
+        "cpu": 0.6014900370000049,
+        "hard": 3071,
+        "loss": 3090.0181045532227,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3090.018096923828,
+        "worse": 74
+      }
+    },
+    {
+      "epoch": 7,
+      "training": {
+        "better": 1,
+        "cpu": 10.022383442999995,
+        "hard": 12285,
+        "loss": 15456.916973114014,
+        "n": 384,
+        "novel": 384,
+        "reference": 10600,
+        "slots": 3005,
+        "soft": 12320.905517578125,
+        "worse": 281
+      },
+      "validation": {
+        "better": 0,
+        "cpu": 0.5624735680000015,
+        "hard": 3082,
+        "loss": 3101.924909591675,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3101.924945831299,
+        "worse": 76
+      }
+    },
+    {
+      "epoch": 8,
+      "training": {
+        "better": 1,
+        "cpu": 9.741021236999998,
+        "hard": 12295,
+        "loss": 15459.666046142578,
+        "n": 384,
+        "novel": 384,
+        "reference": 10600,
+        "slots": 3005,
+        "soft": 12327.779014587402,
+        "worse": 281
+      },
+      "validation": {
+        "better": 0,
+        "cpu": 0.5637811870000036,
+        "hard": 3091,
+        "loss": 3107.520378112793,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3107.5203857421875,
+        "worse": 75
+      }
+    },
+    {
+      "epoch": 9,
+      "training": {
+        "better": 1,
+        "cpu": 9.948171798999994,
+        "hard": 12286,
+        "loss": 15436.805095672607,
+        "n": 384,
+        "novel": 384,
+        "reference": 10600,
+        "slots": 3005,
+        "soft": 12309.145572662354,
+        "worse": 283
+      },
+      "validation": {
+        "better": 0,
+        "cpu": 0.8111641149999969,
+        "hard": 3083,
+        "loss": 3098.4838886260986,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3098.4838333129883,
+        "worse": 75
+      }
+    },
+    {
+      "epoch": 10,
+      "training": {
+        "better": 1,
+        "cpu": 9.95605932800001,
+        "hard": 12279,
+        "loss": 15423.858890533447,
+        "n": 384,
+        "novel": 384,
+        "reference": 10600,
+        "slots": 3005,
+        "soft": 12299.719493865967,
+        "worse": 284
+      },
+      "validation": {
+        "better": 0,
+        "cpu": 0.4867407220000075,
+        "hard": 3079,
+        "loss": 3098.011224746704,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3098.0111923217773,
+        "worse": 76
+      }
+    },
+    {
+      "epoch": 11,
+      "training": {
+        "better": 1,
+        "cpu": 9.869807493999986,
+        "hard": 12270,
+        "loss": 15419.740112304688,
+        "n": 384,
+        "novel": 384,
+        "reference": 10600,
+        "slots": 3005,
+        "soft": 12293.54906463623,
+        "worse": 282
+      },
+      "validation": {
+        "better": 0,
+        "cpu": 0.6044035060000112,
+        "hard": 3083,
+        "loss": 3102.978042602539,
+        "n": 96,
+        "novel": 96,
+        "reference": 2645,
+        "slots": 721,
+        "soft": 3102.978042602539,
+        "worse": 75
+      }
+    }
+  ],
+  "parameters": 358220,
+  "peak_kib": 607384,
+  "wall": 457.2797995279543
+}

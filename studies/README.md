@@ -6,6 +6,8 @@
 
 ## Separate development studies
 
+[Ordered gate construction](microcode/README.md) includes 73 compact fits, a local arithmetic optimizer, a reproducible pair of individually expensive edits and a processor result that changes rank after electrical repair.
+
 [Conditional wire codes](lanes/README.md) compares 33 fits, delayed costs and classical search on controlled scans and Boolean trees.
 
 * [Learning to construct intermediate wires](transducer/README.md) measures how the result changes when classical search accounts for shared gates.

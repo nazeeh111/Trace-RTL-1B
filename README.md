@@ -4,6 +4,10 @@
 
 **[Trace-RTL-1B V2](studies/expert/SPARSE2.md) is a sparse Transformer that writes local Boolean programs.** It has 1,000,509,889 neural parameters in total and uses 1,293,889 per decision. A learned tree routes each state to one of 1,216 trained paths through four feed-forward blocks. The shared Transformer was pretrained from scratch on synthetic logic. [Install V2](studies/expert/SPARSE2.md#use) for offline use. The [original V1](forge/SPARSE.md) remains available for reproducing the frozen comparisons.
 
+**[Two expensive edits, one smaller circuit](studies/microcode/README.md)** · [Paper](paper/ordered.pdf) · [LaTeX](paper/ordered.tex) · [Run the INT8 optimizer](studies/microcode/README.md#run-the-int8-optimizer)
+
+On a synthetic 20-bit task, two edits each raised routed area. Together they cut it from 349.790 to 275.044 µm² despite using more logic nodes. The [executable example](studies/weave/example_pair.py) shows why that construction works and where it fails. It came from a training search. On a previously studied SCR1 processor block the learned optimizer beat greedy construction before routing and lost afterward. The [records](studies/microcode/results/scr1) include both results.
+
 V2 learns which gates make future outputs possible from fewer wires. We continued all paths on 477,876 fitting states. With the same updated shared network, cheapest-action hits at 2,507 development starting states rose from 2,213 to 2,252. These are local supervision targets. They do not measure savings on unseen RTL.
 
 The [counterfactual decoder](studies/continuation/README.md) trains from 300,666 forced decisions and their consequences. Its [ledger](studies/continuation/results/branches.json.gz) includes failed continuations. In 1,210 states, every cheapest observed continuation began by keeping both operands and adding a live wire. The [new processor study](studies/independent/PROTOCOL.md) locks 50 comparisons before collecting RTL. A better local decision can still lose after mapping.

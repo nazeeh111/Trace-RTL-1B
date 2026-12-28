@@ -1,0 +1,321 @@
+\pdfoutput=1
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+
+\title{When Two Expensive Edits Make a Smaller Circuit\\
+\large Ordered synthesis of programmable arithmetic slices}
+\author{Anonymous}
+\date{}
+\newcommand{\um}{\ensuremath{\mu\mathrm{m}^2}}
+\newcommand{\R}{\mathcal{R}}
+\begin{document}
+\maketitle
+\begin{abstract}
+An arithmetic unit can share a wire across instructions whose visible
+functions differ. We study a backward constructor that preserves the
+joint requirements on three internal wires. In a retrospective screen of
+1,260 synthetic training circuits, we find 13 cases where two edits each
+increase mapped area, yet one ordering beats the initial implementation,
+the reverse ordering and a fixed constructor. A 20-bit example saves
+21.37\% of routed cell area despite using five more nodes in its logic
+graph. We derive the resulting Boolean identity and explain why it cannot
+implement ordinary full addition in this representation. Finding such
+cases and predicting them are different problems. A compact neural
+constructor improves mapped area by 0.80\% on a second development set,
+while a version retrained on its own decisions loses 0.18\%. On one
+processor block the smaller learned mapping becomes larger than a
+classical alternative after routing. The evidence supports exploring
+expensive intermediate programs but leaves the learning problem open.
+\end{abstract}
+
+\section{What must a learned optimizer discover?}
+Consider a bank of bit slices. Each instruction configures the same
+physical gates. If an intermediate wire must be the propagate signal
+of an adder in every mode, its meaning is fixed before optimization.
+If its meaning can vary, an expression computed for one instruction
+may be available to another at almost no incremental cost. The price
+of that freedom is a coupled problem over logic and control.
+
+ShortCircuit searches over gate choices \cite{short}, while CircuitAR
+predicts circuits from truth tables \cite{ar}. ROVER uses verified
+rewrites to explore equivalent register-transfer-level (RTL)
+designs \cite{rover}. VeriReason uses testbench feedback \cite{vr},
+ChipSeek integrates electronic design automation into reinforcement
+learning \cite{chip}, and Alpha-RTL updates a policy at test
+time \cite{alpha}. We ask a narrower experimental question. When does
+a commitment that looks expensive now lead to a smaller completed
+implementation, and can a frozen model predict the difference?
+
+\newpage
+\section{Synthesis by joint inverse images}
+For one control word and input bits $a,b$, three local signals $p,v,z$
+describe a monotone one-bit state transition and a readout. In an active
+arithmetic mode the incoming state $c$ determines
+\begin{equation}
+ c'=(p\land c)\lor(\neg p\land v),\qquad y=z\oplus c .
+\end{equation}
+In a logic mode we can suppress the state contribution or hold a
+constant state. In a flag mode an explicit terminal readout can replace
+the regular bus. A complement of the internal state also changes the
+initial state, output and terminal function. All legal control values
+must be covered.
+
+For each of the four input rows $x=(a,b)$, a mask $M_x$ represents a
+subset of the eight triples. Hold the chosen state coding fixed across
+the four rows. Multiple valid codings give a relation
+\begin{equation}
+ \R=\bigcup_{d\in D}\prod_{x\in\{0,1\}^2} M_{d,x}.
+\end{equation}
+Taking an independent union on each row would permit contradictory
+choices of the same control signal. A command $g$ updates one wire
+using a Boolean gate, a multiplexer, or an inversion on an input. Let
+$g_{x,s}$ denote the resulting map on triples with scalar control $s$.
+The inverse step is
+\begin{equation}
+ \R'=\bigcup_{d,s}\prod_x\{t\in\{0,1\}^3:g_{x,s}(t)\in M_{d,x}\}.
+\end{equation}
+The control is free to differ across instructions. Substitution gives
+an induction proof that any surviving witness satisfies the original
+rows after the commands run in reverse. A separate forward interpreter
+checks this property, including the state and flag conventions.
+
+\paragraph{Search.}
+The alphabet has 273 commands. A deterministic solver completes the
+three residual expressions using a catalogue of attainable two-input
+truth functions. It can reuse scalar leaves across a word. The
+catalogue prices trees with free scalar steering, so a cheap completion
+can still require an expensive controller. Each extension re-solves
+the residual expressions. One extension therefore changes more than
+one physical gate. We compare these complete programs under the same
+compiler and prefix topology.
+
+\paragraph{Data boundaries.}
+An original generator creates 8,192 fitting, 384 selection and 192
+transfer parents before edits. The split separates recurrence families
+and excludes collisions of small exhaustive word signatures under
+operand exchange and opcode relabeling. The selection panels below
+come from the same three families. Neither is an unseen processor test.
+
+\newpage
+\section{An ordered intervention with a physical effect}
+On the first 1,260 training parents we sampled one trajectory per
+parent using graph estimates and parent-specific seeds. Of these, 798
+had at least two commands and all required prefix timings. In 124, the
+final program beat every earlier prefix while an intermediate step
+increased mapped area over the empty program. We recompiled alternative
+orders and isolated commands. Of 70 two-command cases, 37 had distinct
+edits and a full, timing-feasible comparison. Both singles cost more than
+the root in 23. In 13 of those the pair also beat the reverse order and
+the fixed construction. These are conditional counts from a search.
+They cannot estimate prevalence in real processors.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrrr}
+\hline
+Training case & Fixed & Root & $A$ & $B$ & $A,B$ & $B,A$\\
+\hline
+39 & 479.598 & 479.598 & 528.010 & 541.576 & 499.548 & 552.482\\
+331 & 230.622 & 243.656 & 257.222 & 268.128 & 237.006 & 264.404\\
+346 & 350.588 & 349.790 & 369.208 & 357.770 & 275.044 & 314.146\\
+\hline
+\end{tabular}
+\end{center}
+\noindent
+Table 1. Routed cell area (\um) for three selected diagnostics. Letters
+are case-specific backward commands. Each distinct graph was checked
+and routed twice with the same die and settings. All 34 trials passed
+the synthetic source and implementation checks, extracted setup timing,
+electrical and routing checks. The fixed and root circuits coincide in
+case 39. Repeating a deterministic flow checks reproducibility without
+measuring variation across seeds.
+
+\paragraph{Why order matters.}
+On 20-bit case 346, command $A$ selects between the first two
+coordinates using the third. Command $B$ ORs the first with the
+complement of the third. In backward order $(A,B)$, a completed
+terminal triple $(u,r,w)$ first runs $B$ and then $A$, yielding
+\begin{align}
+ p&=u\lor\neg w,\qquad v=r,\\
+ z&=(\neg w\land p)\lor(w\land r)=\neg w\lor r .
+\end{align}
+Thus two results can share $\neg w$. The circuit grows from 422 to 427
+AND nodes but shrinks from 349.790 to 275.044 \um, with 0.864381 ns
+routed slack. The algebra proves a sharing opportunity. It does not
+attribute the entire physical change to that single wire.
+
+There is a sharp boundary to reuse. Whenever $p=0$, the equations
+force $z=v$. For full addition, inputs $00$ and $11$ both kill
+propagation. The two required settling values differ, yet both require
+the same zero-state sum. Complementing the state preserves this
+contradiction. The shortcut alone cannot implement that instruction.
+
+\newpage
+\section{Can a neural network predict the better path?}
+For a sampled prefix $s$, let $P(s)$ estimate whole-word graph size by
+extrapolating the marginal cost from widths three and four. For a
+sampled tree $T$, the best observed descendant is
+\begin{equation}
+ D_T(s)=\min_{u\in T:\,s\text{ is a prefix of }u}P(u).
+\end{equation}
+This includes stopping. It is an upper bound on the best proxy attainable
+by arbitrary extensions, conditional on the completion procedure.
+A shared encoder embeds column truth functions and decoder structure.
+A residual network combines them with command and relation features.
+The 91,781-parameter model has four outputs for immediate and deferred
+graph cost, area and delay. It sees 475 input features per program and
+receives no implementation results during inference.
+
+For one output and a group of valid labels, center $16\log y$ and the
+prediction $f$ separately to get $t$ and $q$. Write
+$\pi(u)=\mathrm{softmax}(-u/0.65)$. The loss for that group is
+\begin{equation}
+ L=\frac{1}{n}\sum_i {\rm SmoothL1}_{0.75}(q_i-t_i)
+   +0.38\,{\rm KL}\bigl(\pi(t)\,\Vert\,\pi(q)\bigr).
+\end{equation}
+We sum the immediate and deferred losses with weights 1 and 0.65.
+Joint training also applies weights 0.72 and $0.72\cdot0.24$ to area
+and delay when at least two measurements exist. There are 23,350
+visited prefixes on 934 training parents, 562 matched mapped labels
+and 90 validation parents. Each generator expands up to four successive
+commands, retains one prefix per step and commits to one final program
+before mapping. The fixed search uses the same expansion rule with
+terminal tree cost. Proposal times differ even at equal search width.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrr}
+\hline
+First emitted program & Graph & Mapped & Wins/losses & CPU s\\
+\hline
+Fixed price, first 96 & 0.00 & 0.00 & -- & 8.81\\
+Immediate readout, joint fit & 1.27 & $-0.77$ & 33/41 & 10.97\\
+Deferred readout, joint fit & 0.75 & $-1.11$ & 33/44 & 10.95\\
+Deferred, graph labels alone & 1.78 & 0.39 & 36/31 & 10.54\\
+\hline
+Fixed price, next 128 & 0.00 & 0.00 & -- & 11.93\\
+Prior graph-only model & 3.27 & 0.80 & 46/44 & 13.71\\
+Refit, graph labels alone & 3.71 & $-0.18$ & 45/52 & 13.78\\
+Refit, joint labels & 3.60 & $-0.04$ & 41/50 & 14.03\\
+\hline
+\end{tabular}
+\end{center}
+\noindent
+Table 2. Mean signed percentage saved relative to fixed price within
+each panel. Ties contribute zero. All entries shown met setup timing.
+CPU seconds cover proposal generation for each row.
+
+\newpage
+\section{A ranking reversal on a processor}
+We selected the combinational integer unit of the SCR1 processor
+during development. An INT8 model trained on joint labels supplied the
+backward gate decisions. A fixed switch decomposition and prefix
+topology completed the arithmetic unit. The comparator used greedy
+gate construction, a different carry network and the original movement
+strategy. These are selected complete implementations. Several choices
+changed together, so the difference cannot be attributed to learning.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrr}
+\hline
+ & Mapped \um & Slack (ns) & Routed \um & Slack (ns)\\
+\hline
+Original RTL & 1324.414 & 0.187527 & 1834.070 & 0.174417\\
+Greedy construction & 998.032 & 0.036777 & 1306.060 & 0.139877\\
+Neural construction & 977.550 & 0.005795 & 1386.126 & 0.189983\\
+\hline
+\end{tabular}
+\end{center}
+\noindent
+Table 3. Nangate45 with a common 2 ns combinational constraint.
+The original uses the best feasible mapping of eight, then the paired
+layout uses that mapping. The other seven recipes were not reranked
+after routing. The two candidates and their common reference use the
+same 80~$\mu$m square die.
+
+The learned mapping saves 20.482 \um{} against greedy, but adds
+408.576 \um{} through implementation, compared with 308.028 \um{}
+for greedy. The learned result is consequently 6.13\% larger after
+routing.
+
+We repeated the placement flow with intermediate snapshots. Boundary
+buffers cost the same 157.206 \um{} in both circuits. Electrical repair
+then added 251.370 \um{} to the learned design and 148.960 \um{} to
+greedy. Of that 102.410 \um{} gap, only 10.374 \um{} came from the
+difference in buffer growth. The remaining gap was in other cells.
+Subsequent setup repair and detailed placement added 1.862 \um{} to
+greedy. Both replays matched the placement timing of the routed runs.
+
+The independent checks include Yosys SAT, EQY, mapped
+equivalence, 4,589 simulation inputs and repeated OpenROAD routing
+with extracted timing. Both candidates have zero reported electrical
+and routing violations. The learned local optimization and its
+independent replay took 400.12 and 309.29 CPU seconds. Repeated
+candidate audits and layout took another 560.78 CPU seconds for the
+learned version and 404.41 for greedy, excluding the shared reference.
+These CPU experiments used no GPU. They provide no silicon measurements.
+
+\paragraph{Interpretation.}
+A model trained on its own additional trajectories improved estimated
+graph size and lost mapped area in Table 2. Even a successful area
+prediction at mapping could lead to the opposite choice at routing
+in Table 3. The pair in Table 1 was mined retrospectively. We have
+no evidence that a learned policy would find it prospectively on an
+unseen processor family. These results motivate explicit prediction
+of implementation overhead and controls with the circuit input removed.
+A matched comparison with a coding agent on unseen families remains open.
+
+\newpage
+\section{Reproduction and scope}
+The companion code and data use the directory \texttt{studies/}. Run
+\texttt{sequence\_receipts.py} for
+the trajectory counts, then \texttt{weave/example\_pair.py}
+to check the identity, the five implementations and the exclusion of
+full addition. The independent per-case graph check uses a decision
+diagram of a literal word recurrence. Physical evaluation on the
+synthetic examples uses the verified fixed graph as an anchor for
+source and mapped equivalence. It uses the same implementation
+settings for every variant of a given parent.
+
+Run \texttt{program\_receipts.py} for Table 2. The graph column
+uses the measured size of the completed AND-inverter graph. The area
+column uses mapped cell area and static timing. For each circuit $i$
+with baseline area $B_i$ and emitted area $A_i$, the signed score is
+\begin{equation}
+ \frac{100}{n}\sum_{i=1}^n(1-A_i/B_i).
+\end{equation}
+The first panel's graph-only model had mean mapped savings of
+$-0.22$, $-1.33$ and $3.35$ percent in its three selection families.
+On the next panel the same respective family means were approximately
+$0.00$, $1.56$ and $0.77$ percent. With only three families and adaptive
+development choices, uncertainty about a new family dominates
+precision in the reported mean.
+
+For Table 3, use \texttt{microcode/reproduce\_scr1.sh} with the
+reconstructed processor and technology files. No sequential
+retiming, reset changes, new environmental assumptions, or relaxation
+of the timing constraint are permitted. All tables concern research
+flows. Production qualification requires additional process corners
+and signoff.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{short} D. Tsaras et al. ShortCircuit: AlphaZero-Driven Circuit
+Design. arXiv:2408.09858, 2024.
+\bibitem{ar} H. Wu et al. Architect of the Bits World: Masked
+Autoregressive Modeling for Circuit Generation Guided by Truth Table.
+arXiv:2502.12751, 2025.
+\bibitem{rover} S. Coward, T. Drane, and G. A. Constantinides.
+ROVER: RTL Optimization via Verified E-Graph Rewriting.
+arXiv:2406.12421, 2024.
+\bibitem{vr} Y. Wang et al. VeriReason: Reinforcement Learning with
+Testbench Feedback for Reasoning-Enhanced Verilog Generation.
+arXiv:2505.11849, 2025.
+\bibitem{chip} Z. Chen et al. ChipSeek: Optimizing Verilog Generation
+via EDA-Integrated Reinforcement Learning. arXiv:2507.04736, 2025.
+\bibitem{alpha} P. Zhou et al. Alpha-RTL: Test-Time Training for RTL
+Hardware Optimization. arXiv:2606.05253, 2026.
+\end{thebibliography}
+\end{document}

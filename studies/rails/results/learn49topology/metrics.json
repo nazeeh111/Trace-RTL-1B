@@ -1,0 +1,889 @@
+{
+  "cpu": 13.271834250000001,
+  "log": [
+    {
+      "epoch": 0,
+      "train": {
+        "cpu": 3.533336622,
+        "loss": 2.0290090027977437,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.011999950999999953,
+        "loss": 1.3314861059188843,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 482,
+          "error": 147.0498719215393,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 22.39655113220215,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 1,
+      "train": {
+        "cpu": 0.08768897800000097,
+        "loss": 1.9054471703136668,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.010887344000000354,
+        "loss": 1.3163182735443115,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 504,
+          "error": 147.14325833320618,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 21.833900451660156,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "cpu": 0.13697166899999935,
+        "loss": 1.6898433334687177,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.01190075599999929,
+        "loss": 1.4499245882034302,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 496,
+          "error": 162.48444509506226,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 2,
+          "square_error": 20.444175720214844,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "cpu": 0.11567245100000001,
+        "loss": 1.616044447001289,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.01355744099999967,
+        "loss": 1.303558588027954,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 517,
+          "error": 146.87421822547913,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 2,
+          "square_error": 21.10554313659668,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "train": {
+        "cpu": 0.11845347500000081,
+        "loss": 1.6072417609831866,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.012110727000001376,
+        "loss": 1.3160861730575562,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 520,
+          "error": 148.83794236183167,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 3,
+          "square_error": 20.963298797607422,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "train": {
+        "cpu": 0.11939749499999941,
+        "loss": 1.5771475427290973,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.012559278000001228,
+        "loss": 1.3358423709869385,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 522,
+          "error": 152.03184485435486,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 2,
+          "square_error": 20.678936004638672,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 6,
+      "train": {
+        "cpu": 0.12134101400000041,
+        "loss": 1.5713313074672923,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.01203945399999995,
+        "loss": 1.3138643503189087,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 516,
+          "error": 149.2435188293457,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 2,
+          "square_error": 20.79779624938965,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 7,
+      "train": {
+        "cpu": 0.10055301500000091,
+        "loss": 1.567662255904254,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.013361302999999936,
+        "loss": 1.3136404752731323,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 522,
+          "error": 148.9239137172699,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.88644790649414,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 8,
+      "train": {
+        "cpu": 0.08590322899999947,
+        "loss": 1.563284371880924,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.010501892000000623,
+        "loss": 1.3530888557434082,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 523,
+          "error": 153.17872047424316,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 2,
+          "square_error": 20.75257110595703,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 9,
+      "train": {
+        "cpu": 0.0968753410000005,
+        "loss": 1.561103428111357,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.010115877000000495,
+        "loss": 1.331304669380188,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 521,
+          "error": 150.52850317955017,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.722883224487305,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 10,
+      "train": {
+        "cpu": 0.11339510500000038,
+        "loss": 1.555062484741211,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.015773935999998656,
+        "loss": 1.3308217525482178,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 521,
+          "error": 150.97222566604614,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 2,
+          "square_error": 20.706693649291992,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 11,
+      "train": {
+        "cpu": 0.09869255999999993,
+        "loss": 1.5501814155017628,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.01073997699999829,
+        "loss": 1.3268624544143677,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 524,
+          "error": 150.9631314277649,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.52855682373047,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 12,
+      "train": {
+        "cpu": 0.09737365199999992,
+        "loss": 1.548915160403532,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.011755692000001261,
+        "loss": 1.3260960578918457,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 529,
+          "error": 150.873286485672,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.36726188659668,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 13,
+      "train": {
+        "cpu": 0.10330926600000012,
+        "loss": 1.5465713935739853,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.012287819999999172,
+        "loss": 1.3306039571762085,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 523,
+          "error": 151.33497786521912,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.4642391204834,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 14,
+      "train": {
+        "cpu": 0.09443827099999957,
+        "loss": 1.5395715531180887,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.010380644999999689,
+        "loss": 1.3678728342056274,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 522,
+          "error": 155.7547299861908,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 2,
+          "square_error": 20.52058982849121,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 15,
+      "train": {
+        "cpu": 0.096913322999999,
+        "loss": 1.5407566631541532,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.010867164999998735,
+        "loss": 1.3471375703811646,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 522,
+          "error": 153.14702558517456,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.513364791870117,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 16,
+      "train": {
+        "cpu": 0.10273737099999991,
+        "loss": 1.5336821990854599,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.010445193999998992,
+        "loss": 1.3336092233657837,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 521,
+          "error": 151.46125316619873,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.466354370117188,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 17,
+      "train": {
+        "cpu": 0.10769261199999924,
+        "loss": 1.5308434261995203,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.014715132000000963,
+        "loss": 1.355485200881958,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 523,
+          "error": 154.31387948989868,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 3,
+          "square_error": 20.495697021484375,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 18,
+      "train": {
+        "cpu": 0.1150162899999998,
+        "loss": 1.532707356004154,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.01127761499999913,
+        "loss": 1.3675894737243652,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 522,
+          "error": 155.72665452957153,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.39714813232422,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 19,
+      "train": {
+        "cpu": 0.10530185999999908,
+        "loss": 1.5251510592067943,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.011106454000000099,
+        "loss": 1.3391776084899902,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 522,
+          "error": 152.13439798355103,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.482032775878906,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 20,
+      "train": {
+        "cpu": 0.09874537299999986,
+        "loss": 1.5206302502576043,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.01159517199999982,
+        "loss": 1.3561328649520874,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 526,
+          "error": 153.75917148590088,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.283245086669922,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 21,
+      "train": {
+        "cpu": 0.11003563399999905,
+        "loss": 1.5199236939935123,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.00914626800000029,
+        "loss": 1.3653110265731812,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 524,
+          "error": 154.42736840248108,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.244766235351562,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 22,
+      "train": {
+        "cpu": 0.09456193199999952,
+        "loss": 1.5176774270394269,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.012187370999999558,
+        "loss": 1.3377541303634644,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 522,
+          "error": 151.463383436203,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.45827293395996,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 23,
+      "train": {
+        "cpu": 0.13406899199999955,
+        "loss": 1.517205194865956,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.014498365000001456,
+        "loss": 1.3565467596054077,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 523,
+          "error": 153.72040343284607,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.340221405029297,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 24,
+      "train": {
+        "cpu": 0.1291008680000001,
+        "loss": 1.5106954406289492,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.012707836000000583,
+        "loss": 1.349315881729126,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 522,
+          "error": 153.00040435791016,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 2,
+          "square_error": 20.28415870666504,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 25,
+      "train": {
+        "cpu": 0.11078600000000094,
+        "loss": 1.5091672841240378,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.013930058999999773,
+        "loss": 1.3478519916534424,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 523,
+          "error": 152.8583960533142,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.243282318115234,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 26,
+      "train": {
+        "cpu": 0.10574012500000052,
+        "loss": 1.508593664449804,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.011649102999999883,
+        "loss": 1.3541014194488525,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 524,
+          "error": 153.59209775924683,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 2,
+          "square_error": 20.179590225219727,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 27,
+      "train": {
+        "cpu": 0.09727592899999848,
+        "loss": 1.5077706996132345,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.01074672000000021,
+        "loss": 1.3569039106369019,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 524,
+          "error": 153.8411350250244,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.194515228271484,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 28,
+      "train": {
+        "cpu": 0.09275135900000109,
+        "loss": 1.5068729526856366,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.009803380000001027,
+        "loss": 1.360569953918457,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 524,
+          "error": 154.2820110321045,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 2,
+          "square_error": 20.20903968811035,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 29,
+      "train": {
+        "cpu": 0.09089362399999956,
+        "loss": 1.5054704483817605,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.012008266999998796,
+        "loss": 1.3498857021331787,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 522,
+          "error": 153.1304576396942,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.257274627685547,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 30,
+      "train": {
+        "cpu": 0.10217495499999885,
+        "loss": 1.5043487738160526,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.011299966999999356,
+        "loss": 1.3577576875686646,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 522,
+          "error": 153.98887014389038,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.24041175842285,
+          "squares": 5
+        }
+      }
+    },
+    {
+      "epoch": 31,
+      "train": {
+        "cpu": 0.10189175600000056,
+        "loss": 1.5030160974053774,
+        "metrics": {}
+      },
+      "validation": {
+        "cpu": 0.01000691300000156,
+        "loss": 1.3582240343093872,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 521,
+          "error": 154.08976340293884,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 2,
+          "square_error": 20.2233943939209,
+          "squares": 5
+        }
+      }
+    }
+  ],
+  "peak_kib": 321412,
+  "performance": {
+    "initial": {
+      "sha": "719c6472c3c8b1b74e010057ab8cd2094adb3e96012eb696f6a0646cfe1bb0ac",
+      "test": {
+        "cpu": 0.009426114000000041,
+        "loss": 1.3612719774246216,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.2849615812301636,
+          "correct": 476,
+          "error": 148.8404257297516,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 22.61482048034668,
+          "squares": 5
+        }
+      }
+    },
+    "int8": {
+      "sha": "2e49db49592d554c8e219412def6544391c23b00b80c8061d1780c41d7758747",
+      "test": {
+        "cpu": 0.012890869999999666,
+        "loss": 1.355170488357544,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 521,
+          "error": 153.63403940200806,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 1,
+          "square_error": 20.187734603881836,
+          "squares": 5
+        }
+      }
+    },
+    "last": {
+      "sha": "829d877270bd5ebfd9f952b4ae32d16bed8058ea8933275495c99d1a537ff8aa",
+      "test": {
+        "cpu": 0.0094246009999992,
+        "loss": 1.3582240343093872,
+        "metrics": {
+          "attempts": 137,
+          "chosen": 0.1973731517791748,
+          "correct": 521,
+          "error": 154.08976340293884,
+          "gate": 0.23623549938201904,
+          "gate_correct": 458,
+          "n": 11,
+          "pairs": 665,
+          "same": 2,
+          "square_error": 20.2233943939209,
+          "squares": 5
+        }
+      }
+    }
+  },
+  "stamp": {
+    "batch": 16,
+    "end": 96,
+    "engine": "6374cd8ffdc230a0d8f19c88a4f1349a8e47d09c8602911736f795eadba5e76e",
+    "epochs": 32,
+    "hidden": 64,
+    "kind": "topology",
+    "lr": 0.002,
+    "method": "joint",
+    "rank": 16,
+    "seed": 1933,
+    "source": "1d13dd0162c2b7d73a0a0d0bddf14395047f3f495c2b7130c9caa1098d3adee6"
+  },
+  "stats": {
+    "params": 17972,
+    "steps": 42372,
+    "total": 1061,
+    "train": 85,
+    "validation": 11
+  },
+  "wall": 59.07748921890743
+}
