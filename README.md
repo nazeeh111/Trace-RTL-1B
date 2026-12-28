@@ -8,6 +8,8 @@
 
 On a synthetic 20-bit task, two edits each raised routed area. Together they cut it from 349.790 to 275.044 µm² despite using more logic nodes. The [executable example](studies/weave/example_pair.py) shows why that construction works and where it fails. It came from a training search. On a previously studied SCR1 processor block the learned optimizer beat greedy construction before routing and lost afterward. The [records](studies/microcode/results/scr1) include both results.
 
+[How an ALU keeps its flags](studies/latent/README.md) traces a carry through instructions whose output bus hides it. A classical reconstruction of the previously studied Amber A23 ALU saved 11.07% in routed cell area versus default ABC. The [paired records](studies/latent/results/layout) also show why a smaller RVX implementation is ineligible. These are development controls for evaluating learned construction.
+
 V2 learns which gates make future outputs possible from fewer wires. We continued all paths on 477,876 fitting states. With the same updated shared network, cheapest-action hits at 2,507 development starting states rose from 2,213 to 2,252. These are local supervision targets. They do not measure savings on unseen RTL.
 
 The [counterfactual decoder](studies/continuation/README.md) trains from 300,666 forced decisions and their consequences. Its [ledger](studies/continuation/results/branches.json.gz) includes failed continuations. In 1,210 states, every cheapest observed continuation began by keeping both operands and adding a live wire. The [new processor study](studies/independent/PROTOCOL.md) locks 50 comparisons before collecting RTL. A better local decision can still lose after mapping.
