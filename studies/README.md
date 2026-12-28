@@ -2,6 +2,8 @@
 
 [The original protocol](../forge/evaluation/PROTOCOL.md) and its 34 optimization programs were frozen at [e3c507f](https://github.com/nazeeh111/Trace-RTL-1B/commit/e3c507f26bf5caa2f89cd7bee7bed9944582cf9b) before the developer opened this collection. The collector had already finished sourcing the modules, recording exclusions and proving the normalized instances. The compiler, weights and scoring rules are unchanged. The [normalized source registry](../forge/evaluation/normalized.json) identifies evaluation inputs by exact bytes and top name.
 
+[The full mapped comparison](CPU.md) covers all 34 programs, including failed proposals, agent baselines and the separate CPU overrun ledger.
+
 ## Separate development studies
 
 * [Learning to construct intermediate wires](transducer/README.md) measures how the result changes when classical search accounts for shared gates.
