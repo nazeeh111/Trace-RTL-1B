@@ -1,0 +1,269 @@
+{
+  "AleksandarKostovic/Riscy-SoC": {
+    "files": {
+      "LICENSE": "1645f556c5eb27e7c1408eaeb302faa858d954ee6778af6e6943c2ea983251bc",
+      "rtl/cpu/alu.v": "29ce2cd59792df5791737a0381ad3bb94cc928cd0b6ee878883d5fe0b287f4ba"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "ArasValizadeh/MIPS-Pipeline": {
+    "files": {
+      "LICENSE": "4dfcaf7c27d19fdeefacc990b32df2c5fbbb21813f2123e4a309f9a64b480073",
+      "rtl/common/ALU.v": "bac4fb31c1181a439bc379751a344d671cad03b127a4e751cc7921fdaa579013",
+      "rtl/common/ALUControl.v": "2c47d6a91467b92cec86f0d56477f022012c9f97d8473a0989a163e75cfeeda2"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "Davidls10/riscv-pipelined-core-sv": {
+    "files": {
+      "LICENSE": "c49df3e154867f442d582555dd1e99501b6fb5edf120edff2119481ac1a74629",
+      "processor/alu.sv": "68fde2f747cc7e508d64310339fe3bd112a59ab21b9bc6c6e8b8c9e86fd175a4"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "GabbedT/ApogeoRV": {
+    "files": {
+      "LICENSE": "9db0e788739b347b2a9d686a14d35f3fdf73cdabb0b5ef6a9ba5b3f430f840bb",
+      "hw/_apogeoRV.f": "0a4259c594a3432a000edce5bab2e866a2c823cad6538bbb374ff69b9507ad52",
+      "hw/back_end/exu/integer_unit.sv": "4487f9e0e6a0157391d13d088dcb104a0a92521843c28f47f6bef47d04c5bfd8",
+      "hw/front_end/decoder/integer_decoder.sv": "463e3f165d26e6fecd4cfd8bc032e39a253d2fd95b100e51e4429b20f356762d",
+      "hw/inc/headers/apogeo_configuration.svh": "df8a56e593caea5df94a9c14688212093378a5a9201255b7395e546796ff5ed5",
+      "hw/inc/headers/apogeo_exception_vectors.svh": "e46732242c0f84057ec53465eddf6cd172e340fb34e35bb71f82ca4129d3e5a5",
+      "hw/inc/headers/apogeo_memory_map.svh": "e78b2f16a389462b72cf918300b4dff69ac5e8b1cd08e6ac0a14a91d39f57bdd",
+      "hw/inc/pkg/apogeo_operations_pkg.sv": "0b1ba66f769b8068aab49e0cb4497eab1068b89d63ec854fbe2e0aaa705175be",
+      "hw/inc/pkg/apogeo_pkg.sv": "3a9ee627c566f917f5742e8bd3019ba54f5379a7daf156cef40d8d21c58d7b04",
+      "hw/inc/pkg/exu/control_status_registers_pkg.sv": "2daca1dc4703805454ad501d0f34dcca9808b1c060f58e291a39994e52f856ad",
+      "hw/inc/pkg/exu/store_unit_pkg.sv": "0996ebf6d69acb3c69fcc64fef84b56d6553d138f956ef078d6d171d799a90ef",
+      "hw/inc/pkg/riscv_instructions_pkg.sv": "79a17aa74ccc0f1334999dfc32cb64fd10ad64edcb48d02b769d23b47ee00ea4",
+      "hw/inc/test_include.svh": "77641e5df0a1dc1ae7ea67061a1cfee5ed0607826c80f1ad782ae5ec694fa319"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Both selected units include their own MIT notices. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "OnMason/RV32I-Pipelined-Processor": {
+    "files": {
+      "LICENSE": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "rtl/rv32i_alu.sv": "a5f68a65affdf8fdd259c6fed1eafa21d897f12dd33ba904ce32166f81435c90",
+      "rtl/rv32i_branch_cmp.sv": "92b13296141f2085505b02881f8c92eba88f660e627525a004f8e8f9ca20c6f6",
+      "rtl/rv32i_pkg.sv": "c06329c3de635d0c7f50999a35a87a30b592c86d1619f51600c21961fa518c64"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "RISC-KC/basic_rv32s": {
+    "files": {
+      "LICENSE": "c20009aa4e85df1d7ad666bd88b1b86d2867e2065f183b39c16c64591e1f36f0",
+      "modules/ALU.v": "0f8f6ffb9b39413e62af600ecf6cfbfd81be4ecc1f46336cf580222c65c77a13",
+      "modules/ALU_Controller.v": "67a578f32f55bf9b57955ac3be635655a5bf3f2a64bf7aa9aa6e069d8a2a578a",
+      "modules/headers/alu_op.vh": "af237678dca8497c73b265083d6a8aba860367424e5ddf757a2e7afd1c665bea",
+      "modules/headers/branch.vh": "076200a9049100e62e094790b97a3b6962c52b7d528cc760590b301023b73c5a",
+      "modules/headers/csr.vh": "5b3fa1ddf64fcad042fb996db4cd8683d510cd9d0fb149275372382fe16c1edb",
+      "modules/headers/itype.vh": "58c78f5a340416cc2019f929bf438789ac025dff2224f8700aa6ee63fba36003",
+      "modules/headers/opcode.vh": "db30f96c6aac16a1d357211edbea1ee3368097c516f67c8fe5d6fc4177ec97ef",
+      "modules/headers/rtype.vh": "66ecc5f1e355699beb314beccb1d21a5aa49861c46f5cad3e68f24872eb3c990"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "amaymt990/RISC-V": {
+    "files": {
+      "LICENSE": "2d83b618155e771ae2b8891794d17ba5cc4689ee7385bd0eeeeeba3943b62829",
+      "rtl/alu.v": "4b66c88bbda85eabbb2b5359287a8482972a87ec0d66c099d88b9dc8f0cc178c",
+      "rtl/alu_control.v": "7f4ef580a4dec984d88ea00078c62850ba152d25451fe30d8a3b193986c32e7d"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "ben-marshall/croyde-riscv": {
+    "files": {
+      "LICENSE.txt": "c1e4ea74b83e375bfcd12e69b0ec3dcf62fbf959ebb94f47091f1bdced7733d3",
+      "rtl/core/core_common.svh": "e3e82561b17a45ac13d0ea06d8f45be82859f6a8b472035921a598711c9ca8b8",
+      "rtl/core/core_pipe_exec_alu.sv": "6910a24cbcde9cb382e025a6595adcb9a270c22d56fe1cff974a1b7748475879"
+    },
+    "license": "MIT",
+    "review": "LICENSE.txt at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "black-parrot/black-parrot": {
+    "files": {
+      "LICENSE": "b0ace3b667b34d741066fbf836b7ddaaccf0240fe469a986e580163ea014e69b",
+      "bp_common/src/include/bp_common_defines.svh": "da83afa0546fc1bdfc7b02876c9052c642df5b1d508a35c4a09686fc1653a879",
+      "bp_me/src/include/bp_me_defines.svh": "6bbb78c969796b3216ea9955c252cdd03ab1828aa419097387be0ca38896b029",
+      "bp_me/src/include/bp_me_pkg.sv": "c5157d514c53308c6bd4fe147a56f0f566550121ba5f3115f931a2657ace9ea6",
+      "bp_me/src/v/cce/bp_cce_alu.sv": "2cb2596b1c48e6219d55b272939d13a83521dd0a4d4c273226f5e48cbe28932e"
+    },
+    "license": "BSD-3-Clause",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "cshieldsce/riscv-5i": {
+    "files": {
+      "LICENSE": "0322858e3d7b3462f0fee7e41f01e3f8733f7e2313590371e68e2837d6e5e45c",
+      "src/alu.sv": "fa975c614f58afefa23881fdf92cc8b07dbc7ae0b25ee49f1b28cabc94f2f255",
+      "src/riscv_pkg.sv": "737600ef268149dfc1e0d0f8b2cd5d4dcc600b4ea87912d69e2534b3c39a5f21"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "diadatp/mips_cpu": {
+    "files": {
+      "LICENSE": "852bcc033a46c62f99fb5ffd43b3241ba2c0c440c6034aa2114505f2c4f03c4a",
+      "alu.v": "aa11260eae682c474ee038e4a865f60db8d05dce6ed129e5a42d56d6019005b7",
+      "aludec.v": "e7d94ffbfb4457c5adf7a997e1787b0ff9d9e78d246b4be6f2512b38db562adc"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "dpretet/friscv": {
+    "files": {
+      "LICENSE": "195464f3263b03a13c46458925dcbe7edd014120056cea88504b7a1f7d3643fc",
+      "rtl/friscv_alu.sv": "1f39f70532e74f3cb1487b5a5ef869f846abe19cd8747253f9f0cd901a65bc85"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. The module refers to the MIT license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "dvanmali/Superscalar_Pipeline_Processor": {
+    "files": {
+      "LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "alu.v": "d7314d5f4aaa95a2166e64a54281dc55391fd3b75a2586e24360cca4e642f1f5",
+      "aludec.v": "bfa3387b7fdb07431bfcf705bdcfbf68e7273b82fd469ae9c2f6f9e47fd6964a"
+    },
+    "license": "Apache-2.0",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "eminfedar/fedar-f1-rv64im": {
+    "files": {
+      "LICENSE": "142074874ad9f04dda46ef227d9db1bf3d4ae42703a992629d41ceabc7c93201",
+      "src/ALU.v": "464c6e209e30126bc475c2a99e71aac0730fe933b4992d1d1c0399c10a74e509"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "mathis-s/SoomRV": {
+    "files": {
+      "LICENSE": "a80ee38f5e81cf130e663ae4217a3555fdcfef5e9e71e8b9d08641555b530cb9",
+      "src/IntALU.sv": "eae6331983cac93f00411864b2128d97b78c94a75befb92e98230a999c1ba90b"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "niloufarnb/pipelined-arm-verilog": {
+    "files": {
+      "LICENSE": "71207000edfbffb350205dc5040b34d931bcd3abbff625455ed3fc493042f9ed",
+      "src/ALU.v": "9cb93e4bda208273481147e9d90b0266c712c3689e4cd9f983c9b7a98d15c684",
+      "src/ALUControl.v": "b6e291d8de1524d2b889d0b1aabeccb15ad9bffcef3c82ec1a5e9a3d94d980a3"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "oniondas/Onion-SOC": {
+    "files": {
+      "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "rtl/core/alu.sv": "97ab24c25e6ce2811e8a6e0b255712fbce7790d32dbfe1b7e5cc03e49736046b",
+      "rtl/core/onion_pkg.sv": "90a4c99f1036d57ca3d28a418ac1bd8d844ca44ee141d523cd28c0f4e48c0d07"
+    },
+    "license": "Apache-2.0",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "pulp-platform/snitch": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "hw/ip/snitch_ipu/src/snitch_ipu_alu.sv": "effffaaa0390868b8a0c2edf439dfb6e30072207de4fe689a07c9492359bfb5a",
+      "hw/ip/snitch_ipu/src/snitch_ipu_pkg.sv": "701582f220baa076612da3da2d155fbdadf9b8f3f470b8a77dcaf14a457b61e4"
+    },
+    "license": "SHL-0.51",
+    "review": "LICENSE at the registered revision. The ALU and IPU package carry SHL-0.51 file headers. The project root lists Apache-2.0. The ALU credits the previously evaluated Ibex and is excluded. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "riadhbenabdelhamid/BRISKI": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "hardware/rtl/alu.sv": "907b9e4b6f17487ba5553c71a235932fe4d16eff8f0cfd25f81b4f290dfe9db2",
+      "hardware/rtl/alu_control.sv": "8972c75905205db9a96e1efa1f1ff513f317287100d32b70420afd1365462f53"
+    },
+    "license": "Apache-2.0",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "s-joshua17/Five-Stage-Pipelined-RV32I-RISC-V-CPU": {
+    "files": {
+      "LICENSE": "62f3dc15264c50684cf26f7aae6f4ec0eabf4123ea5ce429824d5b4c2fbec6bd",
+      "rtl/processor/alu.v": "00dd0990cd14c2c9bec39c30880ec1c6bce345672f49bfbd1aa27a030f43d52c",
+      "rtl/processor/alu_decoder.v": "ff7335974a1632c5461822650ad2f3dbe25d5a776c314ac57689437dbfe94c5f"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "scarv/scarv-cpu": {
+    "files": {
+      ".gitmodules": "25e3a38ae4a274e1a7933acc9a79ccb6361ac59fa9d022d323af0d36121ca5d5",
+      "LICENSE.txt": "c1e4ea74b83e375bfcd12e69b0ec3dcf62fbf959ebb94f47091f1bdced7733d3",
+      "flow/verilator/core-rtl.manifest": "f5f925724562b4a40ccfbc10c186cc9858ab02b3d4edfbcde2882c2bd557155e",
+      "rtl/core/frv_alu.v": "523412d6ac7af13ff3f7dd517a9c40bfe74658da5b8cf843d2beb9fcc5d2e540",
+      "rtl/core/frv_bitwise.v": "c365319edc536082e4fd36f932a91d3da78982bee579b0aa871e8b1352843211",
+      "rtl/core/frv_common.vh": "a4bad89e61d9aa292015776fafa886818a0f2102e80fcee4907f2ce00c1d763a"
+    },
+    "license": "MIT",
+    "review": "LICENSE.txt at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "seojuncha/ftt-arm-cpu": {
+    "files": {
+      "LICENSE": "3589cc8f142a72a8d25d678e68731bc7f52bd248257e6b71ae4dbb9df6fc36f3",
+      "alu.v": "6078aa73283db4935f9561805e3650c64b2167f963b59d1ab67d9f341e99ffc3",
+      "barrel_shifter.v": "0dbe0170f99861da89d38fe13ea223ba37a5c90e97421480c6b45adb318e1665"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "skyzh/mips-cpu": {
+    "files": {
+      "LICENSE": "590c5ed09fb24eeaa60c7c25f3ab263d4e9cf63c58ff01d7cfa7814446536cb7",
+      "src/Module/ALU.v": "0d0fbe075602d7c5446c94352f7b5832b44dc8d8fa0d2b5d1f1dea6e522d88b4",
+      "src/Module/ALUOp.v": "0e41d062fa4226bd76c876427794da12412f8f241d1e0a3b4d37ea28e064cb0b"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "taneroksuz/rv-diios": {
+    "files": {
+      "LICENSE": "f762cb19417cd37a24dd782f49c966c2133fc9756545f8ba4543ec7b88d47ac1",
+      "rtl/core/alu.sv": "1d279014c3ef6b01db6f24821e6d227e25de30a11468f7e13373f412c8f0eb79",
+      "rtl/core/bit_alu.sv": "36a98a25d23ff0c280eff470b20926ff28daabacfee742f1bd26aec414be2b6d",
+      "rtl/pkg/functions.sv": "4ac744d68d52a9f4601e05af69150b8e46fcbed490a90f79749b5027f1f579f7",
+      "rtl/pkg/wires.sv": "eefbc1e169a9c7bd1bcb56ef2f55494237b0b235c19bab6173724e1b9a9aba60"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "vohoangnguyennnn/riscv-rv32im-core": {
+    "files": {
+      "LICENSE": "01c95d37ae805fceba6091dd69f20a8e48e37352ee430d231b9ec1aee66a8084",
+      "rtl/core/alu.sv": "f370a574ca349ae4196e9b0aa43d6a25016b880a9f4295dc154d0ed1094b7e6b",
+      "rtl/core/rv32_pkg.sv": "013d2e347fe338d980b6c49a228197cf0fba4cce1025b6696348d6c2a3fbbef4"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "vortexgpgpu/vortex": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "hw/rtl/VX_define.vh": "bbb8ccb96debe097bc33bedee36958881c9631aa63279a187d3b7c623f572e84",
+      "hw/rtl/VX_gpu_pkg.sv": "acd5ca783cfb02d6e593ca1457f0e585d16b8ac948f70a799a4fa53c5752008f",
+      "hw/rtl/cache/VX_amo_alu.sv": "2ba289c389adda7d3527210adf11af452437ce09548c6cac24b5396191ff2ae3",
+      "hw/rtl/core/VX_alu_int_lane.sv": "a22a6ba69295fbabfe74844f13c70ec306bfa8ebaeebb9ecc0f7b0e75d4185fc"
+    },
+    "license": "Apache-2.0",
+    "review": "LICENSE at the registered revision. Both modules and the shared definitions carry Apache-2.0 headers. No generated configuration was substituted. Preserve notices in local files. No upstream RTL is distributed."
+  },
+  "zhangly/azpr_cpu": {
+    "files": {
+      "LICENSE": "0c46592bf4a1a32131517ae939d9df0230896ed40d2284933357a86dd49d7012",
+      "rtl/cpu/include/cpu.h": "b03d367bbf60c96754106f023c7a202c4fc50f9b8c6643f37083b47b8d611668",
+      "rtl/cpu/rtl/alu.v": "960ad6682ea220d208c76b71aafdad6a75c844cf3ea4cef4315843a335ea33e8",
+      "rtl/top/include/global_config.h": "58b0a58da972b71ce63194f909550159e2b814f27ecb2941d6a89a1625e86041",
+      "rtl/top/include/nettype.h": "b2bac8fb426f5c25bca7020876709d9b801bb80243a6ce6559ee1ffdedec687d",
+      "rtl/top/include/stddef.h": "d6ac871815948c286e7aeb95ebdfa81971a856f44fc86265c7f6b3cf34672225"
+    },
+    "license": "MIT",
+    "review": "LICENSE at the registered revision. Reviewed the selected file headers and the listed dependencies against the repository license. Preserve notices in local files. No upstream RTL is distributed."
+  }
+}

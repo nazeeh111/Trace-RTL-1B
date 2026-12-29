@@ -1,0 +1,187 @@
+{
+  "core01_1": {
+    "top": "rv32i_alu",
+    "units": [
+      "rtl/rv32i_pkg.sv"
+    ]
+  },
+  "core01_2": {
+    "top": "rv32i_branch_cmp"
+  },
+  "core02_1": {
+    "top": "alu"
+  },
+  "core02_2": {
+    "top": "alu_decoder"
+  },
+  "core03_1": {
+    "top": "alu"
+  },
+  "core03_2": {
+    "top": "alu_control"
+  },
+  "core04_1": {
+    "top": "ALU",
+    "units": [
+      "src/riscv_pkg.sv"
+    ]
+  },
+  "core05_1": {
+    "exclude": "BlackParrot requires an explicit BSG width parameter and unpinned external BaseJump headers."
+  },
+  "core06_1": {
+    "exclude": "Source credits the Ibex ALU, already present as ibex_alu in the preceding CPU cohort."
+  },
+  "core07_1": {
+    "exclude": "The shared header tests SYNTHESIS and includes generated VX_config.vh and VX_types.vh absent at the revision."
+  },
+  "core07_2": {
+    "exclude": "The shared header tests SYNTHESIS and includes generated VX_config.vh and VX_types.vh absent at the revision."
+  },
+  "core08_1": {
+    "exclude": "Clocked integer execution unit with enabled multiply and divide pipeline registers."
+  },
+  "core08_2": {
+    "review": "Default configuration headers followed by the ordered package dependencies in hw/_apogeoRV.f.",
+    "top": "integer_decoder",
+    "units": [
+      "hw/inc/test_include.svh",
+      "hw/inc/headers/apogeo_configuration.svh",
+      "hw/inc/headers/apogeo_exception_vectors.svh",
+      "hw/inc/headers/apogeo_memory_map.svh",
+      "hw/inc/pkg/exu/control_status_registers_pkg.sv",
+      "hw/inc/pkg/exu/store_unit_pkg.sv",
+      "hw/inc/pkg/riscv_instructions_pkg.sv",
+      "hw/inc/pkg/apogeo_operations_pkg.sv",
+      "hw/inc/pkg/apogeo_pkg.sv"
+    ]
+  },
+  "core09_1": {
+    "exclude": "Clocked final output stage enabled by default PIPE_STAGE2."
+  },
+  "core09_2": {
+    "exclude": "Registered output enabled by default."
+  },
+  "core10_1": {
+    "exclude": "State update to the outgoing micro-operation on a rising clock edge."
+  },
+  "core11_1": {
+    "top": "ALU32Bit"
+  },
+  "core11_2": {
+    "top": "ALUControl"
+  },
+  "core12_1": {
+    "top": "alu"
+  },
+  "core12_2": {
+    "top": "aludec"
+  },
+  "core13_1": {
+    "top": "alu",
+    "units": [
+      "rtl/core/onion_pkg.sv"
+    ]
+  },
+  "core14_1": {
+    "top": "alu"
+  },
+  "core15_1": {
+    "include": [
+      "rtl/cpu/include",
+      "rtl/top/include"
+    ],
+    "support": [
+      "rtl/cpu/include/cpu.h",
+      "rtl/top/include/global_config.h",
+      "rtl/top/include/nettype.h",
+      "rtl/top/include/stddef.h"
+    ],
+    "top": "alu"
+  },
+  "core16_1": {
+    "support": [
+      "modules/headers/alu_op.vh"
+    ],
+    "top": "ALU"
+  },
+  "core16_2": {
+    "support": [
+      "modules/headers/alu_op.vh",
+      "modules/headers/branch.vh",
+      "modules/headers/csr.vh",
+      "modules/headers/itype.vh",
+      "modules/headers/opcode.vh",
+      "modules/headers/rtype.vh"
+    ],
+    "top": "ALUController"
+  },
+  "core17_1": {
+    "include": [
+      "rtl/core"
+    ],
+    "support": [
+      "rtl/core/core_common.svh"
+    ],
+    "top": "core_pipe_exec_alu"
+  },
+  "core18_1": {
+    "top": "ALU"
+  },
+  "core19_1": {
+    "exclude": "Rising-edge state and active-low asynchronous reset on the ALU interface."
+  },
+  "core20_1": {
+    "top": "alu"
+  },
+  "core20_2": {
+    "top": "barrel_shifter"
+  },
+  "core21_1": {
+    "top": "ALU"
+  },
+  "core21_2": {
+    "top": "ALUOp"
+  },
+  "core22_1": {
+    "top": "alu"
+  },
+  "core22_2": {
+    "top": "aludec"
+  },
+  "core23_1": {
+    "top": "ALU"
+  },
+  "core23_2": {
+    "top": "ALUControl"
+  },
+  "core24_1": {
+    "top": "alu"
+  },
+  "core25_1": {
+    "top": "alu",
+    "units": [
+      "rtl/core/rv32_pkg.sv"
+    ]
+  },
+  "core26_1": {
+    "top": "alu",
+    "units": [
+      "rtl/pkg/wires.sv",
+      "rtl/pkg/functions.sv"
+    ]
+  },
+  "core26_2": {
+    "top": "bit_alu",
+    "units": [
+      "rtl/pkg/wires.sv",
+      "rtl/pkg/functions.sv"
+    ]
+  },
+  "core27_1": {
+    "exclude": "The upstream core manifest uses external XCRYPTO_RTL units p_addsub and p_shfrot."
+  },
+  "core27_2": {
+    "exclude": "The upstream core manifest uses external XCRYPTO_RTL units b_lut and b_bop."
+  }
+}
