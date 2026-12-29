@@ -1,5 +1,13 @@
 # Model card for Trace-RTL-1B
 
+## Trace-RTL-1B V3
+
+The [V3 model](studies/liveness/README.md) jointly predicts a Boolean gate and the inputs to retain for future use. This is a continuation of the scratch-trained sparse line. The model contains 486,606 shared parameters and 1,216 feed-forward paths with 822,400 parameters each. One path participates in a local decision. All 38 verified shards plus the shared weights and index are needed to reproduce the full model. [Installation and inference](studies/liveness/README.md#try-it) work on CPU. Compressed path differences and INT8 linear layers still require floating-point operations.
+
+Training used 181,342 numeric fitting states from synthetic logic and 12,877 internal validation states. Only 541 paths received further training. The [complete comparison with V2](studies/liveness/results/v3/ledger.json.gz) includes inherited paths and performance before and after these updates with the new shared network. Validation hits rose 1.25 percentage points. They measure actions in an internal distribution. No superiority on unseen processors follows from that result.
+
+The surrounding [optimizer](studies/holdout/dispatch.py) uses other learned predictors, compilers and external tools. Some circuits bypass the sparse path. Inspect per-attempt records before attributing an improvement to the model. The [frozen protocol](studies/holdout/PROTOCOL.md) includes ablations of expert weights and implementation feedback. Use this release only on trusted combinational designs within the supported binary contract. Check `result.v` and independently replay the evidence. An inconclusive result retains the input. The timing and area results apply only to the requested flow and are unsuitable for signoff. Keep confidential RTL and local reports private.
+
 ## Trace-RTL-1B V2
 
 The [V2 weights and instructions](studies/expert/SPARSE2.md) continue the scratch model with a support-conditioned shared Transformer and longer-horizon program supervision. Of 1,000,509,889 learned parameters, each decision uses 471,489 shared and 822,400 path-specific values. [Individual training records](studies/expert/results/sparse2/ledger.json.gz) cover all 1,216 experts. The final representation uses 38 shards of signed 8-bit residuals and the matching base. The learned action score estimates the usefulness of a gate inside a local program. An analytic fallback handles inputs beyond 12 live wires or 256 rows. Report its use separately. The optimizer must verify the full result.

@@ -1,8 +1,10 @@
 # Trace-RTL-1B
 
-[Run locally](forge/README.md) · [Trained weights](https://huggingface.co/nazeeh111/Trace-RTL-1B/tree/main/studies/expert/results/sparse2) · [Training](studies/expert/SPARSE2.md#reconstruct-and-audit) · [Experiments](forge/RESULTS.md) · [Evidence](forge/results) · [Model card](MODEL.md)
+[Run V3 locally](studies/liveness/README.md#try-it) · [Weights](https://huggingface.co/nazeeh111/Trace-RTL-1B/tree/main/studies/liveness/results/v3) · [Retrain](studies/liveness/README.md#reproduce-the-continuation) · [Processor experiment](studies/holdout/PROTOCOL.md) · [Model card](MODEL.md)
 
-**[Trace-RTL-1B V2](studies/expert/SPARSE2.md) is a sparse Transformer that writes local Boolean programs.** It has 1,000,509,889 neural parameters in total and uses 1,293,889 per decision. A learned tree routes each state to one of 1,216 trained paths through four feed-forward blocks. The shared Transformer was pretrained from scratch on synthetic logic. [Install V2](studies/expert/SPARSE2.md#use) for offline use. The [original V1](forge/SPARSE.md) remains available for reproducing the frozen comparisons.
+**Trace-RTL-1B V3 builds Boolean circuits and decides when a wire can disappear.** Its sparse Transformer has 1,000,525,006 parameters, with 1,309,006 on a decision path. The [local optimizer](studies/holdout/dispatch.py) uses implementation feedback to change its next candidate. It starts from your original RTL and requires equivalence, timing and an area win over eight synthesis runs before returning a rewrite. Use the [physical check and independent replay](studies/liveness/README.md#try-it) for routed decisions.
+
+We continued training from V2 on 181,342 circuit states. After expert updates, correct joint gate and wire decisions rose from 8,719 to 8,880 on 12,877 internal validation states. The [training ledger](studies/liveness/results/v3) records which paths changed. The open question is whether that learning saves area on new processors. We [fixed the processor sample](studies/holdout/subjects.json) and [registered 59 methods](studies/holdout/frozen.json) to test that question.
 
 **[Two expensive edits, one smaller circuit](studies/microcode/README.md)** · [Paper](paper/ordered.pdf) · [LaTeX](paper/ordered.tex) · [Run the INT8 optimizer](studies/microcode/README.md#run-the-int8-optimizer)
 
@@ -10,13 +12,15 @@ On a synthetic 20-bit task, two edits each raised routed area. Together they cut
 
 [How an ALU keeps its flags](studies/latent/README.md) traces a carry through instructions whose output bus hides it. A classical reconstruction of the previously studied Amber A23 ALU saved 11.07% in routed cell area versus default ABC. The [paired records](studies/latent/results/layout) also show why a smaller RVX implementation is ineligible. These are development controls for evaluating learned construction.
 
+**[Trace-RTL-1B V2](studies/expert/SPARSE2.md) is a sparse Transformer that writes local Boolean programs.** It has 1,000,509,889 neural parameters in total and uses 1,293,889 per decision. A learned tree routes each state to one of 1,216 trained paths through four feed-forward blocks. The shared Transformer was pretrained from scratch on synthetic logic. [Install V2](studies/expert/SPARSE2.md#use) for offline use. The [original V1](forge/SPARSE.md) remains available for reproducing the frozen comparisons.
+
 V2 learns which gates make future outputs possible from fewer wires. We continued all paths on 477,876 fitting states. With the same updated shared network, cheapest-action hits at 2,507 development starting states rose from 2,213 to 2,252. These are local supervision targets. They do not measure savings on unseen RTL.
 
 The [counterfactual decoder](studies/continuation/README.md) trains from 300,666 forced decisions and their consequences. Its [ledger](studies/continuation/results/branches.json.gz) includes failed continuations. In 1,210 states, every cheapest observed continuation began by keeping both operands and adding a live wire. The [new processor study](studies/independent/PROTOCOL.md) locks 50 comparisons before collecting RTL. A better local decision can still lose after mapping.
 
 In the [control-logic experiments](studies/steering/CONSTRUCTION.md) a neural network proposed 382 switch assignments absent from the sampled search pool. One selected circuit beat all four comparators on mapped area. Across the full development panel, the strongest analytic completion still led. On the [arithmetic example](studies/expert/results/word_ops), permuting expert assignments kept the same result. Its savings cannot be attributed to expert specialization.
 
-This research release targets combinational RTL. The optimizer can keep a rewrite only after whole-module verification and implementation checks. The compact model remains the default while we test how much the sparse paths contribute. Neither a dense 1B pretraining run nor an advantage on unseen CPUs has been established. The separate rank-12 adaptation of a pretrained TinyLlama 1.1B backbone underperformed the compact decoder.
+This research release targets combinational RTL. The optimizer can keep a rewrite only after whole-module verification and implementation checks. The older Forge CLI still defaults to its compact policy. The V3 CLI defaults to the experimental sparse policy. Neither a dense 1B pretraining run nor an advantage on unseen CPUs has been established. The separate rank-12 adaptation of a pretrained TinyLlama 1.1B backbone underperformed the compact decoder.
 
 The [routed RTL-OPT comparison](studies/PUBLIC.md#repeated-openroad-measurements) found strict gains on three designs with the frozen sparse policy. The compact model led on average. With all 40 originals included and failures scored as zero, mean gains were 0.8115% for the sparse policy and 1.097% for compact. Seven designs qualified.
 

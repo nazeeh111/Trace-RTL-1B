@@ -2,7 +2,7 @@
 import argparse,hashlib,subprocess,sys
 import importlib.util
 from pathlib import Path
-def stage(out,experts=None,second=None):
+def stage(out,experts=None,second=None,third=None):
     root=Path(__file__).resolve().parent
     out.mkdir(parents=True,exist_ok=False)
     names=subprocess.check_output(['git','ls-tree','--name-only','-r','-z','HEAD'],cwd=root).decode().strip('\0').split('\0')
@@ -42,6 +42,14 @@ tags:
         spec.loader.exec_module(module)
         module.install(dst,local=second)
     elif second is not None:raise ValueError('missing committed V2 index')
+    dst=out/'studies/liveness/results/v3'
+    if (dst/'policy.safetensors').is_file():
+        if third is None:raise ValueError('provide --third with the verified V3 shard directory')
+        spec=importlib.util.spec_from_file_location('third_shards',root/'studies/liveness/fetch_v3.py')
+        module=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        module.install(dst,local=third)
+    elif third is not None:raise ValueError('missing committed V3 index')
     files=sorted(p for p in out.rglob('*') if p.is_file())
     (out/'SHA256SUMS').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+str(p.relative_to(out))+'\n' for p in files))
 if __name__=='__main__':
@@ -49,4 +57,5 @@ if __name__=='__main__':
     p.add_argument('out',type=Path)
     p.add_argument('--experts',type=Path)
     p.add_argument('--second',type=Path)
+    p.add_argument('--third',type=Path)
     stage(**vars(p.parse_args()))
