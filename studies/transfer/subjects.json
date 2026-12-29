@@ -1,0 +1,712 @@
+[
+  {
+    "bytes": 1893,
+    "category": "datapath",
+    "commit": "d8212488214aa3de24cdfac4de92dc85b33dea6e",
+    "file": "rtl/core/alu_unit.sv",
+    "group": "processor",
+    "id": "chip01_1",
+    "license_hint": "Apache-2.0",
+    "project": "ATMEGA328P-RV32I/Superscalar-OoO-RV32I-Processor"
+  },
+  {
+    "bytes": 2377,
+    "category": "additional",
+    "commit": "d8212488214aa3de24cdfac4de92dc85b33dea6e",
+    "file": "rtl/core/branch_unit.sv",
+    "group": "processor",
+    "id": "chip01_2",
+    "license_hint": "Apache-2.0",
+    "project": "ATMEGA328P-RV32I/Superscalar-OoO-RV32I-Processor"
+  },
+  {
+    "bytes": 3923,
+    "category": "additional",
+    "commit": "d8212488214aa3de24cdfac4de92dc85b33dea6e",
+    "file": "rtl/core/rv32i_full_decoder.sv",
+    "group": "processor",
+    "id": "chip01_3",
+    "license_hint": "Apache-2.0",
+    "project": "ATMEGA328P-RV32I/Superscalar-OoO-RV32I-Processor"
+  },
+  {
+    "bytes": 11416,
+    "category": "datapath",
+    "commit": "b0ab05501abcb2a1bc882702d196dcbd1385be03",
+    "file": "rtl/rv32i_alu.v",
+    "group": "processor",
+    "id": "chip02_1",
+    "license_hint": "MIT",
+    "project": "AngeloJacobo/RISC-V"
+  },
+  {
+    "bytes": 11709,
+    "category": "additional",
+    "commit": "b0ab05501abcb2a1bc882702d196dcbd1385be03",
+    "file": "rtl/rv32i_decoder.v",
+    "group": "processor",
+    "id": "chip02_2",
+    "license_hint": "MIT",
+    "project": "AngeloJacobo/RISC-V"
+  },
+  {
+    "bytes": 3932,
+    "category": "datapath",
+    "commit": "5195693cb411ac6dd1e3bb48d86d23574ad9a6dc",
+    "file": "rtl/core/nf_alu.sv",
+    "group": "processor",
+    "id": "chip03_1",
+    "license_hint": "Apache-2.0",
+    "project": "Dmitriy0111/nanoFOX"
+  },
+  {
+    "bytes": 2435,
+    "category": "additional",
+    "commit": "5195693cb411ac6dd1e3bb48d86d23574ad9a6dc",
+    "file": "rtl/core/nf_branch_unit.sv",
+    "group": "processor",
+    "id": "chip03_2",
+    "license_hint": "Apache-2.0",
+    "project": "Dmitriy0111/nanoFOX"
+  },
+  {
+    "bytes": 2916,
+    "category": "datapath",
+    "commit": "869af2767003dd7284dea87f2cd5fdc059824683",
+    "file": "src/rtl/alu.sv",
+    "group": "processor",
+    "id": "chip04_1",
+    "license_hint": "Apache-2.0",
+    "project": "Gibreel-uArch/riscv-core-journey"
+  },
+  {
+    "bytes": 3699,
+    "category": "additional",
+    "commit": "869af2767003dd7284dea87f2cd5fdc059824683",
+    "file": "src/rtl/alu_control_unit.sv",
+    "group": "processor",
+    "id": "chip04_2",
+    "license_hint": "Apache-2.0",
+    "project": "Gibreel-uArch/riscv-core-journey"
+  },
+  {
+    "bytes": 2294,
+    "category": "additional",
+    "commit": "869af2767003dd7284dea87f2cd5fdc059824683",
+    "file": "src/rtl/branch_unit.sv",
+    "group": "processor",
+    "id": "chip04_3",
+    "license_hint": "Apache-2.0",
+    "project": "Gibreel-uArch/riscv-core-journey"
+  },
+  {
+    "bytes": 1284,
+    "category": "datapath",
+    "commit": "8d23f629ec424248da8ba79dde94ff7d1fe9746d",
+    "file": "rtl/backend/rv32_alu.sv",
+    "group": "processor",
+    "id": "chip05_1",
+    "license_hint": "Apache-2.0",
+    "project": "JustinYYZ/rv32im-research-core"
+  },
+  {
+    "bytes": 1055,
+    "category": "additional",
+    "commit": "8d23f629ec424248da8ba79dde94ff7d1fe9746d",
+    "file": "rtl/backend/rv32_branch_unit.sv",
+    "group": "processor",
+    "id": "chip05_2",
+    "license_hint": "Apache-2.0",
+    "project": "JustinYYZ/rv32im-research-core"
+  },
+  {
+    "bytes": 11468,
+    "category": "datapath",
+    "commit": "c0a25f816843794664e20c148ec64f52214f7581",
+    "file": "rtl/core/backend/ieu/rapt_ieu_alu.sv",
+    "group": "processor",
+    "id": "chip06_1",
+    "license_hint": "Apache-2.0",
+    "project": "Kingfish404/raptor-chip"
+  },
+  {
+    "bytes": 7329,
+    "category": "additional",
+    "commit": "c0a25f816843794664e20c148ec64f52214f7581",
+    "file": "rtl/core/backend/vpu/rapt_vpu_alu.sv",
+    "group": "processor",
+    "id": "chip06_2",
+    "license_hint": "Apache-2.0",
+    "project": "Kingfish404/raptor-chip"
+  },
+  {
+    "bytes": 15851,
+    "category": "datapath",
+    "commit": "bab8c503f36633a499193cad912058428911719c",
+    "file": "cores/radix-embedded3/rtl/legv7_alu_shifter.sv",
+    "group": "processor",
+    "id": "chip07_1",
+    "license_hint": "Apache-2.0",
+    "project": "Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP"
+  },
+  {
+    "bytes": 24048,
+    "category": "additional",
+    "commit": "bab8c503f36633a499193cad912058428911719c",
+    "file": "cores/radix-embedded3/rtl/legv7_a32_decoder.sv",
+    "group": "processor",
+    "id": "chip07_2",
+    "license_hint": "Apache-2.0",
+    "project": "Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP"
+  },
+  {
+    "bytes": 4028,
+    "category": "datapath",
+    "commit": "2fda70e124e85c1b74f7902101bd0c58a1542138",
+    "file": "src/axi_opt/alu/alu.sv",
+    "group": "processor",
+    "id": "chip08_1",
+    "license_hint": "Apache-2.0",
+    "project": "MineQihang/MIPS_CPU"
+  },
+  {
+    "bytes": 814,
+    "category": "additional",
+    "commit": "2fda70e124e85c1b74f7902101bd0c58a1542138",
+    "file": "src/axi_opt/branch/branchjudger.sv",
+    "group": "processor",
+    "id": "chip08_2",
+    "license_hint": "Apache-2.0",
+    "project": "MineQihang/MIPS_CPU"
+  },
+  {
+    "bytes": 1871,
+    "category": "datapath",
+    "commit": "4062fabae13d19df62ed33e5ce027eb06d693718",
+    "file": "riscv_pipeline_offline/riscv_pipeline_offline.srcs/sources_1/imports/src/alu.sv",
+    "group": "processor",
+    "id": "chip09_1",
+    "license_hint": "Apache-2.0",
+    "project": "OpenArch-VLSI/riscv32-processor"
+  },
+  {
+    "bytes": 3140,
+    "category": "additional",
+    "commit": "4062fabae13d19df62ed33e5ce027eb06d693718",
+    "file": "riscv_pipeline_offline/riscv_pipeline_offline.srcs/sources_1/imports/src/alu_control.sv",
+    "group": "processor",
+    "id": "chip09_2",
+    "license_hint": "Apache-2.0",
+    "project": "OpenArch-VLSI/riscv32-processor"
+  },
+  {
+    "bytes": 3282,
+    "category": "datapath",
+    "commit": "96ab648142b136852aab8512bc6aa67f4de060ac",
+    "file": "rv32i_single_cycle/rv32i_single_cycle.srcs/sources_1/new/alu.sv",
+    "group": "processor",
+    "id": "chip10_1",
+    "license_hint": "Apache-2.0",
+    "project": "Osmanyasal/RTL-CS"
+  },
+  {
+    "bytes": 3774,
+    "category": "datapath",
+    "commit": "8b21703a172b81429292674021d5430a8d9433bd",
+    "file": "rtl/pipeline/alu.sv",
+    "group": "processor",
+    "id": "chip11_1",
+    "license_hint": "Apache-2.0",
+    "project": "SudeepJoshi22/DHRUT-V"
+  },
+  {
+    "bytes": 12068,
+    "category": "additional",
+    "commit": "8b21703a172b81429292674021d5430a8d9433bd",
+    "file": "rtl/pipeline/decoder.sv",
+    "group": "processor",
+    "id": "chip11_2",
+    "license_hint": "Apache-2.0",
+    "project": "SudeepJoshi22/DHRUT-V"
+  },
+  {
+    "bytes": 2143,
+    "category": "datapath",
+    "commit": "00f7a30252ee28aae8c1ba6218a46b61d6792c4b",
+    "file": "src/source/ALU.v",
+    "group": "processor",
+    "id": "chip12_1",
+    "license_hint": "MIT",
+    "project": "Timothy-Liuxf/PipelineCPU"
+  },
+  {
+    "bytes": 824,
+    "category": "additional",
+    "commit": "00f7a30252ee28aae8c1ba6218a46b61d6792c4b",
+    "file": "src/source/BranchAndJumpHazard.v",
+    "group": "processor",
+    "id": "chip12_2",
+    "license_hint": "MIT",
+    "project": "Timothy-Liuxf/PipelineCPU"
+  },
+  {
+    "bytes": 2818,
+    "category": "datapath",
+    "commit": "7c7d317c19fc96ea0e5c7d176df1484c4b763bb6",
+    "file": "alu.sv",
+    "group": "processor",
+    "id": "chip13_1",
+    "license_hint": "Apache-2.0",
+    "project": "andmiele/uCodedRiscV"
+  },
+  {
+    "bytes": 2189,
+    "category": "additional",
+    "commit": "7c7d317c19fc96ea0e5c7d176df1484c4b763bb6",
+    "file": "aluOpROM.sv",
+    "group": "processor",
+    "id": "chip13_2",
+    "license_hint": "Apache-2.0",
+    "project": "andmiele/uCodedRiscV"
+  },
+  {
+    "bytes": 2130,
+    "category": "datapath",
+    "commit": "8d9bac22833019faf4ef032c7e80f82e04a899f4",
+    "file": "3_Wide_RISC_V_OOO_Processor/Design/alu_unit.sv",
+    "group": "processor",
+    "id": "chip14_1",
+    "license_hint": "Apache-2.0",
+    "project": "aritramanna/3-Wide-RISC-V-OOO-RV32-IM-Processor"
+  },
+  {
+    "bytes": 10417,
+    "category": "additional",
+    "commit": "8d9bac22833019faf4ef032c7e80f82e04a899f4",
+    "file": "3_Wide_RISC_V_OOO_Processor/Design/decoder.sv",
+    "group": "processor",
+    "id": "chip14_2",
+    "license_hint": "Apache-2.0",
+    "project": "aritramanna/3-Wide-RISC-V-OOO-RV32-IM-Processor"
+  },
+  {
+    "bytes": 1561,
+    "category": "datapath",
+    "commit": "7d937a2acb4558f18676c533ac391bc2d916dff0",
+    "file": "rtl/core/ALU.sv",
+    "group": "processor",
+    "id": "chip15_1",
+    "license_hint": "MIT",
+    "project": "chenyuliu577-cyber/jyd-rv32i-fpga-core"
+  },
+  {
+    "bytes": 7099,
+    "category": "datapath",
+    "commit": "3b24f70c9a0dcff3dfbd1eb9220ff774e1e73485",
+    "file": "src/core/alu.sv",
+    "group": "processor",
+    "id": "chip16_1",
+    "license_hint": "Apache-2.0",
+    "project": "iammituraj/pequeno_riscv"
+  },
+  {
+    "bytes": 18215,
+    "category": "additional",
+    "commit": "3b24f70c9a0dcff3dfbd1eb9220ff774e1e73485",
+    "file": "src/core/exu_branch_unit.sv",
+    "group": "processor",
+    "id": "chip16_2",
+    "license_hint": "Apache-2.0",
+    "project": "iammituraj/pequeno_riscv"
+  },
+  {
+    "bytes": 3842,
+    "category": "datapath",
+    "commit": "1985409b8a745e6548f7348e0adbb9e06c84f8ab",
+    "file": "hdl/rtl/execute.sv",
+    "group": "processor",
+    "id": "chip17_1",
+    "license_hint": "MIT",
+    "project": "kagandikmen/Qu"
+  },
+  {
+    "bytes": 14420,
+    "category": "additional",
+    "commit": "1985409b8a745e6548f7348e0adbb9e06c84f8ab",
+    "file": "hdl/rtl/decode.sv",
+    "group": "processor",
+    "id": "chip17_2",
+    "license_hint": "MIT",
+    "project": "kagandikmen/Qu"
+  },
+  {
+    "bytes": 2761,
+    "category": "datapath",
+    "commit": "add8ef908981b36c157e936af9c35256b7639555",
+    "file": "rtl/karu_alu.v",
+    "group": "processor",
+    "id": "chip18_1",
+    "license_hint": "BSD-3-Clause",
+    "project": "karucore/karu64"
+  },
+  {
+    "bytes": 2069,
+    "category": "datapath",
+    "commit": "ffdcbdf1ffb807577b2b6126a1452492e1a5887e",
+    "file": "rtl/tandem_alu.sv",
+    "group": "processor",
+    "id": "chip19_1",
+    "license_hint": "Apache-2.0",
+    "project": "light145632-prog/Processor-core"
+  },
+  {
+    "bytes": 7909,
+    "category": "additional",
+    "commit": "ffdcbdf1ffb807577b2b6126a1452492e1a5887e",
+    "file": "rtl/tandem_decode.sv",
+    "group": "processor",
+    "id": "chip19_2",
+    "license_hint": "Apache-2.0",
+    "project": "light145632-prog/Processor-core"
+  },
+  {
+    "bytes": 11352,
+    "category": "datapath",
+    "commit": "a6a501f3e4d141a4f978b941992fd522f8c5a28d",
+    "file": "RTL/CPU/OOO/OOO_ALU/OOO_ALU.sv",
+    "group": "processor",
+    "id": "chip20_1",
+    "license_hint": "Apache-2.0",
+    "project": "munetomo-maruyama/mmRISC-3"
+  },
+  {
+    "bytes": 4561,
+    "category": "additional",
+    "commit": "a6a501f3e4d141a4f978b941992fd522f8c5a28d",
+    "file": "RTL/CPU/OOO/OOO_ALU2/OOO_ALU2.sv",
+    "group": "processor",
+    "id": "chip20_2",
+    "license_hint": "Apache-2.0",
+    "project": "munetomo-maruyama/mmRISC-3"
+  },
+  {
+    "bytes": 5469,
+    "category": "datapath",
+    "commit": "6577b2bffbfdd83cf1c9d41432a830337b2e5399",
+    "file": "rtl/z_core_alu.v",
+    "group": "processor",
+    "id": "chip21_1",
+    "license_hint": "MIT",
+    "project": "paudiaz99/Z-Core"
+  },
+  {
+    "bytes": 6135,
+    "category": "additional",
+    "commit": "6577b2bffbfdd83cf1c9d41432a830337b2e5399",
+    "file": "rtl/z_core_alu_ctrl.v",
+    "group": "processor",
+    "id": "chip21_2",
+    "license_hint": "MIT",
+    "project": "paudiaz99/Z-Core"
+  },
+  {
+    "bytes": 2905,
+    "category": "datapath",
+    "commit": "3915a7381562887453bd8f97c5f59a40e31fa19e",
+    "file": "rtl/exu/o6_alu.sv",
+    "group": "processor",
+    "id": "chip22_1",
+    "license_hint": "MIT",
+    "project": "pkupantao1/riscv-6issue-core"
+  },
+  {
+    "bytes": 28031,
+    "category": "additional",
+    "commit": "3915a7381562887453bd8f97c5f59a40e31fa19e",
+    "file": "rtl/backend/o6_decoder.sv",
+    "group": "processor",
+    "id": "chip22_2",
+    "license_hint": "MIT",
+    "project": "pkupantao1/riscv-6issue-core"
+  },
+  {
+    "bytes": 1464,
+    "category": "datapath",
+    "commit": "c52ad61414df490bc2f4347108cc995c79df426d",
+    "file": "rtl/core/3.execute_unit/alu.sv",
+    "group": "processor",
+    "id": "chip23_1",
+    "license_hint": "Apache-2.0",
+    "project": "risc-v-cpu/ez-risc-v-cpu"
+  },
+  {
+    "bytes": 1721,
+    "category": "additional",
+    "commit": "c52ad61414df490bc2f4347108cc995c79df426d",
+    "file": "rtl/core/3.execute_unit/branch_unit.sv",
+    "group": "processor",
+    "id": "chip23_2",
+    "license_hint": "Apache-2.0",
+    "project": "risc-v-cpu/ez-risc-v-cpu"
+  },
+  {
+    "bytes": 3957,
+    "category": "datapath",
+    "commit": "ccf75542c545abecd6b3368ee0a2c24e2602e641",
+    "file": "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/alu.v",
+    "group": "processor",
+    "id": "chip24_1",
+    "license_hint": "ISC",
+    "project": "splinedrive/kianRiscV"
+  },
+  {
+    "bytes": 4510,
+    "category": "additional",
+    "commit": "ccf75542c545abecd6b3368ee0a2c24e2602e641",
+    "file": "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/alu_decoder.v",
+    "group": "processor",
+    "id": "chip24_2",
+    "license_hint": "ISC",
+    "project": "splinedrive/kianRiscV"
+  },
+  {
+    "bytes": 1582,
+    "category": "datapath",
+    "commit": "08452d719a4df53665a330f1f0195684a543e2bd",
+    "file": "src/cpu/alu.v",
+    "group": "processor",
+    "id": "chip25_1",
+    "license_hint": "MIT",
+    "project": "sxtyzhangzk/mips-cpu"
+  },
+  {
+    "bytes": 1609,
+    "category": "datapath",
+    "commit": "c576f7feabed4d62e2f46c503874a1ba1d50c1bd",
+    "file": "rtl/logical/stages/execute/alu_unit.sv",
+    "group": "processor",
+    "id": "chip26_1",
+    "license_hint": "Apache-2.0",
+    "project": "tedduy/TDRV32"
+  },
+  {
+    "bytes": 1415,
+    "category": "additional",
+    "commit": "c576f7feabed4d62e2f46c503874a1ba1d50c1bd",
+    "file": "rtl/logical/stages/execute/branch_unit.sv",
+    "group": "processor",
+    "id": "chip26_2",
+    "license_hint": "Apache-2.0",
+    "project": "tedduy/TDRV32"
+  },
+  {
+    "bytes": 2905,
+    "category": "datapath",
+    "commit": "8b838dd3a3799a90beeece818f185a4cb39684c1",
+    "file": "pipelined-zanpu.srcs/sources_1/new/alu.v",
+    "group": "processor",
+    "id": "chip27_1",
+    "license_hint": "MIT",
+    "project": "zan-pu/pipelined-zanpu"
+  },
+  {
+    "bytes": 504,
+    "category": "additional",
+    "commit": "8b838dd3a3799a90beeece818f185a4cb39684c1",
+    "file": "pipelined-zanpu.srcs/sources_1/new/branch_judge.v",
+    "group": "processor",
+    "id": "chip27_2",
+    "license_hint": "MIT",
+    "project": "zan-pu/pipelined-zanpu"
+  },
+  {
+    "bytes": 5141,
+    "category": "datapath",
+    "commit": "9bd00ad4e0a4f9d1f1a83c26d44ea1c4711a029d",
+    "file": "ip/pipeline/rtl/muntjac_alu.sv",
+    "group": "processor",
+    "id": "chip28_1",
+    "license_hint": "Apache-2.0",
+    "project": "lowRISC/muntjac"
+  },
+  {
+    "bytes": 22655,
+    "category": "additional",
+    "commit": "9bd00ad4e0a4f9d1f1a83c26d44ea1c4711a029d",
+    "file": "ip/pipeline/rtl/muntjac_decoder.sv",
+    "group": "processor",
+    "id": "chip28_2",
+    "license_hint": "Apache-2.0",
+    "project": "lowRISC/muntjac"
+  },
+  {
+    "bytes": 2535,
+    "category": "datapath",
+    "commit": "dab1b09b0a73b9ad90f2be109fd95de006621744",
+    "file": "PipelineFPGA/ALU.v",
+    "group": "processor",
+    "id": "chip29_1",
+    "license_hint": "MIT",
+    "project": "marslan6/ARM-Pipelined-Processor-With-Branch-Predictor"
+  },
+  {
+    "bytes": 420,
+    "category": "additional",
+    "commit": "dab1b09b0a73b9ad90f2be109fd95de006621744",
+    "file": "PipelineFPGA/shifter.v",
+    "group": "processor",
+    "id": "chip29_2",
+    "license_hint": "MIT",
+    "project": "marslan6/ARM-Pipelined-Processor-With-Branch-Predictor"
+  },
+  {
+    "bytes": 2531,
+    "category": "datapath",
+    "commit": "a194a15cfdaffe918b648c9f6483570d78349f96",
+    "file": "rv64i_SingleCycle/src_modules/alu.sv",
+    "group": "processor",
+    "id": "chip30_1",
+    "license_hint": "MIT",
+    "project": "ridash2005/RISC-V_MultiPrecision_Processor_Core"
+  },
+  {
+    "bytes": 1564,
+    "category": "additional",
+    "commit": "a194a15cfdaffe918b648c9f6483570d78349f96",
+    "file": "rv64i_SingleCycle/src_modules/branch_unit.sv",
+    "group": "processor",
+    "id": "chip30_2",
+    "license_hint": "MIT",
+    "project": "ridash2005/RISC-V_MultiPrecision_Processor_Core"
+  },
+  {
+    "bytes": 7354,
+    "category": "datapath",
+    "commit": "ed44d904146484712f5cde8e5cc49e5ec0c19e21",
+    "file": "alu.v",
+    "group": "processor",
+    "id": "chip31_1",
+    "license_hint": "BSD-2-Clause",
+    "project": "Arlet/cpld-6502"
+  },
+  {
+    "bytes": 1351,
+    "category": "datapath",
+    "commit": "d4b3fb9848cae37d5d759157fcb2738b6aa2cc9d",
+    "file": "rtl/core/alu.sv",
+    "group": "processor",
+    "id": "chip32_1",
+    "license_hint": "MIT",
+    "project": "Peymanc1/RV32IM-from-scratch"
+  },
+  {
+    "bytes": 925,
+    "category": "additional",
+    "commit": "d4b3fb9848cae37d5d759157fcb2738b6aa2cc9d",
+    "file": "rtl/core/branch_unit.sv",
+    "group": "processor",
+    "id": "chip32_2",
+    "license_hint": "MIT",
+    "project": "Peymanc1/RV32IM-from-scratch"
+  },
+  {
+    "bytes": 2076,
+    "category": "datapath",
+    "commit": "f1e40898645e256c220468b4a813c0b1fd302d74",
+    "file": "rtl/spk286_alu.sv",
+    "group": "processor",
+    "id": "chip33_1",
+    "license_hint": "MIT",
+    "project": "aitorgomez-net/SPK286"
+  },
+  {
+    "bytes": 2224,
+    "category": "additional",
+    "commit": "f1e40898645e256c220468b4a813c0b1fd302d74",
+    "file": "rtl/spk286_alu_decode.sv",
+    "group": "processor",
+    "id": "chip33_2",
+    "license_hint": "MIT",
+    "project": "aitorgomez-net/SPK286"
+  },
+  {
+    "bytes": 4799,
+    "category": "datapath",
+    "commit": "435293463d85ac7916be59e266bd7ac093547483",
+    "file": "alu_arm.v",
+    "group": "processor",
+    "id": "chip34_1",
+    "license_hint": "MIT",
+    "project": "mrakibrayhan/arm-multi-cycle-processor-on-fpga"
+  },
+  {
+    "bytes": 4882,
+    "category": "additional",
+    "commit": "435293463d85ac7916be59e266bd7ac093547483",
+    "file": "shifter_arm.v",
+    "group": "processor",
+    "id": "chip34_2",
+    "license_hint": "MIT",
+    "project": "mrakibrayhan/arm-multi-cycle-processor-on-fpga"
+  },
+  {
+    "bytes": 13340,
+    "category": "datapath",
+    "commit": "fea015c9ae35b66773ce793bc62c02532f9a9c7a",
+    "file": "alu.sv",
+    "group": "lineage",
+    "id": "chip35_1",
+    "license_hint": "Apache-2.0",
+    "project": "nand2mario/z386"
+  },
+  {
+    "bytes": 32795,
+    "category": "additional",
+    "commit": "fea015c9ae35b66773ce793bc62c02532f9a9c7a",
+    "file": "decoder.sv",
+    "group": "lineage",
+    "id": "chip35_2",
+    "license_hint": "Apache-2.0",
+    "project": "nand2mario/z386"
+  },
+  {
+    "bytes": 2099,
+    "category": "datapath",
+    "commit": "d8612e7e98db7c9903f930a9608ec05f6696740a",
+    "file": "gpu/rtl/valu.v",
+    "group": "gpu",
+    "id": "chip36_1",
+    "license_hint": "BSD-3-Clause",
+    "project": "adityaamehra/barg-soc"
+  },
+  {
+    "bytes": 2526,
+    "category": "additional",
+    "commit": "d8612e7e98db7c9903f930a9608ec05f6696740a",
+    "file": "gpu/rtl/branch_unit.v",
+    "group": "gpu",
+    "id": "chip36_2",
+    "license_hint": "BSD-3-Clause",
+    "project": "adityaamehra/barg-soc"
+  },
+  {
+    "bytes": 51950,
+    "category": "datapath",
+    "commit": "b91c90914c19f114d35c8f6b73408eb241ed847c",
+    "file": "C910_RTL_FACTORY/gen_rtl/iu/rtl/ct_iu_alu.v",
+    "group": "lineage",
+    "id": "chip37_1",
+    "license_hint": "Apache-2.0",
+    "project": "XUANTIE-RV/openc910"
+  },
+  {
+    "bytes": 19154,
+    "category": "datapath",
+    "commit": "c5b878958e73e0b8f324a8132943f184a7831c07",
+    "file": "E906_RTL_FACTORY/gen_rtl/iu/rtl/pa_iu_alu.v",
+    "group": "lineage",
+    "id": "chip38_1",
+    "license_hint": "Apache-2.0",
+    "project": "XUANTIE-RV/opene906"
+  }
+]

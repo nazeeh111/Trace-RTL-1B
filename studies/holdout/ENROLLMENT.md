@@ -40,3 +40,16 @@ trace_v3_panel --existing --layouts "$work/routed" --platform "$work/platform" \
 ```
 
 The four named arms give a subset. Remove `--arms` and its arguments from both commands for all 59. The reference screen is shared. Add `--only` with enrolled identifiers for a subset of inputs, and use distinct cases for concurrent workers. Completed steps check their request hashes on resume. For the diagnostic of late defaults add `--recovery` to the two `--existing` commands. Never use its output for deployment. The primary endpoint requires a win over the complete verified mapping portfolio and both routed references. The ordinary per-attempt ABC result cannot authorize installation.
+
+## Check an individual delivery
+
+The [ALU replay](results/core12_1/README.md) compares a clean optimization with an independent run and the panel's two physical implementations. For a local routed result include `--platform "$work/platform"` in both optimization and replay. The separate `native.py` diagnostic uses OpenROAD's native sizing on all sides. Its results are ineligible for the registered comparison.
+
+To audit a run without redistributing RTL, create a compact receipt bundle and recompute the comparisons. Partial results retain missing entries. Reserve the full conclusion until every relevant entry is available.
+
+```sh
+python3 "$h/receipts.py" "$work/counts.json.gz" --build "$work/mapped" --routes "$work/routed" --name cpu
+python3 "$h/effects.py" "$work/counts.json.gz" "$work/stats.json.gz"
+python3 "$h/effects.py" "$work/counts.json.gz" "$work/stats.json.gz" --compare
+python3 "$h/test_effects.py"
+```

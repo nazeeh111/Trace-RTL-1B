@@ -1,0 +1,203 @@
+{
+  "accepted": true,
+  "cpu": 311.6699,
+  "evidence": {
+    "accepted": true,
+    "check": {
+      "all_outputs_defined": true,
+      "candidate": "9d9833eb4c601d6a3eb4fd1c6b964b813c3cd16dac80dd555bff4bd27024652c",
+      "canonical": true,
+      "cpu": 22.854,
+      "eligible": true,
+      "front_cpu": 10.4801,
+      "interface": [
+        [
+          "a",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "sign",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "f",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "y",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "zero",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 623.77,
+        "cec": true,
+        "cec_cpu": 1.5579,
+        "constants": {},
+        "met": true,
+        "sha": "8c6db4cd0122920d983bf00bc057da59d2db86147f8ea10e478588ef7bd3e55f",
+        "slack": 0.163048,
+        "sta_cpu": 0.648,
+        "synth_cpu": 2.4463
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 376.39,
+        "cec": true,
+        "cec_cpu": 0.9283,
+        "constants": {},
+        "met": true,
+        "sha": "b31e42247c93e88de8e3864fd1d40a597a85ae2240928b119c12e95b25800ba9",
+        "slack": 0.188962,
+        "sta_cpu": 0.547,
+        "synth_cpu": 3.2526
+      },
+      "sat": true,
+      "sat_cpu": 2.9937,
+      "source": "83fea59065a555a85020b2afed0c98e2426ee12a6f60712fbfa124e5f8e1bcc2",
+      "spec": "76420c53fdee93767135520030b329d89d985e285b5f5147a521e9776e6111a7",
+      "timing_rescue": false,
+      "top": "alu",
+      "verified": true,
+      "wall": 144.564
+    },
+    "independent": {
+      "all_outputs_defined": true,
+      "candidate": "9d9833eb4c601d6a3eb4fd1c6b964b813c3cd16dac80dd555bff4bd27024652c",
+      "canonical": true,
+      "cpu": 31.072,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 6.5452,
+      "front_cpu": 10.7959,
+      "interface": [
+        [
+          "a",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "sign",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "f",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "y",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "zero",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 623.77,
+        "cec": true,
+        "cec_cpu": 1.605,
+        "constants": {},
+        "met": true,
+        "sha": "8c6db4cd0122920d983bf00bc057da59d2db86147f8ea10e478588ef7bd3e55f",
+        "slack": 0.163048,
+        "sta_cpu": 0.5785,
+        "synth_cpu": 2.2903
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 376.39,
+        "cec": true,
+        "cec_cpu": 0.9419,
+        "constants": {},
+        "met": true,
+        "sha": "b31e42247c93e88de8e3864fd1d40a597a85ae2240928b119c12e95b25800ba9",
+        "slack": 0.188962,
+        "sta_cpu": 0.5467,
+        "synth_cpu": 3.2242
+      },
+      "sat": true,
+      "sat_cpu": 2.9596,
+      "sim_cpu": 1.5802,
+      "simulation": {
+        "count": 4096,
+        "digest": "bd341d61ecd915d997712952371737f943b024587d579a8e47f07824e404d54c",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "83fea59065a555a85020b2afed0c98e2426ee12a6f60712fbfa124e5f8e1bcc2",
+      "spec": "76420c53fdee93767135520030b329d89d985e285b5f5147a521e9776e6111a7",
+      "timing_rescue": false,
+      "top": "alu",
+      "verified": true,
+      "wall": 204.3
+    },
+    "mapped_fraction": 0.39658848614072495,
+    "reason": "verified improvement"
+  },
+  "reason": "verified replay",
+  "result": "9d9833eb4c601d6a3eb4fd1c6b964b813c3cd16dac80dd555bff4bd27024652c",
+  "source": "83fea59065a555a85020b2afed0c98e2426ee12a6f60712fbfa124e5f8e1bcc2",
+  "top": "alu",
+  "wall": 2010.8963
+}
