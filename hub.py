@@ -2,7 +2,7 @@
 import argparse,hashlib,subprocess,sys
 import importlib.util
 from pathlib import Path
-def stage(out,experts=None,second=None,third=None):
+def stage(out,experts=None,second=None,third=None,fourth=None):
     root=Path(__file__).resolve().parent
     out.mkdir(parents=True,exist_ok=False)
     names=subprocess.check_output(['git','ls-tree','--name-only','-r','-z','HEAD'],cwd=root).decode().strip('\0').split('\0')
@@ -50,6 +50,14 @@ tags:
         spec.loader.exec_module(module)
         module.install(dst,local=third)
     elif third is not None:raise ValueError('missing committed V3 index')
+    dst=out/'studies/outcomes/results'
+    if (dst/'archives.json').is_file():
+        if fourth is None:raise ValueError('provide --fourth with the verified V4 update directories')
+        spec=importlib.util.spec_from_file_location('fourth_shards',root/'studies/outcomes/fetch_v4.py')
+        module=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        for arm in module.TREATMENTS:module.install(dst,arm,local=fourth)
+    elif fourth is not None:raise ValueError('missing committed V4 archive metadata')
     files=sorted(p for p in out.rglob('*') if p.is_file())
     (out/'SHA256SUMS').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+str(p.relative_to(out))+'\n' for p in files))
 if __name__=='__main__':
@@ -58,4 +66,5 @@ if __name__=='__main__':
     p.add_argument('--experts',type=Path)
     p.add_argument('--second',type=Path)
     p.add_argument('--third',type=Path)
+    p.add_argument('--fourth',type=Path)
     stage(**vars(p.parse_args()))
