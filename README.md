@@ -6,6 +6,12 @@
 
 We continued training from V2 on 181,342 circuit states. After expert updates, correct joint gate and wire decisions rose from 8,719 to 8,880 on 12,877 internal validation states. The [training ledger](studies/liveness/results/v3) records which paths changed. The open question is whether that learning saves area on new processors. We [fixed the processor sample](studies/holdout/subjects.json) and [registered 59 methods](studies/holdout/frozen.json) to test that question.
 
+**[Reproduce a routed RV32I ALU](studies/holdout/results/core01_1/README.md)** · [Independent replay record](studies/holdout/results/core01_1/native.json) · [Second ALU and fixed-rule comparison](studies/holdout/results/core12_1/README.md)
+
+On the first ALU, attempt one kept the input. Attempt two reduced routed cell area from 1,638.294 to 984.732 µm² with +0.226 ns slack under native OpenROAD sizing. The reference used the smallest timing-feasible design among eight mappings. This follow-up on an earlier design tests the complete optimizer. The second ALU shows how closely a fixed construction can match it.
+
+The new [controller](studies/choicecontrol/README.md), [arithmetic predictor](studies/challenger/RESULTS.md) and [carry constructors](studies/intervals/INFERENCE.md) include separate compact weights and controls. Wider hand search matched the controller on average. Kernel ridge came within 0.06 percentage points of the primary arithmetic predictor on synthetic inputs. A [new processor sample](studies/transfer/README.md) is reserved for transfer tests.
+
 **[Two expensive edits, one smaller circuit](studies/microcode/README.md)** · [Paper](paper/ordered.pdf) · [LaTeX](paper/ordered.tex) · [Run the INT8 optimizer](studies/microcode/README.md#run-the-int8-optimizer)
 
 On a synthetic 20-bit task, two edits each raised routed area. Together they cut it from 349.790 to 275.044 µm² despite using more logic nodes. The [executable example](studies/weave/example_pair.py) shows why that construction works and where it fails. It came from a training search. On a previously studied SCR1 processor block the learned optimizer beat greedy construction before routing and lost afterward. The [records](studies/microcode/results/scr1) include both results.

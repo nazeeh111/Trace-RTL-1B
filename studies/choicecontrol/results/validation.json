@@ -1,0 +1,1040 @@
+{
+  "assignment": {
+    "alarms": 4,
+    "arbitration": 1,
+    "classify": 4,
+    "distance": 3,
+    "folds": 2,
+    "regions": 0,
+    "reservoir": 2,
+    "routes": 1,
+    "samples": 3,
+    "sequences": 0
+  },
+  "epochs": 36,
+  "fit_cpu": {
+    "blind": 19.840131825,
+    "blind-proxy": 20.699348596999982,
+    "blind-shuffle": 21.617877694,
+    "measured": 21.888259719000004,
+    "proxy": 20.552334275000007,
+    "shuffle": 20.032184509999993
+  },
+  "ledger": "aa3ce77b2e97f1d38df642cde38a943c480bb3b4a56eae62ab97c8053cb658b5",
+  "panels": {
+    "alarms": {
+      "blind": {
+        "accuracy": 0.5793918918918919,
+        "changed": 138,
+        "decisive": 296,
+        "losses": 19,
+        "mean_area_saved": -0.00646527777777776,
+        "mean_regret": 0.19118749999999998,
+        "states": 288,
+        "wins": 17
+      },
+      "blind-proxy": {
+        "accuracy": 0.5793918918918919,
+        "changed": 141,
+        "decisive": 296,
+        "losses": 20,
+        "mean_area_saved": 0.03694444444444444,
+        "mean_regret": 0.1477777777777778,
+        "states": 288,
+        "wins": 26
+      },
+      "blind-shuffle": {
+        "accuracy": 0.5219594594594594,
+        "changed": 156,
+        "decisive": 296,
+        "losses": 41,
+        "mean_area_saved": -0.01847222222222223,
+        "mean_regret": 0.20319444444444448,
+        "states": 288,
+        "wins": 27
+      },
+      "hand": {
+        "accuracy": 0.5557432432432432,
+        "changed": 0,
+        "decisive": 296,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 0.18472222222222223,
+        "states": 288,
+        "wins": 0
+      },
+      "joint": {
+        "accuracy": 0.5557432432432432,
+        "changed": 1,
+        "decisive": 296,
+        "losses": 0,
+        "mean_area_saved": 0.0036944444444444446,
+        "mean_regret": 0.1810277777777778,
+        "states": 288,
+        "wins": 1
+      },
+      "measured": {
+        "accuracy": 0.5574324324324325,
+        "changed": 144,
+        "decisive": 296,
+        "losses": 26,
+        "mean_area_saved": 0.016624999999999987,
+        "mean_regret": 0.16809722222222223,
+        "states": 288,
+        "wins": 19
+      },
+      "oracle": {
+        "accuracy": 1.0,
+        "changed": 58,
+        "decisive": 296,
+        "losses": 0,
+        "mean_area_saved": 0.18472222222222223,
+        "mean_regret": 0.0,
+        "states": 288,
+        "wins": 58
+      },
+      "proxy": {
+        "accuracy": 0.5574324324324325,
+        "changed": 150,
+        "decisive": 296,
+        "losses": 21,
+        "mean_area_saved": 0.02309027777777778,
+        "mean_regret": 0.16163194444444445,
+        "states": 288,
+        "wins": 22
+      },
+      "shuffle": {
+        "accuracy": 0.42905405405405406,
+        "changed": 172,
+        "decisive": 296,
+        "losses": 41,
+        "mean_area_saved": -0.07943055555555557,
+        "mean_regret": 0.2641527777777778,
+        "states": 288,
+        "wins": 17
+      }
+    },
+    "all": {
+      "blind": {
+        "accuracy": 0.5604480164158687,
+        "changed": 1377,
+        "decisive": 5848,
+        "losses": 452,
+        "mean_area_saved": 0.0364826388888889,
+        "mean_regret": 0.9890951388888889,
+        "states": 2880,
+        "wins": 414
+      },
+      "blind-proxy": {
+        "accuracy": 0.571904924760602,
+        "changed": 1296,
+        "decisive": 5848,
+        "losses": 403,
+        "mean_area_saved": 0.06391388888888883,
+        "mean_regret": 0.9616638888888891,
+        "states": 2880,
+        "wins": 419
+      },
+      "blind-shuffle": {
+        "accuracy": 0.5255642954856361,
+        "changed": 1786,
+        "decisive": 5848,
+        "losses": 673,
+        "mean_area_saved": -0.08497222222222225,
+        "mean_regret": 1.11055,
+        "states": 2880,
+        "wins": 557
+      },
+      "hand": {
+        "accuracy": 0.559593023255814,
+        "changed": 0,
+        "decisive": 5848,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 1.025577777777778,
+        "states": 2880,
+        "wins": 0
+      },
+      "joint": {
+        "accuracy": 0.5593365253077975,
+        "changed": 7,
+        "decisive": 5848,
+        "losses": 1,
+        "mean_area_saved": 0.002401388888888889,
+        "mean_regret": 1.023176388888889,
+        "states": 2880,
+        "wins": 4
+      },
+      "measured": {
+        "accuracy": 0.5515560875512996,
+        "changed": 1414,
+        "decisive": 5848,
+        "losses": 483,
+        "mean_area_saved": 0.009975000000000012,
+        "mean_regret": 1.0156027777777776,
+        "states": 2880,
+        "wins": 439
+      },
+      "oracle": {
+        "accuracy": 1.0,
+        "changed": 1190,
+        "decisive": 5848,
+        "losses": 0,
+        "mean_area_saved": 1.025577777777778,
+        "mean_regret": 0.0,
+        "states": 2880,
+        "wins": 1190
+      },
+      "proxy": {
+        "accuracy": 0.5671169630642955,
+        "changed": 1379,
+        "decisive": 5848,
+        "losses": 437,
+        "mean_area_saved": 0.05717152777777774,
+        "mean_regret": 0.96840625,
+        "states": 2880,
+        "wins": 445
+      },
+      "shuffle": {
+        "accuracy": 0.5067544459644323,
+        "changed": 1842,
+        "decisive": 5848,
+        "losses": 716,
+        "mean_area_saved": -0.10676944444444444,
+        "mean_regret": 1.1323472222222224,
+        "states": 2880,
+        "wins": 521
+      }
+    },
+    "arbitration": {
+      "blind": {
+        "accuracy": 0.5156555772994129,
+        "changed": 162,
+        "decisive": 511,
+        "losses": 51,
+        "mean_area_saved": -0.04895138888888892,
+        "mean_regret": 0.5707916666666667,
+        "states": 288,
+        "wins": 38
+      },
+      "blind-proxy": {
+        "accuracy": 0.5234833659491194,
+        "changed": 124,
+        "decisive": 511,
+        "losses": 37,
+        "mean_area_saved": 0.03232638888888891,
+        "mean_regret": 0.48951388888888897,
+        "states": 288,
+        "wins": 35
+      },
+      "blind-shuffle": {
+        "accuracy": 0.5645792563600783,
+        "changed": 175,
+        "decisive": 511,
+        "losses": 50,
+        "mean_area_saved": 0.015701388888888865,
+        "mean_regret": 0.506138888888889,
+        "states": 288,
+        "wins": 55
+      },
+      "hand": {
+        "accuracy": 0.5440313111545988,
+        "changed": 0,
+        "decisive": 511,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 0.5218402777777779,
+        "states": 288,
+        "wins": 0
+      },
+      "joint": {
+        "accuracy": 0.5342465753424658,
+        "changed": 0,
+        "decisive": 511,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 0.5218402777777779,
+        "states": 288,
+        "wins": 0
+      },
+      "measured": {
+        "accuracy": 0.5234833659491194,
+        "changed": 175,
+        "decisive": 511,
+        "losses": 54,
+        "mean_area_saved": -0.022166666666666692,
+        "mean_regret": 0.5440069444444444,
+        "states": 288,
+        "wins": 47
+      },
+      "oracle": {
+        "accuracy": 1.0,
+        "changed": 112,
+        "decisive": 511,
+        "losses": 0,
+        "mean_area_saved": 0.5218402777777779,
+        "mean_regret": 0.0,
+        "states": 288,
+        "wins": 112
+      },
+      "proxy": {
+        "accuracy": 0.5136986301369864,
+        "changed": 147,
+        "decisive": 511,
+        "losses": 50,
+        "mean_area_saved": 0.02031944444444444,
+        "mean_regret": 0.5015208333333334,
+        "states": 288,
+        "wins": 45
+      },
+      "shuffle": {
+        "accuracy": 0.5097847358121331,
+        "changed": 190,
+        "decisive": 511,
+        "losses": 68,
+        "mean_area_saved": -0.014777777777777815,
+        "mean_regret": 0.5366180555555555,
+        "states": 288,
+        "wins": 54
+      }
+    },
+    "classify": {
+      "blind": {
+        "accuracy": 0.5213358070500927,
+        "changed": 138,
+        "decisive": 539,
+        "losses": 42,
+        "mean_area_saved": -0.09236111111111106,
+        "mean_regret": 0.8303263888888888,
+        "states": 288,
+        "wins": 34
+      },
+      "blind-proxy": {
+        "accuracy": 0.5732838589981447,
+        "changed": 128,
+        "decisive": 539,
+        "losses": 33,
+        "mean_area_saved": 0.07481249999999993,
+        "mean_regret": 0.6631527777777778,
+        "states": 288,
+        "wins": 40
+      },
+      "blind-shuffle": {
+        "accuracy": 0.5287569573283859,
+        "changed": 169,
+        "decisive": 539,
+        "losses": 54,
+        "mean_area_saved": 0.04433333333333336,
+        "mean_regret": 0.6936319444444443,
+        "states": 288,
+        "wins": 52
+      },
+      "hand": {
+        "accuracy": 0.5556586270871985,
+        "changed": 0,
+        "decisive": 539,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 0.7379652777777778,
+        "states": 288,
+        "wins": 0
+      },
+      "joint": {
+        "accuracy": 0.5593692022263451,
+        "changed": 1,
+        "decisive": 539,
+        "losses": 0,
+        "mean_area_saved": 0.007388888888888889,
+        "mean_regret": 0.7305763888888889,
+        "states": 288,
+        "wins": 1
+      },
+      "measured": {
+        "accuracy": 0.5556586270871985,
+        "changed": 146,
+        "decisive": 539,
+        "losses": 42,
+        "mean_area_saved": 0.07204166666666671,
+        "mean_regret": 0.665923611111111,
+        "states": 288,
+        "wins": 45
+      },
+      "oracle": {
+        "accuracy": 1.0,
+        "changed": 115,
+        "decisive": 539,
+        "losses": 0,
+        "mean_area_saved": 0.7379652777777778,
+        "mean_regret": 0.0,
+        "states": 288,
+        "wins": 115
+      },
+      "proxy": {
+        "accuracy": 0.5612244897959183,
+        "changed": 147,
+        "decisive": 539,
+        "losses": 45,
+        "mean_area_saved": 0.04340972222222225,
+        "mean_regret": 0.6945555555555555,
+        "states": 288,
+        "wins": 46
+      },
+      "shuffle": {
+        "accuracy": 0.5,
+        "changed": 154,
+        "decisive": 539,
+        "losses": 50,
+        "mean_area_saved": 0.02031944444444443,
+        "mean_regret": 0.7176458333333333,
+        "states": 288,
+        "wins": 34
+      }
+    },
+    "distance": {
+      "blind": {
+        "accuracy": 0.5888208269525268,
+        "changed": 136,
+        "decisive": 653,
+        "losses": 52,
+        "mean_area_saved": -0.058187499999999975,
+        "mean_regret": 1.247798611111111,
+        "states": 288,
+        "wins": 40
+      },
+      "blind-proxy": {
+        "accuracy": 0.5781010719754976,
+        "changed": 119,
+        "decisive": 653,
+        "losses": 46,
+        "mean_area_saved": 0.06834722222222221,
+        "mean_regret": 1.1212638888888888,
+        "states": 288,
+        "wins": 41
+      },
+      "blind-shuffle": {
+        "accuracy": 0.5490045941807045,
+        "changed": 174,
+        "decisive": 653,
+        "losses": 72,
+        "mean_area_saved": -0.2336736111111112,
+        "mean_regret": 1.4232847222222225,
+        "states": 288,
+        "wins": 55
+      },
+      "hand": {
+        "accuracy": 0.5926493108728943,
+        "changed": 0,
+        "decisive": 653,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 1.1896111111111112,
+        "states": 288,
+        "wins": 0
+      },
+      "joint": {
+        "accuracy": 0.5911179173047473,
+        "changed": 0,
+        "decisive": 653,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 1.1896111111111112,
+        "states": 288,
+        "wins": 0
+      },
+      "measured": {
+        "accuracy": 0.5612557427258805,
+        "changed": 147,
+        "decisive": 653,
+        "losses": 65,
+        "mean_area_saved": -0.048027777777777815,
+        "mean_regret": 1.237638888888889,
+        "states": 288,
+        "wins": 42
+      },
+      "oracle": {
+        "accuracy": 1.0,
+        "changed": 120,
+        "decisive": 653,
+        "losses": 0,
+        "mean_area_saved": 1.1896111111111112,
+        "mean_regret": 0.0,
+        "states": 288,
+        "wins": 120
+      },
+      "proxy": {
+        "accuracy": 0.5980091883614089,
+        "changed": 121,
+        "decisive": 653,
+        "losses": 47,
+        "mean_area_saved": 0.08404861111111106,
+        "mean_regret": 1.1055625000000002,
+        "states": 288,
+        "wins": 44
+      },
+      "shuffle": {
+        "accuracy": 0.5076569678407351,
+        "changed": 166,
+        "decisive": 653,
+        "losses": 76,
+        "mean_area_saved": -0.30017361111111107,
+        "mean_regret": 1.4897847222222222,
+        "states": 288,
+        "wins": 46
+      }
+    },
+    "folds": {
+      "blind": {
+        "accuracy": 0.5965189873417721,
+        "changed": 134,
+        "decisive": 632,
+        "losses": 42,
+        "mean_area_saved": 0.04063888888888892,
+        "mean_regret": 0.7167222222222223,
+        "states": 288,
+        "wins": 45
+      },
+      "blind-proxy": {
+        "accuracy": 0.5996835443037974,
+        "changed": 136,
+        "decisive": 632,
+        "losses": 45,
+        "mean_area_saved": 0.02493750000000001,
+        "mean_regret": 0.7324236111111112,
+        "states": 288,
+        "wins": 49
+      },
+      "blind-shuffle": {
+        "accuracy": 0.49841772151898733,
+        "changed": 192,
+        "decisive": 632,
+        "losses": 72,
+        "mean_area_saved": -0.15054861111111104,
+        "mean_regret": 0.9079097222222221,
+        "states": 288,
+        "wins": 59
+      },
+      "hand": {
+        "accuracy": 0.5767405063291139,
+        "changed": 0,
+        "decisive": 632,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 0.7573611111111112,
+        "states": 288,
+        "wins": 0
+      },
+      "joint": {
+        "accuracy": 0.5799050632911392,
+        "changed": 3,
+        "decisive": 632,
+        "losses": 0,
+        "mean_area_saved": 0.027708333333333335,
+        "mean_regret": 0.7296527777777778,
+        "states": 288,
+        "wins": 2
+      },
+      "measured": {
+        "accuracy": 0.5925632911392406,
+        "changed": 134,
+        "decisive": 632,
+        "losses": 36,
+        "mean_area_saved": 0.04618055555555561,
+        "mean_regret": 0.7111805555555555,
+        "states": 288,
+        "wins": 51
+      },
+      "oracle": {
+        "accuracy": 1.0,
+        "changed": 127,
+        "decisive": 632,
+        "losses": 0,
+        "mean_area_saved": 0.7573611111111112,
+        "mean_regret": 0.0,
+        "states": 288,
+        "wins": 127
+      },
+      "proxy": {
+        "accuracy": 0.5941455696202531,
+        "changed": 143,
+        "decisive": 632,
+        "losses": 43,
+        "mean_area_saved": 0.059111111111111114,
+        "mean_regret": 0.69825,
+        "states": 288,
+        "wins": 51
+      },
+      "shuffle": {
+        "accuracy": 0.5039556962025317,
+        "changed": 200,
+        "decisive": 632,
+        "losses": 83,
+        "mean_area_saved": -0.251222222222222,
+        "mean_regret": 1.0085833333333332,
+        "states": 288,
+        "wins": 56
+      }
+    },
+    "regions": {
+      "blind": {
+        "accuracy": 0.5488095238095239,
+        "changed": 150,
+        "decisive": 420,
+        "losses": 48,
+        "mean_area_saved": -0.13299999999999998,
+        "mean_regret": 0.36574999999999996,
+        "states": 288,
+        "wins": 21
+      },
+      "blind-proxy": {
+        "accuracy": 0.594047619047619,
+        "changed": 130,
+        "decisive": 420,
+        "losses": 38,
+        "mean_area_saved": -0.09051388888888888,
+        "mean_regret": 0.32326388888888885,
+        "states": 288,
+        "wins": 21
+      },
+      "blind-shuffle": {
+        "accuracy": 0.5369047619047619,
+        "changed": 178,
+        "decisive": 420,
+        "losses": 53,
+        "mean_area_saved": -0.1339236111111111,
+        "mean_regret": 0.3666736111111111,
+        "states": 288,
+        "wins": 30
+      },
+      "hand": {
+        "accuracy": 0.6178571428571429,
+        "changed": 0,
+        "decisive": 420,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 0.23274999999999998,
+        "states": 288,
+        "wins": 0
+      },
+      "joint": {
+        "accuracy": 0.6202380952380953,
+        "changed": 0,
+        "decisive": 420,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 0.23274999999999998,
+        "states": 288,
+        "wins": 0
+      },
+      "measured": {
+        "accuracy": 0.5511904761904762,
+        "changed": 129,
+        "decisive": 420,
+        "losses": 44,
+        "mean_area_saved": -0.09790277777777774,
+        "mean_regret": 0.3306527777777777,
+        "states": 288,
+        "wins": 26
+      },
+      "oracle": {
+        "accuracy": 1.0,
+        "changed": 69,
+        "decisive": 420,
+        "losses": 0,
+        "mean_area_saved": 0.23274999999999998,
+        "mean_regret": 0.0,
+        "states": 288,
+        "wins": 69
+      },
+      "proxy": {
+        "accuracy": 0.6083333333333333,
+        "changed": 134,
+        "decisive": 420,
+        "losses": 33,
+        "mean_area_saved": -0.056340277777777774,
+        "mean_regret": 0.2890902777777778,
+        "states": 288,
+        "wins": 29
+      },
+      "shuffle": {
+        "accuracy": 0.5202380952380953,
+        "changed": 167,
+        "decisive": 420,
+        "losses": 47,
+        "mean_area_saved": -0.14408333333333329,
+        "mean_regret": 0.3768333333333333,
+        "states": 288,
+        "wins": 19
+      }
+    },
+    "reservoir": {
+      "blind": {
+        "accuracy": 0.5821529745042493,
+        "changed": 128,
+        "decisive": 706,
+        "losses": 46,
+        "mean_area_saved": 0.011083333333333409,
+        "mean_regret": 1.1766805555555555,
+        "states": 288,
+        "wins": 50
+      },
+      "blind-proxy": {
+        "accuracy": 0.5821529745042493,
+        "changed": 132,
+        "decisive": 706,
+        "losses": 49,
+        "mean_area_saved": -0.04987500000000007,
+        "mean_regret": 1.2376388888888892,
+        "states": 288,
+        "wins": 55
+      },
+      "blind-shuffle": {
+        "accuracy": 0.5594900849858357,
+        "changed": 166,
+        "decisive": 706,
+        "losses": 70,
+        "mean_area_saved": -0.10898611111111113,
+        "mean_regret": 1.29675,
+        "states": 288,
+        "wins": 67
+      },
+      "hand": {
+        "accuracy": 0.5672804532577904,
+        "changed": 0,
+        "decisive": 706,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 1.187763888888889,
+        "states": 288,
+        "wins": 0
+      },
+      "joint": {
+        "accuracy": 0.5644475920679887,
+        "changed": 2,
+        "decisive": 706,
+        "losses": 1,
+        "mean_area_saved": -0.014777777777777779,
+        "mean_regret": 1.2025416666666666,
+        "states": 288,
+        "wins": 0
+      },
+      "measured": {
+        "accuracy": 0.5786118980169972,
+        "changed": 120,
+        "decisive": 706,
+        "losses": 43,
+        "mean_area_saved": -0.012006944444444365,
+        "mean_regret": 1.1997708333333332,
+        "states": 288,
+        "wins": 46
+      },
+      "oracle": {
+        "accuracy": 1.0,
+        "changed": 133,
+        "decisive": 706,
+        "losses": 0,
+        "mean_area_saved": 1.187763888888889,
+        "mean_regret": 0.0,
+        "states": 288,
+        "wins": 133
+      },
+      "proxy": {
+        "accuracy": 0.5658640226628895,
+        "changed": 136,
+        "decisive": 706,
+        "losses": 53,
+        "mean_area_saved": -0.08866666666666664,
+        "mean_regret": 1.2764305555555555,
+        "states": 288,
+        "wins": 49
+      },
+      "shuffle": {
+        "accuracy": 0.5304532577903682,
+        "changed": 196,
+        "decisive": 706,
+        "losses": 92,
+        "mean_area_saved": -0.3260347222222222,
+        "mean_regret": 1.513798611111111,
+        "states": 288,
+        "wins": 70
+      }
+    },
+    "routes": {
+      "blind": {
+        "accuracy": 0.5051652892561983,
+        "changed": 105,
+        "decisive": 484,
+        "losses": 31,
+        "mean_area_saved": -0.01293055555555547,
+        "mean_regret": 0.5541666666666666,
+        "states": 288,
+        "wins": 28
+      },
+      "blind-proxy": {
+        "accuracy": 0.515495867768595,
+        "changed": 136,
+        "decisive": 484,
+        "losses": 36,
+        "mean_area_saved": -0.03047916666666663,
+        "mean_regret": 0.5717152777777778,
+        "states": 288,
+        "wins": 25
+      },
+      "blind-shuffle": {
+        "accuracy": 0.484504132231405,
+        "changed": 178,
+        "decisive": 484,
+        "losses": 60,
+        "mean_area_saved": -0.03786805555555559,
+        "mean_regret": 0.5791041666666668,
+        "states": 288,
+        "wins": 43
+      },
+      "hand": {
+        "accuracy": 0.512396694214876,
+        "changed": 0,
+        "decisive": 484,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 0.541236111111111,
+        "states": 288,
+        "wins": 0
+      },
+      "joint": {
+        "accuracy": 0.515495867768595,
+        "changed": 0,
+        "decisive": 484,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 0.541236111111111,
+        "states": 288,
+        "wins": 0
+      },
+      "measured": {
+        "accuracy": 0.47107438016528924,
+        "changed": 116,
+        "decisive": 484,
+        "losses": 36,
+        "mean_area_saved": -0.044333333333333315,
+        "mean_regret": 0.5855694444444445,
+        "states": 288,
+        "wins": 24
+      },
+      "oracle": {
+        "accuracy": 1.0,
+        "changed": 107,
+        "decisive": 484,
+        "losses": 0,
+        "mean_area_saved": 0.541236111111111,
+        "mean_regret": 0.0,
+        "states": 288,
+        "wins": 107
+      },
+      "proxy": {
+        "accuracy": 0.5041322314049587,
+        "changed": 127,
+        "decisive": 484,
+        "losses": 34,
+        "mean_area_saved": -0.037868055555555495,
+        "mean_regret": 0.5791041666666666,
+        "states": 288,
+        "wins": 25
+      },
+      "shuffle": {
+        "accuracy": 0.49173553719008267,
+        "changed": 191,
+        "decisive": 484,
+        "losses": 65,
+        "mean_area_saved": -0.07850694444444445,
+        "mean_regret": 0.6197430555555555,
+        "states": 288,
+        "wins": 49
+      }
+    },
+    "samples": {
+      "blind": {
+        "accuracy": 0.5712484237074401,
+        "changed": 144,
+        "decisive": 793,
+        "losses": 63,
+        "mean_area_saved": 0.14131249999999987,
+        "mean_regret": 1.9007916666666667,
+        "states": 288,
+        "wins": 64
+      },
+      "blind-proxy": {
+        "accuracy": 0.5863808322824716,
+        "changed": 129,
+        "decisive": 793,
+        "losses": 56,
+        "mean_area_saved": 0.14777777777777765,
+        "mean_regret": 1.894326388888889,
+        "states": 288,
+        "wins": 60
+      },
+      "blind-shuffle": {
+        "accuracy": 0.5056746532156369,
+        "changed": 161,
+        "decisive": 793,
+        "losses": 84,
+        "mean_area_saved": -0.17271527777777765,
+        "mean_regret": 2.2148194444444442,
+        "states": 288,
+        "wins": 62
+      },
+      "hand": {
+        "accuracy": 0.5554854981084489,
+        "changed": 0,
+        "decisive": 793,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 2.0421041666666664,
+        "states": 288,
+        "wins": 0
+      },
+      "joint": {
+        "accuracy": 0.5554854981084489,
+        "changed": 0,
+        "decisive": 793,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 2.0421041666666664,
+        "states": 288,
+        "wins": 0
+      },
+      "measured": {
+        "accuracy": 0.5453972257250945,
+        "changed": 150,
+        "decisive": 793,
+        "losses": 69,
+        "mean_area_saved": 0.0517222222222223,
+        "mean_regret": 1.9903819444444442,
+        "states": 288,
+        "wins": 64
+      },
+      "oracle": {
+        "accuracy": 1.0,
+        "changed": 170,
+        "decisive": 793,
+        "losses": 0,
+        "mean_area_saved": 2.0421041666666664,
+        "mean_regret": 0.0,
+        "states": 288,
+        "wins": 170
+      },
+      "proxy": {
+        "accuracy": 0.5907944514501892,
+        "changed": 136,
+        "decisive": 793,
+        "losses": 53,
+        "mean_area_saved": 0.19580555555555534,
+        "mean_regret": 1.8462986111111113,
+        "states": 288,
+        "wins": 67
+      },
+      "shuffle": {
+        "accuracy": 0.5264817150063051,
+        "changed": 169,
+        "decisive": 793,
+        "losses": 79,
+        "mean_area_saved": 0.011083333333333592,
+        "mean_regret": 2.0310208333333333,
+        "states": 288,
+        "wins": 67
+      }
+    },
+    "sequences": {
+      "blind": {
+        "accuracy": 0.5663390663390664,
+        "changed": 142,
+        "decisive": 814,
+        "losses": 58,
+        "mean_area_saved": 0.5236874999999999,
+        "mean_regret": 2.3367361111111116,
+        "states": 288,
+        "wins": 77
+      },
+      "blind-proxy": {
+        "accuracy": 0.5712530712530712,
+        "changed": 121,
+        "decisive": 814,
+        "losses": 43,
+        "mean_area_saved": 0.42486111111111063,
+        "mean_regret": 2.435562500000001,
+        "states": 288,
+        "wins": 67
+      },
+      "blind-shuffle": {
+        "accuracy": 0.5110565110565111,
+        "changed": 237,
+        "decisive": 814,
+        "losses": 117,
+        "mean_area_saved": -0.053569444444444954,
+        "mean_regret": 2.913993055555556,
+        "states": 288,
+        "wins": 107
+      },
+      "hand": {
+        "accuracy": 0.5288697788697788,
+        "changed": 0,
+        "decisive": 814,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 2.8604236111111114,
+        "states": 288,
+        "wins": 0
+      },
+      "joint": {
+        "accuracy": 0.5288697788697788,
+        "changed": 0,
+        "decisive": 814,
+        "losses": 0,
+        "mean_area_saved": 0.0,
+        "mean_regret": 2.8604236111111114,
+        "states": 288,
+        "wins": 0
+      },
+      "measured": {
+        "accuracy": 0.5552825552825553,
+        "changed": 153,
+        "decisive": 814,
+        "losses": 68,
+        "mean_area_saved": 0.1376180555555555,
+        "mean_regret": 2.722805555555556,
+        "states": 288,
+        "wins": 75
+      },
+      "oracle": {
+        "accuracy": 1.0,
+        "changed": 179,
+        "decisive": 814,
+        "losses": 0,
+        "mean_area_saved": 2.8604236111111114,
+        "mean_regret": 0.0,
+        "states": 288,
+        "wins": 179
+      },
+      "proxy": {
+        "accuracy": 0.5565110565110565,
+        "changed": 138,
+        "decisive": 814,
+        "losses": 58,
+        "mean_area_saved": 0.3288055555555553,
+        "mean_regret": 2.531618055555556,
+        "states": 288,
+        "wins": 67
+      },
+      "shuffle": {
+        "accuracy": 0.5012285012285013,
+        "changed": 237,
+        "decisive": 814,
+        "losses": 115,
+        "mean_area_saved": 0.09513194444444409,
+        "mean_regret": 2.7652916666666676,
+        "states": 288,
+        "wins": 109
+      }
+    }
+  },
+  "program": "6fda6a23f048074b08eb5d6a07e51bf295f7b0f2c6e45c6788eae7d94ae20f0f",
+  "seed": 6311
+}

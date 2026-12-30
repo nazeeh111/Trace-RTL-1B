@@ -1,0 +1,212 @@
+{
+  "feature_cpu": 241.37900000000002,
+  "feature_rows": 462091,
+  "fits": {
+    "blind-2753": {
+      "fit_cpu": 22.641,
+      "history": "a9da74bbe61351de142ea6e83f41b835597817d1b8b44770c1ccdaa4cbcd2055",
+      "meta": {
+        "actions": 462091,
+        "architecture": [
+          99,
+          64,
+          32,
+          2
+        ],
+        "archive": "957dbb83611838afa451e17f3027187c92fdad74c6c387bfedb97020a2ed5206",
+        "batch": 20,
+        "data": "40dc0dd99b0d11bec2adb416628663c85a3d2ada05dccb2d9d6ceda93ec783a7",
+        "epoch": 16,
+        "epochs": 16,
+        "implementation": "9f4abe47b05930991ad92d426571f5735fcb11ebdbad04a644cd6a3972c73672",
+        "parents": 960,
+        "programs": 11518,
+        "seed": 2753,
+        "teacher": "blind"
+      },
+      "weight": "b9dbd5a6a299560ef18f4862da11143a5c87286807060edefe89895545c41e5f"
+    },
+    "pair-measured-6311": {
+      "fit_cpu": 6.851011708,
+      "history": "3ac99f3e6a5882a859876f7032cc1d96d8145fb7db856f16b92adc14c24cec28",
+      "meta": {
+        "actions": 8605,
+        "architecture": [
+          49,
+          24,
+          12,
+          1
+        ],
+        "epochs": 36,
+        "failed": 0,
+        "fit": "measured",
+        "implementation": "6fda6a23f048074b08eb5d6a07e51bf295f7b0f2c6e45c6788eae7d94ae20f0f",
+        "pairs": 8570,
+        "parents": 960,
+        "seed": 6311,
+        "source": "aa3ce77b2e97f1d38df642cde38a943c480bb3b4a56eae62ab97c8053cb658b5",
+        "states": 2880
+      },
+      "weight": "bef64f110a2d9f382fea884b9b8b8c61900dca670fe2c2f7b16a2ea40f483b78"
+    },
+    "query-blind-gated-6007": {
+      "fit_cpu": 3.155746777000001,
+      "history": "e76e4207f5c8fc5dbfb3f492b852972198291ad4950144e68ea173d4b77f053b",
+      "meta": {
+        "architecture": [
+          98,
+          24,
+          12,
+          4
+        ],
+        "epochs": 24,
+        "objective": "blind-gated",
+        "observations": 5725,
+        "parents": 960,
+        "program": "79b0f4db1ee9d86c41f9c61e7c4b19a3cd71af1a75ab9a0464c134efd2eb8966",
+        "seed": 6007,
+        "source": "aa3ce77b2e97f1d38df642cde38a943c480bb3b4a56eae62ab97c8053cb658b5",
+        "states": 2880
+      },
+      "weight": "cf93389b616fade9bfc7219a516fc29a3e6713d63e16587e23c1dfa74bd248ae"
+    },
+    "query-blind-gated-9239": {
+      "fit_cpu": 3.8561301099999987,
+      "history": "b746a6bfe0145e60b0736b5dc5b9cd38792d5858b6adff431114689014c12659",
+      "meta": {
+        "architecture": [
+          98,
+          24,
+          12,
+          4
+        ],
+        "epochs": 24,
+        "objective": "blind-gated",
+        "observations": 5725,
+        "parents": 960,
+        "program": "79b0f4db1ee9d86c41f9c61e7c4b19a3cd71af1a75ab9a0464c134efd2eb8966",
+        "seed": 9239,
+        "source": "aa3ce77b2e97f1d38df642cde38a943c480bb3b4a56eae62ab97c8053cb658b5",
+        "states": 2880
+      },
+      "weight": "3622b1b529a62cf14678ed9ddf424cd663624f66c60fbc72b8ded56082fe55b8"
+    },
+    "query-blind-gated-proxy-6007": {
+      "fit_cpu": 3.4293397110000043,
+      "history": "949f132e18c731170cf33b0256066e6f782128372db338c33d1069d53e7b08b2",
+      "meta": {
+        "architecture": [
+          98,
+          24,
+          12,
+          4
+        ],
+        "epochs": 24,
+        "objective": "blind-gated-proxy",
+        "observations": 5725,
+        "parents": 960,
+        "program": "79b0f4db1ee9d86c41f9c61e7c4b19a3cd71af1a75ab9a0464c134efd2eb8966",
+        "seed": 6007,
+        "source": "aa3ce77b2e97f1d38df642cde38a943c480bb3b4a56eae62ab97c8053cb658b5",
+        "states": 2880
+      },
+      "weight": "bc86a5093e2c0aba187b679f89fa0fd26d1ceb956ee3e380099be98fdd17bbee"
+    },
+    "query-blind-gated-shuffle-6007": {
+      "fit_cpu": 3.384316293000005,
+      "history": "2c904a2e2bf64d61e1ba1a8e3b4dd4c7cec0b5f1a51db1992b0b6fef138f0b62",
+      "meta": {
+        "architecture": [
+          98,
+          24,
+          12,
+          4
+        ],
+        "epochs": 24,
+        "objective": "blind-gated-shuffle",
+        "observations": 5725,
+        "parents": 960,
+        "program": "79b0f4db1ee9d86c41f9c61e7c4b19a3cd71af1a75ab9a0464c134efd2eb8966",
+        "seed": 6007,
+        "source": "aa3ce77b2e97f1d38df642cde38a943c480bb3b4a56eae62ab97c8053cb658b5",
+        "states": 2880
+      },
+      "weight": "af925145d9d26c7a54e10e1eb8f0fe7e94a5be2d82bdb7b8eeffd3f6577d01b4"
+    },
+    "query-gated-6007": {
+      "fit_cpu": 3.30102501,
+      "history": "8eb056e9792566bc630f0ed371cf954d3b280ed022e9252a30dc93607f05f006",
+      "meta": {
+        "architecture": [
+          98,
+          24,
+          12,
+          4
+        ],
+        "epochs": 24,
+        "objective": "gated",
+        "observations": 5725,
+        "parents": 960,
+        "program": "79b0f4db1ee9d86c41f9c61e7c4b19a3cd71af1a75ab9a0464c134efd2eb8966",
+        "seed": 6007,
+        "source": "aa3ce77b2e97f1d38df642cde38a943c480bb3b4a56eae62ab97c8053cb658b5",
+        "states": 2880
+      },
+      "weight": "4a68a18a0c127275b40fd9515daf2c36e10b1e0318fb904f2d2a0cb9af0b47c4"
+    },
+    "query-measured-6007": {
+      "fit_cpu": 5.646603540999999,
+      "history": "86bde150c8a357e17f39653144e4ab318739659abc8eca77fbbf1487c55c83b3",
+      "meta": {
+        "architecture": [
+          98,
+          24,
+          12,
+          4
+        ],
+        "epochs": 24,
+        "objective": "measured",
+        "observations": 5725,
+        "parents": 960,
+        "program": "79b0f4db1ee9d86c41f9c61e7c4b19a3cd71af1a75ab9a0464c134efd2eb8966",
+        "seed": 6007,
+        "source": "aa3ce77b2e97f1d38df642cde38a943c480bb3b4a56eae62ab97c8053cb658b5",
+        "states": 2880
+      },
+      "weight": "c93543540e474098dd7712282a40a56c8b8eab0e85f32677ac6fd82d01561a41"
+    }
+  },
+  "inputs": {
+    "interventions.json.gz": {
+      "compressed": "51041333da88d7b4be4e5898993a351b858da820d1c64a6d167521d5a0d3519c",
+      "raw": "aa3ce77b2e97f1d38df642cde38a943c480bb3b4a56eae62ab97c8053cb658b5"
+    },
+    "labels.json.gz": {
+      "compressed": "4105c53b6364f7f0378516be62525a2c362223215115686a6fb35519fcbafc27",
+      "raw": "445b168df10ccd77e450f3a49eb56f355ff07300b3bcac4be090f44f819e3e52"
+    }
+  },
+  "intervention_cpu_and_counts": {
+    "changes": 5725,
+    "distinct": 5132,
+    "failed": 0,
+    "graphs": 6030,
+    "late": 0,
+    "mapping": 378.08088090299964,
+    "observations": 8605,
+    "parents": 960,
+    "preparation": 511.11573643999986,
+    "states": 2880
+  },
+  "label_cpu_and_counts": {
+    "construction": 243.12663996199993,
+    "failed": 0,
+    "labels": 12478,
+    "late": 0,
+    "mapping": 672.0837284869993,
+    "sources": 960
+  },
+  "query-validation": "69a4a27b90e3cd4c59e312f53616973ec8be81b5c24155ee092270520cc771ba",
+  "teacher": "7ecf7d3c13a701dabebcc08500e158462aa5db77a16b651b749b032d32e8124a",
+  "validation": "bf86f9c89111618c9e021bd15f30baef63aa9e5a826fc335d376b9cdde499ece"
+}

@@ -1,0 +1,122 @@
+{
+  "all": {
+    "learned": {
+      "jointly_built": 0,
+      "novel_aig": 137,
+      "novel_hidden": 66,
+      "origins": 192,
+      "scored": 44063,
+      "search_changed": 542,
+      "search_links": 235,
+      "search_menus": 35353,
+      "search_rewritten": 3272,
+      "speculative": 1534,
+      "submitted": 572,
+      "with_flexible_switch": 2,
+      "with_switch": 204
+    },
+    "replicate": {
+      "jointly_built": 0,
+      "novel_aig": 139,
+      "novel_hidden": 60,
+      "origins": 192,
+      "scored": 44063,
+      "search_changed": 544,
+      "search_links": 239,
+      "search_menus": 35370,
+      "search_rewritten": 3323,
+      "speculative": 1534,
+      "submitted": 571,
+      "with_flexible_switch": 5,
+      "with_switch": 212
+    }
+  },
+  "cases": {
+    "learned": [],
+    "replicate": [
+      {
+        "candidate": 38.836,
+        "fixed": 40.166,
+        "new_wires": 8,
+        "origin": "buckets-6",
+        "slot": 2,
+        "source": 44.688
+      }
+    ]
+  },
+  "controls": [
+    "fixed",
+    "orders",
+    "catalog",
+    "ordinary",
+    "search",
+    "hand",
+    "nearest",
+    "wide",
+    "joint",
+    "static_hand"
+  ],
+  "panel": {
+    "learned": {
+      "1": {
+        "accepted": 174,
+        "beat_fixed_union": 4,
+        "borrowed": 1804,
+        "changed_hidden": 1,
+        "jointly_built": 0,
+        "links": 21,
+        "local_changes": 68,
+        "menus": 3866,
+        "novel_aig": 43,
+        "novel_and_better": 3,
+        "novel_hidden": 15,
+        "restricted_repairs": 305
+      },
+      "3": {
+        "accepted": 182,
+        "beat_fixed_union": 13,
+        "borrowed": 1864,
+        "changed_hidden": 1,
+        "jointly_built": 0,
+        "links": 20,
+        "local_changes": 67,
+        "menus": 3987,
+        "novel_aig": 47,
+        "novel_and_better": 7,
+        "novel_hidden": 22,
+        "restricted_repairs": 322
+      }
+    },
+    "replicate": {
+      "1": {
+        "accepted": 174,
+        "beat_fixed_union": 4,
+        "borrowed": 1800,
+        "changed_hidden": 2,
+        "jointly_built": 0,
+        "links": 13,
+        "local_changes": 76,
+        "menus": 3873,
+        "novel_aig": 47,
+        "novel_and_better": 3,
+        "novel_hidden": 18,
+        "restricted_repairs": 297
+      },
+      "3": {
+        "accepted": 182,
+        "beat_fixed_union": 16,
+        "borrowed": 1863,
+        "changed_hidden": 2,
+        "jointly_built": 0,
+        "links": 14,
+        "local_changes": 72,
+        "menus": 3972,
+        "novel_aig": 47,
+        "novel_and_better": 10,
+        "novel_hidden": 18,
+        "restricted_repairs": 302
+      }
+    }
+  },
+  "protocol": "895cf7e33b70b5b19bf8019ac8febcbd0ae0192080a5649fb6c6f695df82f81f"
+}

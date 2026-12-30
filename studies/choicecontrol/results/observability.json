@@ -1,0 +1,410 @@
+{
+  "panel": {
+    "1": {
+      "extra_walk_hand": {
+        "families": {
+          "buckets": 0.5238422824524408,
+          "matching": -0.5689571150097462,
+          "precision": 0.2931865623612615,
+          "priority_grid": 1.1629846197831732,
+          "readiness": 1.6949583137745083,
+          "segments": -0.6102395411605941,
+          "serial": -0.5222404605084777,
+          "tokens": 0.059541090757304106
+        },
+        "leave_one_out": [
+          0.04830249123933738,
+          0.3776164705157806
+        ],
+        "losses": 30,
+        "points": 0.25413446905623377,
+        "ties": 132,
+        "wins": 30
+      },
+      "extra_walk_static_hand": {
+        "families": {
+          "buckets": 0.8227445769827763,
+          "matching": -0.5689571150097462,
+          "precision": 0.06272419389924704,
+          "priority_grid": 0.14779002403944178,
+          "readiness": 1.3949157781463224,
+          "segments": 1.1077175657124354,
+          "serial": -0.0026937983116674205,
+          "tokens": 0.29996731274606253
+        },
+        "leave_one_out": [
+          0.26704182286550704,
+          0.547595093316374
+        ],
+        "losses": 28,
+        "points": 0.4080260672756089,
+        "ties": 133,
+        "wins": 31
+      },
+      "interaction": {
+        "families": {
+          "buckets": 0.3306731978653901,
+          "matching": -0.21929824561403533,
+          "precision": 0.9640756288163236,
+          "priority_grid": 0.040934700310502135,
+          "readiness": -0.2512651195685313,
+          "segments": 0.1365267365103252,
+          "serial": -1.5577084719260148,
+          "tokens": -0.26910162861632597
+        },
+        "leave_one_out": [
+          -0.2556055472912414,
+          0.10464932424337835
+        ],
+        "losses": 43,
+        "points": -0.10314540027779583,
+        "ties": 106,
+        "wins": 43
+      },
+      "learn_dynamic": {
+        "families": {
+          "buckets": -0.09101246936164227,
+          "matching": 1.0455815254576868,
+          "precision": 0.5917098128793753,
+          "priority_grid": -0.16499366537180715,
+          "readiness": 0.011576889859043963,
+          "segments": 0.6985259123629318,
+          "serial": -0.6149447294130481,
+          "tokens": 1.3633172814697148
+        },
+        "leave_one_out": [
+          0.21092046805893433,
+          0.4935293267564719
+        ],
+        "losses": 29,
+        "points": 0.35497006973528183,
+        "ties": 127,
+        "wins": 36
+      },
+      "learn_over_joint": {
+        "families": {
+          "buckets": -0.15051964255263503,
+          "matching": 1.2100552096682131,
+          "precision": 0.8505362662059364,
+          "priority_grid": -0.20241091610539627,
+          "readiness": 2.3460030219101604,
+          "segments": -0.4507712909597867,
+          "serial": -0.6134229354597421,
+          "tokens": 1.2979393411471607
+        },
+        "leave_one_out": [
+          0.27734371884910713,
+          0.7001188556162361
+        ],
+        "losses": 33,
+        "points": 0.5359261317317388,
+        "ties": 119,
+        "wins": 40
+      },
+      "learn_static": {
+        "families": {
+          "buckets": -0.4216856672270324,
+          "matching": 1.264879771071722,
+          "precision": -0.37236581593694823,
+          "priority_grid": -0.2059283656823093,
+          "readiness": 0.26284200942757524,
+          "segments": 0.5619991758526066,
+          "serial": 0.9427637425129669,
+          "tokens": 1.6324189100860407
+        },
+        "leave_one_out": [
+          0.2903578357169401,
+          0.5838013467616648
+        ],
+        "losses": 23,
+        "points": 0.4581154700130777,
+        "ties": 130,
+        "wins": 39
+      },
+      "repairs_hand": {
+        "families": {
+          "buckets": -0.0015172152167095554,
+          "matching": 0.0,
+          "precision": 1.1810137787116015,
+          "priority_grid": -0.13979985179559895,
+          "readiness": 1.1106359033855708,
+          "segments": -0.7819760608738694,
+          "serial": 0.37099021917199093,
+          "tokens": -0.5021198356054778
+        },
+        "leave_one_out": [
+          0.00803045129512944,
+          0.28845757123591104
+        ],
+        "losses": 59,
+        "points": 0.15465336722218842,
+        "ties": 71,
+        "wins": 62
+      },
+      "repairs_learned": {
+        "families": {
+          "buckets": 0.32915598264868057,
+          "matching": -0.21929824561403533,
+          "precision": 2.145089407527925,
+          "priority_grid": -0.09886515148509682,
+          "readiness": 0.8593707838170395,
+          "segments": -0.6454493243635443,
+          "serial": -1.186718252754024,
+          "tokens": -0.7712214642218038
+        },
+        "leave_one_out": [
+          -0.24757509599611205,
+          0.2283974269013093
+        ],
+        "losses": 52,
+        "points": 0.0515079669443926,
+        "ties": 76,
+        "wins": 64
+      },
+      "repairs_without_extra_walk": {
+        "families": {
+          "buckets": 0.2973850793136259,
+          "matching": 0.0,
+          "precision": 0.9505514102495871,
+          "priority_grid": -1.1549944475393303,
+          "readiness": 0.8105933677573848,
+          "segments": 0.93598104599916,
+          "serial": 0.8905368813688014,
+          "tokens": -0.2616936136167194
+        },
+        "leave_one_out": [
+          0.21682975904041749,
+          0.5176220244388342
+        ],
+        "losses": 51,
+        "points": 0.3085449654415636,
+        "ties": 80,
+        "wins": 61
+      }
+    },
+    "3": {
+      "extra_walk_hand": {
+        "families": {
+          "buckets": -0.06382414547134137,
+          "matching": -0.7393175469980847,
+          "precision": 0.044699521024958555,
+          "priority_grid": 0.3750761973399271,
+          "readiness": 1.3695691525535132,
+          "segments": 0.08495926802591651,
+          "serial": -0.5342243524315113,
+          "tokens": 0.9385404424104903
+        },
+        "leave_one_out": [
+          0.015129911985765002,
+          0.3163994404931362
+        ],
+        "losses": 27,
+        "points": 0.1844348170567335,
+        "ties": 129,
+        "wins": 36
+      },
+      "extra_walk_static_hand": {
+        "families": {
+          "buckets": 0.65163762049413,
+          "matching": -0.7713688290493672,
+          "precision": 0.2672640354766216,
+          "priority_grid": 0.6890241665286183,
+          "readiness": -0.06756195468090087,
+          "segments": 0.0682432364333511,
+          "serial": 0.9311702589393649,
+          "tokens": 0.018080988295215983
+        },
+        "leave_one_out": [
+          0.1221884662139527,
+          0.3654083359266287
+        ],
+        "losses": 29,
+        "points": 0.22331119030462923,
+        "ties": 132,
+        "wins": 31
+      },
+      "interaction": {
+        "families": {
+          "buckets": 1.8931032757490145,
+          "matching": -0.2513495276653179,
+          "precision": 1.3933482423158914,
+          "priority_grid": 0.9904097131001235,
+          "readiness": -0.6861219750348401,
+          "segments": 0.3076465520180735,
+          "serial": 0.5581093156109781,
+          "tokens": -0.45347453198143167
+        },
+        "leave_one_out": [
+          0.26550968405192527,
+          0.6339704341639045
+        ],
+        "losses": 41,
+        "points": 0.4689588830140614,
+        "ties": 94,
+        "wins": 57
+      },
+      "learn_dynamic": {
+        "families": {
+          "buckets": 1.4161912349446997,
+          "matching": 0.07862437100503221,
+          "precision": 0.9734014289467526,
+          "priority_grid": 0.636013254835285,
+          "readiness": -0.09061940960715938,
+          "segments": 0.223444625511555,
+          "serial": 1.034199851922031,
+          "tokens": 0.11456375360509725
+        },
+        "leave_one_out": [
+          0.4242325537455134,
+          0.6394912172529218
+        ],
+        "losses": 21,
+        "points": 0.5482273888954117,
+        "ties": 123,
+        "wins": 48
+      },
+      "learn_over_joint": {
+        "families": {
+          "buckets": 1.1023997138147636,
+          "matching": -0.6606931759930524,
+          "precision": 0.9512418913630024,
+          "priority_grid": 0.08950970100808579,
+          "readiness": 1.661627755465915,
+          "segments": -0.12881932331759624,
+          "serial": 1.0771146071207485,
+          "tokens": 0.7779577302812067
+        },
+        "leave_one_out": [
+          0.45838730632530833,
+          0.7901474393908751
+        ],
+        "losses": 22,
+        "points": 0.6087923624678842,
+        "ties": 119,
+        "wins": 51
+      },
+      "learn_static": {
+        "families": {
+          "buckets": -0.4769120408043148,
+          "matching": 0.32997389867035004,
+          "precision": -0.4199468133691388,
+          "priority_grid": -0.3543964582648385,
+          "readiness": 0.5955025654276807,
+          "segments": -0.08420192650651852,
+          "serial": 0.4760905363110532,
+          "tokens": 0.5680382855865289
+        },
+        "leave_one_out": [
+          0.0055207830890173564,
+          0.15872286969358812
+        ],
+        "losses": 28,
+        "points": 0.07926850588135027,
+        "ties": 123,
+        "wins": 41
+      },
+      "repairs_hand": {
+        "families": {
+          "buckets": -0.559214085759287,
+          "matching": 0.3792735042735049,
+          "precision": 0.984725353832333,
+          "priority_grid": -0.5720718430365516,
+          "readiness": 0.9529647790352523,
+          "segments": -0.2944898259826844,
+          "serial": 0.4764852926629872,
+          "tokens": 0.45597716222307233
+        },
+        "leave_one_out": [
+          0.11984642620232769,
+          0.3422460257550255
+        ],
+        "losses": 59,
+        "points": 0.22795629215607835,
+        "ties": 65,
+        "wins": 68
+      },
+      "repairs_learned": {
+        "families": {
+          "buckets": 1.3338891899897274,
+          "matching": 0.12792397660818708,
+          "precision": 2.3780735961482242,
+          "priority_grid": 0.418337870063572,
+          "readiness": 0.2668428040004122,
+          "segments": 0.013156726035389088,
+          "serial": 1.0345946082739652,
+          "tokens": 0.0025026302416406576
+        },
+        "leave_one_out": [
+          0.4567496864589848,
+          0.7961169673027825
+        ],
+        "losses": 51,
+        "points": 0.6969151751701398,
+        "ties": 58,
+        "wins": 83
+      },
+      "repairs_without_extra_walk": {
+        "families": {
+          "buckets": 0.15624768020618443,
+          "matching": 0.3472222222222224,
+          "precision": 1.207289868283996,
+          "priority_grid": -0.25812387384786034,
+          "readiness": -0.4841663281991617,
+          "segments": -0.3112058575752498,
+          "serial": 1.9418799040338632,
+          "tokens": -0.464482291892202
+        },
+        "leave_one_out": [
+          0.027540202742561283,
+          0.37411823591870774
+        ],
+        "losses": 55,
+        "points": 0.26683266540397405,
+        "ties": 70,
+        "wins": 67
+      }
+    }
+  },
+  "protocol": "895cf7e33b70b5b19bf8019ac8febcbd0ae0192080a5649fb6c6f695df82f81f",
+  "receipts": "91f018d25801e34b2d827a3ee691159452b6c63d17e8558de6107258cdf605da",
+  "terms": {
+    "extra_walk_hand": {
+      "hand": 1,
+      "ordinary": -1
+    },
+    "extra_walk_static_hand": {
+      "fixed": -1,
+      "static_hand": 1
+    },
+    "interaction": {
+      "hand": -1,
+      "learned": 1,
+      "static": -1,
+      "static_hand": 1
+    },
+    "learn_dynamic": {
+      "hand": -1,
+      "learned": 1
+    },
+    "learn_over_joint": {
+      "joint": -1,
+      "learned": 1
+    },
+    "learn_static": {
+      "static": 1,
+      "static_hand": -1
+    },
+    "repairs_hand": {
+      "hand": 1,
+      "static_hand": -1
+    },
+    "repairs_learned": {
+      "learned": 1,
+      "static": -1
+    },
+    "repairs_without_extra_walk": {
+      "fixed": -1,
+      "ordinary": 1
+    }
+  }
+}

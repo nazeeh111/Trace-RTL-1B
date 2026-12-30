@@ -1,0 +1,183 @@
+{
+  "orders": {
+    "kind": "orders"
+  },
+  "catalog": {
+    "kind": "catalog"
+  },
+  "fixed": {
+    "method": {
+      "rounds": 8,
+      "observable": "off"
+    }
+  },
+  "ordinary": {
+    "method": {
+      "rounds": 8
+    }
+  },
+  "search": {
+    "method": {
+      "rounds": 24
+    }
+  },
+  "hand": {
+    "kind": "single",
+    "budget": {
+      "queries": 1,
+      "strategy": "impact",
+      "value": "nodes",
+      "risk": 1.0
+    },
+    "method": {
+      "rounds": 8
+    }
+  },
+  "nearest": {
+    "kind": "single",
+    "budget": {
+      "queries": 1,
+      "strategy": "nearest",
+      "value": "nodes",
+      "risk": 1.0
+    },
+    "method": {
+      "rounds": 8
+    }
+  },
+  "wide": {
+    "kind": "single",
+    "budget": {
+      "queries": 1,
+      "strategy": "impact",
+      "value": "nodes",
+      "risk": 1.0
+    },
+    "method": {
+      "rounds": 16
+    }
+  },
+  "joint": {
+    "kind": "single",
+    "budget": {
+      "queries": 1,
+      "strategy": "joint",
+      "value": "nodes",
+      "risk": 1.0
+    },
+    "method": {
+      "rounds": 8
+    }
+  },
+  "static_hand": {
+    "kind": "single",
+    "budget": {
+      "queries": 1,
+      "strategy": "impact",
+      "value": "nodes",
+      "risk": 1.0
+    },
+    "method": {
+      "rounds": 8,
+      "observable": "off"
+    }
+  },
+  "learned": {
+    "kind": "single",
+    "model": "query-blind-gated-6007",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "nodes",
+      "risk": 1.0
+    }
+  },
+  "replicate": {
+    "kind": "single",
+    "model": "query-blind-gated-9239",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "nodes",
+      "risk": 1.0
+    }
+  },
+  "permuted": {
+    "kind": "single",
+    "model": "query-blind-gated-shuffle-6007",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "nodes",
+      "risk": 1.0
+    }
+  },
+  "proxy": {
+    "kind": "single",
+    "model": "query-blind-gated-proxy-6007",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "nodes",
+      "risk": 1.0
+    }
+  },
+  "scramble": {
+    "kind": "single",
+    "model": "query-blind-gated-6007",
+    "budget": {
+      "queries": 1,
+      "strategy": "scrambled",
+      "value": "nodes",
+      "risk": 1.0
+    }
+  },
+  "feedback": {
+    "kind": "single",
+    "model": "query-gated-6007",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "nodes",
+      "risk": 1.0
+    }
+  },
+  "static": {
+    "kind": "single",
+    "model": "query-blind-gated-6007",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "nodes",
+      "risk": 1.0
+    },
+    "method": {
+      "rounds": 8,
+      "observable": "off"
+    }
+  },
+  "aggregate": {
+    "model": "blind-2753",
+    "method": {
+      "rounds": 8
+    }
+  },
+  "paired": {
+    "kind": "single",
+    "model": "pair-measured-6311",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "nodes"
+    }
+  },
+  "policy": {
+    "kind": "single",
+    "model": "query-measured-6007",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "nodes"
+    }
+  }
+}

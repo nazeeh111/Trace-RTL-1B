@@ -1,0 +1,1286 @@
+{
+  "n": 60,
+  "panel": {
+    "1": {
+      "comparisons": {
+        "learned": {
+          "blind_gate": {
+            "family_delta": {
+              "interrupts": 0.38859615093655975,
+              "population": -0.8248027675053459,
+              "sensors": 0.5936281356683558
+            },
+            "family_interval": [
+              -0.8248027675053459,
+              0.5936281356683558
+            ],
+            "losses": 5,
+            "paired": 0.05247383969985657,
+            "sign_flip": 1.0,
+            "ties": 45,
+            "wins": 10
+          },
+          "gated": {
+            "family_delta": {
+              "interrupts": 0.820327653606278,
+              "population": 0.7564508812215245,
+              "sensors": -0.1370862948803709
+            },
+            "family_interval": [
+              -0.1370862948803709,
+              0.8203276536062779
+            ],
+            "losses": 6,
+            "paired": 0.47989741331581054,
+            "sign_flip": 0.5,
+            "ties": 45,
+            "wins": 9
+          },
+          "hand": {
+            "family_delta": {
+              "interrupts": -0.3561960771813508,
+              "population": -0.08965078819870201,
+              "sensors": 0.5831997328570466
+            },
+            "family_interval": [
+              -0.3561960771813508,
+              0.5831997328570466
+            ],
+            "losses": 11,
+            "paired": 0.045784289158997876,
+            "sign_flip": 1.0,
+            "ties": 37,
+            "wins": 12
+          },
+          "hand_mixed": {
+            "family_delta": {
+              "interrupts": -0.044878795022370535,
+              "population": 0.8129807907486665,
+              "sensors": 1.305805427421326
+            },
+            "family_interval": [
+              -0.04487879502237054,
+              1.305805427421326
+            ],
+            "losses": 11,
+            "paired": 0.6913024743825407,
+            "sign_flip": 0.5,
+            "ties": 33,
+            "wins": 16
+          },
+          "mixed": {
+            "family_delta": {
+              "interrupts": -0.36173016344088466,
+              "population": -0.47615117443971416,
+              "sensors": 0.04173639477101414
+            },
+            "family_interval": [
+              -0.47615117443971416,
+              0.04173639477101413
+            ],
+            "losses": 10,
+            "paired": -0.2653816477031949,
+            "sign_flip": 0.5,
+            "ties": 44,
+            "wins": 6
+          },
+          "nearest": {
+            "family_delta": {
+              "interrupts": -0.029639029409087848,
+              "population": 0.4428756253752143,
+              "sensors": -0.09332390285065237
+            },
+            "family_interval": [
+              -0.09332390285065235,
+              0.44287562537521435
+            ],
+            "losses": 15,
+            "paired": 0.10663756437182474,
+            "sign_flip": 1.0,
+            "ties": 33,
+            "wins": 12
+          },
+          "paired": {
+            "family_delta": {
+              "interrupts": -0.14110186635546001,
+              "population": -0.6967394097338323,
+              "sensors": 0.04173639477101414
+            },
+            "family_interval": [
+              -0.6967394097338323,
+              0.04173639477101413
+            ],
+            "losses": 10,
+            "paired": -0.2653682937727594,
+            "sign_flip": 0.5,
+            "ties": 44,
+            "wins": 6
+          },
+          "wide": {
+            "family_delta": {
+              "interrupts": 0.41975792005290147,
+              "population": -2.3081698215804183,
+              "sensors": 0.5459251683939075
+            },
+            "family_interval": [
+              -2.3081698215804183,
+              0.5459251683939075
+            ],
+            "losses": 17,
+            "paired": -0.4474955777112032,
+            "sign_flip": 1.0,
+            "ties": 25,
+            "wins": 18
+          }
+        },
+        "paired": {
+          "blind_gate": {
+            "family_delta": {
+              "interrupts": 0.5296980172920197,
+              "population": -0.12806335777151362,
+              "sensors": 0.5518917408973417
+            },
+            "family_interval": [
+              -0.12806335777151362,
+              0.5518917408973417
+            ],
+            "losses": 8,
+            "paired": 0.3178421334726159,
+            "sign_flip": 0.5,
+            "ties": 39,
+            "wins": 13
+          },
+          "gated": {
+            "family_delta": {
+              "interrupts": 0.9614295199617379,
+              "population": 1.453190290955357,
+              "sensors": -0.17882268965138506
+            },
+            "family_interval": [
+              -0.17882268965138506,
+              1.453190290955357
+            ],
+            "losses": 7,
+            "paired": 0.74526570708857,
+            "sign_flip": 0.5,
+            "ties": 41,
+            "wins": 12
+          },
+          "hand": {
+            "family_delta": {
+              "interrupts": -0.215094210825891,
+              "population": 0.6070886215351303,
+              "sensors": 0.5414633380860325
+            },
+            "family_interval": [
+              -0.215094210825891,
+              0.6070886215351303
+            ],
+            "losses": 13,
+            "paired": 0.31115258293175735,
+            "sign_flip": 0.5,
+            "ties": 29,
+            "wins": 18
+          },
+          "hand_mixed": {
+            "family_delta": {
+              "interrupts": 0.09622307133308912,
+              "population": 1.5097202004824988,
+              "sensors": 1.264069032650312
+            },
+            "family_interval": [
+              0.09622307133308912,
+              1.5097202004824988
+            ],
+            "losses": 11,
+            "paired": 0.9566707681553,
+            "sign_flip": 0.25,
+            "ties": 27,
+            "wins": 22
+          },
+          "learned": {
+            "family_delta": {
+              "interrupts": 0.14110186635546001,
+              "population": 0.6967394097338323,
+              "sensors": -0.04173639477101414
+            },
+            "family_interval": [
+              -0.04173639477101413,
+              0.6967394097338323
+            ],
+            "losses": 6,
+            "paired": 0.2653682937727594,
+            "sign_flip": 0.5,
+            "ties": 44,
+            "wins": 10
+          },
+          "mixed": {
+            "family_delta": {
+              "interrupts": -0.22062829708542492,
+              "population": 0.2205882352941181,
+              "sensors": 0.0
+            },
+            "family_interval": [
+              -0.2206282970854249,
+              0.2205882352941181
+            ],
+            "losses": 2,
+            "paired": -1.335393043560747e-05,
+            "sign_flip": 1.0,
+            "ties": 56,
+            "wins": 2
+          },
+          "nearest": {
+            "family_delta": {
+              "interrupts": 0.11146283694637207,
+              "population": 1.1396150351090466,
+              "sensors": -0.13506029762166652
+            },
+            "family_interval": [
+              -0.13506029762166652,
+              1.1396150351090466
+            ],
+            "losses": 14,
+            "paired": 0.3720058581445841,
+            "sign_flip": 0.75,
+            "ties": 31,
+            "wins": 15
+          },
+          "wide": {
+            "family_delta": {
+              "interrupts": 0.5608597864083615,
+              "population": -1.6114304118465863,
+              "sensors": 0.5041887736228933
+            },
+            "family_interval": [
+              -1.6114304118465863,
+              0.5608597864083615
+            ],
+            "losses": 17,
+            "paired": -0.18212728393844385,
+            "sign_flip": 1.0,
+            "ties": 21,
+            "wins": 22
+          }
+        }
+      },
+      "scores": {
+        "blind_gate": {
+          "accepted": 57,
+          "accepted_commands": {
+            "borrowed": 826,
+            "candidates": 2056,
+            "changed": 25,
+            "free": 6,
+            "hidden": 2052,
+            "links": 8,
+            "menus": 1423,
+            "options": 36917,
+            "recombined": 0,
+            "rewritten": 121,
+            "scored": 2056,
+            "speculations": 57,
+            "use_correction": 288,
+            "use_difference": 136,
+            "use_restriction": 27,
+            "use_selector": 22,
+            "use_shannon": 444,
+            "use_sibling": 383
+          },
+          "area": 1841.252,
+          "attempts": 60,
+          "charged_cpu": 351.23517929699995,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 25.77706480914237,
+          "late": 0,
+          "losses": 2,
+          "max_charged": 9.736426047999998,
+          "max_cpu": 4.710596181,
+          "mean_charged": 5.85391965495,
+          "min_accepted_slack": 1.331938,
+          "origins": 60,
+          "proposal_cpu": 50.40978530699998,
+          "proposal_wall": 255.6711631042417,
+          "ref": 2642.976,
+          "signed": 25.69616812298252,
+          "valid": 60
+        },
+        "gated": {
+          "accepted": 57,
+          "accepted_commands": {
+            "borrowed": 831,
+            "candidates": 2026,
+            "changed": 20,
+            "free": 8,
+            "hidden": 1954,
+            "links": 10,
+            "menus": 1418,
+            "options": 36762,
+            "recombined": 0,
+            "rewritten": 114,
+            "scored": 2026,
+            "speculations": 57,
+            "use_correction": 290,
+            "use_difference": 141,
+            "use_restriction": 29,
+            "use_selector": 21,
+            "use_shannon": 442,
+            "use_sibling": 379
+          },
+          "area": 1852.69,
+          "attempts": 60,
+          "charged_cpu": 350.7310314629999,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 25.349641235526413,
+          "late": 0,
+          "losses": 2,
+          "max_charged": 9.191762976000007,
+          "max_cpu": 4.165933109000008,
+          "mean_charged": 5.845517191049998,
+          "min_accepted_slack": 1.320954,
+          "origins": 60,
+          "proposal_cpu": 49.905637472999906,
+          "proposal_wall": 250.1436942287255,
+          "ref": 2642.976,
+          "signed": 25.1946704752925,
+          "valid": 60
+        },
+        "hand": {
+          "accepted": 57,
+          "accepted_commands": {
+            "borrowed": 832,
+            "candidates": 1950,
+            "changed": 24,
+            "free": 2,
+            "hidden": 1970,
+            "links": 6,
+            "menus": 1424,
+            "options": 37024,
+            "recombined": 0,
+            "rewritten": 122,
+            "scored": 0,
+            "speculations": 57,
+            "use_correction": 301,
+            "use_difference": 146,
+            "use_restriction": 29,
+            "use_selector": 20,
+            "use_shannon": 447,
+            "use_sibling": 355
+          },
+          "area": 1829.548,
+          "attempts": 60,
+          "charged_cpu": 348.4547381070002,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 25.783754359683225,
+          "late": 0,
+          "losses": 2,
+          "max_charged": 9.881125131999994,
+          "max_cpu": 4.855295264999995,
+          "mean_charged": 5.807578968450003,
+          "min_accepted_slack": 1.279804,
+          "origins": 60,
+          "proposal_cpu": 47.62934411700021,
+          "proposal_wall": 225.4518544927705,
+          "ref": 2642.976,
+          "signed": 25.70285767352338,
+          "valid": 60
+        },
+        "hand_mixed": {
+          "accepted": 58,
+          "accepted_commands": {
+            "borrowed": 830,
+            "candidates": 1934,
+            "changed": 30,
+            "free": 2,
+            "hidden": 1992,
+            "links": 5,
+            "menus": 1434,
+            "options": 37131,
+            "recombined": 0,
+            "rewritten": 120,
+            "scored": 0,
+            "speculations": 58,
+            "use_correction": 308,
+            "use_difference": 146,
+            "use_restriction": 29,
+            "use_selector": 21,
+            "use_shannon": 455,
+            "use_sibling": 352
+          },
+          "area": 1848.434,
+          "attempts": 60,
+          "charged_cpu": 350.46247907999987,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 25.13823617445968,
+          "late": 0,
+          "losses": 1,
+          "max_charged": 10.610017397000007,
+          "max_cpu": 5.584187530000008,
+          "mean_charged": 5.841041317999998,
+          "min_accepted_slack": 1.279804,
+          "origins": 60,
+          "proposal_cpu": 49.637085089999886,
+          "proposal_wall": 235.04304616712034,
+          "ref": 2642.976,
+          "signed": 25.101199137422647,
+          "valid": 60
+        },
+        "learned": {
+          "accepted": 57,
+          "accepted_commands": {
+            "borrowed": 839,
+            "candidates": 2004,
+            "changed": 15,
+            "free": 6,
+            "hidden": 2063,
+            "links": 7,
+            "menus": 1428,
+            "options": 37464,
+            "recombined": 0,
+            "rewritten": 125,
+            "scored": 2004,
+            "speculations": 57,
+            "use_correction": 299,
+            "use_difference": 137,
+            "use_restriction": 29,
+            "use_selector": 19,
+            "use_shannon": 430,
+            "use_sibling": 388
+          },
+          "area": 1846.838,
+          "attempts": 60,
+          "charged_cpu": 350.7062866539999,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 25.829538648842224,
+          "late": 0,
+          "losses": 2,
+          "max_charged": 9.629068398999976,
+          "max_cpu": 4.603238531999978,
+          "mean_charged": 5.8451047775666645,
+          "min_accepted_slack": 1.320954,
+          "origins": 60,
+          "proposal_cpu": 49.8808926639999,
+          "proposal_wall": 258.02574514667504,
+          "ref": 2642.976,
+          "signed": 25.748641962682374,
+          "valid": 60
+        },
+        "mixed": {
+          "accepted": 58,
+          "accepted_commands": {
+            "borrowed": 841,
+            "candidates": 2090,
+            "changed": 19,
+            "free": 4,
+            "hidden": 1983,
+            "links": 5,
+            "menus": 1448,
+            "options": 37766,
+            "recombined": 0,
+            "rewritten": 122,
+            "scored": 2090,
+            "speculations": 58,
+            "use_correction": 303,
+            "use_difference": 139,
+            "use_restriction": 34,
+            "use_selector": 20,
+            "use_shannon": 441,
+            "use_sibling": 388
+          },
+          "area": 1838.326,
+          "attempts": 60,
+          "charged_cpu": 348.91539334199996,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 26.094920296545418,
+          "late": 0,
+          "losses": 0,
+          "max_charged": 9.410732327999995,
+          "max_cpu": 4.384902460999996,
+          "mean_charged": 5.8152565556999996,
+          "min_accepted_slack": 1.320954,
+          "origins": 60,
+          "proposal_cpu": 48.08999935199996,
+          "proposal_wall": 238.6572168855928,
+          "ref": 2642.976,
+          "signed": 26.094920296545418,
+          "valid": 60
+        },
+        "nearest": {
+          "accepted": 57,
+          "accepted_commands": {
+            "borrowed": 830,
+            "candidates": 1940,
+            "changed": 23,
+            "free": 4,
+            "hidden": 1982,
+            "links": 5,
+            "menus": 1417,
+            "options": 36832,
+            "recombined": 0,
+            "rewritten": 112,
+            "scored": 0,
+            "speculations": 57,
+            "use_correction": 308,
+            "use_difference": 138,
+            "use_restriction": 29,
+            "use_selector": 18,
+            "use_shannon": 448,
+            "use_sibling": 363
+          },
+          "area": 1842.05,
+          "attempts": 60,
+          "charged_cpu": 347.44872412699993,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 25.722901084470397,
+          "late": 0,
+          "losses": 1,
+          "max_charged": 9.718368306000002,
+          "max_cpu": 4.692538439000003,
+          "mean_charged": 5.7908120687833335,
+          "min_accepted_slack": 1.279804,
+          "origins": 60,
+          "proposal_cpu": 46.62333013699998,
+          "proposal_wall": 249.29678553016856,
+          "ref": 2642.976,
+          "signed": 25.67904143534759,
+          "valid": 60
+        },
+        "paired": {
+          "accepted": 57,
+          "accepted_commands": {
+            "borrowed": 828,
+            "candidates": 2076,
+            "changed": 15,
+            "free": 5,
+            "hidden": 2120,
+            "links": 6,
+            "menus": 1440,
+            "options": 37702,
+            "recombined": 0,
+            "rewritten": 122,
+            "scored": 2076,
+            "speculations": 57,
+            "use_correction": 298,
+            "use_difference": 139,
+            "use_restriction": 35,
+            "use_selector": 21,
+            "use_shannon": 439,
+            "use_sibling": 385
+          },
+          "area": 1834.336,
+          "attempts": 60,
+          "charged_cpu": 350.33153980900016,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 26.09490694261498,
+          "late": 0,
+          "losses": 1,
+          "max_charged": 10.309129987999995,
+          "max_cpu": 5.283300120999996,
+          "mean_charged": 5.838858996816669,
+          "min_accepted_slack": 1.320954,
+          "origins": 60,
+          "proposal_cpu": 49.506145819000174,
+          "proposal_wall": 252.63166772783734,
+          "ref": 2642.976,
+          "signed": 26.051047293492175,
+          "valid": 60
+        },
+        "wide": {
+          "accepted": 57,
+          "accepted_commands": {
+            "borrowed": 824,
+            "candidates": 1906,
+            "changed": 23,
+            "free": 6,
+            "hidden": 1852,
+            "links": 11,
+            "menus": 1383,
+            "options": 35572,
+            "recombined": 0,
+            "rewritten": 110,
+            "scored": 0,
+            "speculations": 57,
+            "use_correction": 288,
+            "use_difference": 123,
+            "use_restriction": 35,
+            "use_selector": 19,
+            "use_shannon": 456,
+            "use_sibling": 347
+          },
+          "area": 1808.268,
+          "attempts": 60,
+          "charged_cpu": 396.2256951410002,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 26.277034226553425,
+          "late": 0,
+          "losses": 1,
+          "max_charged": 14.118956118,
+          "max_cpu": 9.093126251000001,
+          "mean_charged": 6.603761585683339,
+          "min_accepted_slack": 1.32287,
+          "origins": 60,
+          "proposal_cpu": 95.40030115100022,
+          "proposal_wall": 477.0242978364695,
+          "ref": 2642.976,
+          "signed": 26.189314928307812,
+          "valid": 60
+        }
+      }
+    },
+    "3": {
+      "comparisons": {
+        "learned": {
+          "blind_gate": {
+            "family_delta": {
+              "interrupts": -0.07990953331524953,
+              "population": -2.0775951978259863,
+              "sensors": 0.8116613804395646
+            },
+            "family_interval": [
+              -2.0775951978259863,
+              0.8116613804395646
+            ],
+            "losses": 9,
+            "paired": -0.4486144502338904,
+            "sign_flip": 0.75,
+            "ties": 42,
+            "wins": 9
+          },
+          "gated": {
+            "family_delta": {
+              "interrupts": -0.2506581687377972,
+              "population": -1.2802895748871237,
+              "sensors": 0.8324198479076728
+            },
+            "family_interval": [
+              -1.2802895748871237,
+              0.8324198479076728
+            ],
+            "losses": 9,
+            "paired": -0.23284263190574936,
+            "sign_flip": 0.75,
+            "ties": 40,
+            "wins": 11
+          },
+          "hand": {
+            "family_delta": {
+              "interrupts": -0.4689716221819598,
+              "population": 0.06940839393917564,
+              "sensors": 1.2915118133120296
+            },
+            "family_interval": [
+              -0.4689716221819598,
+              1.2915118133120296
+            ],
+            "losses": 9,
+            "paired": 0.2973161950230818,
+            "sign_flip": 0.75,
+            "ties": 37,
+            "wins": 14
+          },
+          "hand_mixed": {
+            "family_delta": {
+              "interrupts": -0.707453521179103,
+              "population": -0.006997599492679285,
+              "sensors": 1.2474589498759066
+            },
+            "family_interval": [
+              -0.707453521179103,
+              1.2474589498759066
+            ],
+            "losses": 13,
+            "paired": 0.17766927640137478,
+            "sign_flip": 1.0,
+            "ties": 32,
+            "wins": 15
+          },
+          "mixed": {
+            "family_delta": {
+              "interrupts": 0.03148422753885782,
+              "population": -0.7375107096074924,
+              "sensors": 0.3918317407497276
+            },
+            "family_interval": [
+              -0.7375107096074925,
+              0.3918317407497276
+            ],
+            "losses": 9,
+            "paired": -0.10473158043963565,
+            "sign_flip": 1.0,
+            "ties": 41,
+            "wins": 10
+          },
+          "nearest": {
+            "family_delta": {
+              "interrupts": -0.6500426257459506,
+              "population": 0.24840515003606728,
+              "sensors": 0.6132454541810837
+            },
+            "family_interval": [
+              -0.6500426257459506,
+              0.6132454541810837
+            ],
+            "losses": 12,
+            "paired": 0.07053599282373343,
+            "sign_flip": 1.0,
+            "ties": 35,
+            "wins": 13
+          },
+          "paired": {
+            "family_delta": {
+              "interrupts": -0.4753993769667746,
+              "population": -0.719328891425674,
+              "sensors": 0.48111745503544157
+            },
+            "family_interval": [
+              -0.719328891425674,
+              0.48111745503544157
+            ],
+            "losses": 7,
+            "paired": -0.23787027111900236,
+            "sign_flip": 0.75,
+            "ties": 44,
+            "wins": 9
+          },
+          "wide": {
+            "family_delta": {
+              "interrupts": 0.2819615511933269,
+              "population": -1.953541684238663,
+              "sensors": 1.616714291404176
+            },
+            "family_interval": [
+              -1.9535416842386628,
+              1.616714291404176
+            ],
+            "losses": 15,
+            "paired": -0.018288613880386755,
+            "sign_flip": 1.0,
+            "ties": 25,
+            "wins": 20
+          }
+        },
+        "paired": {
+          "blind_gate": {
+            "family_delta": {
+              "interrupts": 0.39548984365152506,
+              "population": -1.3582663064003122,
+              "sensors": 0.33054392540412303
+            },
+            "family_interval": [
+              -1.3582663064003124,
+              0.39548984365152506
+            ],
+            "losses": 10,
+            "paired": -0.21074417911488805,
+            "sign_flip": 1.0,
+            "ties": 40,
+            "wins": 10
+          },
+          "gated": {
+            "family_delta": {
+              "interrupts": 0.2247412082289774,
+              "population": -0.5609606834614496,
+              "sensors": 0.3513023928722312
+            },
+            "family_interval": [
+              -0.5609606834614496,
+              0.3513023928722312
+            ],
+            "losses": 10,
+            "paired": 0.005027639213252991,
+            "sign_flip": 1.0,
+            "ties": 39,
+            "wins": 11
+          },
+          "hand": {
+            "family_delta": {
+              "interrupts": 0.006427754784814788,
+              "population": 0.7887372853648497,
+              "sensors": 0.8103943582765881
+            },
+            "family_interval": [
+              0.006427754784814788,
+              0.8103943582765881
+            ],
+            "losses": 10,
+            "paired": 0.5351864661420842,
+            "sign_flip": 0.25,
+            "ties": 32,
+            "wins": 18
+          },
+          "hand_mixed": {
+            "family_delta": {
+              "interrupts": -0.23205414421232842,
+              "population": 0.7123312919329947,
+              "sensors": 0.766341494840465
+            },
+            "family_interval": [
+              -0.23205414421232842,
+              0.7663414948404649
+            ],
+            "losses": 13,
+            "paired": 0.41553954752037714,
+            "sign_flip": 0.5,
+            "ties": 28,
+            "wins": 19
+          },
+          "learned": {
+            "family_delta": {
+              "interrupts": 0.4753993769667746,
+              "population": 0.719328891425674,
+              "sensors": -0.48111745503544157
+            },
+            "family_interval": [
+              -0.48111745503544157,
+              0.719328891425674
+            ],
+            "losses": 9,
+            "paired": 0.23787027111900236,
+            "sign_flip": 0.75,
+            "ties": 44,
+            "wins": 7
+          },
+          "mixed": {
+            "family_delta": {
+              "interrupts": 0.5068836045056324,
+              "population": -0.018181818181818344,
+              "sensors": -0.08928571428571397
+            },
+            "family_interval": [
+              -0.08928571428571397,
+              0.5068836045056324
+            ],
+            "losses": 2,
+            "paired": 0.1331386906793667,
+            "sign_flip": 1.0,
+            "ties": 56,
+            "wins": 2
+          },
+          "nearest": {
+            "family_delta": {
+              "interrupts": -0.17464324877917603,
+              "population": 0.9677340414617414,
+              "sensors": 0.13212799914564205
+            },
+            "family_interval": [
+              -0.17464324877917603,
+              0.9677340414617414
+            ],
+            "losses": 12,
+            "paired": 0.30840626394273574,
+            "sign_flip": 0.75,
+            "ties": 32,
+            "wins": 16
+          },
+          "wide": {
+            "family_delta": {
+              "interrupts": 0.7573609281601016,
+              "population": -1.2342127928129893,
+              "sensors": 1.1355968363687345
+            },
+            "family_interval": [
+              -1.2342127928129893,
+              1.1355968363687345
+            ],
+            "losses": 16,
+            "paired": 0.21958165723861553,
+            "sign_flip": 1.0,
+            "ties": 22,
+            "wins": 22
+          }
+        }
+      },
+      "scores": {
+        "blind_gate": {
+          "accepted": 58,
+          "accepted_commands": {
+            "borrowed": 854,
+            "candidates": 1984,
+            "changed": 20,
+            "free": 2,
+            "hidden": 1987,
+            "links": 4,
+            "menus": 1431,
+            "options": 37032,
+            "recombined": 0,
+            "rewritten": 118,
+            "scored": 1984,
+            "speculations": 58,
+            "use_correction": 305,
+            "use_difference": 146,
+            "use_restriction": 29,
+            "use_selector": 24,
+            "use_shannon": 431,
+            "use_sibling": 376
+          },
+          "area": 1765.442,
+          "attempts": 180,
+          "charged_cpu": 351.23517929699995,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 28.66545399827604,
+          "late": 0,
+          "losses": 0,
+          "max_charged": 9.736426047999998,
+          "max_cpu": 4.710596181,
+          "mean_charged": 5.85391965495,
+          "min_accepted_slack": 1.331938,
+          "origins": 60,
+          "proposal_cpu": 50.40978530699998,
+          "proposal_wall": 255.6711631042417,
+          "ref": 2642.976,
+          "signed": 28.66545399827604,
+          "valid": 60
+        },
+        "gated": {
+          "accepted": 58,
+          "accepted_commands": {
+            "borrowed": 850,
+            "candidates": 2016,
+            "changed": 19,
+            "free": 2,
+            "hidden": 2103,
+            "links": 4,
+            "menus": 1433,
+            "options": 37155,
+            "recombined": 0,
+            "rewritten": 124,
+            "scored": 2016,
+            "speculations": 58,
+            "use_correction": 308,
+            "use_difference": 149,
+            "use_restriction": 28,
+            "use_selector": 22,
+            "use_shannon": 425,
+            "use_sibling": 375
+          },
+          "area": 1771.56,
+          "attempts": 180,
+          "charged_cpu": 350.7310314629999,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 28.449682179947896,
+          "late": 0,
+          "losses": 1,
+          "max_charged": 9.191762976000007,
+          "max_cpu": 4.165933109000008,
+          "mean_charged": 5.845517191049998,
+          "min_accepted_slack": 1.320954,
+          "origins": 60,
+          "proposal_cpu": 49.905637472999906,
+          "proposal_wall": 250.1436942287255,
+          "ref": 2642.976,
+          "signed": 28.412645142910858,
+          "valid": 60
+        },
+        "hand": {
+          "accepted": 58,
+          "accepted_commands": {
+            "borrowed": 844,
+            "candidates": 1872,
+            "changed": 20,
+            "free": 2,
+            "hidden": 2056,
+            "links": 5,
+            "menus": 1452,
+            "options": 37338,
+            "recombined": 0,
+            "rewritten": 120,
+            "scored": 0,
+            "speculations": 58,
+            "use_correction": 314,
+            "use_difference": 160,
+            "use_restriction": 34,
+            "use_selector": 23,
+            "use_shannon": 437,
+            "use_sibling": 361
+          },
+          "area": 1785.126,
+          "attempts": 180,
+          "charged_cpu": 348.4547381070002,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 27.919523353019073,
+          "late": 0,
+          "losses": 0,
+          "max_charged": 9.881125131999994,
+          "max_cpu": 4.855295264999995,
+          "mean_charged": 5.807578968450003,
+          "min_accepted_slack": 1.279804,
+          "origins": 60,
+          "proposal_cpu": 47.62934411700021,
+          "proposal_wall": 225.4518544927705,
+          "ref": 2642.976,
+          "signed": 27.919523353019073,
+          "valid": 60
+        },
+        "hand_mixed": {
+          "accepted": 58,
+          "accepted_commands": {
+            "borrowed": 844,
+            "candidates": 1854,
+            "changed": 26,
+            "free": 2,
+            "hidden": 2091,
+            "links": 5,
+            "menus": 1451,
+            "options": 37345,
+            "recombined": 0,
+            "rewritten": 120,
+            "scored": 0,
+            "speculations": 58,
+            "use_correction": 315,
+            "use_difference": 162,
+            "use_restriction": 36,
+            "use_selector": 21,
+            "use_shannon": 434,
+            "use_sibling": 360
+          },
+          "area": 1782.732,
+          "attempts": 180,
+          "charged_cpu": 350.46247907999987,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 28.039170271640778,
+          "late": 0,
+          "losses": 0,
+          "max_charged": 10.610017397000007,
+          "max_cpu": 5.584187530000008,
+          "mean_charged": 5.841041317999998,
+          "min_accepted_slack": 1.279804,
+          "origins": 60,
+          "proposal_cpu": 49.637085089999886,
+          "proposal_wall": 235.04304616712034,
+          "ref": 2642.976,
+          "signed": 28.039170271640778,
+          "valid": 60
+        },
+        "learned": {
+          "accepted": 59,
+          "accepted_commands": {
+            "borrowed": 842,
+            "candidates": 1887,
+            "changed": 18,
+            "free": 3,
+            "hidden": 2075,
+            "links": 5,
+            "menus": 1449,
+            "options": 37844,
+            "recombined": 0,
+            "rewritten": 124,
+            "scored": 1887,
+            "speculations": 59,
+            "use_correction": 328,
+            "use_difference": 152,
+            "use_restriction": 27,
+            "use_selector": 23,
+            "use_shannon": 423,
+            "use_sibling": 370
+          },
+          "area": 1790.712,
+          "attempts": 180,
+          "charged_cpu": 350.7062866539999,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 28.21683954804215,
+          "late": 0,
+          "losses": 0,
+          "max_charged": 9.629068398999976,
+          "max_cpu": 4.603238531999978,
+          "mean_charged": 5.8451047775666645,
+          "min_accepted_slack": 1.358184,
+          "origins": 60,
+          "proposal_cpu": 49.8808926639999,
+          "proposal_wall": 258.02574514667504,
+          "ref": 2642.976,
+          "signed": 28.21683954804215,
+          "valid": 60
+        },
+        "mixed": {
+          "accepted": 59,
+          "accepted_commands": {
+            "borrowed": 840,
+            "candidates": 1993,
+            "changed": 25,
+            "free": 5,
+            "hidden": 2169,
+            "links": 9,
+            "menus": 1455,
+            "options": 37856,
+            "recombined": 0,
+            "rewritten": 123,
+            "scored": 1993,
+            "speculations": 59,
+            "use_correction": 313,
+            "use_difference": 144,
+            "use_restriction": 38,
+            "use_selector": 21,
+            "use_shannon": 441,
+            "use_sibling": 371
+          },
+          "area": 1789.648,
+          "attempts": 180,
+          "charged_cpu": 348.91539334199996,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 28.321571128481786,
+          "late": 0,
+          "losses": 0,
+          "max_charged": 9.410732327999995,
+          "max_cpu": 4.384902460999996,
+          "mean_charged": 5.8152565556999996,
+          "min_accepted_slack": 1.331938,
+          "origins": 60,
+          "proposal_cpu": 48.08999935199996,
+          "proposal_wall": 238.6572168855928,
+          "ref": 2642.976,
+          "signed": 28.321571128481786,
+          "valid": 60
+        },
+        "nearest": {
+          "accepted": 59,
+          "accepted_commands": {
+            "borrowed": 824,
+            "candidates": 1848,
+            "changed": 21,
+            "free": 3,
+            "hidden": 1975,
+            "links": 6,
+            "menus": 1452,
+            "options": 37637,
+            "recombined": 0,
+            "rewritten": 118,
+            "scored": 0,
+            "speculations": 59,
+            "use_correction": 327,
+            "use_difference": 163,
+            "use_restriction": 31,
+            "use_selector": 20,
+            "use_shannon": 444,
+            "use_sibling": 346
+          },
+          "area": 1793.106,
+          "attempts": 180,
+          "charged_cpu": 347.44872412699993,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 28.146303555218413,
+          "late": 0,
+          "losses": 0,
+          "max_charged": 9.718368306000002,
+          "max_cpu": 4.692538439000003,
+          "mean_charged": 5.7908120687833335,
+          "min_accepted_slack": 1.279804,
+          "origins": 60,
+          "proposal_cpu": 46.62333013699998,
+          "proposal_wall": 249.29678553016856,
+          "ref": 2642.976,
+          "signed": 28.146303555218413,
+          "valid": 60
+        },
+        "paired": {
+          "accepted": 59,
+          "accepted_commands": {
+            "borrowed": 838,
+            "candidates": 1999,
+            "changed": 19,
+            "free": 4,
+            "hidden": 2073,
+            "links": 8,
+            "menus": 1453,
+            "options": 37777,
+            "recombined": 0,
+            "rewritten": 119,
+            "scored": 1999,
+            "speculations": 59,
+            "use_correction": 314,
+            "use_difference": 144,
+            "use_restriction": 35,
+            "use_selector": 21,
+            "use_shannon": 442,
+            "use_sibling": 374
+          },
+          "area": 1787.786,
+          "attempts": 180,
+          "charged_cpu": 350.33153980900016,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 28.45470981916115,
+          "late": 0,
+          "losses": 0,
+          "max_charged": 10.309129987999995,
+          "max_cpu": 5.283300120999996,
+          "mean_charged": 5.838858996816669,
+          "min_accepted_slack": 1.331938,
+          "origins": 60,
+          "proposal_cpu": 49.506145819000174,
+          "proposal_wall": 252.63166772783734,
+          "ref": 2642.976,
+          "signed": 28.45470981916115,
+          "valid": 60
+        },
+        "wide": {
+          "accepted": 58,
+          "accepted_commands": {
+            "borrowed": 821,
+            "candidates": 1980,
+            "changed": 26,
+            "free": 2,
+            "hidden": 1951,
+            "links": 8,
+            "menus": 1409,
+            "options": 36296,
+            "recombined": 0,
+            "rewritten": 101,
+            "scored": 0,
+            "speculations": 58,
+            "use_correction": 294,
+            "use_difference": 121,
+            "use_restriction": 35,
+            "use_selector": 22,
+            "use_shannon": 469,
+            "use_sibling": 361
+          },
+          "area": 1761.718,
+          "attempts": 180,
+          "charged_cpu": 396.2256951410002,
+          "eligible": 60,
+          "errors": 0,
+          "gain": 28.235128161922535,
+          "late": 0,
+          "losses": 0,
+          "max_charged": 14.118956118,
+          "max_cpu": 9.093126251000001,
+          "mean_charged": 6.603761585683339,
+          "min_accepted_slack": 1.32287,
+          "origins": 60,
+          "proposal_cpu": 95.40030115100022,
+          "proposal_wall": 477.0242978364695,
+          "ref": 2642.976,
+          "signed": 28.235128161922535,
+          "valid": 60
+        }
+      }
+    }
+  },
+  "protocol": "a1933c6e35976e685a213c8c42ef96c48b7eebecbcd2fcefc2eeaf4aaa2e3586",
+  "receipts": "634cc32082b3849dfbf1db53abf57b2ee34a601947dd74db78323728a31cea30",
+  "split": "dev",
+  "totals": {
+    "failed": 0,
+    "late": 0,
+    "mapper_cpu": 80.41221672899994,
+    "measured": 540,
+    "overall_cpu": 573.6830100410001,
+    "proof_cpu": 5.93110471500003
+  }
+}

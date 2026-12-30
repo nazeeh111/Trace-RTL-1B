@@ -1,0 +1,84 @@
+{
+  "hand": {
+    "kind": "single",
+    "budget": {
+      "queries": 1,
+      "strategy": "impact",
+      "value": "nodes"
+    }
+  },
+  "nearest": {
+    "kind": "single",
+    "budget": {
+      "queries": 1,
+      "strategy": "nearest",
+      "value": "nodes"
+    }
+  },
+  "hand_mixed": {
+    "kind": "single",
+    "budget": {
+      "queries": 1,
+      "strategy": "impact",
+      "value": "mixed"
+    }
+  },
+  "wide": {
+    "kind": "single",
+    "budget": {
+      "queries": 1,
+      "strategy": "impact",
+      "value": "nodes"
+    },
+    "method": {
+      "rounds": 16
+    }
+  },
+  "learned": {
+    "kind": "single",
+    "model": "query-measured-6007",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "nodes"
+    }
+  },
+  "gated": {
+    "kind": "single",
+    "model": "query-gated-6007",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "nodes",
+      "risk": 1.0
+    }
+  },
+  "paired": {
+    "kind": "single",
+    "model": "pair-measured-6311",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "nodes"
+    }
+  },
+  "mixed": {
+    "kind": "single",
+    "model": "pair-measured-6311",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "mixed"
+    }
+  },
+  "blind_gate": {
+    "kind": "single",
+    "model": "query-blind-gated-6007",
+    "budget": {
+      "queries": 1,
+      "strategy": "learned",
+      "value": "nodes",
+      "risk": 1.0
+    }
+  }
+}

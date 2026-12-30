@@ -1,0 +1,245 @@
+{
+  "all": {
+    "blind_gate": {
+      "jointly_built": 0,
+      "novel_aig": 62,
+      "novel_hidden": 35,
+      "origins": 60,
+      "scored": 16218,
+      "search_changed": 168,
+      "search_links": 98,
+      "search_menus": 12961,
+      "search_rewritten": 1469,
+      "speculative": 480,
+      "submitted": 180,
+      "with_flexible_switch": 1,
+      "with_switch": 67
+    },
+    "gated": {
+      "jointly_built": 0,
+      "novel_aig": 63,
+      "novel_hidden": 37,
+      "origins": 60,
+      "scored": 16218,
+      "search_changed": 169,
+      "search_links": 94,
+      "search_menus": 12977,
+      "search_rewritten": 1474,
+      "speculative": 480,
+      "submitted": 180,
+      "with_flexible_switch": 3,
+      "with_switch": 62
+    },
+    "learned": {
+      "jointly_built": 0,
+      "novel_aig": 55,
+      "novel_hidden": 25,
+      "origins": 60,
+      "scored": 16218,
+      "search_changed": 142,
+      "search_links": 89,
+      "search_menus": 13042,
+      "search_rewritten": 1486,
+      "speculative": 480,
+      "submitted": 180,
+      "with_flexible_switch": 1,
+      "with_switch": 50
+    },
+    "mixed": {
+      "jointly_built": 0,
+      "novel_aig": 73,
+      "novel_hidden": 34,
+      "origins": 60,
+      "scored": 16218,
+      "search_changed": 174,
+      "search_links": 100,
+      "search_menus": 13059,
+      "search_rewritten": 1519,
+      "speculative": 480,
+      "submitted": 180,
+      "with_flexible_switch": 9,
+      "with_switch": 62
+    },
+    "paired": {
+      "jointly_built": 0,
+      "novel_aig": 64,
+      "novel_hidden": 29,
+      "origins": 60,
+      "scored": 16218,
+      "search_changed": 142,
+      "search_links": 101,
+      "search_menus": 13060,
+      "search_rewritten": 1531,
+      "speculative": 480,
+      "submitted": 180,
+      "with_flexible_switch": 5,
+      "with_switch": 50
+    }
+  },
+  "cases": {
+    "blind_gate": [],
+    "gated": [],
+    "learned": [],
+    "mixed": [],
+    "paired": []
+  },
+  "controls": [
+    "hand",
+    "nearest",
+    "hand_mixed",
+    "wide"
+  ],
+  "panel": {
+    "blind_gate": {
+      "1": {
+        "accepted": 57,
+        "beat_fixed_union": 6,
+        "borrowed": 826,
+        "changed_hidden": 1,
+        "jointly_built": 0,
+        "links": 8,
+        "local_changes": 25,
+        "menus": 1423,
+        "novel_aig": 17,
+        "novel_and_better": 3,
+        "novel_hidden": 10,
+        "restricted_repairs": 121
+      },
+      "3": {
+        "accepted": 58,
+        "beat_fixed_union": 10,
+        "borrowed": 854,
+        "changed_hidden": 1,
+        "jointly_built": 0,
+        "links": 4,
+        "local_changes": 20,
+        "menus": 1431,
+        "novel_aig": 17,
+        "novel_and_better": 7,
+        "novel_hidden": 11,
+        "restricted_repairs": 118
+      }
+    },
+    "gated": {
+      "1": {
+        "accepted": 57,
+        "beat_fixed_union": 6,
+        "borrowed": 831,
+        "changed_hidden": 1,
+        "jointly_built": 0,
+        "links": 10,
+        "local_changes": 20,
+        "menus": 1418,
+        "novel_aig": 17,
+        "novel_and_better": 3,
+        "novel_hidden": 11,
+        "restricted_repairs": 114
+      },
+      "3": {
+        "accepted": 58,
+        "beat_fixed_union": 8,
+        "borrowed": 850,
+        "changed_hidden": 1,
+        "jointly_built": 0,
+        "links": 4,
+        "local_changes": 19,
+        "menus": 1433,
+        "novel_aig": 17,
+        "novel_and_better": 4,
+        "novel_hidden": 9,
+        "restricted_repairs": 124
+      }
+    },
+    "learned": {
+      "1": {
+        "accepted": 57,
+        "beat_fixed_union": 5,
+        "borrowed": 839,
+        "changed_hidden": 1,
+        "jointly_built": 0,
+        "links": 7,
+        "local_changes": 15,
+        "menus": 1428,
+        "novel_aig": 13,
+        "novel_and_better": 3,
+        "novel_hidden": 8,
+        "restricted_repairs": 125
+      },
+      "3": {
+        "accepted": 59,
+        "beat_fixed_union": 7,
+        "borrowed": 842,
+        "changed_hidden": 1,
+        "jointly_built": 0,
+        "links": 5,
+        "local_changes": 18,
+        "menus": 1449,
+        "novel_aig": 18,
+        "novel_and_better": 6,
+        "novel_hidden": 11,
+        "restricted_repairs": 124
+      }
+    },
+    "mixed": {
+      "1": {
+        "accepted": 58,
+        "beat_fixed_union": 6,
+        "borrowed": 841,
+        "changed_hidden": 4,
+        "jointly_built": 0,
+        "links": 5,
+        "local_changes": 19,
+        "menus": 1448,
+        "novel_aig": 19,
+        "novel_and_better": 3,
+        "novel_hidden": 12,
+        "restricted_repairs": 122
+      },
+      "3": {
+        "accepted": 59,
+        "beat_fixed_union": 11,
+        "borrowed": 840,
+        "changed_hidden": 3,
+        "jointly_built": 0,
+        "links": 9,
+        "local_changes": 25,
+        "menus": 1455,
+        "novel_aig": 26,
+        "novel_and_better": 5,
+        "novel_hidden": 12,
+        "restricted_repairs": 123
+      }
+    },
+    "paired": {
+      "1": {
+        "accepted": 57,
+        "beat_fixed_union": 6,
+        "borrowed": 828,
+        "changed_hidden": 2,
+        "jointly_built": 0,
+        "links": 6,
+        "local_changes": 15,
+        "menus": 1440,
+        "novel_aig": 18,
+        "novel_and_better": 3,
+        "novel_hidden": 10,
+        "restricted_repairs": 122
+      },
+      "3": {
+        "accepted": 59,
+        "beat_fixed_union": 10,
+        "borrowed": 838,
+        "changed_hidden": 2,
+        "jointly_built": 0,
+        "links": 8,
+        "local_changes": 19,
+        "menus": 1453,
+        "novel_aig": 23,
+        "novel_and_better": 5,
+        "novel_hidden": 11,
+        "restricted_repairs": 119
+      }
+    }
+  },
+  "protocol": "a1933c6e35976e685a213c8c42ef96c48b7eebecbcd2fcefc2eeaf4aaa2e3586"
+}

@@ -1,0 +1,254 @@
+{
+  "code": "be9c251d73cb30b719b9fb9a3357e522526c0cfe569f3a666ddb1e0395ef1635",
+  "cones": {},
+  "corpus": "be523bea8e5e9ad85337fb07e2f8a530a398b02bff06198b6c751fe7b46d6166",
+  "count": 192,
+  "exclusions": {
+    "duplicate": 30,
+    "shape": 91
+  },
+  "fold": "test",
+  "license": "MIT",
+  "limit": 180,
+  "models": {
+    "blind-2753": "b9dbd5a6a299560ef18f4862da11143a5c87286807060edefe89895545c41e5f",
+    "pair-measured-6311": "bef64f110a2d9f382fea884b9b8b8c61900dca670fe2c2f7b16a2ea40f483b78",
+    "query-blind-gated-6007": "cf93389b616fade9bfc7219a516fc29a3e6713d63e16587e23c1dfa74bd248ae",
+    "query-blind-gated-9239": "3622b1b529a62cf14678ed9ddf424cd663624f66c60fbc72b8ded56082fe55b8",
+    "query-blind-gated-proxy-6007": "bc86a5093e2c0aba187b679f89fa0fd26d1ceb956ee3e380099be98fdd17bbee",
+    "query-blind-gated-shuffle-6007": "af925145d9d26c7a54e10e1eb8f0fe7e94a5be2d82bdb7b8eeffd3f6577d01b4",
+    "query-gated-6007": "4a68a18a0c127275b40fd9515daf2c36e10b1e0318fb904f2d2a0cb9af0b47c4",
+    "query-measured-6007": "c93543540e474098dd7712282a40a56c8b8eab0e85f32677ac6fd82d01561a41"
+  },
+  "partitions": {
+    "dev": [
+      "interrupts",
+      "sensors",
+      "population"
+    ],
+    "fit": [
+      "regions",
+      "arbitration",
+      "folds",
+      "distance",
+      "alarms",
+      "sequences",
+      "routes",
+      "reservoir",
+      "samples",
+      "classify"
+    ],
+    "test": [
+      "readiness",
+      "serial",
+      "segments",
+      "buckets",
+      "priority_grid",
+      "precision",
+      "matching",
+      "tokens"
+    ]
+  },
+  "primary": {
+    "cluster": "family",
+    "endpoint": "equal parent mean area saved with source fallback",
+    "inference": "two-sided exact family sign flip and descriptive bootstrap",
+    "left": "learned",
+    "right": "hand",
+    "slots": 3,
+    "units": "percentage points"
+  },
+  "protocol": "cc-mask-03",
+  "recipes": {
+    "aggregate": {
+      "method": {
+        "rounds": 8
+      },
+      "model": "blind-2753"
+    },
+    "catalog": {
+      "kind": "catalog"
+    },
+    "feedback": {
+      "budget": {
+        "queries": 1,
+        "risk": 1.0,
+        "strategy": "learned",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "model": "query-gated-6007"
+    },
+    "fixed": {
+      "method": {
+        "observable": "off",
+        "rounds": 8
+      }
+    },
+    "hand": {
+      "budget": {
+        "queries": 1,
+        "risk": 1.0,
+        "strategy": "impact",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "method": {
+        "rounds": 8
+      }
+    },
+    "joint": {
+      "budget": {
+        "queries": 1,
+        "risk": 1.0,
+        "strategy": "joint",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "method": {
+        "rounds": 8
+      }
+    },
+    "learned": {
+      "budget": {
+        "queries": 1,
+        "risk": 1.0,
+        "strategy": "learned",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "model": "query-blind-gated-6007"
+    },
+    "nearest": {
+      "budget": {
+        "queries": 1,
+        "risk": 1.0,
+        "strategy": "nearest",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "method": {
+        "rounds": 8
+      }
+    },
+    "orders": {
+      "kind": "orders"
+    },
+    "ordinary": {
+      "method": {
+        "rounds": 8
+      }
+    },
+    "paired": {
+      "budget": {
+        "queries": 1,
+        "strategy": "learned",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "model": "pair-measured-6311"
+    },
+    "permuted": {
+      "budget": {
+        "queries": 1,
+        "risk": 1.0,
+        "strategy": "learned",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "model": "query-blind-gated-shuffle-6007"
+    },
+    "policy": {
+      "budget": {
+        "queries": 1,
+        "strategy": "learned",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "model": "query-measured-6007"
+    },
+    "proxy": {
+      "budget": {
+        "queries": 1,
+        "risk": 1.0,
+        "strategy": "learned",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "model": "query-blind-gated-proxy-6007"
+    },
+    "replicate": {
+      "budget": {
+        "queries": 1,
+        "risk": 1.0,
+        "strategy": "learned",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "model": "query-blind-gated-9239"
+    },
+    "scramble": {
+      "budget": {
+        "queries": 1,
+        "risk": 1.0,
+        "strategy": "scrambled",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "model": "query-blind-gated-6007"
+    },
+    "search": {
+      "method": {
+        "rounds": 24
+      }
+    },
+    "static": {
+      "budget": {
+        "queries": 1,
+        "risk": 1.0,
+        "strategy": "learned",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "method": {
+        "observable": "off",
+        "rounds": 8
+      },
+      "model": "query-blind-gated-6007"
+    },
+    "static_hand": {
+      "budget": {
+        "queries": 1,
+        "risk": 1.0,
+        "strategy": "impact",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "method": {
+        "observable": "off",
+        "rounds": 8
+      }
+    },
+    "wide": {
+      "budget": {
+        "queries": 1,
+        "risk": 1.0,
+        "strategy": "impact",
+        "value": "nodes"
+      },
+      "kind": "single",
+      "method": {
+        "rounds": 16
+      }
+    }
+  },
+  "selection": "minimum verified area including source",
+  "slots": 3,
+  "technology": {
+    "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "mapper": "b5d1396e3a5d19bf47301f4dfc94dd82019d5b2fdd58c22607060fa6890e162e",
+    "sta": "fe5ac66d24d6a9a439559f1e93986f666b3b2bb21d423e4b782f2389ce1c7528",
+    "yosys": "88c0a12bb814a1a8716b1ae10b482e35d3005ed558e1f5f626b3dc983ea3abd0",
+    "yosys-abc": "001a99fb8648794076dd238e42f3bd8c5112a4b8bd89660883325a7e0d006043"
+  }
+}
