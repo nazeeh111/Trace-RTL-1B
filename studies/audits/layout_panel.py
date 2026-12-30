@@ -63,7 +63,8 @@ def pack(root,cases,arms):
     return bundle
 
 
-def route_checks(run,refs,case,expected,stamp,layouts,used):
+def route_checks(run,refs,case,expected,stamp,layouts,used,*,targeted='guarded'):
+    require(targeted=='guarded' or targeted is False,'unsupported sizing method')
     key=case['id']
     arm=run['method']
     chosen=run['choice']
@@ -124,7 +125,7 @@ def route_checks(run,refs,case,expected,stamp,layouts,used):
             require(h==saved['key'] and hashed(row)==saved['digest'],'receipt digest')
             require(row['mapped']==net and row['input']==name and row['source']==case['sha256'] and
                     row['spec']==spec and row['top']==case['top'] and row['side']==side and
-                    row['density']==.4 and row['repair'] and row['targeted']=='guarded' and
+                    row['density']==.4 and row['repair'] and type(row['targeted']) is type(targeted) and row['targeted']==targeted and
                     row['reload_buffers'],'physical configuration')
             visits.append(dict(record=row))
             cost+=row['cpu']

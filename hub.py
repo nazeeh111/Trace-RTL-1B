@@ -9,6 +9,10 @@ def stage(out,experts=None,second=None,third=None,fourth=None):
     for name in names:
         if name.endswith(('.pt','.log','.mp4')) or name.startswith('results/comparator8/'):continue
         b=subprocess.check_output(['git','show','HEAD:'+name],cwd=root)
+        if name=='.gitignore':
+            # Keep local inference downloads out of Git. The same files
+            # form the public model payload on the Hub.
+            b=b.replace(b'studies/outcomes/results/*/experts-*.safetensors\n',b'')
         if name=='README.md':
             b=b'''---
 license: mit

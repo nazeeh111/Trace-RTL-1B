@@ -263,9 +263,18 @@ def review(b):
             checked=route_checks(run,refs,case,out,stamp,b['layouts'],used)
             item=run['choice']
             signature=(item['result'],item['area'],item['slack'])
-            require(signature not in route_by,'two routes of same choice')
+            # Two arms may independently recheck exactly the same emitted
+            # bytes in one invocation. Authenticate each check and require
+            # the same two physical witnesses and decision, even on failure.
+            # Layout billing below counts the actual shared work once.
+            aliases=route_by.setdefault(signature,{})
+            if aliases:
+                first=next(iter(aliases))
+                require(run['routes']==physical[key][first]['routes'] and
+                        dict(checked,arm=first)=={name:aliases[first][name] for name in checked},
+                        'inconsistent physical witnesses')
             item=dict(checked,route_cpu=run['route_cpu'],cpu=run['cpu'],new_route_cpu=run['new_route_cpu'])
-            route_by[signature]=item
+            aliases[k]=item
             measured.append(item)
             actual.update(physical_cpu=run['cpu'],new_route_cpu=run['new_route_cpu'],physical_wall=run['wall'])
         for k in plans:
@@ -293,7 +302,8 @@ def review(b):
                 view[stage]=dict(choice,gains=gains)
             best=view['best']
             if best['gains']['best8']>0:
-                run=route_by.get((best['result'],best['area'],best['slack']))
+                aliases=route_by.get((best['result'],best['area'],best['slack']),{})
+                run=aliases.get(k) or (aliases[min(aliases)] if aliases else None)
                 if run is None:view['pending_layout']=True
                 else:
                     view['physical']=run['arm']
