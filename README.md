@@ -28,6 +28,8 @@ This is a familiar example. The arithmetic writer handled it. SAT, EQY, gate-lev
 
 The [V4 release](https://github.com/nazeeh111/Trace-RTL-1B/releases/tag/trace-sparse-v4) continues the sparse 1,000,525,006-parameter circuit model. One local decision activates 1,309,006 parameters. A separate set of small networks handles complete arithmetic cells, controls and implementation estimates. The [prospective study](studies/transfer/REGISTRATION.md) tests the combined optimizer against classical synthesis and local coding models. Its [population](studies/transfer/ENROLLMENT.md) includes 34 primary processor files, 13 of which passed screening. Excluded inputs remain in the denominator.
 
+The [circuit repair experiment](studies/semantic/README.md) tests whether showing a model a single failing input can teach it a reusable edit. It includes all 24 compact models, an exact Boolean control and a locked set of 11,590 synthetic requests.
+
 ## Earlier sparse models
 
 [Run V3 locally](studies/liveness/README.md#try-it) · [Weights](https://huggingface.co/nazeeh111/Trace-RTL-1B/tree/main/studies/liveness/results/v3) · [Retrain](studies/liveness/README.md#reproduce-the-continuation) · [Processor experiment](studies/holdout/PROTOCOL.md) · [Model card](MODEL.md)
