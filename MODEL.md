@@ -1,5 +1,13 @@
 # Model card for Trace-RTL-1B
 
+## V4 optimizer
+
+V4 continues the 1,000,525,006-parameter sparse V3 checkpoint. One of 1,216 experts and the shared network participate in a decision, activating 1,309,006 parameters. [Training and export](studies/outcomes/README.md) cover 90,209 synthetic fitting records and updates to 484 experts. The other 732 retain V3 values. [V4 archives](studies/outcomes/results/archives.json) contain signed INT8 low-rank parameter differences and require the V3 parent. This is a continuation of the from-scratch circuit model. The model consumes numeric local circuit states. It cannot read arbitrary HDL or chat prompts.
+
+The [local optimizer](studies/transfer/REGISTRATION.md#local-use) combines V4 with separate arithmetic, logic construction and cost predictors. Its better results cannot be assigned to V4 alone. On 2,778 internal validation states with varied observed costs, the joint update ranked a cheapest observed decision first 2,059 times, compared with 2,036 for its parent. These are conditional predictions. They neither prove smaller designs nor establish superiority over classical optimization. [Processor screening](studies/transfer/ENROLLMENT.md) and [registered ablations](studies/transfer/REGISTRATION.md#evidence-for-learning) address different questions.
+
+Only the documented binary combinational contract is supported. Explicitly select mapped or routed verification. Keep the original on failure, timeout, missing evidence or an interrupted invocation. A mapped acceptance gives no assurance about placement, electrical repair or routed timing. These experiments do not assess silicon, power, process corners beyond the fixed library, arbitrary environmental constraints, reset behavior or clock-domain safety. The optimizer is experimental. Use a dedicated workspace and review the proof and implementation reports before integration.
+
 ## Trace-RTL-1B V3
 
 The [V3 model](studies/liveness/README.md) jointly predicts a Boolean gate and the inputs to retain for future use. This is a continuation of the scratch-trained sparse line. The model contains 486,606 shared parameters and 1,216 feed-forward paths with 822,400 parameters each. One path participates in a local decision. All 38 verified shards plus the shared weights and index are needed to reproduce the full model. [Installation and inference](studies/liveness/README.md#try-it) work on CPU. Compressed path differences and INT8 linear layers still require floating-point operations.

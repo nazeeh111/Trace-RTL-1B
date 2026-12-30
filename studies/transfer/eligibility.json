@@ -1,0 +1,3854 @@
+[
+  {
+    "reason": "clocked logic in the selected source",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip01_1",
+      "recipe": "266fe8bf4c473342d45a23a605669f66f96a73892f46308343ca87d6f3f3bbaa"
+    }
+  },
+  {
+    "reason": "clocked logic in the selected source",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip01_2",
+      "recipe": "62e0d128d91956ea1a695b0eaad4316372dd5c9ab5ce315bec8463ce21ee9708"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "ffb07713572f3aa09f843bc26855d07a1ac7989df1b3d8ec5b6e644237239306",
+        "miter": "3c70c3ffc6fcb915f979f047035578b9d787acb87c80490fd771955d017bf91b",
+        "ordered": "15e93ecc1d31a0db30f77128c5f6caa4ed0c95b4b1ce6c569829fb2157e64c6b"
+      },
+      "interface": "9af6001d8f1b345d6c6b507cb67237fe5cdc67becc1582026a487034e93ee1b5",
+      "ordered": "b0d7215fe9df84cd787272fe99e01452a11562f4c2fd96d8ffd5d2f53a14fdf4",
+      "removed_shell": 9,
+      "removed_source": 0,
+      "spec": "fde6641604720a4fe3eb01de813f45573121503774e60e55f4ff67abd7f17705",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "ffb07713572f3aa09f843bc26855d07a1ac7989df1b3d8ec5b6e644237239306",
+      "graph": "ea41ee048e69a487311a17b284c903ac0978946415f8af62ac96a45de2b41a56",
+      "miter": "836d9079bb6ca1f6e1187b288e2d05bef6666df4df9ae19371c0db0ad1d0b77a"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 522,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 33,
+      "interface": [
+        [
+          "raw_inst",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "inst_valid",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "dec",
+          "output",
+          67,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 67,
+      "sat": true,
+      "sha256": "f2bf87189a0c619c908dd0353bbdb4ce2e367ceaa4a8be29909858550295787e",
+      "signature": {
+        "sim": "5295fb3cfcad742388df20c54fadb22c02ecf3c6e1913e2f01e2cc1f7c7e12f9",
+        "tree": "0b5ed3099479ee1b4289e70c95e7f5bbf3a8c34a8975c165b864d27141ef1ac8"
+      },
+      "top": "rv32i_full_decoder",
+      "translation": "b0d7215fe9df84cd787272fe99e01452a11562f4c2fd96d8ffd5d2f53a14fdf4"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip01_3",
+      "recipe": "636e9b4c077bf0875842105542106652d9bba5e8cfc49fd3641fc00cf33e5f9c"
+    }
+  },
+  {
+    "reason": "clocked logic in the selected source",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip02_1",
+      "recipe": "c0b99639c4d36f9a48acf2df65738c64fe9f2859ec95be0edb2b57895ac048ef"
+    }
+  },
+  {
+    "reason": "clocked logic in the selected source",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip02_2",
+      "recipe": "0e5cb8005bb623d69eb833aa195b4a9c4aa8977b5da586c0824b050873350cc8"
+    }
+  },
+  {
+    "reason": "clocked logic in the selected source and external include path outside the registered subset",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip03_1",
+      "recipe": "be7d17eb9ad8f6932979cc2aaac15631b38d07fbea09576003dd48c97c307f97"
+    }
+  },
+  {
+    "reason": "external include path outside the registered subset",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip03_2",
+      "recipe": "70de82ef617df77a1164d681ca4ef1a95e957a6cb3a8e5a76dee4b98ee90c968"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "84af589806b63aff89e38472979381aa93821d793274469b9d16b9528feafca0",
+        "miter": "88fabbd1d15fce942b65c7cb187757bb029c72f152c5ae5c04d4b65a2ff7c2aa",
+        "ordered": "5b7376d63c74266d6bec477424d8e3f2c74cd99b0d717fef3cc6d5ae80bff528"
+      },
+      "interface": "9e2d97c60439c62d7c80068fe1027d965f9be43414144ea4e22b532ad00d3158",
+      "ordered": "912fd07c741ac264dd4f5f372aaf41728a319365e19d0f4fc71b96d6a4379460",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "6499b906784e8031ff0a31b4d66c9ec4ca1a74641269a0aa4011b4aa5d7fc219",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "84af589806b63aff89e38472979381aa93821d793274469b9d16b9528feafca0",
+      "graph": "2bf5e29c0636ed84e1662c1210f5e141e1be31816a7ff17b6b038e762538159f",
+      "miter": "ba20504c533206d15cfd1fb5a5efaf018ba6c7387a1b32571b205622708ffccc"
+    },
+    "operations": [
+      "a5dd8d28594feec3a3def6146b2e02408c4fd12a1324eeab006110300f3de06f"
+    ],
+    "proof": {
+      "aig_and": 2775,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 68,
+      "interface": [
+        [
+          "alu_control",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "src1",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "src2",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_result",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "zero",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "less",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "less_unsigned",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 35,
+      "sat": true,
+      "sha256": "6511059b532cf0807881e5ba64f160de706816487a6df7cd1e53a76b958627c1",
+      "signature": {
+        "sim": "3c47ad90b65f0a522122dd8407261f0bfd9de59c7c0809045088c822083a50f6",
+        "tree": "ea5a2a5c6c28b7a52a2ec6019f7fb280bb318c995d5e0660299cf7ad6c948d2f"
+      },
+      "top": "alu",
+      "translation": "912fd07c741ac264dd4f5f372aaf41728a319365e19d0f4fc71b96d6a4379460"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip04_1",
+      "recipe": "60bf3bff42a4936fa2e2f64a6a1b02f97d3983516121a21a5a8cf82cbd30be61"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "940c6095bb4e7ae5b863228be4c6c2e0ede80059d09d1253fec3197f0a90f62d",
+        "miter": "3afe017774b58ad112d2b87e0edbe406da52c25a67bac8e501b80c857ebbf39d",
+        "ordered": "e5a8473d0f21a0b4159e1fa81eda710a2c5fb9fd0ccd391e610ee0d0ce75e9c6"
+      },
+      "interface": "8100794e3f688f49fef74b0902b97c60e144071d347b8e336ee89fec8824dcf7",
+      "ordered": "afc47103d4fd17378a96ca38aa92e66e3fd318eacc1aa1cba7a642e68b2f4d28",
+      "removed_shell": 3,
+      "removed_source": 0,
+      "spec": "93599f1dfda7d4fa827a4343c86fda9549731587dc9a18f6e4665367ebd7f18d",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "940c6095bb4e7ae5b863228be4c6c2e0ede80059d09d1253fec3197f0a90f62d",
+      "graph": "4af64451947f7f7d2f59803d4a8a3f2ebd28c25fe9cb9d00a109a685248b90ac",
+      "miter": "1b710c90fafab3fa104b2ad4c193290f9bf59378b92b8764fb94d0980e2add28"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 88,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 13,
+      "interface": [
+        [
+          "AluOp",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "func3",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "func7",
+          "input",
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_control",
+          "output",
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 5,
+      "sat": true,
+      "sha256": "26e8caa86d8eb6df9e1b37b3684b16bd58c3896a3d85364d7a9e009dc7a97c52",
+      "signature": {
+        "sim": "39fa97ec413c2a7b61c599d5f933eaf6c55d433a0dc6077c46c1482f8757295c",
+        "tree": "17eb0a5e2e589725973b461b35fdd6e24dae3886c3f446af75a5b814aa8c1716"
+      },
+      "top": "alu_control_unit",
+      "translation": "afc47103d4fd17378a96ca38aa92e66e3fd318eacc1aa1cba7a642e68b2f4d28"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip04_2",
+      "recipe": "ac45a9651ee7b1e768232ac914df9da913d7faca28d5d678e4706c16c00bb3bf"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "60d473ba2d3a4c3c336c1031cf63d86293aff90c9a8e081a47983fb28ec0460d",
+        "miter": "e779f86b00314cfa1d5bb06833fb7aa8c3d3f8a9eec630ce85985fe346c5c72b",
+        "ordered": "94cc2d398725cbfeef4ed4e29a3b86f0ba69cbefa6099aa84f01d2e9c8148fdc"
+      },
+      "interface": "a67cd7feb157d77324f0ce8aed388ad27b1ba2458a91d686c16049e6006e6b80",
+      "ordered": "b1cf648e35669161f57c4570140b4f3d03019134110b92e6177abf230edc5833",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "1ff0493841a45f637253225a650d07e5bec62420f41e1ed9301d3d77c217c5c8",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "60d473ba2d3a4c3c336c1031cf63d86293aff90c9a8e081a47983fb28ec0460d",
+      "graph": "7b862109d05bbe53a1b9d5db50a90c2b3da39dba370388f2cba6e18b993e0152",
+      "miter": "846ee5b556938b2bd3a399e1dcdfd5d8ddddf966d4716eae273ce13949dfe0c0"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 629,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 69,
+      "interface": [
+        [
+          "Branch",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "func3",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "ReadData1",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "ReadData2",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "branch_stall",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "take_branch",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 1,
+      "sat": true,
+      "sha256": "b869c2dd4aab2e769902400cd9e3f53a4f4a311d11032ce2088bd92ae3bd6768",
+      "signature": {
+        "sim": "b1da1ebb7eaac88ef49ed1ea418dde0f4187ccfc6ee6eeed33c81fefab43f557",
+        "tree": "f447e0ea6d2f46a3afe7656f72104f225fbf3c272bde071fe3191ed1b41872f0"
+      },
+      "top": "branch_unit",
+      "translation": "b1cf648e35669161f57c4570140b4f3d03019134110b92e6177abf230edc5833"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip04_3",
+      "recipe": "6a919d91915311cce53b1f7015bb8beb9c4644e7c9cbf1bdea75741306c4984c"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "827348a81ef3707d0dabaced60984e377c6dce2f7140910d8f54bb64933ae712",
+        "miter": "8873d88930d4b263a8f4b258d90c5cfe0826ea48b7db162e2125b57e469289f9",
+        "ordered": "52e054d8959ae9a28015bf4f80ffaffde561d5eb46b640f4225b4bf6e39d5037"
+      },
+      "interface": "c12f996daf73aa9ff72abd7f712fb3c408c1abe1f5f23e290dbf722167c808b3",
+      "ordered": "a386c3d27a2f03a23d089e2441b2d91290ead88a95dc496796e41e47dd7f8724",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "082e0e0e49d487063b4be154262ac4c8052841b57089b8f50671d8f3aff7b1d9",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "827348a81ef3707d0dabaced60984e377c6dce2f7140910d8f54bb64933ae712",
+      "graph": "c869e3493699a195c6405ce5c5d379f2d3963c8afab66756edb50c8f7494a4c1",
+      "miter": "01fc8a738abeac9afbc3a0e320d663a6e68ddfcea470b1191c4d92d6d6bca3db"
+    },
+    "matches": {
+      "operation": "core02_1"
+    },
+    "operations": [
+      "0b33fb863dbaa5582276a52b197f00265ad3041bcc77a1d5e65af9fd002f7f72",
+      "fbaf0c8e029792927fff9ee2d31fa91dc82fb8a6e600c259ae45c6f1ff115313"
+    ],
+    "proof": {
+      "aig_and": 2639,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 68,
+      "interface": [
+        [
+          "op_i",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "lhs_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "rhs_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "result_o",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 32,
+      "sat": true,
+      "sha256": "869d97c3c1a305c4e11f121eadd96b3fa74c8711492705e5a9e979be250ebcbf",
+      "signature": {
+        "sim": "c16cb7557b3a9a25ca00c4d0c46c6e9d8bb751edf1e9c9cae6a7e51566bae4ad",
+        "tree": "be9e7e69a2efcd3f3ffc1619bf45172ac1ff8b4922e4d01eb0dfc3ccf6d8357e"
+      },
+      "top": "rv32_alu",
+      "translation": "a386c3d27a2f03a23d089e2441b2d91290ead88a95dc496796e41e47dd7f8724"
+    },
+    "reason": "overlap",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip05_1",
+      "recipe": "2e98d7f031dbf8ad1cfce6703e264b83b0d1dbafad6adb1fc6795801d713046c"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "006084a3f7ecfe304f67fe477488ead9e4229f1d5fd6927b190c169d9a69eb71",
+        "miter": "8d36c8bfee8e440b080aeb134f37ae6c26e8fa108218a52f328f4a4be3f3e790",
+        "ordered": "2e293b7d6f474167dfd47f043e10541c8ee6f31cafc77b639e565f64843d6c22"
+      },
+      "interface": "dc9fcb74d4b63ea424c26754a3f90063260f029e61f4812c3b8e328cc2011a40",
+      "ordered": "76c9dd7302da895d05dbd88b2d8b0fece90233df29bd3f0867eb58cd74626321",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "7ba33a3144933ed588d2ce650ffb64dc8c682a43e1e9867906aac172aa21d1a2",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "006084a3f7ecfe304f67fe477488ead9e4229f1d5fd6927b190c169d9a69eb71",
+      "graph": "333efcda49b58bfd834bdb9b899d5e14c69c186ec65396f83a722dd962008edb",
+      "miter": "1a1719c316529ef3b5c83f2259ad10221098439cb8a8a3a61f79373cd4ab771f"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 272,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 67,
+      "interface": [
+        [
+          "op_i",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "lhs_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "rhs_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "taken_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 1,
+      "sat": true,
+      "sha256": "7e115622a9dd4b8626438a6d8085da34476b622e19d8b4280a20bec42dd4f98e",
+      "signature": {
+        "sim": "11eff874c31fb6970ea3713a03ee543aebf7c0fbebbe84557fed17d2d7182165",
+        "tree": "0375f8aa9f88a38d79b93a9d276c0c566676dc4a66b8fc63e32db6cb6ef7c995"
+      },
+      "top": "rv32_branch_unit",
+      "translation": "76c9dd7302da895d05dbd88b2d8b0fece90233df29bd3f0867eb58cd74626321"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip05_2",
+      "recipe": "5385c0624d5941603fc1011fe4bdd4ebb2480006d9360a9e06dc5649fcab5915"
+    }
+  },
+  {
+    "reason": "environment-dependent source",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip06_1",
+      "recipe": "1c7384eaeb5fa248ddef1f025c616281444341b9e4e253a3a5dfeeac85a8b088"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "183e9e4074c3550a886bd6d4a806e86fa6f93541eaa98526199b3617dfb2a2cc",
+        "miter": "941c419d5e7afc88433e93a2f8fde9375492cf65f1931f75ffbc06f7ce9600e3",
+        "ordered": "0e0c7b32d69cb8b84bb76a908d404fe59737833a8db3ececa905f73b90e7ec65"
+      },
+      "interface": "9d59d2591e71d3cb40aac759a4663c9753f2f48623833e23a288cf53b2a769f4",
+      "ordered": "eee6ba2dd17392140cf792d223810ab6ca6972a9c4dcc3d3af43d120a651c337",
+      "removed_shell": 8,
+      "removed_source": 0,
+      "spec": "651292010ebf09c6e3693b89d7a062094fc491968a045f305bfc51569a482e8a",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "183e9e4074c3550a886bd6d4a806e86fa6f93541eaa98526199b3617dfb2a2cc",
+      "graph": "15955261e32cbcf22ac5bb61ebea4d55c1a8619aebf177018bf70f36b40b01dd",
+      "miter": "3327b08b25191c8b507f9d25d9a0575551a36c649414cf082e4477ce16b9c360"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 7617,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 138,
+      "interface": [
+        [
+          "funct6",
+          "input",
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          "sew",
+          "input",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "a",
+          "input",
+          64,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          64,
+          0,
+          0,
+          0
+        ],
+        [
+          "mask_bit",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "mask_logic",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          64,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 64,
+      "sat": true,
+      "sha256": "df3fb84a2168bb5bffa583f902a521f471020fd705ae771e548e9efd18607939",
+      "signature": {
+        "sim": "28608928ec8b62937e26dd8863d7af621ae1e79865c4bb51e4be0d227a246900",
+        "tree": "68771c12949290cc891bd468ff3d205d70540e6a058f5e2a4f4843b88a376eb8"
+      },
+      "top": "rapt_vpu_alu",
+      "translation": "eee6ba2dd17392140cf792d223810ab6ca6972a9c4dcc3d3af43d120a651c337"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip06_2",
+      "recipe": "941312d1504fceab324efdac008a397163eb09fe77fd45c36518d5f35c767aff"
+    }
+  },
+  {
+    "reason": "state, assumption or black box",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip07_1",
+      "recipe": "741d416d7b032c5fba32282a91b54c8cd90cb83c708e1d06cd4c42d40126ab40"
+    }
+  },
+  {
+    "reason": "state, assumption or black box",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip07_2",
+      "recipe": "518c46f489f2a57a3b045a689cf46f6aabd620c5cbf5f5a24377338fa4113ba7"
+    }
+  },
+  {
+    "reason": "external include path outside the registered subset",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip08_1",
+      "recipe": "2c2041b8608ce6401cae5c4b873117c34a4a331d2c0bf877d9d6b1e0b621342d"
+    }
+  },
+  {
+    "reason": "external include path outside the registered subset",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip08_2",
+      "recipe": "edcd8a6cb434ff5c0aafd040f5681f81a4dd769f40244f173a2f6143955d8c16"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "2d301d5695a96a9943b7667d5101b7c8775bd7f2c6dea209d48210c6f2257459",
+        "miter": "febc17fa83574952d8ee8c8e9dc0f22544889f52f3a00d34d86cd388751cce75",
+        "ordered": "1ffdd0b68cb4c6358cd5c0d202aa22b9dd2101b51e2fb8a2f764539fb0081c0f"
+      },
+      "interface": "5fd5739dd2d27c4b4123fc45d5173b5f6f974eb9ac5f6bd52cf01fb0b2b79ddd",
+      "ordered": "003e8b568c95a16e32aa7c8b2a5dbaa6f2d5aedfdeb96eca9a90d6c20d755e03",
+      "removed_shell": 1,
+      "removed_source": 1,
+      "spec": "f7b6b8499fd57391cada8e1e19d2461f4b503052b508b5620baabf3ea901221e",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "6e833e0de1317ab955bcd93106bd0d5f3f9fc5a8f2f601339ce002af8288a836",
+      "graph": "7621cdabb624ff8c682218391151970c0a3fc9ba0014fa66cd82b7ae50da28d6",
+      "miter": "e0d8d951cc415308cc45da12c70e30300fa1822beaf5028024b00f75f7f561d6"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 28920,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 69,
+      "interface": [
+        [
+          "alu_ctrl",
+          "input",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "operand_a",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "operand_b",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "zero",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 33,
+      "sat": true,
+      "sha256": "6270f56846f1df49d02d2d4ef1603639f5711eeb6128d6bee4dcfeda3720bcb5",
+      "signature": {
+        "sim": "7d03e7ff5302c339eaeec250cf26bbe9a8914f8beb1a36a401284fe889fcb174",
+        "tree": "ddb43c52a77a13edc61e170517b0ce48ece08e40e12b33799c9de736b436b9e3"
+      },
+      "top": "alu",
+      "translation": "3c6b675e516a194c033275361872c93a40a63bf8b4086b261070057977b6255e"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip09_1",
+      "recipe": "d57fcd615cc2495401f4329361711da549e96ebef2c89bd3ce6841a284792845"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "d5c9f55f17cb9e6a275a50c2b42a7ac9a67bef942f22ad307b82558bdc5db3ce",
+        "miter": "31097f5288388dfb4c0e55125538116f050b3d1900798b28a37e34cc3fa615f1",
+        "ordered": "1bc7fdd1b82ee275252690e2dcd1347345eb4f5c9a269b974dc11b9086daa16f"
+      },
+      "interface": "8c8ed82781455b403a4e38bcade719c99dee9c39b8787afe3577b12f5799a2c3",
+      "ordered": "e8e76f926721280f09b8985015deb6e543db2f55f4005bc7b5064facc3c5ed9b",
+      "removed_shell": 4,
+      "removed_source": 4,
+      "spec": "ca0010522202e23c2384141db68a5e1f0ee4a8a6f1aa36d47fdb55c7a5bbc630",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "a885a291c778f8c4023b26abfbeec9a63e4ecd1f959f01ed25f199e8b20f51af",
+      "graph": "514bfddbb08ddabb5635fffb702974f762fad2f0ce83ceaced1cc6f80502931e",
+      "miter": "50862f299554fa2055c4a6575c72b61dc26bdab590df581c1b704497054cefab"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 114,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 9,
+      "interface": [
+        [
+          "alu_op",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "funct3",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "funct7_bit5",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "funct7_bit0",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_ctrl",
+          "output",
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 5,
+      "sat": true,
+      "sha256": "75f41007aaaa8b1422d619f9b5eed24c43d62aa29034ee2ca1eee9ea6f2332c1",
+      "signature": {
+        "sim": "3543cc91e1bfe47159e582ec8e7e00d52b9d95afdf70da3733ad529d2edf3434",
+        "tree": "576f254e4051ef869e7cf3d1c12d29878a71b7cd8dae762919fdded516bdc105"
+      },
+      "top": "alu_control",
+      "translation": "a475d3f5139b2e49622d6308cadc7483708f969fba1549fe0ec069141d16affa"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip09_2",
+      "recipe": "396a3e29e1d8b99710bec6dff343a1443f37669dedb6678418e312effbed2f61"
+    }
+  },
+  {
+    "reason": "state, assumption or black box",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip10_1",
+      "recipe": "4f6cd08518ae38c067859a5363e0e2e55739229d40fe3783d9db238ece186d98"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "238bd3bc920b1abaf96d47af4b6f01f5bf3a7d45ae562f3125ac287272aa9e35",
+        "miter": "1c71f2ad671d1d2ae47c1ecbc785a9da7d2bfed2f75bbdaaf3b67cda1fa977dd",
+        "ordered": "2491bd931adab54ad512204b2c214ea099fea816c0ae755e5388794b2038dab4"
+      },
+      "interface": "0c39cd10eb3704dabb95733d93c46898931fe3287da0216521ab19213ddb6319",
+      "ordered": "5d1313c436880206b01de95d732e1d208b50d897e0855695ac9e95c55a459674",
+      "removed_shell": 1,
+      "removed_source": 1,
+      "spec": "a7b4b6b884b5467feba4fe9afacc7dc1a2f9168c5e171d6fbe12f1f66e453817",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "a6f6d463c21cb2d895953f5e19849ccdd606e7d8ec4c899a7517073395bc21b2",
+      "graph": "4d448f93229d905432d44b436ce70a7841d81de6ec8c5ea3b5c1d870faa96ff5",
+      "miter": "e850e81af44d2dd959d8831abf6299b214ba23e84f2863845ead0c69acde40d6"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 2240,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 74,
+      "interface": [
+        [
+          "i_op1",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_op2",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_alu_op",
+          "input",
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "o_result",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 32,
+      "sat": true,
+      "sha256": "85b3ae732898972d4eafeb94a764b7a8096c982f09161b778bd5f68f7e8625db",
+      "signature": {
+        "sim": "5739cd01f40fab8488c5c035938b4b731a3861ba8b69bdfa4b085c7f931956db",
+        "tree": "000d5ff828b3981984548ad6c3d6a655c4334a42cfc61813de473d86e27cf1e8"
+      },
+      "top": "alu",
+      "translation": "0b7dc12bf3a946afe8f251dffb8b78071508798e7f482466bd1349f94df5e558"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip11_1",
+      "recipe": "a1a488251f01f35d203697d4a83bea0ac88b83a922137d434a4975d7656a14a3"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "873ede5b1aa70b5ba9bc4ec2977b1f013a245a624efdc2930e3ecb7fdc54066c",
+        "miter": "1a771ff4900e2dade03cbea8b78f0fe6d514ea7e8ffca15c6ae3d389457bbf68",
+        "ordered": "d90a49843ae6f989e489c86df9c7fe2ad06db9034c9ecd407372a52a2a8e9967"
+      },
+      "interface": "923029e3c18bcc6400886399d5467e990f5a8b13ed0d9bd314b64f18af7f84ee",
+      "ordered": "bb907fa62c68aff479e9ff8163d64336362402382673fa4e8a1da993aab8c918",
+      "removed_shell": 6,
+      "removed_source": 1,
+      "spec": "cdd93962709a16fc59df9d251da52878e2158708251350ff22e2febcf8b57bef",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "58de5329266380cd6abdbba84a7c3be64b7961b8864f69a4d231287e63320218",
+      "graph": "0d96abebeab1f88ea5f6b8f872765902b98cf985d0e0f29298634c197abe6715",
+      "miter": "02e64001e7e7989ffa09e7da445ba45f0b2dd1d429c05b46796e2aebb26739ff"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 864,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 66,
+      "interface": [
+        [
+          "i_valid",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_instr",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_pred_taken",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_pred_target",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "o_uop",
+          "output",
+          147,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 147,
+      "sat": true,
+      "sha256": "3b2c895a80396ac9c8bd9f3c5c58d4fb8203086bdd7b9f60cc88de373b50d322",
+      "signature": {
+        "sim": "7aec77df80c1c1cc45f363fa4a1c421e485ea32e072e14d1a097389717bee8fd",
+        "tree": "27a06e0900b56fa5b32b6773b11a8892effbfe8daff31501f83fe5fc2f0b0c20"
+      },
+      "top": "decoder",
+      "translation": "7aa9cb356813d95debe442d02f18a34fe3b99b7116a5d434e15e9da7fa584b9d"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip11_2",
+      "recipe": "1a51f54067570e16040ff8ffc75c1287acb1674be23ddb32ae6f29c1e08f34a7"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "a8234f872c0ad41af3073093e6654a516e9be580702f5e08e584891d3eeef1cd",
+        "miter": "4ce1be372107f1e53319799f8d03e471ab3cfa7983d52bf19b39ee42ba7d3494",
+        "ordered": "55adbe295eff9d6765e3bd0085599c8e6716152932db01ad54dff39a80f2e0fa"
+      },
+      "interface": "cffd26c9acb3299f6fe26bfca9a7cda123557dbb861f19c8b0c39db9ac5e4f44",
+      "ordered": "533a22e42fffba97e1a641bb93c532a02f1a23aa52d62612144cdcb787c1a0e7",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "4fbcbe9396afc0012a0b92ff374e394e1c981dd62a1ffe88fd464421cd438597",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "a8234f872c0ad41af3073093e6654a516e9be580702f5e08e584891d3eeef1cd",
+      "graph": "84b944101e06fb7bbb343c82c184c9c2a1df3379aff78d1e3b9341a4a420ef62",
+      "miter": "4beb5c6ded9e6c2a7122e71c96e3b51f4c7f2ad6af19e0d1ab909d62e2b69461"
+    },
+    "operations": [
+      "e2c6be84b526cd7c2edef4d47d64235638839281a39d6e84132de2d0e397905b"
+    ],
+    "proof": {
+      "aig_and": 2552,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 68,
+      "interface": [
+        [
+          "in1",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "in2",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "ALUOp",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "out",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "zero",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 33,
+      "sat": true,
+      "sha256": "f8c0b5b5d7b00892ec219048138165380f2109ee19033bcd30bc4a7677d8376e",
+      "signature": {
+        "sim": "ec8211b01c0d0634d429a58947e79c6b6114a80130bcd81852ee5ec10754e7db",
+        "tree": "a248f8d5655fe1db6972fb10ac464d65465b2958b6239f7cfb8c48ff8dbf120a"
+      },
+      "top": "ALU",
+      "translation": "533a22e42fffba97e1a641bb93c532a02f1a23aa52d62612144cdcb787c1a0e7"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip12_1",
+      "recipe": "1c1b3639f57e5483b98e5ec71cc341cb70c5306664252ccb36d72965ad00896f"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "2cb3a75756371947365ef8d8a53a04683921b07ae99d76812717e12e0d52a573",
+        "miter": "edd5dc66bd2ddf47e7378d3e92c4c78a288db799e64276a05918434b1ea21113",
+        "ordered": "8c00c5a2e158fbe387da2cce260a20a6e2cd0eae6e1023e9721e39e0a2737883"
+      },
+      "interface": "454c5e98f67a5283375e5834d75a05a9a259a63e8d3fa005edec698ef2e1fe86",
+      "ordered": "a9da570ae511f8de78896917cc910292ebfc655dd8add529bf2d6539442c10b3",
+      "removed_shell": 0,
+      "removed_source": 0,
+      "spec": "53541d31f490d0bfae4339b99c090c90cbb154848e8b08f4e3863f6b2c44541e",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "2cb3a75756371947365ef8d8a53a04683921b07ae99d76812717e12e0d52a573",
+      "graph": "0ed23bba8b8ca34f5ab6f0020655b75ec912a9e28cab1455c1734f95dcfac575",
+      "miter": "edd5dc66bd2ddf47e7378d3e92c4c78a288db799e64276a05918434b1ea21113"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 1,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 2,
+      "interface": [
+        [
+          "Jump",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "no_branch",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "IF_ID_Flush",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "ID_EX_Flush",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 2,
+      "sat": true,
+      "sha256": "53541d31f490d0bfae4339b99c090c90cbb154848e8b08f4e3863f6b2c44541e",
+      "signature": {
+        "sim": "005101c6ad849e274a6e5c82587acba6c9ce71de69ecd367e72d731a76da59bd",
+        "tree": "4a1143acec581c8cade6f3928a317fca712e5e6b188799c339ad0b14363296ff"
+      },
+      "top": "BranchAndJumpHazard",
+      "translation": "a9da570ae511f8de78896917cc910292ebfc655dd8add529bf2d6539442c10b3"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip12_2",
+      "recipe": "a5e168d1e9dfe286bb523851f8c8f7d6bd67f056790e2b8ec21d07fad7ac1672"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "2527d59d9ae32c5a433498c6561a78eefe560ffc3226ce9bbb05e25b7bd1891b",
+        "miter": "95de32551bb763a12718c00b3dfa4043b04ccf7fb297ce4f0afb02723104f4d3",
+        "ordered": "e69c479a4e92f86624c9e8d43ad15741766d89cd5f9a465063eaf9028805caa8"
+      },
+      "interface": "258f170fd628d4c711200d5eb2d082cef9f9698a9a9c8cf80a511dd95a212d5a",
+      "ordered": "725499ccc3061b2da6a5cb630577da53648322641f2364639e68fc2a439ca688",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "0f8abf217a4b48468005c229d7ccd85cc58d93b92b22b73f22948ae53a4bcc9a",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "2527d59d9ae32c5a433498c6561a78eefe560ffc3226ce9bbb05e25b7bd1891b",
+      "graph": "fa7c77fc9a170e6bc797ccbf047337867f7198a970f6612384f110b82f235a57",
+      "miter": "5afe60e55ddd64044b5bdc9a24f5e288ea199138ec753c4fa617e019dd5f2d47"
+    },
+    "operations": [
+      "14f4cf6e7dee1fc2d016c7d1efae2ba4db130651f898c3cbdc3b25317fdecb62",
+      "d85a8feacd519f0da87cd27c28b659ebd643c244b0c7b490fc0f0f11899a974a"
+    ],
+    "proof": {
+      "aig_and": 2725,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 68,
+      "interface": [
+        [
+          "inA",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "inB",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "aluCtl",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "out",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 32,
+      "sat": true,
+      "sha256": "0a0008780b73b28b3d2e06495bf13708015532679cb7bb711ec5d2dfa5997850",
+      "signature": {
+        "sim": "fd63bd6ba72f6f9af909afbbd6a003125cd923b1b038bcc4f2d3983ce9813e60",
+        "tree": "186eab7cef2124d29ffd900d6df93ce29ee78e5c5d1a5207b831817d391c151b"
+      },
+      "top": "alu",
+      "translation": "725499ccc3061b2da6a5cb630577da53648322641f2364639e68fc2a439ca688"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip13_1",
+      "recipe": "46c6997fb24c9f4a0b8294ca31e60355ffe5edd3a5454d05c77a2cb1094e799d"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "ba34d05e154cb96ee5491e893916836b47e9c77dbdc52acef041bb8f2a31f6a3",
+        "miter": "16c176e37e9e13d95577f28a2f28f047eed4411205bb3eb66e374fc501bc833c",
+        "ordered": "ae3001b9502546f9dd3f404490a3fe76fc9dfd9c58b9274353189b168846e7be"
+      },
+      "interface": "c1fa5bf50250f4c4db7977c0abf893d502553b346e04dac82e7fbc30fc273c66",
+      "ordered": "647ef3e2f96b7270cddc6b52e7f685af6791f6e3e27ec0d62f2155eb1e760fbe",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "9c1df998603b2f5803f6cfb28f015e6f2cfe15d6bbaf3bebbd59e588a31239d5",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "ba34d05e154cb96ee5491e893916836b47e9c77dbdc52acef041bb8f2a31f6a3",
+      "graph": "15d60269dc726f03cd7806099595cccfe9fc7696385e4dea5de3c110d11b3e93",
+      "miter": "cd11d785ef29f9480a749c68dfcff4f1297ce0010af6c3c8c3041620c4b5723b"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 100,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 7,
+      "interface": [
+        [
+          "addr",
+          "input",
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          "out",
+          "output",
+          4,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 4,
+      "sat": true,
+      "sha256": "7b6e9d52cf805f5de02a4b82dd49eca34788d0de4bdaecf230df53aecbb27124",
+      "signature": {
+        "sim": "f995ec3232a1b2159489809a8b8829f01ee617b83bceda7c1c5dc0b912fd66bf",
+        "tree": "3fc97a820221c172ee8a0aac23f7e7a978d03c520a11de6aecc8ac5d85f31238"
+      },
+      "top": "aluOpROM",
+      "translation": "647ef3e2f96b7270cddc6b52e7f685af6791f6e3e27ec0d62f2155eb1e760fbe"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip13_2",
+      "recipe": "ebe63533100adb5b6a7c4cda167b448e1b5f8e9d7a5829a8c42f10b9d616c0b3"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "c61450b51d5cdb064507012b9dbd56d875ae5962fc10299efb82c4169c8dbb43",
+        "miter": "87d432b01c17c89c1a8dc966aa2187d28fd54c9ac33a0eec80508ebef4f57850",
+        "ordered": "27739b0cb2c9c18cdac26fc29ea2245d0bb2ba7223c292639e11d44d81530353"
+      },
+      "interface": "c9558ee34ae6669fc07dc018d12a34138678d9b99aae27f9024ab1c40057038a",
+      "ordered": "eac0a476979ed5ce89dac95627dd0b6ae170119c1ac40c75d9fbfdf53175e7a9",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "5df6e00c53777166ca117869419b4be8f8317a24f7b2e02a0cf1aad9b986bfb0",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "c61450b51d5cdb064507012b9dbd56d875ae5962fc10299efb82c4169c8dbb43",
+      "graph": "df2a591a32ad82642a64199e1b36e3a88480b2dd8123fe9f4c8ef9c3bf8f3f41",
+      "miter": "24bd4537877c66b23e2976b41262bf1156e459f9477c2c6eac45358f5fe4485f"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 2905,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 174,
+      "interface": [
+        [
+          "rs_in",
+          "input",
+          173,
+          0,
+          0,
+          0
+        ],
+        [
+          "ex_valid",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_out",
+          "output",
+          39,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 39,
+      "sat": true,
+      "sha256": "027024bd096bba5ec2b697e8a86a48f14f6e13b57f50e4d787f79ea542c6b32a",
+      "signature": {
+        "sim": "c2a034252d62ac1dfdd537a2b0efe726ebc64116d17de7c41794b51fbe4e170e",
+        "tree": "6cc097a1515a1c0437e6b9300e36ed4c514e557767d67e368a375badf06a525d"
+      },
+      "top": "alu_unit",
+      "translation": "eac0a476979ed5ce89dac95627dd0b6ae170119c1ac40c75d9fbfdf53175e7a9"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip14_1",
+      "recipe": "a557616294a7e7aeb6fc1a4f2fd10d21ed5ce5b2e639141784b36db11ce80547"
+    }
+  },
+  {
+    "reason": "clocked logic in the selected source",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip14_2",
+      "recipe": "847890be2a937146d9979d5818376803b70a8326f1dbad20b44f11584479f23f"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "421081967f94f0a9aa10460274eb03e8621f391a9a64cc79ec0a7607dafa596b",
+        "miter": "7898daa7fdd961e0d50ca66a91b3263cb2c41be97a7a2d5581160ad60376c8de",
+        "ordered": "5708cb9a68bda8bc5dd4f1dbb54904964d788ce7cf51eaaf19c99f802a51da62"
+      },
+      "interface": "67860477a276c4b35c7cd67f448e8e3321cec320109c0058b9213676fe460a5e",
+      "ordered": "d031b014202913cb4c03a0b86138988b6b2e32e8fb57ee4b5766d00a1725ed55",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "4e74536fe01be12966ff4a45c832609b6bca0507157064384323e04dfe048c90",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "421081967f94f0a9aa10460274eb03e8621f391a9a64cc79ec0a7607dafa596b",
+      "graph": "c8824566175737cb8549f09bfcc1dc560fbb5b2c660efdb2fc98e125a2d97d14",
+      "miter": "887aeddaaef79056b39b6d8f9aa2c27c22b6a49b717ca75106ea240c879df678"
+    },
+    "operations": [
+      "5c7843aa9733fd7a4930b66d425fd9af58bb95226d8dbc0115658ab78be9796e",
+      "8142781cb7351efe910ae2148ea192851e2f01b0d8278256a1b995396fd161d0"
+    ],
+    "proof": {
+      "aig_and": 2309,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 68,
+      "interface": [
+        [
+          "d1",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "d2",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "choice",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 32,
+      "sat": true,
+      "sha256": "43026193598a4e1bdafff4cfb674efbf8e7153be598a12c9aeca25c848ba2a61",
+      "signature": {
+        "sim": "4ee3e15186cbe1c66c08ec9c306a335b8597043a0f495a60c19039bd0e57e681",
+        "tree": "ece919cb1830401fa8b3f65662157c5aa7e2db783c173166a6f2f410cd97b183"
+      },
+      "top": "ALU",
+      "translation": "d031b014202913cb4c03a0b86138988b6b2e32e8fb57ee4b5766d00a1725ed55"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip15_1",
+      "recipe": "2b75fc75866adbc3d39c8f1be638f5f3c34fcdbbbbe87dfec90a0c7bacfbc492"
+    }
+  },
+  {
+    "reason": "clocked logic in the selected source and external include path outside the registered subset",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip16_1",
+      "recipe": "bff720484083f50fe4137047085e33686cadea668957c7bf906e3d2fbc389a09"
+    }
+  },
+  {
+    "reason": "clocked logic in the selected source and external include path outside the registered subset",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip16_2",
+      "recipe": "f72872f8eda85a75615bc7e5bd10c74ff052e937f89f0ebbd382983c24303b0e"
+    }
+  },
+  {
+    "reason": "external include path outside the registered subset",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip17_1",
+      "recipe": "d923083c6318edb2c80b5cfd655eb70fd4b64909367f7e40310503ba97347603"
+    }
+  },
+  {
+    "reason": "external include path outside the registered subset",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip17_2",
+      "recipe": "fbc3e62526fdef9a47543895d4af99ffcaa40baa460782db58ec5c085038ab51"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "d5b4d4bb2b28e13f0e7a82ea3394b33afd5e659a8e25ac93d20fbfaae06ee4e5",
+        "miter": "97db905f34191d4f97b3a50d28892757e23ab1f4e46fe8c88f9f912d7def0ecb",
+        "ordered": "57351d6bf109c51eaeaa7f3ad505e3da5ac204634b3ad3213ba716356c54d753"
+      },
+      "interface": "eb9e6690c84d3cb1444e34562e5774c78ca576a9a7fa89093b7407183b870703",
+      "ordered": "eef75b81d5d9175a5bbc30d0d2ba45ed2a7bab02965ebdb407ef94f798ceeaf6",
+      "removed_shell": 0,
+      "removed_source": 0,
+      "spec": "d636933192cbe7ca4e1e4b16dec8799c24ab84d49e0240e6028b7e0eebd9a1af",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "d5b4d4bb2b28e13f0e7a82ea3394b33afd5e659a8e25ac93d20fbfaae06ee4e5",
+      "graph": "fb717c84069b4f0eb7fabf9e7abff32c696892ce981b7494c229928571b13914",
+      "miter": "97db905f34191d4f97b3a50d28892757e23ab1f4e46fe8c88f9f912d7def0ecb"
+    },
+    "operations": [
+      "c697c73f2cf7835a2c37865f2e69bcfb936b23b47bd7b1bcffb9dd4518db1437"
+    ],
+    "proof": {
+      "aig_and": 9051,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 134,
+      "interface": [
+        [
+          "op1",
+          "input",
+          64,
+          0,
+          0,
+          0
+        ],
+        [
+          "op2",
+          "input",
+          64,
+          0,
+          0,
+          0
+        ],
+        [
+          "sub",
+          "input",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "is_w",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "out",
+          "output",
+          64,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 64,
+      "sat": true,
+      "sha256": "d636933192cbe7ca4e1e4b16dec8799c24ab84d49e0240e6028b7e0eebd9a1af",
+      "signature": {
+        "sim": "7893df7cb8cacbd8be1a8e842322cd1d8de677087ec0258bafa8458539b085dc",
+        "tree": "2079ae428965389eccb1db343de7d6f7cde999647c0b8f4580e9e30948d03325"
+      },
+      "top": "karu_alu",
+      "translation": "eef75b81d5d9175a5bbc30d0d2ba45ed2a7bab02965ebdb407ef94f798ceeaf6"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip18_1",
+      "recipe": "434d5610baced46956e3a5cf35672b595666826c718e0c98cda748e74606bd0d"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "c75309f2f3668484a9d7b36e4fdf0273d760d1e675410d5316d5bba533036079",
+        "miter": "fb5c87926185c42bf5a637fdfd6a4691eed71000e9c265234557c335cc1d104f",
+        "ordered": "561e6171e4d0fa794978974e6fc9124eb2eb984f0da59f4357b942c440dcdc41"
+      },
+      "interface": "9f7a7f20cd34fed02b4cefebde6caf7b375eacd2ef79684bffdb2804c5dd372e",
+      "ordered": "aa42046f6cd7171943e39daf1f98201ebc7f80fc24aeae335402cd514eca76d8",
+      "removed_shell": 2,
+      "removed_source": 0,
+      "spec": "6fff32dfe98475c13f4e33a6090d321ac6064c95c58f79f2219efdb6b59c46f8",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "c75309f2f3668484a9d7b36e4fdf0273d760d1e675410d5316d5bba533036079",
+      "graph": "81d149ba990a623000809a02ae5e083586eb1cd59d2c79d4455ae2887b79fab5",
+      "miter": "7372b26ee639219126490aace874434d21a73c160e92cecf9459ab33d4486ae2"
+    },
+    "matches": {
+      "operation": "scr1_pipe_ialu"
+    },
+    "operations": [
+      "590a692cf33a5ba5fe570e448a249aca8358a8736cb6d0101b4f124c8fa80541",
+      "6b34c62d580911d9a8497f725a02f66b4604b5a28c9892ba29ed46fdf7eeac84"
+    ],
+    "proof": {
+      "aig_and": 2180,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 103,
+      "interface": [
+        [
+          "op",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "funct3",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "a",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "offset",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "cond",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "addr",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 65,
+      "sat": true,
+      "sha256": "64e123f508dbc26b0b63e49809a533ef4c42d897a153dd3a489eb7a3a75058e2",
+      "signature": {
+        "sim": "0c4ef23adda7bac136f13fc17d03be68a82fe2e312a657399505eaa700602c59",
+        "tree": "a85729e15d32993816dadfdb87778347d4dfc990857287025c3cd37de5434bc7"
+      },
+      "top": "tandem_alu",
+      "translation": "aa42046f6cd7171943e39daf1f98201ebc7f80fc24aeae335402cd514eca76d8"
+    },
+    "reason": "overlap",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip19_1",
+      "recipe": "125395b02e98f0c408c69478d7a29e600150c80abbf8332f565ed6c2f1ae84fc"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "95ad248e1ff5fbe3113cb1db444b3f344821535b69f5e4dde6497afe51b74d98",
+        "miter": "7f7bfd382605d1e8c96802b3af02beb64d57aadb2d948d627b2c9da60d3ef145",
+        "ordered": "c6ab54ddc38bbbf86dd618166f8697f10d9239d0664bc7fef76059762fcedba0"
+      },
+      "interface": "d40b43b25443e7cfabefcb4488dce615c0a7e1215754e042d02bca66f0b75dca",
+      "ordered": "eee17c6a37bb92891a72e52a0d9c4dee66af173280df36ad862e00a877e53b4a",
+      "removed_shell": 10,
+      "removed_source": 0,
+      "spec": "724a7616ee3b123d5313f073e5c77aff011442de3b8982946f41a09b5c972cd7",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "95ad248e1ff5fbe3113cb1db444b3f344821535b69f5e4dde6497afe51b74d98",
+      "graph": "3468164cf28c75846b25b65502c98f66533a950d9ecf9b43da79449db093868e",
+      "miter": "6d90f0531552922d36091eb7afc91e115d1809a853dd63812436d293bd5eab00"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 749,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 33,
+      "interface": [
+        [
+          "instr",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "fault",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "d",
+          "output",
+          61,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 61,
+      "sat": true,
+      "sha256": "e0abfb9255e391c157ee1df9904ee34b66e93dc20da0b88b700435e43917ca94",
+      "signature": {
+        "sim": "6d2f337c7e0612cfee2931fff8663120c521b35aa11d5cc5ab5b63efeba3500c",
+        "tree": "8f07b2f1427f6d1a12e88cc7fc5f379f67de5ca29039895354eb9cb30d3ec503"
+      },
+      "top": "tandem_decode",
+      "translation": "eee17c6a37bb92891a72e52a0d9c4dee66af173280df36ad862e00a877e53b4a"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip19_2",
+      "recipe": "ca66e4aeeaecb50cd639f036632333622c3a56dd57fd2d1dcfb2ba20f69881e0"
+    }
+  },
+  {
+    "reason": "state, assumption or black box",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip20_1",
+      "recipe": "401d888313f3715fb7cd6f0daf26d4e503f51ebc574503db36ff906fd4215b42"
+    }
+  },
+  {
+    "reason": "state, assumption or black box",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip20_2",
+      "recipe": "477e74c5e5cdba0c71af23bbcd277dc6d61fc0f6d73b6ce533583842f3cc0d15"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "7f595ea238bc5a51633e53d38b72311b8814b6b065a6e640c3d4bfbd42336948",
+        "miter": "63905a5968f91bba291c748d586ae3bb25cdad7710ae99bc6e951ebaaa61d8c0",
+        "ordered": "c46e2312ca1d0b6fc8fc3a1baf4ef426714e02a0d01731c1f20f3a455a5a1b35"
+      },
+      "interface": "f581b9059ba16dacb8ee39ec7876890f9fc96077a224639124c3531290bd2808",
+      "ordered": "424fe8788889674f0b5ef6a13b1cf4dbd5a2f265ae89c27a7f6a634635e2adc5",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "9b6a75eded9e0968c4b1e175c026ffc8c1fd08d8bb3f9c105eb37dfe29c2eaf7",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "7f595ea238bc5a51633e53d38b72311b8814b6b065a6e640c3d4bfbd42336948",
+      "graph": "25dc7b7112383392ce4f13f800c52022a419e9409d7fb8d1daab724180bde6a4",
+      "miter": "f4efbfdb62975794413e35eb1340839882655657d69897e95832a5f22c10f13b"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 14725,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 133,
+      "interface": [
+        [
+          "alu_in1",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_in2",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_inst_type",
+          "input",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "mul_ext_result",
+          "input",
+          64,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_out",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_branch",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 33,
+      "sat": true,
+      "sha256": "3c53bdd9321956f477505c3e67e82bd63430b3a38181b05a3ec20d9fe3cc31c5",
+      "signature": {
+        "sim": "dea5796f7f4ad831b7061266163c6bef424812518aaf018e1f336abf62472640",
+        "tree": "5c4144fd18e8287cd6d10506be4754b2eaa7a040a33f6ccd95341f4b2782f175"
+      },
+      "top": "z_core_alu",
+      "translation": "424fe8788889674f0b5ef6a13b1cf4dbd5a2f265ae89c27a7f6a634635e2adc5"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip21_1",
+      "recipe": "3e56e076bd3a574de9c3ed69a2f683527f77a8a0f7c05d78d3859d89a7cb3c7f"
+    }
+  },
+  {
+    "reason": "undefined behavior",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip21_2",
+      "recipe": "9b5ac3b079582afc10a8e3c402c13607268900ae7c75647e78037bb7770eabf9"
+    }
+  },
+  {
+    "reason": "state, assumption or black box",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip22_1",
+      "recipe": "678bdc0629401adce6559f047afba758b39f80a47e492533e40a10454cdcea57"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "ab7307f1eeb7e169219a506b0e28d74ae05e06d504b541eba6e34f2592c7a2af",
+        "miter": "b0737e88b8bf55b5fc462e71512c92b968bd2e005dd6efc237f26c3c02063081",
+        "ordered": "f8f36bd71d691ba384aea07c4245212cf31abb47ed7fd3a35e55bdbcb46e41a3"
+      },
+      "interface": "445dc6866eb4e9f1e3af99720c33afc685af6be2d728c2e5e6222c100cc9d3af",
+      "ordered": "49099faaaa6a0902cf594c4b08959de34cbd7eec8bd2abad96144d1f9084b6c2",
+      "removed_shell": 50,
+      "removed_source": 16,
+      "spec": "f5ac123a88deafe332ad090827bb7ecc5ba9147d01be73ce8ac9d9f66c324cc0",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "2cd2c852fbc00ad6d3a99ab22871f1f195c203cba9f42c7777a0c1c8ab4f8f1f",
+      "graph": "90cc0a008a05168cd9e07a9a665887eeeab3d0a6015728f309e6f4835e97169c",
+      "miter": "034a761c18bccac0f735dc88a370290d6801284b36fe60c4f0aad72c18958702"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 3598,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 125,
+      "interface": [
+        [
+          "fi_i",
+          "input",
+          107,
+          0,
+          0,
+          0
+        ],
+        [
+          "priv_i",
+          "input",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "fs_i",
+          "input",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "vs_i",
+          "input",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "frm_i",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "cbo_ok_i",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "cbo_vi_i",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "virt_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "hlv_ok_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "hlv_vi_i",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "uop_o",
+          "output",
+          846,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 846,
+      "sat": true,
+      "sha256": "50ca310c4688fcff5ed07346b515e7431ed4aa077531b73deb5eb4307956f940",
+      "signature": {
+        "sim": "4b9ea88dd71003e0f2cb6aca39f20b7bb7bddaa47978bc2cbf41344197bf275a",
+        "tree": "5b51218aaaabec2a647929a70a23d2549d019621177618b9e32f31c771494d7a"
+      },
+      "top": "o6_decoder",
+      "translation": "95a1203e03b4f427759abc8f0ccdc27fc64581e8fafcec5b39d7aa57ce87a402"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip22_2",
+      "recipe": "51957d651cd912b34ff9be5f028219a520484d340cf1636f98b77127d90d1857"
+    }
+  },
+  {
+    "reason": "external include path outside the registered subset",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip23_1",
+      "recipe": "8f49b35cf97c31535ca8872ef35159fc4ac057b80f4e3e8775a28e0620a336ad"
+    }
+  },
+  {
+    "reason": "external include path outside the registered subset",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip23_2",
+      "recipe": "5c513181152e9d871a8979e48ddbd71855d94e31bc9ae9eab01722645f0e11ea"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "47afe2a7250c0ce3e63222b1231622baabf57a1de4f5625d1d815da330447172",
+        "miter": "74692ee7df1c68ea1d8f9540b7e03b05583e19876df8a2dc01ed0878e83ef709",
+        "ordered": "0737aaaf25dbb6ecfd2b0e04e9b0214498617a13fbb1d0b4d27abb79540fdb79"
+      },
+      "interface": "f26ea55e497be3424ad7854ba403b92c76eda178b019f7c6f09021b70e3d8c4b",
+      "ordered": "a0f9fef34d158f19e35577cad15ae2bf65c85e6a879691a22feb76b140a4c4aa",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "eab5c28cbff5cc2e67445af501ce72e9a1e5f84d4dd3afe0cfea622a4e896739",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "47afe2a7250c0ce3e63222b1231622baabf57a1de4f5625d1d815da330447172",
+      "graph": "07b48f5a6969c54d50b3ad98a338429275838247bc7b870ed2c490c286b44ad2",
+      "miter": "76f1d7128f246f9073410f25b570c869a1ada902e325baa6b50703527ef2d85d"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 2870,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 69,
+      "interface": [
+        [
+          "a",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alucontrol",
+          "input",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "zero",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 33,
+      "sat": true,
+      "sha256": "65877bb1436eb0e626a82ffb073bead187ab5d882f0c7ef639098a880da613c9",
+      "signature": {
+        "sim": "ae78aa8b7eab89cb3518056bb1dd540e115b0ddd2c01bc84261d73b52b863fda",
+        "tree": "a8fdad964006583430255c8e36a79165c79add1292d41da80042bf23dc9f5714"
+      },
+      "top": "alu",
+      "translation": "a0f9fef34d158f19e35577cad15ae2bf65c85e6a879691a22feb76b140a4c4aa"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip24_1",
+      "recipe": "cb97311a42228307413a335c926394f1a961fdb594a1977e0cc92a2f688632f2"
+    }
+  },
+  {
+    "reason": "undefined behavior",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip24_2",
+      "recipe": "b8491741f3aa3388c47d13bc3d9a13aae01de6790cbd89cb1703333ddff2128b"
+    }
+  },
+  {
+    "reason": "clocked logic in the selected source",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip25_1",
+      "recipe": "69228f1cc12a9123da4668a779a30ed326f06a79e05fdaee62ba30e02808ef5b"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "0186cf82b96efed4d6b316f99276a4fff8d136305379942fdf9ea7024bb31ddb",
+        "miter": "505f1bdcac0655a6c228b0910b685e9ce34dc5de5cce75d4862c79f96fc36849",
+        "ordered": "583471c66b4b1ccf4ac46ec3a9e3b7980f464c50da669b322b487bede0fa0c0e"
+      },
+      "interface": "69702aee2fbf2373627eb3b992f496c918de60158214e2d97e185c312876c79e",
+      "ordered": "ae1ecc5df46d20ab953550be697805efdb27167a61db75c95272b6d7a0698568",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "2e54aee909516965b1c93922d1aaefe32a631f05907d882dab87b4e7a4884111",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "0186cf82b96efed4d6b316f99276a4fff8d136305379942fdf9ea7024bb31ddb",
+      "graph": "a5268590dffb050b93f29eb84f94a50a1dabc8ea788cb41809b77bec40f10615",
+      "miter": "7517d4d51e55f2e93ddb7affdca3d351b159944eab0151c1b3355a9299e9f838"
+    },
+    "matches": {
+      "operation": "core02_1"
+    },
+    "operations": [
+      "0b33fb863dbaa5582276a52b197f00265ad3041bcc77a1d5e65af9fd002f7f72",
+      "fbaf0c8e029792927fff9ee2d31fa91dc82fb8a6e600c259ae45c6f1ff115313"
+    ],
+    "proof": {
+      "aig_and": 2639,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 68,
+      "interface": [
+        [
+          "i_operand_a",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_operand_b",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_alu_ctrl",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "o_alu_result",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 32,
+      "sat": true,
+      "sha256": "fe20c106e1fb1eaa3482a14c70f5e470a2f99995959e6be22d601cecac8e8247",
+      "signature": {
+        "sim": "ee2a73cb30fb903f52219fce58acaaa96ed5bd0dc964d1c5c97c6d475b8a40bb",
+        "tree": "21941c636a9e4e32ebfe89f0260de7e6b3698be6815de336583cdba971d9afd3"
+      },
+      "top": "alu_unit",
+      "translation": "ae1ecc5df46d20ab953550be697805efdb27167a61db75c95272b6d7a0698568"
+    },
+    "reason": "overlap",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip26_1",
+      "recipe": "51a0d1e838a9e6a0b8ea6ed7f324efef473ae6e26016200e72722cd54141beeb"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "d2c1b2c67adb407594320b7dc035088af232bc7eba625f1ca5a9eef793cd7dd3",
+        "miter": "d488e452eae9178838c061b0d34013f54dc6f3bd886d57f402c1fae5c24f3ce7",
+        "ordered": "d73f74ceee885cd208a8a1e65823c6880af5415ec72dbb11ad2a94abd708e485"
+      },
+      "interface": "68a3386c198f6b2a8976bc0d7ce35f6d7e0ca81791644517dc18aba5f716fe4c",
+      "ordered": "7a089aed63ac69f427234562f5f61a9fc8f1e68c7f75c8f41c1561e3611c20b3",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "1547e44c751283c80f1b79a3bf501f94ca3899929125c4306049674024d5078a",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "d2c1b2c67adb407594320b7dc035088af232bc7eba625f1ca5a9eef793cd7dd3",
+      "graph": "568fc2eff625d0084b291ac02ef45ee1216c62d2f6efbe564f884a1986084321",
+      "miter": "a2007de267aa2c43566e62541505df54a13fc2c77616792d2a0bf086a2c64d40"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 271,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 68,
+      "interface": [
+        [
+          "i_rs1_data",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_rs2_data",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_branch_type",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "i_branch_en",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "o_branch_taken",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 1,
+      "sat": true,
+      "sha256": "b4166150bf08b120dc3b307bc01be18df0b5588ecefb85e41d8c28fee4c07443",
+      "signature": {
+        "sim": "0752425e4258d4b07cd754986dcef94433442026e683f2e54482176acfa928dd",
+        "tree": "803e154984586ede0504850dd33039e04e5ef101d515005f6f94abd523bbf69b"
+      },
+      "top": "branch_unit",
+      "translation": "7a089aed63ac69f427234562f5f61a9fc8f1e68c7f75c8f41c1561e3611c20b3"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip26_2",
+      "recipe": "ca06f2e277ace6aa8713692107a22e42c725f958dfd47376e9ac8e87bc165459"
+    }
+  },
+  {
+    "reason": "state, assumption or black box",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip27_1",
+      "recipe": "b0ca3e9ad58a9d1ee3ebb9e885c851c1e23a9487e44d7f7f532b3dea1cf2d130"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "80b148eb937eb799c55a854238038d92d92713233f5acae93d215471401aca0e",
+        "miter": "f044d39c27204042b429cdd0967480632bcc03e4ebb326fec014d84034add7a4",
+        "ordered": "48c941c072ed3733b8a3eb7af6f67824837c46afe86dfc5b923160eb1137cdb3"
+      },
+      "interface": "c830fcfa663bd0db74e0548e66188593de5fc28944f9dfc1af45f2cc1e9c5cf5",
+      "ordered": "ca9c3bdef9fd97d04282a4e297d5525c659da3330e81c62bcfc5eb777c98189a",
+      "removed_shell": 0,
+      "removed_source": 0,
+      "spec": "4e70b15d3299cf824e298f6c810c3be650be29dce064f5d1a15a55e1e7bfe590",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "80b148eb937eb799c55a854238038d92d92713233f5acae93d215471401aca0e",
+      "graph": "0cb93161c2b1e95b3a5f581774e4595f14c8a68b48ee77b641e36735b68f797f",
+      "miter": "f044d39c27204042b429cdd0967480632bcc03e4ebb326fec014d84034add7a4"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 397,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 64,
+      "interface": [
+        [
+          "reg1_data",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "reg2_data",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "zero",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 1,
+      "sat": true,
+      "sha256": "4e70b15d3299cf824e298f6c810c3be650be29dce064f5d1a15a55e1e7bfe590",
+      "signature": {
+        "sim": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "tree": "d4ddffedc25f9030c2521dc4d4953b882af7c79046f8ae0171e6c454233cb14c"
+      },
+      "top": "branch_judge",
+      "translation": "ca9c3bdef9fd97d04282a4e297d5525c659da3330e81c62bcfc5eb777c98189a"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip27_2",
+      "recipe": "5cb274825219f2685eaedc45a7b21c1b9e4d8a0118b5a87929c5cf8d8285cf5c"
+    }
+  },
+  {
+    "reason": "state, assumption or black box",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip28_1",
+      "recipe": "4924a76aee6408ba185e281d358db59a09dac14bcfb8378b81335b97a246240f"
+    }
+  },
+  {
+    "reason": "undefined behavior",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip28_2",
+      "recipe": "72200392f22678e5739082a655696545b5173ac581358eb0dee14c430e37463b"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "ca74b740ee4b35a64016715a775cf1a7fdc822849f43fda674b956dfae9ade3e",
+        "miter": "38a4b5a66594d8a335a97b4665c7787cbb9d00193858bbf1c48e4bd6f741d63f",
+        "ordered": "d73860e0ae85ec0d36273aa54f84c7f2dedadf99577dfffbba264dd50c815fb8"
+      },
+      "interface": "1211e13e989503101cf5e73388fef34709ddef81e7f8d8ad0d15227be5921806",
+      "ordered": "0b8a2b922767816451a3175b4fd45b3351eda024efe6be27eaf901bca7377a44",
+      "removed_shell": 3,
+      "removed_source": 0,
+      "spec": "a8b1bb84355cce86df3131047479cfdbcf0fcb86013535f9e27d6584bb59d895",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "ca74b740ee4b35a64016715a775cf1a7fdc822849f43fda674b956dfae9ade3e",
+      "graph": "317fb1515860dcb6f2fdee8156f3bb9bda3a1f7003afd0902c23e11362ab9cbf",
+      "miter": "ef68c722f15b934f68457aa9bbb7f6425e3107e8b31c89db6cad4907189496cf"
+    },
+    "operations": [
+      "e2d7c6ab00f14a9f62024a04a4f12f1daaa3cd67c7c582f7d65fe769208847e4"
+    ],
+    "proof": {
+      "aig_and": 676,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 21,
+      "interface": [
+        [
+          "control",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "CI",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "DATA_A",
+          "input",
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          "DATA_B",
+          "input",
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          "OUT",
+          "output",
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          "CO",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "OVF",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "N",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "Z",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 12,
+      "sat": true,
+      "sha256": "3e551ce7780bb3f1e7cdbdc10fa781e1849ce9c017cebe9254b0e6aae154f0ae",
+      "signature": {
+        "sim": "b5b9da8bf83b8ce764e69f0c1042ff59744bdc6c21d6377e2e43b61c55066593",
+        "tree": "60cc8eb00a381e1b8f5ed934c72f05102aec0799d5d5afc510fed79b296c56c6"
+      },
+      "top": "ALU",
+      "translation": "0b8a2b922767816451a3175b4fd45b3351eda024efe6be27eaf901bca7377a44"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip29_1",
+      "recipe": "46512c1e7ba0fb15096f8e39814d4c0ad4110d6b25ccf09615201042d589f209"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "f0272154374f0849d4e246116649fb6d0f373ee489a055029a25e1d6058296f8",
+        "miter": "40f135e4d61537deab95cc57237c5b51442ea5612ad12665ed8d70b35fb2dfb6",
+        "ordered": "b116c27e28a081d61a1a520148450f54e2ae3392abd49644cd239204f669471d"
+      },
+      "interface": "c821bcbb361d3d69b7db483f331c8c18cb29f90724e73d3540d4c849e522adb6",
+      "ordered": "b07873a4b5c00c931ec561d591817301717ed5dd0dfc085c205a10bf316165ea",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "6fdb15b8257f787ec995970d5fc0f8a01645fb0be7556a635a410231c3e59df8",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "f0272154374f0849d4e246116649fb6d0f373ee489a055029a25e1d6058296f8",
+      "graph": "7e6b258e87daffe30f88027f871529f1f12c53ccaefd85856589a99f54af3b2d",
+      "miter": "9398b2eb21284a652c460c874c62aad009efb45e7d59ebd910fd27d0c30ad7e7"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 494,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 15,
+      "interface": [
+        [
+          "control",
+          "input",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "shamt",
+          "input",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "DATA",
+          "input",
+          8,
+          1,
+          0,
+          0
+        ],
+        [
+          "OUT",
+          "output",
+          8,
+          1,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 8,
+      "sat": true,
+      "sha256": "94c686e24f1a120a6271fc65355a80dec0de6753601b52d80a16ad528f226875",
+      "signature": {
+        "sim": "8d2675d043a4c7d0616928e0062e1e4306b721a14bfab83acb65b5eca83052ab",
+        "tree": "34bc64b23487428595a61b68715608932d8755d509bfa79217a82e3295a8005a"
+      },
+      "top": "shifter",
+      "translation": "b07873a4b5c00c931ec561d591817301717ed5dd0dfc085c205a10bf316165ea"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip29_2",
+      "recipe": "a408398ef31b4ad3f3e6950ce5df13a78d71d457a57dacff66cfd708519c9b28"
+    }
+  },
+  {
+    "reason": "state, assumption or black box",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip30_1",
+      "recipe": "7ec3d7d8b9edc638fe6acfd39b48c04f424e8a4bd95343d95ff0c9b110ffd6aa"
+    }
+  },
+  {
+    "reason": "miter tool rejection",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip30_2",
+      "recipe": "a9dbe27917cd30376b787a7d071acef2b57ea5f82e9d3fbd23fbd8a07de8e467"
+    }
+  },
+  {
+    "reason": "clocked logic in the selected source",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip31_1",
+      "recipe": "2082fb08b3394299890b809e59e81ff8544dfd641436ada5fe3a966334c4497d"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "45aa2cc2c068de9a9682a225c54f12ffc6c786a081a3196cd914c4862fc5eab8",
+        "miter": "34e1ab078820f9e59c139d88c3725e68d1191df391361e3615cb0c18d0f96cdc",
+        "ordered": "7ea5e7d5b9b0668ad2f4186528a8ebf86207f0dbfad11065263b4664dfd77463"
+      },
+      "interface": "c893367d0cd56b3262823561c5011bcbac686d58bc6fadbdba4f396f5989362c",
+      "ordered": "96f6bf861185258c67ef4f07af58d4a15d1b11b5d6bc01f3eff25e282b02e506",
+      "removed_shell": 1,
+      "removed_source": 1,
+      "spec": "3fae77b582f8f2740e3e059a6fd29ec51cc0e7ecdca47a6d798a2f7c1fda641a",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "e90be00ca982b7b9b52768614be6ec9e4e0529f838f1a2db84c75eec1d9c7b30",
+      "graph": "d566b541a20910f8e6a1b723e20fb0a2f99dac9692b8f5adb63176f314f67b31",
+      "miter": "0553870a4ae9df447e903c5e7b27a1d0ae0c0899101dc97d7ad65df4053b9891"
+    },
+    "matches": {
+      "operation": "chip04_1"
+    },
+    "operations": [
+      "a5dd8d28594feec3a3def6146b2e02408c4fd12a1324eeab006110300f3de06f"
+    ],
+    "proof": {
+      "aig_and": 2736,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 68,
+      "interface": [
+        [
+          "operand_a_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "operand_b_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_op_i",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "result_o",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "zero_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 33,
+      "sat": true,
+      "sha256": "c13ea06f450f434ea145a3760f1ade44c5d419a593bb34d5d7fa2c8f2c062d58",
+      "signature": {
+        "sim": "d3687bd85fc6a5ddca12428056b63edc849b8479ac7e1ededa1d142b5ea34417",
+        "tree": "80ab2d5d5b8bdbc9bc3fb6c51bf23d8c72985212679193896aeb0927d7358fca"
+      },
+      "top": "alu",
+      "translation": "efcecb8bae1b21f0999ba6a021d3687b631484cd2fc2209d923304831e2ea01c"
+    },
+    "reason": "overlap",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip32_1",
+      "recipe": "3d83622b79becc0e1b66b821b332f101ef70ce89f9d1bd45c844c89aafda3173"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "83f27769c174be95a1a2731b1cf4772a8de4aa67f65172a7039e713865e65dbb",
+        "miter": "8a08d645895f8cc62da8853141e7229d83d0baf3d339bb1d0f83cb29c19ac61c",
+        "ordered": "6272434a9453176225f7b0b8cb54c1ac11d7f4caa338ae54403c8a34ae47d34a"
+      },
+      "interface": "55570f11a0c7a5df30a18990f950f5876b9c60fac5202d03db11734c6e604c8d",
+      "ordered": "4ea7426807a1f590e6aaed45405717b2d205d1c3741393e83cb098920cb3625d",
+      "removed_shell": 1,
+      "removed_source": 1,
+      "spec": "d351e885dff2d47c6af8e368190f0238f061d1d27d9a04e3180bf62452bcc7a5",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "cb7fd9755893d113822d869b22cf65d30b43d9473174eb6a1217caf18e1597de",
+      "graph": "4677863d3625f7a5a21d1a6172c539621e51f71c5dab2f10fb8d4bcae646c7f5",
+      "miter": "3b52a806413f7e1c79b1dcff7fe7166878705e54c384d35f7f5cd45e8f3665d0"
+    },
+    "matches": {
+      "tree": "core01_2"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 268,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 67,
+      "interface": [
+        [
+          "rs1_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "rs2_i",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "br_type_i",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "taken_o",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 1,
+      "sat": true,
+      "sha256": "17877665c3f724a14ed03871c6461a92d8eb3f9d69d20b2dff3fcd6f09659fac",
+      "signature": {
+        "sim": "a90bf21336ff00d13dc5a0295dcd91ec3fcb56b81bcb81ce735e15800f5f2687",
+        "tree": "48d75c6104bf59a55e6ee6a3d27cd567f285b157037b3108aec60c5a79d83c82"
+      },
+      "top": "branch_unit",
+      "translation": "a5280c1641dd50e73cf3814a0c5e05292d0ff341ef29a5f3aca0e20eddd52437"
+    },
+    "reason": "overlap",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip32_2",
+      "recipe": "997abb04dc303bb433b16d93fc2e3d8d11c9e2b2498b92c41c4241ac07761ff3"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "ba816d436c5646239d0b319386fc42ee0f4b7bfad5deeedf76654fed53f3105d",
+        "miter": "27ad239eaa7ad76acf82832d6dfca85b68f25c797607fda9ed28939a8c6d2f41",
+        "ordered": "a6518ba70333952c621f1a42cb75803bbd42951531e9de0dca7e4dae2287e12d"
+      },
+      "interface": "4732eb8e3ad4a7c4f2b280e508b15d19d42c1c26944c3dc0809d8046d836fedc",
+      "ordered": "10749cacb42450464d841dea078b1209cac35669c31f1067a0d7a646f4ff4ffd",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "4d5d3d4ec421beb3ff2a63ef8d1595ac33ac02ca127e9ee39d191e6882d2c97d",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "ba816d436c5646239d0b319386fc42ee0f4b7bfad5deeedf76654fed53f3105d",
+      "graph": "606293f56135ccface75e660bcb2874e4b04487b59fe904df04b3cc27edd8c7a",
+      "miter": "bbb6b659937169e8d7572f4eec721d9f856c6eeb0f8b6781525cf6d00e5d9735"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 777,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 37,
+      "interface": [
+        [
+          "operation",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "operand_a",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "operand_b",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "carry_in",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "operand_byte",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "candidate_flags",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 32,
+      "sat": true,
+      "sha256": "785f3957cebbd464049f5c453d51c3b31a4290e61c696a5b627affe000068daa",
+      "signature": {
+        "sim": "ef40b3d82dd36637dfc1cc0b89884fb5edf21151359647d198652b2692286f5e",
+        "tree": "ac4ee4d1c7cb713037a2f423477001a4e82b663115e06bac33192180932583de"
+      },
+      "top": "spk286_alu",
+      "translation": "10749cacb42450464d841dea078b1209cac35669c31f1067a0d7a646f4ff4ffd"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip33_1",
+      "recipe": "4342c5043d92e23aea5d57f280c0623cf1200d9fb721ad54d2da9013c44938ce"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "a4bddc88cece2ce92c1dd32603a457adbf0d593face5faf403ec18366d4465aa",
+        "miter": "759c6fbe4e756bea60c18bcbc74e4b507bafdb00bf1bc160215189989dc7e751",
+        "ordered": "75048e093e75475a8fb0bc8163bef16fea3ef439bed5c281a8a5bf5178924d34"
+      },
+      "interface": "7bb2f54c978cce9fedfc594932b3585bb2c3a1c9a672852cf3f4df1fca65297a",
+      "ordered": "4d4a44c05bcbe6e9f9b0de27dd72b54de0936544367db9e29c5570960c67a774",
+      "removed_shell": 0,
+      "removed_source": 0,
+      "spec": "d5ff47bd0f4c4c2343adf7d035c9d22884d4f5a9cec3984a133f7105320cccb1",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "a4bddc88cece2ce92c1dd32603a457adbf0d593face5faf403ec18366d4465aa",
+      "graph": "31f434ac4013229b1c307939727aacf3993f3dc7b24d9397a4f5b4425c460448",
+      "miter": "759c6fbe4e756bea60c18bcbc74e4b507bafdb00bf1bc160215189989dc7e751"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 177,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 11,
+      "interface": [
+        [
+          "opcode",
+          "input",
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          "group_extension",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "operation",
+          "output",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "write_result",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "operand_byte",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "reverse_operands",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "flags_mask",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 22,
+      "sat": true,
+      "sha256": "d5ff47bd0f4c4c2343adf7d035c9d22884d4f5a9cec3984a133f7105320cccb1",
+      "signature": {
+        "sim": "d442ac1b58a9b0f3bcb40f9e93003d6658bb52356e4d5a6117cd7746c5d73257",
+        "tree": "fb3451d92110bdbc6dabcb04ac6ac1aa9b81f770cc26f4eba2285708f58710a2"
+      },
+      "top": "spk286_alu_decode",
+      "translation": "4d4a44c05bcbe6e9f9b0de27dd72b54de0936544367db9e29c5570960c67a774"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip33_2",
+      "recipe": "341682ffc7983b4fab7731373288e0fe5137593871e16dfaa77b903e093ea90f"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "9e00cc5c0bd87b218d18c319560474180293176279733a438db929c5b10708ce",
+        "miter": "43f0e43c59b38c9895392d9ee90350b8a72dbba58a853af463889f0c4c3e1850",
+        "ordered": "4d20300f1051cace11a30d12c831d584edd2792b51b8cd5de3caf196977baf78"
+      },
+      "interface": "a095d65164a5a88d9b57c8e6f94cab30c84e333f87802756b20a9f42e4b0253d",
+      "ordered": "706aa981a85dc7c727e8bc4c7c20027d044a231308fba2fc5e087e4d0ebbb975",
+      "removed_shell": 2,
+      "removed_source": 0,
+      "spec": "8b2ac95c87313d2fa169962b1e822ca997654e83148d5cf5cedf39ae95f567b8",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "9e00cc5c0bd87b218d18c319560474180293176279733a438db929c5b10708ce",
+      "graph": "66ace397254e9e8cb26f522aaa07556c6f0df13c102f50df326aeae8d5ed5e4c",
+      "miter": "14f936520a669ecd5510bcba750a422b655f2a104157a4d8b125b337dea3de6b"
+    },
+    "operations": [
+      "28f436288d80feaeaef7fc4823329a8020645a2b3a4954a7a01ffa2a1372159f"
+    ],
+    "proof": {
+      "aig_and": 1276,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 69,
+      "interface": [
+        [
+          "A",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "B",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "ALUControl",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "Cin",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "Result",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "N",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "Z",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "Cadd",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "Vadd",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 36,
+      "sat": true,
+      "sha256": "7ae0f5b45d44db840fb995ceac0c0ba7996620c8bc6bd411c46e7d075707af58",
+      "signature": {
+        "sim": "c9be6ae527c4cf1b58c9e355b00e6cf0b5688b9e5c8fe6bc5643b7612a9d7496",
+        "tree": "75167bce956ca1519909441f78bae332f7a62f7c00c57215063e7d9e4c8a90c7"
+      },
+      "top": "alu_arm",
+      "translation": "706aa981a85dc7c727e8bc4c7c20027d044a231308fba2fc5e087e4d0ebbb975"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip34_1",
+      "recipe": "d473ac87185c354941a06e05b47e723c14dedfeb17c658f042128cce4176247e"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "238682d2fb649dc2f7e80b954c026f0c6dcd510a0f52648042c3ec3e9d795ca3",
+        "miter": "0d29c8cf8fc5f214ac1f3eb8a6901a2c2b26c47c918853c6de5956958b98c304",
+        "ordered": "184276d9937a200cef827c0e3addceff245ff3d0e8bf75464aadfd3fbf5ceb1c"
+      },
+      "interface": "2707bb017cc19208850ce3aa3455041bf79dac54657a284316667c59079a7f57",
+      "ordered": "01dbdc5810a3c333294a9b4461c87ed966859c79465b6697bdb0cd635e760831",
+      "removed_shell": 0,
+      "removed_source": 0,
+      "spec": "6b131827a2e7e57c0ab0b74417582c31915b721641466e27efe7cb30701d95d0",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "238682d2fb649dc2f7e80b954c026f0c6dcd510a0f52648042c3ec3e9d795ca3",
+      "graph": "046b53ab835380ab02ce38a2929ef43898f407349e1f0fc1af94a9fa8280b976",
+      "miter": "0d29c8cf8fc5f214ac1f3eb8a6901a2c2b26c47c918853c6de5956958b98c304"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 1434,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 50,
+      "interface": [
+        [
+          "din",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "typ",
+          "input",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "amt_imm",
+          "input",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "amt_reg",
+          "input",
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          "by_reg",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "dis",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "cin",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "dout",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "cout",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 33,
+      "sat": true,
+      "sha256": "6b131827a2e7e57c0ab0b74417582c31915b721641466e27efe7cb30701d95d0",
+      "signature": {
+        "sim": "cd39fd2643bbc40de95c706b4db3065771b6976fcfa80b68632e0c542e210880",
+        "tree": "431dc4fbc8c4c8a2209aa5849fcedb2a5afe55104a0eff8e742d18adab7f2e15"
+      },
+      "top": "shifter_arm",
+      "translation": "01dbdc5810a3c333294a9b4461c87ed966859c79465b6697bdb0cd635e760831"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip34_2",
+      "recipe": "55c4c4e419f72ad40003fbe2d0866707bb391fe09ce3bf99362b84af2af04328"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "9a75846b62ed087b7569f97c77c2bb2cd862fc0089875b158ae334bd63969b47",
+        "miter": "050439418d49beef1e6860478ca3ca63fc24b6c5041a911ca62e292740db5fbb",
+        "ordered": "e8fad0b94a27d2d1aa8e170d6ad1fcc092ffd855994c8d1f37ef03cea78671c5"
+      },
+      "interface": "03ebea1a181c7b1b739aadf369568345e8c344f4064b1017814f850b777991f9",
+      "ordered": "66c3305fe6ad7344e90c6a85e6b9c0e320577dd87d5c359dcbc4f5d5f7902a61",
+      "removed_shell": 68,
+      "removed_source": 0,
+      "spec": "f23b148f09505b7d1bff6a8a63419d86629192e3844e80bfecc3462cacf51962",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "9a75846b62ed087b7569f97c77c2bb2cd862fc0089875b158ae334bd63969b47",
+      "graph": "fee38353eb2344a879eedda9c242f5c52b11257a827f4c452e9d603fbcc1f56e",
+      "miter": "c3e5946d50c323bd5387203d9aac68e5eb421a02fdb737528f801c25e8ae94ab"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 2580,
+      "defined": true,
+      "engine": "sv2v",
+      "fingerprint_flow": "logic",
+      "input_bits": 104,
+      "interface": [
+        [
+          "op",
+          "input",
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "src",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "dst",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "op_size",
+          "input",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "flags",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "update_carry",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "result",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "flags_out",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "zsp_update",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 65,
+      "sat": true,
+      "sha256": "346abecb7bea7a985efb3422cad27d9f4eceaaf6653bf43f01875024a442ecbf",
+      "signature": {
+        "sim": "48f8e6dae89c16db69a73da116db4e30bcd86af9b8b684f23cdfe817dd8bbe1b",
+        "tree": "dfa24d8aa42e6f2215b68bed23fb8498ce00a6eb2338436cf7baf033f9a09e96"
+      },
+      "top": "alu",
+      "translation": "66c3305fe6ad7344e90c6a85e6b9c0e320577dd87d5c359dcbc4f5d5f7902a61"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip35_1",
+      "recipe": "424e35afab1c5b09ab3589a148f349512d2f30bb4c0fc2a93a6f86ce065e1943"
+    }
+  },
+  {
+    "reason": "clocked logic in the selected source",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip35_2",
+      "recipe": "b70cd573e329af67eb25fcb7b1dcc5b64decbd9930297edbc4abe92730fe196b"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "12a67b3f03ca228265ff585f1d1996952f138d58c810825e3d83e9cf649ad971",
+        "miter": "01373f2f786392b5977aa65c5598496167e172ff45f17e78fb1de5afe6d07f10",
+        "ordered": "74597a76718f2078508b24cd097a9e021fe609926aee4af05f28cbb27f229f74"
+      },
+      "interface": "1e6c92e06aab89e3a5873daa498aefca73c273ee755fbadc3bc91366335891cc",
+      "ordered": "0a2c16bd0f6097bbc97bbada7500cd3a8d0eca589e85bf5fb2eb2f5cfb83c57b",
+      "removed_shell": 8,
+      "removed_source": 0,
+      "spec": "ec8a593e4411baeadd0fcd9b481992dfb98178bab17df03c1e197d4344d9f836",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "12a67b3f03ca228265ff585f1d1996952f138d58c810825e3d83e9cf649ad971",
+      "graph": "71a5ec836bc1f6b1b4b4d7b057cfda7fb7ae5bec63d5924d2bf1b57b2bf6336a",
+      "miter": "70b39aacf3c03a723fe7b33c8cdc28cc252b4c7c64441d59e7d14436676ce053"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 12202,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 329,
+      "interface": [
+        [
+          "a",
+          "input",
+          128,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          128,
+          0,
+          0,
+          0
+        ],
+        [
+          "imm",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "pc",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "a_sel",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "b_sel",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_op",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "br_op",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "y",
+          "output",
+          128,
+          0,
+          0,
+          0
+        ],
+        [
+          "taken",
+          "output",
+          4,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 132,
+      "sat": true,
+      "sha256": "19bdef5878a5a68514e8cb27b83135415723bccc90f547c7c434cd3945f703ec",
+      "signature": {
+        "sim": "947b4090157deafcb6f81d40f4cbcfb9f5000f6115534aa5e92daa45c9232780",
+        "tree": "de45c90be143b14e0ec7b170f75fb1f5dfb2dc5609ab66787dc5f8d3804e354b"
+      },
+      "top": "valu",
+      "translation": "0a2c16bd0f6097bbc97bbada7500cd3a8d0eca589e85bf5fb2eb2f5cfb83c57b"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip36_1",
+      "recipe": "2ee998416c42fb2a40e584fde77895fc9434a3596574573c57c0083a10180bf7"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "a5c00024beec38899c0c887bdf2f7a1e6ab295d0a9df080a4e7463060c3871f0",
+        "miter": "6787440ed671392cd1b22032117ba905d2543c9bf1b11d82046362e3bac5c040",
+        "ordered": "b8a3c270f12b6556968be629df346eeba9179cb3876e1bde2dff752de3932411"
+      },
+      "interface": "1a99de9a1da6de91596f8fbbe992f9a5b13f02b8d7b84ba2e285f4f6f9291773",
+      "ordered": "74ea00ae54b6ea04465b405d9b41a3ac317f86cb26c37be6ec38bdb61ff34d47",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "a558f79b5709ef3b2965494ffaa269162f51eebae0d6318bc4cce29b5a79da94",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "a5c00024beec38899c0c887bdf2f7a1e6ab295d0a9df080a4e7463060c3871f0",
+      "graph": "fa16676b3ef5a1d7f2e9f7740a28d57608ce2644f56502289efcdcf77570cc8c",
+      "miter": "c45718e99f439ca3d029aef2ba0c5db73cbacbea3417e645e9af7b3eb81c7107"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 3751,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 202,
+      "interface": [
+        [
+          "ctrl",
+          "input",
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "taken",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "tmask",
+          "input",
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "pc",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "imm",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "a",
+          "input",
+          128,
+          0,
+          0,
+          0
+        ],
+        [
+          "next_pc",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "link",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "diverged",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 65,
+      "sat": true,
+      "sha256": "7ddd9b32fbd108b6d703e1e4e0726a1482635ebeee89c03333288c141fd09bfb",
+      "signature": {
+        "sim": "68d8e7b7926cc7db456b8a66f98dcd97f2ea2f5c72905b9cbd593bf7c31c936f",
+        "tree": "bf8ba3c644e17c6ca02f1ce33a4486921ce96f68a37f31aa54b462bb7d706884"
+      },
+      "top": "branch_unit",
+      "translation": "74ea00ae54b6ea04465b405d9b41a3ac317f86cb26c37be6ec38bdb61ff34d47"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip36_2",
+      "recipe": "40d6b1211b38772bb3e4e7ff8f650754eacf6c1d49bc3d727a34a0c5d1024e56"
+    }
+  },
+  {
+    "reason": "clocked logic in the selected source",
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip37_1",
+      "recipe": "efe84a1b03d84fdaa030795b9f173a95ac7011a723940ec2edb0e739d00009dd"
+    }
+  },
+  {
+    "boundary": {
+      "defined": true,
+      "evidence": {
+        "defined": "a6d5e620c065304ba0e21fa1423b56f8298456bbf7b68eea8d9cb072038af37f",
+        "miter": "5a532949afd8d475e97aaae5ea3cce9e7219d2fcd5bda6c434b2efabc36fdd1f",
+        "ordered": "070ea69437ad45df98109d54e052252e841f48d96ab41b1e2de25e3c8d89c68f"
+      },
+      "interface": "d358fadefa04b0d4c171d454a2a9d0332f35ea30754a35c6fcf8d7dc5811812e",
+      "ordered": "87a8b0f636cd935bd84796f0223bcc02d03e5577c32f8843b173852e1bae50cc",
+      "removed_shell": 1,
+      "removed_source": 0,
+      "spec": "69e52011cf26d3769d3fc6c8cd9ef1e61ec075f7338b4a1011c1b7bb9717af18",
+      "unconditional": true
+    },
+    "checks": {
+      "defined": "a6d5e620c065304ba0e21fa1423b56f8298456bbf7b68eea8d9cb072038af37f",
+      "graph": "8aed1220bdc35aa53519d03a4fbc8342191a870e2609391c9b15755f39faa517",
+      "miter": "b1f756ea45075c9bd3cf821952ab5be561078d169cf7853cd908c8898db8c5a5"
+    },
+    "operations": [],
+    "proof": {
+      "aig_and": 2861,
+      "defined": true,
+      "engine": "verilog",
+      "fingerprint_flow": "logic",
+      "input_bits": 89,
+      "interface": [
+        [
+          "alu_dp_ex1_cmplt",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_dp_ex1_cmplt_dp",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_dp_ex1_fwd_vld",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "alu_dp_ex1_rslt",
+          "output",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "dp_xx_ex1_stall",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "idu_iu_ex1_alu_cmplt_dp_sel",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "idu_iu_ex1_alu_gateclk_sel",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "idu_iu_ex1_alu_sel",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "idu_iu_ex1_func",
+          "input",
+          20,
+          0,
+          0,
+          0
+        ],
+        [
+          "idu_iu_ex1_inst_vld",
+          "input",
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "idu_iu_ex1_src0",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          "idu_iu_ex1_src1",
+          "input",
+          32,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output_bits": 35,
+      "sat": true,
+      "sha256": "983df42863e6092a1f76f474ad3c6f29b8922ff8c371b2bdde7f52a00458f26a",
+      "signature": {
+        "sim": "8dde296b04451c546d7cb3dc8b145166f3a91f2cfb6f156498d25c9ade50b2cb",
+        "tree": "38f96da0acd0b3c010aff3c2b6ba15be71c90ba73ca46ddc5340705144b78ab4"
+      },
+      "top": "pa_iu_alu",
+      "translation": "87a8b0f636cd935bd84796f0223bcc02d03e5577c32f8843b173852e1bae50cc"
+    },
+    "stamp": {
+      "cohort": "d37ede401acb2a837ca576371ff15487cae6de52e7972ecef752ba933cb2fb95",
+      "frontend": "21d574c6022924a0449e6f1f53fecccdc14d0e34a4d39fe22bd6e8c470e15502",
+      "id": "chip38_1",
+      "recipe": "a9517dd988a2e393534b4acb74b80903a9075fa11fdc70dd66d12019967c3170"
+    }
+  }
+]

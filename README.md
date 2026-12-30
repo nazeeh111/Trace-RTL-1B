@@ -1,5 +1,35 @@
 # Trace-RTL-1B
 
+[Run locally](studies/transfer/REGISTRATION.md#local-use) · [Weights](https://huggingface.co/nazeeh111/Trace-RTL-1B) · [Training](studies/outcomes/README.md) · [Processor study](studies/transfer/ENROLLMENT.md) · [Model card](MODEL.md)
+
+Trace-RTL proposes a smaller combinational circuit and returns the input when proof, constraints or improvement fail. Its [local API and CLI](studies/transfer/deploy.py) can compare eight synthesis recipes, independently check equivalence, and repeat implementation in OpenROAD. The supplied contract uses binary inputs, Nangate45 and a 2 ns virtual clock. It does not authorize changes to sequential logic or assumptions.
+
+## Run the V4 optimizer
+
+After [installing the tools and weights](studies/transfer/REGISTRATION.md#local-use), try this complete example from the repository root. Use `--route "$platform"` in place of `--mapped-only` for a physical decision with the [routing files](parity/fetch_rc.py).
+
+```sh
+run=$(mktemp -d)
+python3 studies/transfer/deploy.py studies/holdout/example.v ArithmeticExample \
+    "$run/example" --nangate45-2ns --mapped-only
+python3 studies/transfer/arithmetic.py "$run/example"
+```
+
+| Bundled 16-bit arithmetic example | Mapped area (µm²) | Slack (ns) | Saving vs best reference |
+|---|---:|---:|---:|
+| ABC | 575.624 | +0.895 | |
+| Best of eight | 503.006 | +0.607 | |
+| First proposal | 370.006 | +0.577 | 26.44% |
+| Best of three | 359.898 | +0.485 | 28.45% |
+
+[Optimized RTL](studies/transfer/results/arithmetic/result.v) · [Decision](studies/transfer/results/arithmetic/report.json) · [Independent check](studies/transfer/results/arithmetic/recheck/report.json)
+
+This is a familiar example. The arithmetic writer handled it. SAT, EQY, gate-level equivalence and repeated timing checks passed. The example took 339.91 CPU-seconds including independent replay. The result describes mapped cells. It gives no estimate of processor transfer or the added value of model size.
+
+The [V4 release](https://github.com/nazeeh111/Trace-RTL-1B/releases/tag/trace-sparse-v4) continues the sparse 1,000,525,006-parameter circuit model. One local decision activates 1,309,006 parameters. A separate set of small networks handles complete arithmetic cells, controls and implementation estimates. The [prospective study](studies/transfer/REGISTRATION.md) tests the combined optimizer against classical synthesis and local coding models. Its [population](studies/transfer/ENROLLMENT.md) includes 34 primary processor files, 13 of which passed screening. Excluded inputs remain in the denominator.
+
+## Earlier sparse models
+
 [Run V3 locally](studies/liveness/README.md#try-it) · [Weights](https://huggingface.co/nazeeh111/Trace-RTL-1B/tree/main/studies/liveness/results/v3) · [Retrain](studies/liveness/README.md#reproduce-the-continuation) · [Processor experiment](studies/holdout/PROTOCOL.md) · [Model card](MODEL.md)
 
 **Trace-RTL-1B V3 builds Boolean circuits and decides when a wire can disappear.** Its sparse Transformer has 1,000,525,006 parameters, with 1,309,006 on a decision path. The [local optimizer](studies/holdout/dispatch.py) uses implementation feedback to change its next candidate. It starts from your original RTL and requires equivalence, timing and an area win over eight synthesis runs before returning a rewrite. Use the [physical check and independent replay](studies/liveness/README.md#try-it) for routed decisions.
@@ -10,7 +40,7 @@ We continued training from V2 on 181,342 circuit states. After expert updates, c
 
 On the first ALU, attempt one kept the input. Attempt two reduced routed cell area from 1,638.294 to 984.732 µm² with +0.226 ns slack under native OpenROAD sizing. The reference used the smallest timing-feasible design among eight mappings. This follow-up on an earlier design tests the complete optimizer. The second ALU shows how closely a fixed construction can match it.
 
-The new [controller](studies/choicecontrol/README.md), [arithmetic predictor](studies/challenger/RESULTS.md) and [carry constructors](studies/intervals/INFERENCE.md) include separate compact weights and controls. Wider hand search matched the controller on average. Kernel ridge came within 0.06 percentage points of the primary arithmetic predictor on synthetic inputs. A [new processor sample](studies/transfer/README.md) is reserved for transfer tests.
+The new [controller](studies/choicecontrol/README.md), [arithmetic predictor](studies/challenger/RESULTS.md) and [carry constructors](studies/intervals/INFERENCE.md) include separate compact weights and controls. Wider hand search matched the controller on average. Kernel ridge came within 0.06 percentage points of the primary arithmetic predictor on synthetic inputs. The [new processor sample](studies/transfer/ENROLLMENT.md) is evaluated separately.
 
 **[Two expensive edits, one smaller circuit](studies/microcode/README.md)** · [Paper](paper/ordered.pdf) · [LaTeX](paper/ordered.tex) · [Run the INT8 optimizer](studies/microcode/README.md#run-the-int8-optimizer)
 

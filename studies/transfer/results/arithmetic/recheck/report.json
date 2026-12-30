@@ -1,0 +1,187 @@
+{
+  "accepted": true,
+  "cpu": 117.2895,
+  "evidence": {
+    "accepted": true,
+    "check": {
+      "all_outputs_defined": true,
+      "candidate": "64dcb097727af03e1874b5a54333b21c24c860c5fc4653c6becd4ab134e08ac8",
+      "canonical": false,
+      "cpu": 11.431,
+      "eligible": true,
+      "front_cpu": 2.2586,
+      "interface": [
+        [
+          "a",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "op",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "y",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "zero",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 575.624,
+        "cec": true,
+        "cec_cpu": 1.5629,
+        "constants": {},
+        "met": true,
+        "sha": "ecf0d8dd7e902dffb81a7dd7a6f4b800d0af7bb4327e566c5a331953a26f2736",
+        "slack": 0.894542,
+        "sta_cpu": 0.64,
+        "synth_cpu": 1.3995
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 359.898,
+        "cec": true,
+        "cec_cpu": 0.8463,
+        "constants": {},
+        "met": true,
+        "sha": "77b874fe9c0428fadcb8c736580fc37be125805aafa73cdd1852b9acacc79963",
+        "slack": 0.484763,
+        "sta_cpu": 0.5599,
+        "synth_cpu": 2.8236
+      },
+      "sat": true,
+      "sat_cpu": 1.3403,
+      "source": "4d5e17f78fab8e6f0fe7a7d89d51e643f4ebd7d10c62ed10e882d956eb281035",
+      "spec": "4d5e17f78fab8e6f0fe7a7d89d51e643f4ebd7d10c62ed10e882d956eb281035",
+      "timing_rescue": false,
+      "top": "ArithmeticExample",
+      "verified": true,
+      "wall": 62.046
+    },
+    "independent": {
+      "all_outputs_defined": true,
+      "candidate": "64dcb097727af03e1874b5a54333b21c24c860c5fc4653c6becd4ab134e08ac8",
+      "canonical": false,
+      "cpu": 15.078,
+      "eligible": true,
+      "eqy": true,
+      "eqy_cpu": 3.0956,
+      "front_cpu": 1.7734,
+      "interface": [
+        [
+          "a",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "b",
+          "input",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "op",
+          "input",
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          "y",
+          "output",
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          "zero",
+          "output",
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mapping": "abc",
+      "original_impl": {
+        "area": 575.624,
+        "cec": true,
+        "cec_cpu": 1.467,
+        "constants": {},
+        "met": true,
+        "sha": "ecf0d8dd7e902dffb81a7dd7a6f4b800d0af7bb4327e566c5a331953a26f2736",
+        "slack": 0.894542,
+        "sta_cpu": 0.5867,
+        "synth_cpu": 1.287
+      },
+      "proof": "direct",
+      "result_impl": {
+        "area": 359.898,
+        "cec": true,
+        "cec_cpu": 0.9852,
+        "constants": {},
+        "met": true,
+        "sha": "77b874fe9c0428fadcb8c736580fc37be125805aafa73cdd1852b9acacc79963",
+        "slack": 0.484763,
+        "sta_cpu": 0.6757,
+        "synth_cpu": 2.7858
+      },
+      "sat": true,
+      "sat_cpu": 1.5298,
+      "sim_cpu": 0.8914,
+      "simulation": {
+        "count": 4096,
+        "digest": "c45b0d37663c3a47e5367d075f5f93944e6328a4ca489ef42146cd09416dc5e7",
+        "exhaustive": false,
+        "seed": 67421
+      },
+      "source": "4d5e17f78fab8e6f0fe7a7d89d51e643f4ebd7d10c62ed10e882d956eb281035",
+      "spec": "4d5e17f78fab8e6f0fe7a7d89d51e643f4ebd7d10c62ed10e882d956eb281035",
+      "timing_rescue": false,
+      "top": "ArithmeticExample",
+      "verified": true,
+      "wall": 82.028
+    },
+    "mapped_fraction": 0.3747689463955638,
+    "reason": "verified improvement"
+  },
+  "reason": "verified replay",
+  "result": "64dcb097727af03e1874b5a54333b21c24c860c5fc4653c6becd4ab134e08ac8",
+  "source": "4d5e17f78fab8e6f0fe7a7d89d51e643f4ebd7d10c62ed10e882d956eb281035",
+  "top": "ArithmeticExample",
+  "wall": 658.7797
+}

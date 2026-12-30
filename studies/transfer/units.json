@@ -1,0 +1,362 @@
+{
+  "chip01_1": {
+    "exclude": "clocked logic in the selected source"
+  },
+  "chip01_2": {
+    "exclude": "clocked logic in the selected source"
+  },
+  "chip01_3": {
+    "top": "rv32i_full_decoder",
+    "units": [
+      "rtl/include/rv32i_types_pkg.sv"
+    ]
+  },
+  "chip02_1": {
+    "exclude": "clocked logic in the selected source"
+  },
+  "chip02_2": {
+    "exclude": "clocked logic in the selected source"
+  },
+  "chip03_1": {
+    "exclude": "clocked logic in the selected source and external include path outside the registered subset"
+  },
+  "chip03_2": {
+    "exclude": "external include path outside the registered subset"
+  },
+  "chip04_1": {
+    "top": "alu",
+    "units": [
+      "src/includes/rv32_types_pkg.sv"
+    ]
+  },
+  "chip04_2": {
+    "top": "alu_control_unit",
+    "units": [
+      "src/includes/rv32_types_pkg.sv"
+    ]
+  },
+  "chip04_3": {
+    "top": "branch_unit",
+    "units": [
+      "src/includes/rv32_types_pkg.sv"
+    ]
+  },
+  "chip05_1": {
+    "top": "rv32_alu",
+    "units": [
+      "rtl/pkg/rv32_pkg.sv"
+    ]
+  },
+  "chip05_2": {
+    "top": "rv32_branch_unit",
+    "units": [
+      "rtl/pkg/rv32_pkg.sv"
+    ]
+  },
+  "chip06_1": {
+    "include": [
+      "rtl/include",
+      "rtl/configs/default"
+    ],
+    "support": [
+      "rtl/include/rapt.svh",
+      "rtl/configs/default/rapt_config.svh",
+      "rtl/include/rapt_sva.svh",
+      "rtl/include/rapt_fp_ops.svh"
+    ],
+    "top": "rapt_ieu_alu"
+  },
+  "chip06_2": {
+    "top": "rapt_vpu_alu"
+  },
+  "chip07_1": {
+    "top": "legv7_alu_shifter",
+    "units": [
+      "cores/radix-embedded3/rtl/legv7_pkg.sv"
+    ]
+  },
+  "chip07_2": {
+    "top": "legv7_a32_decoder",
+    "units": [
+      "cores/radix-embedded3/rtl/legv7_pkg.sv"
+    ]
+  },
+  "chip08_1": {
+    "exclude": "external include path outside the registered subset"
+  },
+  "chip08_2": {
+    "exclude": "external include path outside the registered subset"
+  },
+  "chip09_1": {
+    "top": "alu"
+  },
+  "chip09_2": {
+    "top": "alu_control"
+  },
+  "chip10_1": {
+    "top": "alu"
+  },
+  "chip11_1": {
+    "top": "alu",
+    "units": [
+      "rtl/include/riscv_uop_pkg.sv"
+    ]
+  },
+  "chip11_2": {
+    "top": "decoder",
+    "units": [
+      "rtl/include/riscv_uop_pkg.sv"
+    ]
+  },
+  "chip12_1": {
+    "top": "ALU"
+  },
+  "chip12_2": {
+    "top": "BranchAndJumpHazard"
+  },
+  "chip13_1": {
+    "support": [
+      "controlDefs.sv"
+    ],
+    "top": "alu"
+  },
+  "chip13_2": {
+    "support": [
+      "controlDefs.sv"
+    ],
+    "top": "aluOpROM"
+  },
+  "chip14_1": {
+    "include": [
+      "3_Wide_RISC_V_OOO_Processor/Design"
+    ],
+    "support": [
+      "3_Wide_RISC_V_OOO_Processor/Design/fetch_pkg.sv",
+      "3_Wide_RISC_V_OOO_Processor/Design/decoder_pkg.sv",
+      "3_Wide_RISC_V_OOO_Processor/Design/tomasulo_pkg.sv"
+    ],
+    "top": "alu_unit"
+  },
+  "chip14_2": {
+    "exclude": "clocked logic in the selected source"
+  },
+  "chip15_1": {
+    "include": [
+      "rtl/common"
+    ],
+    "support": [
+      "rtl/common/para.sv"
+    ],
+    "top": "ALU"
+  },
+  "chip16_1": {
+    "exclude": "clocked logic in the selected source and external include path outside the registered subset"
+  },
+  "chip16_2": {
+    "exclude": "clocked logic in the selected source and external include path outside the registered subset"
+  },
+  "chip17_1": {
+    "exclude": "external include path outside the registered subset"
+  },
+  "chip17_2": {
+    "exclude": "external include path outside the registered subset"
+  },
+  "chip18_1": {
+    "include": [
+      "rtl",
+      "dbg"
+    ],
+    "support": [
+      "rtl/karu_uop_defs.vh",
+      "rtl/karu_ext.vh",
+      "dbg/karudbg_cfg.vh"
+    ],
+    "top": "karu_alu"
+  },
+  "chip19_1": {
+    "top": "tandem_alu",
+    "units": [
+      "rtl/tandem_pkg.sv"
+    ]
+  },
+  "chip19_2": {
+    "top": "tandem_decode",
+    "units": [
+      "rtl/tandem_pkg.sv"
+    ]
+  },
+  "chip20_1": {
+    "top": "OOO_ALU"
+  },
+  "chip20_2": {
+    "top": "OOO_ALU2",
+    "units": [
+      "RTL/CPU/OOO/OOO_ALU/OOO_ALU.sv"
+    ]
+  },
+  "chip21_1": {
+    "sv": true,
+    "top": "z_core_alu",
+    "units": [
+      "rtl/z_core_mult_synth.v",
+      "rtl/z_core_mult_unit.v"
+    ]
+  },
+  "chip21_2": {
+    "top": "z_core_alu_ctrl"
+  },
+  "chip22_1": {
+    "top": "o6_alu",
+    "units": [
+      "rtl/pkg/o6_isa_pkg.sv",
+      "rtl/pkg/o6_pkg.sv"
+    ]
+  },
+  "chip22_2": {
+    "top": "o6_decoder",
+    "units": [
+      "rtl/pkg/o6_isa_pkg.sv",
+      "rtl/pkg/o6_pkg.sv"
+    ]
+  },
+  "chip23_1": {
+    "exclude": "external include path outside the registered subset"
+  },
+  "chip23_2": {
+    "exclude": "external include path outside the registered subset"
+  },
+  "chip24_1": {
+    "include": [
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition"
+    ],
+    "review": "Use the includes next to the exact registered unit.",
+    "support": [
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/riscv_defines.vh",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/csr_utilities.vh",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/rv32_amo_opcodes.vh",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/riscv_priv_csr_status.vh",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/misa.vh",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/mcause.vh"
+    ],
+    "top": "alu"
+  },
+  "chip24_2": {
+    "include": [
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition"
+    ],
+    "review": "Use the includes next to the exact registered unit.",
+    "support": [
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/riscv_defines.vh",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/csr_utilities.vh",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/rv32_amo_opcodes.vh",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/riscv_priv_csr_status.vh",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/misa.vh",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/mcause.vh"
+    ],
+    "top": "alu_decoder"
+  },
+  "chip25_1": {
+    "exclude": "clocked logic in the selected source"
+  },
+  "chip26_1": {
+    "top": "alu_unit"
+  },
+  "chip26_2": {
+    "top": "branch_unit"
+  },
+  "chip27_1": {
+    "include": [
+      "pipelined-zanpu.srcs/sources_1/new"
+    ],
+    "support": [
+      "pipelined-zanpu.srcs/sources_1/new/definitions.vh"
+    ],
+    "top": "alu"
+  },
+  "chip27_2": {
+    "include": [
+      "pipelined-zanpu.srcs/sources_1/new"
+    ],
+    "support": [
+      "pipelined-zanpu.srcs/sources_1/new/definitions.vh"
+    ],
+    "top": "branch_judge"
+  },
+  "chip28_1": {
+    "review": "Preserve the top named in the datapath filename. The other two modules in that file are internal subunits.",
+    "top": "muntjac_alu",
+    "units": [
+      "ip/fpu/rtl/muntjac_fpu_pkg.sv",
+      "ip/pipeline/rtl/muntjac_pkg.sv"
+    ]
+  },
+  "chip28_2": {
+    "review": "Preserve the top named in the datapath filename. The other two modules in that file are internal subunits.",
+    "top": "muntjac_decoder",
+    "units": [
+      "ip/fpu/rtl/muntjac_fpu_pkg.sv",
+      "ip/pipeline/rtl/muntjac_pkg.sv",
+      "ip/pipeline/rtl/muntjac_compressed_decoder.sv"
+    ]
+  },
+  "chip29_1": {
+    "top": "ALU"
+  },
+  "chip29_2": {
+    "top": "shifter"
+  },
+  "chip30_1": {
+    "top": "ALU"
+  },
+  "chip30_2": {
+    "top": "Branch_Unit"
+  },
+  "chip31_1": {
+    "exclude": "clocked logic in the selected source"
+  },
+  "chip32_1": {
+    "top": "alu",
+    "units": [
+      "rtl/core/rv32im_pkg.sv"
+    ]
+  },
+  "chip32_2": {
+    "top": "branch_unit",
+    "units": [
+      "rtl/core/rv32im_pkg.sv"
+    ]
+  },
+  "chip33_1": {
+    "top": "spk286_alu"
+  },
+  "chip33_2": {
+    "top": "spk286_alu_decode"
+  },
+  "chip34_1": {
+    "top": "alu_arm"
+  },
+  "chip34_2": {
+    "top": "shifter_arm"
+  },
+  "chip35_1": {
+    "top": "alu",
+    "units": [
+      "z386_pkg.sv"
+    ]
+  },
+  "chip35_2": {
+    "exclude": "clocked logic in the selected source"
+  },
+  "chip36_1": {
+    "top": "valu"
+  },
+  "chip36_2": {
+    "top": "branch_unit"
+  },
+  "chip37_1": {
+    "exclude": "clocked logic in the selected source"
+  },
+  "chip38_1": {
+    "top": "pa_iu_alu"
+  }
+}

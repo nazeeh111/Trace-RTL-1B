@@ -1,0 +1,41 @@
+{
+  "accepted": true,
+  "best": {
+    "accepted": true,
+    "area": 359.898,
+    "gain": 0.374768946,
+    "result": "64dcb097727af03e1874b5a54333b21c24c860c5fc4653c6becd4ab134e08ac8",
+    "selected": 3,
+    "slack": 0.484763
+  },
+  "comparator": "choices",
+  "contract": "nangate45-2ns-binary-combinational",
+  "cpu_s": 339.9081310000001,
+  "first": {
+    "accepted": true,
+    "area": 370.006,
+    "gain": 0.357208872,
+    "result": "8881885d04d4c8e15c1a8d4af5cb09294ebc85c9393734358ae1a4e914bf798b",
+    "selected": 1,
+    "slack": 0.577282
+  },
+  "independent": "recheck/report.json",
+  "initial": "proposal/report.json",
+  "initial_sha256": "4ecb9203700ef2b2c729349bc8a3234e690894b9f20947ab02a589e6f154f68c",
+  "mapped_gain_vs_comparator": 0.2845055526176625,
+  "peak_process_kib": 267600,
+  "policy": {
+    "identity": "f07e96048bbc613e472289a65e78c2d5607b79f9aef6828cfe2c2850fdf2fb9a",
+    "name": "assembled_posterior_routed",
+    "policies": "49d539b1d0b3472ab3f3886a750e684d9166fd5c0d2c3347a87387b9b9c822a5",
+    "protocol": "d6fb5c20e157d0c930399f30b0992a1a82f2c4238e9e19f9e95f630b61ec4a37"
+  },
+  "reason": "verified and independently reproduced",
+  "recheck_sha256": "436ac20c9342e775412fa60449f2333364ea7599ece0b305b6f7ddf355ca61c5",
+  "result": "64dcb097727af03e1874b5a54333b21c24c860c5fc4653c6becd4ab134e08ac8",
+  "schema": "trace-processor-recheck-1",
+  "scope": "mapped",
+  "source": "4d5e17f78fab8e6f0fe7a7d89d51e643f4ebd7d10c62ed10e882d956eb281035",
+  "top": "ArithmeticExample",
+  "wall_s": 1889.5186308429984
+}

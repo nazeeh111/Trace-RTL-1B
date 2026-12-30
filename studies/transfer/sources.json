@@ -1,0 +1,411 @@
+{
+  "ATMEGA328P-RV32I/Superscalar-OoO-RV32I-Processor": {
+    "files": {
+      "LICENSE": "e9207f6c8a83d01035e06f69fa72097f72e265d96ecb2ab5c7ad733d4ce15f41",
+      "rtl/core/alu_unit.sv": "64c95ad4a5c9f20f69bff348897d97ea8115c3e62a5dbda14c4d2f664ecfd6f4",
+      "rtl/core/branch_unit.sv": "cb7b22f997f3f0ac2255ef60dcdd7c3ef01e5309d98dab120e976ad640fe1eac",
+      "rtl/core/rv32i_full_decoder.sv": "aaae2c6412938108ede5b5088d3ed9fda2f32ccd5338fab22ccf548f9c0aa46b",
+      "rtl/include/rv32i_types_pkg.sv": "359b1f29d93760fb28cf266a1c714b54c01c047070b0426bfb3ebd56067f1fb1"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "AngeloJacobo/RISC-V": {
+    "files": {
+      "LICENSE": "788df7571fc0c62be29783dc3e95bd68e767859547d791b2f86be48439e8151c",
+      "rtl/rv32i_alu.v": "1878180fd583ca2eea813c1d40fd289c907c2d55fa7b7552103e0d054f621ffb",
+      "rtl/rv32i_decoder.v": "2e38c4a5f3e6daad234f5786760a7d79341ce69271e909acaf4e6be0649e5949"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "Arlet/cpld-6502": {
+    "files": {
+      "LICENSE": "7159dc3a9419e4359c911c9b8f51c3fde350ec3d31d0d9b1a2a330df3979b99f",
+      "alu.v": "c633f4adcd7c7dda2e07299d6a742926e28715de30888b9ab64811827401264a"
+    },
+    "license": "BSD-2-Clause",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "Dmitriy0111/nanoFOX": {
+    "files": {
+      "LICENSE": "4517077db24c158a0da7dc5f3c2de7b23fdfc8d60f554ed8b8913cdeeefa0843",
+      "rtl/core/nf_alu.sv": "4aa1c52e1085581a1e6da6967919875950f9a50aaacac33e51b176c084bd8a41",
+      "rtl/core/nf_branch_unit.sv": "2fbc7fcd9015886f3cbdcd340841b5cb42f30d77e9ebf74c5d28c3854b2646a8"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "Gibreel-uArch/riscv-core-journey": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "src/includes/rv32_types_pkg.sv": "236675ba2d9f546bd1aaeea3290205973ab5bebc3648a43398c83b3ed21bc8de",
+      "src/rtl/alu.sv": "4eae3bc724343524e4b68271d1f7e67ddeacdb284f033e184551d9956ba29117",
+      "src/rtl/alu_control_unit.sv": "b3a0c9c170ba0527601164081584fd045ab58e16ace0594d2db60d3cbe288112",
+      "src/rtl/branch_unit.sv": "a68bfd5b31771bf499baa4e511d414317f0bac6143e27562f2c7b53a6ec9c79c"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "JustinYYZ/rv32im-research-core": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "rtl/backend/rv32_alu.sv": "c8c7ef53787a65d8b5497ab06e914c3aba7ee858ca8df2ad53be38ff00e869b1",
+      "rtl/backend/rv32_branch_unit.sv": "32dd5a4b5c98574787f661a81c356eda29ce2e6887a8aa7b46a567bf2ea930a3",
+      "rtl/pkg/rv32_pkg.sv": "4e34b0df4556045fc54933773b000568797670814bd4d1a09155cf72ce395ed6"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed. Both units and the package carry Apache-2.0 identifiers."
+  },
+  "Kingfish404/raptor-chip": {
+    "files": {
+      "LICENSE": "028fd707d41384c852c9ce9ae452d64480ef200a4e6ccac5f9efae284fac4abe",
+      "rtl/configs/default/rapt_config.svh": "758a428afb0b83362781c8db52807e6a003c530d29d85a398aef5e753802a594",
+      "rtl/core/backend/ieu/rapt_ieu_alu.sv": "b5552f5a8e530827444cf0c284230d810d6ccdffd952f7fa13aa8ebf484933ef",
+      "rtl/core/backend/vpu/rapt_vpu_alu.sv": "c3c8fd083327b541b0f969c0f09e20eefc395313cd9ee43f433c723bdddc8508",
+      "rtl/include/rapt.svh": "a2e441664e286f4d28fcb120e5871c455488cd2b00178ad259d643bb56a9ae77",
+      "rtl/include/rapt_fp_ops.svh": "9bc6483e3354ba6c4167874082774cb9ec33dcd61e29c9366813646af1e7f88b",
+      "rtl/include/rapt_sva.svh": "5c1ea9f9053f2eba40b738e7ad757cf93aa07618bc4d989228d21d30f03bfae3"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed. The named default configuration and included headers were inspected. The header selects logic by synthesis context."
+  },
+  "Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "cores/radix-embedded3/rtl/legv7_a32_decoder.sv": "614754bf43ebbbb827af747437c9e94bfad3c8ff1e2a8159b68f6f35d8cfb14a",
+      "cores/radix-embedded3/rtl/legv7_alu_shifter.sv": "998cdf3a474e5cd4410d5eb301ff5a8ec977be10d2e90956a01e1691380c346f",
+      "cores/radix-embedded3/rtl/legv7_pkg.sv": "cac76709f04f8e40275c64047f4c38cea99c6025a2a3d0cc9afba63eeba77ce9"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "MineQihang/MIPS_CPU": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "src/axi_opt/alu/alu.sv": "0e82a0fead0d50eee14c2c7c25614950c309ff2e9aa773dfa9011d55e8f255be",
+      "src/axi_opt/branch/branchjudger.sv": "7b6e64dcf60bcfe5c414b7b3309373239cc8b32fcbe4acca1d034b5aad570316"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "OpenArch-VLSI/riscv32-processor": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "riscv_pipeline_offline/riscv_pipeline_offline.srcs/sources_1/imports/src/alu.sv": "cd821220e4cc7d7a1c9944221a6b601332ee35c57254b2f78b96058001fe5eec",
+      "riscv_pipeline_offline/riscv_pipeline_offline.srcs/sources_1/imports/src/alu_control.sv": "74cc72132ed06172f383513ed8a2122ef1f22e4d455278717301e6dcc58684c6"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "Osmanyasal/RTL-CS": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "rv32i_single_cycle/rv32i_single_cycle.srcs/sources_1/new/alu.sv": "6eba28bb31e5ad962f6dd42da2202ba9754217e446a94681fd7b206642f86b8a"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "Peymanc1/RV32IM-from-scratch": {
+    "files": {
+      "LICENSE": "084d7e8d0450ee38486b9be916ccea3961d96854dd8d4c23900ad28e1d177a08",
+      "rtl/core/alu.sv": "b27ec397bf227d3d930a7f46bf131378978cd1e04cb41be99bfd148df8203d6b",
+      "rtl/core/branch_unit.sv": "5fe3859c48f4fa81f722af592ea5a2aa5c6be88c018a3f7b2b827984e447d62b",
+      "rtl/core/rv32im_pkg.sv": "a851aaee329a3e47f1d8df8ef20b503a254cd1ccec87a004bb0cab0d475b4aef"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "SudeepJoshi22/DHRUT-V": {
+    "files": {
+      "LICENSE": "4ff02ef7ff5f07c913690e741d567f73ed111dd935c6f06ac3bdae15bf72b242",
+      "rtl/include/riscv_uop_pkg.sv": "e2f79cf68cece6b7e7190543aa05c29d357f47cb12bc752b295856540027722a",
+      "rtl/pipeline/alu.sv": "143eacce65a5d2637659ba0df2c8df1e4fdff452f4e4f2a5b24feba2cdd7ab30",
+      "rtl/pipeline/decoder.sv": "e8bf4afcede7b6a5016a0ee259f31a4b9f053498be709d18a4a6267e22c1fb4a"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "Timothy-Liuxf/PipelineCPU": {
+    "files": {
+      "LICENSE.txt": "fcaa79573343d1d244bd2f4001f32f136663c07bd2cfef053a306eb0b3bf86e7",
+      "src/source/ALU.v": "533a22e42fffba97e1a641bb93c532a02f1a23aa52d62612144cdcb787c1a0e7",
+      "src/source/BranchAndJumpHazard.v": "a9da570ae511f8de78896917cc910292ebfc655dd8add529bf2d6539442c10b3"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE.txt",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "XUANTIE-RV/openc910": {
+    "files": {
+      "C910_RTL_FACTORY/gen_rtl/iu/rtl/ct_iu_alu.v": "8d48e7519e1ef4e89a99b6eece6e2db8d69c595411f30296094ea797c7fb4acd",
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed. The file header names Apache-2.0."
+  },
+  "XUANTIE-RV/opene906": {
+    "files": {
+      "E906_RTL_FACTORY/gen_rtl/iu/rtl/pa_iu_alu.v": "87a8b0f636cd935bd84796f0223bcc02d03e5577c32f8843b173852e1bae50cc",
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed. The file header names Apache-2.0."
+  },
+  "adityaamehra/barg-soc": {
+    "files": {
+      "LICENSE": "5806e11866c84a0ac3d6821e15552d9b256f8c4696f6b0fc3e1aeff6a7cb8023",
+      "gpu/rtl/branch_unit.v": "74ea00ae54b6ea04465b405d9b41a3ac317f86cb26c37be6ec38bdb61ff34d47",
+      "gpu/rtl/valu.v": "0a2c16bd0f6097bbc97bbada7500cd3a8d0eca589e85bf5fb2eb2f5cfb83c57b"
+    },
+    "license": "BSD-3-Clause",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "aitorgomez-net/SPK286": {
+    "files": {
+      "LICENSE": "ba6fb6a9795294ede864729ddd0079d68bb666905b5c95298513ca0fe0ad0ec6",
+      "rtl/spk286_alu.sv": "f7b94f6d9bc16e9cee51ce4d512558bfd829a04c34844942dc7f70fcf64fede5",
+      "rtl/spk286_alu_decode.sv": "42dc1cbde330e1ff8debc4e885e277afcb7c6c6128fa7628b4976b86f99e2333"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "andmiele/uCodedRiscV": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "alu.sv": "36506b017de5e73a42f2c32179c978232a21bad1ec272cd32e43e4a5728349e0",
+      "aluOpROM.sv": "2012aa20347c9d10ec90eb4e3e21c0a44067e6b65a700dbb92b702abed1dd6de",
+      "controlDefs.sv": "60a7e267a2f01f0627873ef5bc534e5720d71ba2ade273fe03612021a3d09edb"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "aritramanna/3-Wide-RISC-V-OOO-RV32-IM-Processor": {
+    "files": {
+      "3_Wide_RISC_V_OOO_Processor/Design/alu_unit.sv": "2e8d2687b71b76dd2983f6a244d5736af2a7c8beebaf9e36d2b7901a954388aa",
+      "3_Wide_RISC_V_OOO_Processor/Design/decoder.sv": "91c55932f83c552aead0bbbe8a0b81c70ef79f6fe4fa4c1374d111e0999d554f",
+      "3_Wide_RISC_V_OOO_Processor/Design/decoder_pkg.sv": "39c959a890258f89a34f63c0bd542bc3777c96ef1de51cd15dc66f8897a77ccc",
+      "3_Wide_RISC_V_OOO_Processor/Design/fetch_pkg.sv": "f9e9a79c46bb5c517644211628c11ef2c0a0c2941301afe6cf1c0e8653649597",
+      "3_Wide_RISC_V_OOO_Processor/Design/tomasulo_pkg.sv": "8ec1c34d70dd92a122fff2b80f660a1476c4e7b02b824f2f9087de2a5d3c7668",
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "chenyuliu577-cyber/jyd-rv32i-fpga-core": {
+    "files": {
+      "LICENSE": "6b55ba6c87bae01242e663a648bcc8c325a13d3e90667683eff911196951b539",
+      "rtl/common/para.sv": "e8093230d85e6f5cf4cd3508bc47c2b3d0a2ce1b01794e384005bbf1cabfe6ca",
+      "rtl/core/ALU.sv": "a213be51b7c30a9fcd0d361015f8fa86579edea5d3caa13cb03f6127ad982b8d"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "iammituraj/pequeno_riscv": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "src/core/alu.sv": "148d2f784083d2bad165ffdc19d3191a186030b5949545bd9db98732389cf451",
+      "src/core/exu_branch_unit.sv": "d8f81847306a7593346fca8dc2b7e4a959494b3c332d3ae0565d07c754531ba3"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "kagandikmen/Qu": {
+    "files": {
+      "LICENSE": "3140f570d16d5d2acec79b98d3bc88584d8e65272d02c626eaf2ef9cb6768e8c",
+      "hdl/rtl/decode.sv": "025024cd4ab816a0cd0dcd21dd1eabf02266ad6dde380a2f9675154833d7ae82",
+      "hdl/rtl/execute.sv": "fa2ac2c300f4faff30885cdcc99f1282186c67878afd1d5bdba02964e4f74393"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed. The modules identify MIT terms."
+  },
+  "karucore/karu64": {
+    "files": {
+      "LICENSE": "484dd947c82ec88103961d3d6aa88153d49d8710649a332e1cc650240e5d8aeb",
+      "dbg/karudbg_cfg.vh": "4739685cafdb6402fd6212084965e941e874c1565a772c80933bae85cdf229d8",
+      "rtl/karu_alu.v": "eef75b81d5d9175a5bbc30d0d2ba45ed2a7bab02965ebdb407ef94f798ceeaf6",
+      "rtl/karu_ext.vh": "1ad323e23d58f3b78b0d745b27987849a8a7e210bc60277ca101bc3e252cedee",
+      "rtl/karu_uop_defs.vh": "5809e521849ef132fbe7ab54f235d6e4af4680e2cadab77c8a635256b2e27a0c"
+    },
+    "license": "BSD-3-Clause",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed. The nested debug header also identifies BSD-3-Clause."
+  },
+  "light145632-prog/Processor-core": {
+    "files": {
+      "LICENSE": "83656a5b954fb67fb7040e1d27266152cfd5517c02917ba88683d8ea06810331",
+      "rtl/tandem_alu.sv": "c64253d1f61b67055e2bf6e8d29e3934392358c32fb53de1f3d43c1bd71424a2",
+      "rtl/tandem_decode.sv": "f2b0189c27ab092f8496634a7a47ffda351fd5f5e97b9158a168429473810677",
+      "rtl/tandem_pkg.sv": "3240afbd0af3bc816f72f906e5e3d96c22b0511cb83138826729164118d8a6fa"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "lowRISC/muntjac": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "ip/fpu/rtl/muntjac_fpu_pkg.sv": "24c24a87c50380c950cc72c76d3cf2664c7cd029369cca6870244ece936d1b45",
+      "ip/pipeline/rtl/muntjac_alu.sv": "8ca8af6a3b5bec20d65e1eaa2e7979da87a12528cc2d60d6e596b545cd97c771",
+      "ip/pipeline/rtl/muntjac_compressed_decoder.sv": "c51267ad404f027df7a6f4337055a1113d29d822fbf931b55a3e55181f32aeca",
+      "ip/pipeline/rtl/muntjac_decoder.sv": "2e6b11cc8feff039f2865746d363ce6a93c2e5fe9ca9d10f7155781eb6b0a9d4",
+      "ip/pipeline/rtl/muntjac_pkg.sv": "236c375a1bc098c8ededa556f40742f98ac40803302b5981f3b7123286e39b33"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "marslan6/ARM-Pipelined-Processor-With-Branch-Predictor": {
+    "files": {
+      "LICENSE": "4b14243bba4181a6e93c34fac0da0fb2271cd963df2feb360893f65abe85e233",
+      "PipelineFPGA/ALU.v": "0b8a2b922767816451a3175b4fd45b3351eda024efe6be27eaf901bca7377a44",
+      "PipelineFPGA/shifter.v": "b07873a4b5c00c931ec561d591817301717ed5dd0dfc085c205a10bf316165ea"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "mrakibrayhan/arm-multi-cycle-processor-on-fpga": {
+    "files": {
+      "LICENSE": "ce3a3a1fba25981c0f1f19f2565c882bf26b268d401df27c2174306e12e49959",
+      "alu_arm.v": "706aa981a85dc7c727e8bc4c7c20027d044a231308fba2fc5e087e4d0ebbb975",
+      "shifter_arm.v": "01dbdc5810a3c333294a9b4461c87ed966859c79465b6697bdb0cd635e760831"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "munetomo-maruyama/mmRISC-3": {
+    "files": {
+      "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "RTL/CPU/OOO/OOO_ALU/OOO_ALU.sv": "5ae9cb8607cc79929fba8826f8becacdafc37c180c9f4433aad49e8da901b2b3",
+      "RTL/CPU/OOO/OOO_ALU2/OOO_ALU2.sv": "a7bfa0d1438e67aeeb7a4d077f8e801a346f11575aa7a932992c5d9d23684b0a"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "nand2mario/z386": {
+    "files": {
+      "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "alu.sv": "f7d5f00519beec126639d7b7f0110d2a8328c722f2a3569c189fbaca445c160e",
+      "decoder.sv": "209ba2557a7094628e1da17266597f6899c0d4ff50bfe820dc9802b177a33391",
+      "z386_pkg.sv": "1d07776df33717726b9fa6fe18fba1b077f0a0bf2fe9f8e61c1ca6b11079ccf1"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "paudiaz99/Z-Core": {
+    "files": {
+      "LICENSE": "c57733608f7a039f1ba4a26353508a69e31c1d11b44d25322589be98b0149e7f",
+      "rtl/z_core_alu.v": "7ebeee882f97a3e476550a275343d7cdebc5271398fea809220e08e534ae94d6",
+      "rtl/z_core_alu_ctrl.v": "dabf7bc43d7b58798d69d962fc9935808a46c4c32b0b594209980025d1f96e53",
+      "rtl/z_core_mult_synth.v": "867c87ad06e7b01ba263a0cb3732d438334a356fcfcfc30657967da8d062ca1c",
+      "rtl/z_core_mult_unit.v": "7efeacdab6105dcaf62303b4436039f61d8698266d893d32e328209fc25f3263"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed. The multiplier wrapper selects z_core_mult_synth by default. Include that unit without setting the alternative tree macro."
+  },
+  "pkupantao1/riscv-6issue-core": {
+    "files": {
+      "LICENSE": "3de412f662f1b930109177d44c7f3964000f6fdfacf06acb46ef327541c6e2b1",
+      "rtl/backend/o6_decoder.sv": "e44c5f3f052da88bc801e2afaed1ea90b2029e6fa7121234dfafefc951b52dac",
+      "rtl/exu/o6_alu.sv": "209bfbb697dedd114e69dedd57550ac2adfe345ad8851c18639aa63ccbed82a3",
+      "rtl/pkg/o6_isa_pkg.sv": "1f8147cf883f54065959fcae4646bf3d57d975482034f1c276888576a47fa4e3",
+      "rtl/pkg/o6_pkg.sv": "e9d54da06900a4a2edf22f4f227bc905cbd2dca2da530ad6f5a1950be78ce392"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "ridash2005/RISC-V_MultiPrecision_Processor_Core": {
+    "files": {
+      "LICENSE": "761222c60385f4e02e283d81a82c6cf408229e70661e68acdacd658ecb0634ae",
+      "rv64i_SingleCycle/src_modules/alu.sv": "75d7e2fcb2a8e7238301b130ad0ed7d637c0ed1b77abebaf6f7f4e75f703faae",
+      "rv64i_SingleCycle/src_modules/branch_unit.sv": "88c52646013a0395bfc376105fb73ac7248b758d8bec0c8e02cbd021f661ab06"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "risc-v-cpu/ez-risc-v-cpu": {
+    "files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "rtl/core/3.execute_unit/alu.sv": "16f21959bf705d354f5e13a8c4b0272b68b68688b1f8284322aaa0c3c372be61",
+      "rtl/core/3.execute_unit/branch_unit.sv": "239644bf7c10f7fa7ee3e018b64becea28c6c2f0c8112a37464c731787f53fa4"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "splinedrive/kianRiscV": {
+    "files": {
+      "LICENSE.md": "011a25f63fc0f022ee38d374c9fb42c9c2a4b8e5af72f1b1db760d5428557edd",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/alu.v": "a0f9fef34d158f19e35577cad15ae2bf65c85e6a879691a22feb76b140a4c4aa",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/alu_decoder.v": "9e226d9b8872cc943d36c0b1ab3ae208cef135b995714cce0fcfefd6d9bcff9b",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/csr_utilities.vh": "d49e830e0a60cdda886f903aaceb2004134d218357dacf35a1d4953249fea008",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/mcause.vh": "0923dee7c9a5e27f1a2897a5a4d06826fadc9f2a1dc087b084c4b64d235fbc03",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/misa.vh": "a4bf15ee9fabc5ec58ab95b7bd04af4754000e2f51c10819d574772d99dfcca8",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/riscv_defines.vh": "d36e170be2fffa5a46a2b07a125853f05372e93df49d20314dac64cb41f850e7",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/riscv_priv_csr_status.vh": "9213bb52b4b2ebb9e7ee8614ab8a420434ccf133b7e09abd6b199b1971236b53",
+      "linux_socs/kianv_harris_mcycle_edition/kianv_harris_edition/rv32_amo_opcodes.vh": "991eb8b1efdb68e6cc6b6ac5b942b07f75483b09b4f11b797b79fbbf28abae90"
+    },
+    "license": "ISC",
+    "license_file": "LICENSE.md",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed. Use the Harris multicycle tree in the manifest. Preserve the ISC notice."
+  },
+  "sxtyzhangzk/mips-cpu": {
+    "files": {
+      "LICENSE": "22bbcaee9b8d318054cb4cde937eada0a01257fc4e87a80833bc606edb5860b2",
+      "src/cpu/alu.v": "ebf2a7bfb79f26177532179cee97ef6cb936529c17e6b34e4114b8e8b60a9876"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "tedduy/TDRV32": {
+    "files": {
+      "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "rtl/logical/stages/execute/alu_unit.sv": "884ff13c440eaf10e93db479676d8b52d2825bcee7b4f970259af28b7f3ee4f5",
+      "rtl/logical/stages/execute/branch_unit.sv": "f5deb0890d7f87d669e509772628463922b02db28f185fd7401fc465723728db"
+    },
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  },
+  "zan-pu/pipelined-zanpu": {
+    "files": {
+      "LICENSE": "41c141c8d19f222510849d6a9cbd7bad477fa41603d311bf9edd380189f56b7a",
+      "pipelined-zanpu.srcs/sources_1/new/alu.v": "ad3d749b304fd04ca0a0039f7b7197d3a6bf518d932eba762f247a53b06698e1",
+      "pipelined-zanpu.srcs/sources_1/new/branch_judge.v": "ca9c3bdef9fd97d04282a4e297d5525c659da3330e81c62bcfc5eb777c98189a",
+      "pipelined-zanpu.srcs/sources_1/new/definitions.vh": "8b7f50385ee521e227eaaa2f271d474229df425674d4a2247bf0b61341100a6b"
+    },
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "review": "Checked the project license, file-level notices and listed dependencies at the registered revision. Preserve notices on local copies. Upstream sources are not distributed."
+  }
+}

@@ -2,9 +2,9 @@
 
 [Frozen methods and local use](REGISTRATION.md) · [Execution settings](frozen.json) · [Verification](deploy.py)
 
-The [sample](subjects.json) fixes a primary datapath from each of 34 processor repositories. Its 31 additional processor blocks include branch and decoder logic. A GPU and three CPUs with possible links to prior processor families are separate diagnostics. The first selection uses repository metadata, paths, sizes and license labels. No selected RTL was downloaded for this study when this list was recorded.
+The [sample](subjects.json) fixes a primary datapath from each of 34 processor repositories. Its 31 additional blocks include branch and decoder logic. A GPU and three CPUs with possible links to prior families are separate diagnostics. The selection used metadata, filenames, sizes and license labels, before downloading target RTL. The [qualification ledger](ENROLLMENT.md) documents acquisition, dependencies, duplicate exclusions and the exact commands to reproduce it.
 
-Run `python3 studies/transfer/roster.py` to check the exact manifest, revision consistency, selection order and repository separation. [Earlier projects](previous.txt) and the [first processor panel](../holdout/subjects.json) are outside this sample. An unfamiliar project can still contain familiar code. Before enrollment we will check dependencies, ancestry, permission to use each file, source hashes and normalized circuit fingerprints, including overlaps with the earlier panel. Preserve the first representative of a duplicate in manifest order. Document exclusions and connected families. Keep upstream RTL local.
+[Check the working arithmetic example](arithmetic.py) · [Optimized Verilog](results/arithmetic/result.v) · [Replay evidence](results/arithmetic/recheck/report.json) · [Processor scoring](transfer_results.py)
 
 ## Experiment order
 
