@@ -1,0 +1,33 @@
+training delta bd3cf7a4fcdbe6ee57d081e245a26e7e9bc832eefb5a3cf2a9a7df889fc630b6 {'cases': 39, 'programs': 147, 'first': 13, 'ties': 17, 'late': 0, 'feasible': 39, 'possible': 0, 'pair_correct': 113, 'pair_distinct': 196, 'gap': 1.2197914123535156, 'excess': 314.67799377441406, 'floor': 10728.31201171875} 7.46121
+step 1 0.6446 22 0 120 0.8769 3.1876
+step 2 0.5129 20 0 120 0.8649 3.6845
+step 3 0.4459 20 0 117 0.8588 3.6453
+step 4 0.4068 19 0 119 0.965 3.8031
+step 5 0.3857 20 0 117 0.8588 3.7838
+step 6 0.3721 20 0 119 0.8588 3.8533
+final delta fe4b1d32f631e9de724e009593783ab4288988a5b42aa55c249438334606fbcb {'cases': 39, 'programs': 147, 'first': 16, 'ties': 18, 'late': 0, 'feasible': 39, 'possible': 0, 'pair_correct': 115, 'pair_distinct': 196, 'gap': 1.043144702911377, 'excess': 262.80799865722656, 'floor': 10728.31201171875, 'loss': 0.3848545620074639, 'tokens': 3581, 'contrast': {'cases': 39, 'programs': 147, 'first': 21, 'ties': 26, 'late': 0, 'feasible': 39, 'possible': 0, 'pair_correct': 148, 'pair_distinct': 196, 'gap': 0.43373775482177734, 'excess': 118.63594055175781, 'floor': 10728.31201171875}} 30.3152
+training prices_only 366a443d03eb58afcaaf47bcc6f9962c789e9c1186a9e404a0d5aee76a75dd67 {'cases': 39, 'programs': 147, 'first': 13, 'ties': 17, 'late': 0, 'feasible': 39, 'possible': 0, 'pair_correct': 113, 'pair_distinct': 196, 'gap': 1.2197914123535156, 'excess': 314.67799377441406, 'floor': 10728.31201171875} 4.91869
+step 1 0.8082 17 0 110 1.2048 3.557
+step 2 0.6783 17 0 109 1.0931 4.2219
+step 3 0.604 17 0 112 1.0834 3.8964
+step 4 0.5581 17 0 115 1.0642 3.6038
+step 5 0.5315 17 0 116 1.0642 3.8495
+step 6 0.5173 17 0 117 1.0642 3.8711
+final prices_only d541a6f1bb8845a0ba15b9f583e51604125523e4bd5c800d20808b56016b2698 {'cases': 39, 'programs': 147, 'first': 13, 'ties': 17, 'late': 0, 'feasible': 39, 'possible': 0, 'pair_correct': 116, 'pair_distinct': 196, 'gap': 1.0641841888427734, 'excess': 272.6499786376953, 'floor': 10728.31201171875, 'loss': 0.5580697502845373, 'tokens': 3581} 28.8012
+training no_evidence f992d0d83e6ff37cebed47a798175269ebbc56ba660ad7a2a79abda760487d4b {'cases': 39, 'programs': 147, 'first': 12, 'ties': 17, 'late': 0, 'feasible': 39, 'possible': 0, 'pair_correct': 115, 'pair_distinct': 196, 'gap': 1.2005529403686523, 'excess': 307.49598693847656, 'floor': 10728.31201171875} 4.45068
+step 1 0.8674 17 0 111 1.2048 3.5884
+step 2 0.7377 16 0 110 1.1492 3.8339
+step 3 0.6632 17 0 115 1.0622 3.8244
+step 4 0.6147 18 0 116 0.9676 3.7493
+step 5 0.5869 18 0 118 0.9676 4.0578
+step 6 0.5725 17 0 116 1.006 3.9237
+final no_evidence bbef68543f3cca67b5eb923ac89147eab053de3711b957218e5d2499264080f2 {'cases': 39, 'programs': 147, 'first': 13, 'ties': 18, 'late': 0, 'feasible': 39, 'possible': 0, 'pair_correct': 117, 'pair_distinct': 196, 'gap': 0.9868144989013672, 'excess': 242.0599822998047, 'floor': 10728.31201171875, 'loss': 0.5584249404760507, 'tokens': 3581} 28.3316
+training symbolic 9b0b33188959de39d186d1d27a40eb0c190ae7710fc185099c02fba56d0738ee {'cases': 39, 'programs': 147, 'first': 13, 'ties': 17, 'late': 0, 'feasible': 39, 'possible': 0, 'pair_correct': 113, 'pair_distinct': 196, 'gap': 1.2197914123535156, 'excess': 314.67799377441406, 'floor': 10728.31201171875} 5.00404
+step 1 0.5683 19 0 116 0.9015 3.7796
+step 2 0.3554 20 0 122 0.8541 3.736
+step 3 0.2769 23 0 131 0.6828 3.409
+step 4 0.2462 24 0 134 0.631 3.1863
+step 5 0.231 25 0 136 0.553 3.262
+step 6 0.2242 24 0 135 0.5768 3.6251
+final symbolic c13ff45cac2674ea418f472701e79e1d37d601c76242b23b8b7cbf524f94b612 {'cases': 39, 'programs': 147, 'first': 13, 'ties': 25, 'late': 0, 'feasible': 39, 'possible': 0, 'pair_correct': 137, 'pair_distinct': 196, 'gap': 0.5529522895812988, 'excess': 144.969970703125, 'floor': 10728.31201171875, 'loss': 0.15372825127381545, 'tokens': 3581} 27.1132
+COMPLETE
